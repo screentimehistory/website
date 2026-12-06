@@ -3,7 +3,7 @@ title: Cara melihat Screen Time bulan lalu
 description: Durasi Layar tidak punya tampilan bulanan dan hanya menyimpan sekitar empat minggu. Jumlahkan data harian atau mingguan yang masih ada untuk bulan lalu.
 question: Bagaimana cara melihat Durasi Layar bulan lalu?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Jumlahkan minggu-minggunya, karena tidak ada tampilan bulanan.** Durasi Layar Apple hanya menampilkan hari dan minggu, serta menyimpan kira-kira empat minggu terakhir. Jika “bulan lalu” berarti 30 hari terakhir, Anda bisa menyusunnya dari total mingguan. Jika maksudnya bulan kalender yang berakhir lebih dari beberapa minggu lalu, bagian awal bulan itu kemungkinan sudah dihapus.

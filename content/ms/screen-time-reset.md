@@ -3,7 +3,7 @@ title: Mengapa Masa Skrin diset semula? Cara menetapkannya semula
 description: Masa Skrin bermula semula pada tengah malam dan setiap minggu baharu. Seluruh sejarah boleh hilang jika ia dimatikan, akaun bertukar atau peranti diganti.
 question: Mengapa Masa Skrin saya diset semula?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **Biasanya ini cuma pertukaran hari atau minggu yang biasa.** Kiraan “hari ini” dalam Masa Skrin bermula semula pada tengah malam, dan paparan minggu memulakan minggu baharu setiap tujuh hari, jadi angka kembali ke sifar adalah normal. Jika seluruh sejarah hilang, sesuatu telah memadamkannya: Aktiviti App & Tapak Web dimatikan, Akaun Apple bertukar, atau peranti dipadamkan atau diganti. Jika anda mahu menetapkan semula Masa Skrin dengan sengaja, mematikan dan mengaktifkan semula Aktiviti App & Tapak Web akan melakukannya, tetapi turut memadamkan sejarah pada peranti itu.
@@ -12,7 +12,7 @@ faq: true
 
 - **Setiap hari pada tengah malam**, jumlah hari ini bermula dari sifar. Semalam masih ada di bawah **Hari** dalam laporan.
 - **Setiap minggu baharu**, carta minggu bermula kosong dan purata harian dikira semula. Minggu lalu boleh dilihat dengan satu ketikan ke belakang.
-- **Hari lama** hilang selepas kira-kira empat minggu. Ini bukan penetapan semula, tetapi had penyimpanan Apple; lihat [sejauh mana sejarah Masa Skrin boleh dilihat](/how-far-back-does-screen-time-go/).
+- **Hari lama** hilang selepas kira-kira empat minggu. Ini bukan penetapan semula, tetapi had penyimpanan Apple; lihat [sejauh mana sejarah Masa Skrin boleh dilihat](/see-screen-time-from-months-ago/).
 
 Jika anda merentasi zon waktu, “tengah malam” berubah bersama anda, jadi sesuatu hari mungkin kelihatan pendek atau panjang.
 
@@ -23,7 +23,7 @@ Jika anda merentasi zon waktu, “tengah malam” berubah bersama anda, jadi ses
 - **Memadamkan peranti atau menyediakan peranti baharu.** Masa Skrin bermula dari awal; penggunaan lama biasanya tidak kembali daripada sandaran.
 - **Ibu bapa atau pengelola mengubah seting** pada akaun anak dalam Perkongsian Keluarga.
 
-Jika salah satu perkara ini berlaku, hari yang dipadamkan tidak boleh dipulihkan. [Mengapa sejarah Masa Skrin hilang](/screen-time-history-disappeared/) menerangkan setiap punca.
+Jika salah satu perkara ini berlaku, hari yang dipadamkan tidak boleh dipulihkan. [Mengapa sejarah Masa Skrin hilang](/keep-screen-time-history-forever/) menerangkan setiap punca.
 
 ## Cara menetapkan semula Masa Skrin dengan sengaja
 

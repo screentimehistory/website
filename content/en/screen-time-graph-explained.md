@@ -3,7 +3,7 @@ title: Screen Time graph and chart explained
 description: What the bars, colors, dotted average line and hourly chart in Screen Time mean on iPhone and Mac, and why the numbers sometimes don't add up.
 question: How do I read the Screen Time graph?
 updated: 2026-12-02
-related: daily-average-screen-time-explained, screen-time-by-hour, screen-time-not-adding-up, screen-time-by-app, weekly-screen-time-report
+related: daily-average-screen-time-explained, screen-time-by-hour, screen-time-not-adding-up, screen-time-by-app, screen-time-weekly-report-notification
 faq: true
 ---
 **The Screen Time chart is a stacked bar chart of time on screen.** In Week view each bar is one day; in Day view each bar is one hour. The colors are categories (such as Social, Entertainment, Productivity), and the dotted line is your average for the period. Tap a bar to see that day or hour on its own.

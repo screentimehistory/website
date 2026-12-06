@@ -3,7 +3,7 @@ title: เวลาหน้าจอไม่แสดงข้อมูลบ�
 description: ถ้าเวลาหน้าจอไม่มีข้อมูล มักเกิดจากปิดกิจกรรมบนแอปและเว็บไซต์ เลือกอุปกรณ์ผิด หรือรายงานค้าง ตรวจสิ่งเหล่านี้ก่อน แล้วรีสตาร์ทและอัปเดตระบบ
 question: ทำไมเวลาหน้าจอไม่แสดงข้อมูลอะไรเลย
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **เริ่มจากตรวจว่าเปิดกิจกรรมบนแอปและเว็บไซต์อยู่หรือไม่** ถ้าปิดอยู่ เวลาหน้าจอจะไม่บันทึกอะไรและรายงานจะว่าง หากเปิดแล้วแต่ยังว่าง สาเหตุที่พบบ่อยคือเลือกอุปกรณ์ผิดบน Mac เพิ่งรีเซ็ตจนยังมีข้อมูลน้อย หรือรายงานขัดข้องซึ่งมักแก้ได้ด้วยการรีสตาร์ทหรืออัปเดตซอฟต์แวร์ ส่วนวันที่เก่ากว่าประมาณสี่สัปดาห์หายไปเป็นเรื่องปกติ เพราะ Apple ลบข้อมูลเหล่านั้น

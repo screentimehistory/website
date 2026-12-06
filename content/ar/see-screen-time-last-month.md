@@ -3,7 +3,7 @@ title: كيف أعرض مدة استخدام الجهاز للشهر الماض�
 description: لا يوجد عرض شهري، لكن مدة استخدام الجهاز تحتفظ بنحو أربعة أسابيع. اجمع إجماليات الأسابيع والأيام على iPhone أو Mac إن لم تكن بيانات الشهر قد حُذفت.
 question: كيف أعرف مدة استخدام الجهاز للشهر الماضي؟
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **اجمع الأسابيع، فلا يوجد عرض للشهر.** تعرض مدة استخدام الجهاز من Apple الأيام والأسابيع فقط، وتحتفظ بنحو أربعة أسابيع. إذا كنت تقصد بالشهر الماضي آخر ٣٠ يومًا، فيمكنك إعادة حسابه من الإجماليات الأسبوعية. أما إن قصدت شهرًا تقويميًا انتهى منذ أكثر من بضعة أسابيع، فقد حُذف الجزء الأول منه على الأرجح.

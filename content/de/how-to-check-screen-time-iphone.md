@@ -3,7 +3,7 @@ title: Bildschirmzeit am iPhone ansehen (iOS 27 und iOS 26)
 description: Deine iPhone-Bildschirmzeit steht unter Einstellungen > Bildschirmzeit > Durchschnitt/Tag. Dort siehst du Tage, Wochen, Apps, Aktivierungen und Mitteilungen.
 question: Wie kann ich meine Bildschirmzeit auf dem iPhone sehen?
 updated: 2026-12-02
-related: see-average-screen-time-iphone, see-screen-time-yesterday, most-used-apps-iphone, screen-time-widget-iphone, what-is-screen-time, screen-time-not-showing
+related: see-average-screen-time-iphone, see-screen-time-yesterday, screen-time-by-app, screen-time-widget-iphone, what-is-screen-time, screen-time-not-showing-apps
 schema: howto
 ---
 **Öffne Einstellungen, tippe auf Bildschirmzeit und dann auf Durchschnitt/Tag** (unter iOS 26 und älter: **Alle App- & Website-Aktivitäten anzeigen**). Wähle **Tag** für heute oder **Woche** für die letzten sieben Tage. Weiter unten findest du die Nutzungszeit pro App, Aktivierungen und Mitteilungen. Wenn kein Bericht erscheint, ist „App- & Websiteaktivität“ ausgeschaltet und muss zuerst aktiviert werden.
@@ -22,7 +22,7 @@ Die Zahl oben in der Ansicht **Woche** ist dein Tagesdurchschnitt für diese Woc
 
 ## Zeit für jede App ansehen
 
-Unter dem Diagramm listet Bildschirmzeit deine meistgenutzten Apps und Websites auf. Tippe auf **Mehr anzeigen** – die Bezeichnung kann je nach Version abweichen –, um die vollständige Liste zu sehen. Tippe auf eine App für ihre tägliche Nutzung, Aktivierungen und Mitteilungen. Mit einer Kategorie oberhalb des Diagramms, etwa **Soziale Netze**, filterst du die Liste. Mehr unter [Meistgenutzte Apps auf dem iPhone](/most-used-apps-iphone/) und [Bildschirmzeit pro App](/screen-time-by-app/).
+Unter dem Diagramm listet Bildschirmzeit deine meistgenutzten Apps und Websites auf. Tippe auf **Mehr anzeigen** – die Bezeichnung kann je nach Version abweichen –, um die vollständige Liste zu sehen. Tippe auf eine App für ihre tägliche Nutzung, Aktivierungen und Mitteilungen. Mit einer Kategorie oberhalb des Diagramms, etwa **Soziale Netze**, filterst du die Liste. Mehr unter [Meistgenutzte Apps auf dem iPhone](/screen-time-by-app/) und [Bildschirmzeit pro App](/screen-time-by-app/).
 
 ## Einen bestimmten Tag ansehen
 
@@ -43,8 +43,8 @@ Eltern in einer Familienfreigabe sehen den Bericht ihres Kindes auf ihrem eigene
 
 ## Wenn kein Bericht erscheint
 
-- **„App- & Websiteaktivität aktivieren“ erscheint:** Die Erfassung ist ausgeschaltet, deshalb wurde nichts aufgezeichnet. Schalte sie ein; Daten werden ab diesem Zeitpunkt gesammelt. Siehe [Bildschirmzeit auf dem iPhone einrichten](/set-up-screen-time-iphone/).
-- **Der Bericht ist leer oder zeigt null:** Siehe [Bildschirmzeit wird nicht angezeigt](/screen-time-not-showing/).
+- **„App- & Websiteaktivität aktivieren“ erscheint:** Die Erfassung ist ausgeschaltet, deshalb wurde nichts aufgezeichnet. Schalte sie ein; Daten werden ab diesem Zeitpunkt gesammelt. Siehe [Bildschirmzeit auf dem iPhone einrichten](/how-to-check-screen-time-iphone/).
+- **Der Bericht ist leer oder zeigt null:** Siehe [Bildschirmzeit wird nicht angezeigt](/screen-time-not-showing-apps/).
 - **Die Zahlen ändern sich nicht mehr:** Siehe [Bildschirmzeit aktualisiert nicht](/screen-time-not-updating/).
 - **Einige Apps fehlen:** Siehe [Bildschirmzeit zeigt keine Apps an](/screen-time-not-showing-apps/).
 

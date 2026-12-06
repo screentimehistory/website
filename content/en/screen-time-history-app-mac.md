@@ -3,7 +3,7 @@ title: Screen Time History for Mac: what it does and how to set it up
 description: Screen Time History is a Mac app that keeps your Screen Time past Apple's four weeks, iPhone included via Share Across Devices. Setup takes a few minutes.
 question: Is there a Mac app that keeps Screen Time history?
 updated: 2026-12-01
-related: keep-screen-time-history-forever, screen-time-history-vs-apple-screen-time, mac-screen-time-history, share-across-devices-not-working, export-screen-time-data-mac
+related: keep-screen-time-history-forever, screen-time-history-vs-apple-screen-time, mac-screen-time-history, screen-time-not-syncing, export-screen-time-data-mac
 schema: howto
 faq: true
 ---
@@ -18,7 +18,7 @@ faq: true
 5. On your iPhone, open **Settings** > **Screen Time** > **Manage Screen Time** and turn on **Share Across Devices** (on iOS 26 and earlier it is directly in **Settings** > **Screen Time**).
 6. On the Mac, open **System Settings** > **Screen Time** and turn on **Share Across Devices** as well. Both devices must use the same Apple Account.
 
-The app is notarized by Apple and updates itself. If your iPhone's data doesn't appear right away, give iCloud time to sync, or see [Share Across Devices not working](/share-across-devices-not-working/).
+The app is notarized by Apple and updates itself. If your iPhone's data doesn't appear right away, give iCloud time to sync, or see [Share Across Devices not working](/screen-time-not-syncing/).
 
 ## What it shows
 
@@ -42,7 +42,7 @@ There's no account and no analytics. Your saved history is backed up to your own
 - **History starts on install day.** Days Apple deleted before you installed it can't be recovered, by this app or anyone else. The sooner it's installed, the more you keep.
 - **Mac required.** It runs on a Mac with macOS 14 or later. An iPhone app is coming soon on the App Store.
 - **iPhone data depends on Apple's sync.** Without Share Across Devices on both devices and the same Apple Account, only the Mac's usage is included. Sync delays in Apple's system also delay iPhone data in the app.
-- **It shows what Apple records.** If Screen Time miscounts something, the app shows the same number. See [why Screen Time can be wrong](/screen-time-wrong/).
+- **It shows what Apple records.** If Screen Time miscounts something, the app shows the same number. See [why Screen Time can be wrong](/screen-time-not-adding-up/).
 - **It doesn't block apps.** There are no Time Allowances or Screen Time Schedule (Downtime and App Limits on iOS 26 and earlier) and no parental controls. Keep using Apple's Screen Time for those; this app sits alongside it. For a side-by-side comparison, see [Screen Time History vs Apple Screen Time](/screen-time-history-vs-apple-screen-time/).
 
 ## Common questions

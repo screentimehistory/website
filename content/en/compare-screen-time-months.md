@@ -32,7 +32,7 @@ Even without a log, you can compare the weeks Apple still has:
 - Note each week's daily average.
 - Compare the most recent two weeks with the oldest two.
 
-That's roughly "this month vs the end of last month", but no further. See [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+That's roughly "this month vs the end of last month", but no further. See [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## Comparing individual apps between months
 

@@ -3,7 +3,7 @@ title: Cara menyimpan riwayat Screen Time selamanya
 description: Durasi Layar menghapus data setelah sekitar empat minggu. Simpan tiap minggu sebelum hilang lewat tangkapan layar, catatan, atau app penyimpan otomatis.
 question: Bagaimana cara menyimpan riwayat Durasi Layar selamanya?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Simpan sebelum Apple menghapusnya.** Durasi Layar Apple hanya menyimpan sekitar empat minggu, dan tidak ada pengaturan untuk menambahnya. Jadi, “selamanya” berarti menyalin data ke tempat lain setidaknya sekali setiap beberapa minggu: melalui tangkapan layar, catatan, atau app yang menyimpannya otomatis. Data yang sudah hilang tidak bisa diselamatkan, jadi semakin cepat mulai, semakin panjang riwayat Anda.

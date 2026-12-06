@@ -100,8 +100,10 @@ async function fromD1(env, url, request) {
   // /slug -> /slug/ (pages are stored with a trailing slash, like the static html_handling)
   const last = path.split("/").pop();
   if (!path.endsWith("/") && !last.includes(".")) {
-    const row = await env.DB.prepare("SELECT 1 FROM pages WHERE path = ?").bind(path + "/").first();
-    return row ? Response.redirect(new URL(path + "/" + url.search, url), 301) : null;
+    const row = await env.DB.prepare("SELECT ctype, body FROM pages WHERE path = ?").bind(path + "/").first();
+    if (!row) return null;
+    // merged pages are stored as ctype "redirect" with the target path as body: one hop, straight to the target
+    return Response.redirect(new URL((row.ctype === "redirect" ? row.body : path + "/") + url.search, url), 301);
   }
   const cache = caches.default;
   const key = new Request(url.origin + path, { method: "GET" });
@@ -109,6 +111,7 @@ async function fromD1(env, url, request) {
   if (hit) return request.method === "HEAD" ? new Response(null, hit) : hit;
   const row = await env.DB.prepare("SELECT ctype, body, updated FROM pages WHERE path = ?").bind(path).first();
   if (!row) return null;
+  if (row.ctype === "redirect") return Response.redirect(new URL(row.body + url.search, url), 301);
   const res = new Response(row.body, { headers: {
     "Content-Type": row.ctype, "Cache-Control": "public, max-age=600", "Last-Modified": new Date(row.updated).toUTCString() } });
   await cache.put(key, res.clone());

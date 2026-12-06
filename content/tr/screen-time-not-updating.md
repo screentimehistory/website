@@ -3,7 +3,7 @@ title: Ekran Süresi güncellenmiyor mu? Takılan süreler için çözüm
 description: Ekran Süresi güncellemeden sonra, Düşük Güç Modu'nda veya yavaş eşzamanlamada takılabilir. Yeniden başlatın, güncelleyin, Tüm Aygıtlarla Paylaş'a bakın.
 question: Ekran Süresi neden güncellenmiyor?
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing-apps, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
 schema: howto
 ---
 **Çoğu zaman bu bir gecikmedir, verileriniz kaybolmamıştır.** Ekran Süresi, aygıtın kendisinde normalde birkaç dakika içinde güncellenir. Ancak rapor bir yazılım güncellemesinden sonra, aygıtın gücü azaldığında ya da başka bir aygıttaki kullanım henüz eşzamanlanmadığında donup kalabilir. Tek bir aygıtta sorunların çoğunu yeniden başlatmak çözer. Takılan rakamlar başka bir aygıta aitse (Mac'te gördüğünüz iPhone verisi ya da ebeveynin telefonunda görünen çocuğun telefonu gibi), sebep neredeyse her zaman eşzamanlamadır ve bu gecikme saatler sürebilir.
@@ -47,7 +47,7 @@ Rapor günlerdir hiç değişmiyorsa:
 - **Uygulama ve Web Sitesi Etkinliği**'ni kapatıp yeniden açın. Bu, Apple'ın topluluk forumlarında sık önerilir ve raporlamayı gerçekten yeniden başlatır, ancak o aygıttaki geçmişi siler.
 - Bunların hiçbiri işe yaramazsa Apple Destek'e başvurun.
 
-Bunları denemeden önce saklamak istediğiniz her şeyin ekran görüntüsünü alın. Rapor donmuş değil de tamamen boşsa [Ekran Süresi görünmüyor](/screen-time-not-showing/) sayfasına bakın.
+Bunları denemeden önce saklamak istediğiniz her şeyin ekran görüntüsünü alın. Rapor donmuş değil de tamamen boşsa [Ekran Süresi görünmüyor](/screen-time-not-showing-apps/) sayfasına bakın.
 
 ## Screen Time History nerede işe yarar?
 

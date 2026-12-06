@@ -32,7 +32,7 @@ Même sans relevé, tu peux comparer les semaines qu’Apple a encore :
 - Note la moyenne quotidienne de chaque semaine.
 - Compare les deux semaines les plus récentes avec les deux plus anciennes.
 
-Ça donne à peu près « ce mois-ci par rapport à la fin du mois dernier », mais pas plus loin. Voir [jusqu’où remonte Temps d’écran](/how-far-back-does-screen-time-go/).
+Ça donne à peu près « ce mois-ci par rapport à la fin du mois dernier », mais pas plus loin. Voir [jusqu’où remonte Temps d’écran](/see-screen-time-from-months-ago/).
 
 ## Comparer des apps précises d’un mois à l’autre
 

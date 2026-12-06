@@ -3,7 +3,7 @@ title: Poți vedea timpul de utilizare de acum câteva luni?
 description: Nu. Timp de utilizare păstrează doar circa patru săptămâni; zilele de acum două, trei sau șase luni sunt șterse. Caută înregistrări salvate de tine.
 question: Cum văd timpul de utilizare de acum câteva luni?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **Nu poți, cel puțin nu în Timp de utilizare de la Apple.** iPhone-ul, iPad-ul și Mac-ul păstrează aproximativ ultimele patru săptămâni de utilizare, iar zilele mai vechi sunt șterse automat. Nu există o configurare, o opțiune iCloud sau un meniu ascuns care să readucă datele de acum câteva luni. Poți verifica până unde mai ajunge dispozitivul tău, poți căuta înregistrări făcute de tine și poți începe să păstrezi un istoric de azi.
@@ -41,7 +41,7 @@ Ce nu funcționează: restaurarea unui backup iPhone vechi nu restaurează rapoa
 
 ## De ce funcționează așa
 
-Timp de utilizare este făcut să răspundă la „cum stau săptămâna aceasta față de săptămâna trecută?”, nu la „ce am făcut în martie?”. Datele sunt stocate local pe fiecare dispozitiv și eliminate pe măsură ce se învechesc. Apple nu publică o perioadă exactă de păstrare, dar în practică este de aproximativ patru săptămâni pe fiecare dispozitiv. Partajare între dispozitive sincronizează același interval între dispozitivele tale; nu este o arhivă. Pentru detalii, vezi [cât istoric păstrează Timp de utilizare](/how-far-back-does-screen-time-go/).
+Timp de utilizare este făcut să răspundă la „cum stau săptămâna aceasta față de săptămâna trecută?”, nu la „ce am făcut în martie?”. Datele sunt stocate local pe fiecare dispozitiv și eliminate pe măsură ce se învechesc. Apple nu publică o perioadă exactă de păstrare, dar în practică este de aproximativ patru săptămâni pe fiecare dispozitiv. Partajare între dispozitive sincronizează același interval între dispozitivele tale; nu este o arhivă. Pentru detalii, vezi [cât istoric păstrează Timp de utilizare](/see-screen-time-from-months-ago/).
 
 ## Întrebări frecvente
 

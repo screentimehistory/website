@@ -3,10 +3,10 @@ title: ¿No aparecen las apps en Tiempo de uso? Causas y soluciones
 description: Si Tiempo de uso muestra el total pero faltan apps, amplía la lista y comprueba el dispositivo seleccionado. Si está vacía, reinicia y actualiza.
 question: ¿Por qué no aparecen mis apps en Tiempo de uso?
 updated: 2026-12-02
-related: screen-time-not-showing, screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
+related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
 schema: howto
 ---
-**Lo más habitual es que las apps estén, pero la vista las oculte.** Tiempo de uso solo muestra las primeras hasta que tocas **Mostrar más**, puede estar filtrado por un solo dispositivo y atribuye parte del tiempo a sitios web o elementos del sistema en lugar de a una app. Si aparece un total pero la lista de apps está completamente vacía, suele ser un fallo del informe que se resuelve reiniciando y actualizando el software. Si todo el informe está en blanco, empieza por [Tiempo de uso no muestra datos](/screen-time-not-showing/).
+**Lo más habitual es que las apps estén, pero la vista las oculte.** Tiempo de uso solo muestra las primeras hasta que tocas **Mostrar más**, puede estar filtrado por un solo dispositivo y atribuye parte del tiempo a sitios web o elementos del sistema en lugar de a una app. Si aparece un total pero la lista de apps está completamente vacía, suele ser un fallo del informe que se resuelve reiniciando y actualizando el software. Si todo el informe está en blanco, empieza por [Tiempo de uso no muestra datos](/screen-time-not-showing-apps/).
 
 ## Encuentra las apps que parecen faltar
 

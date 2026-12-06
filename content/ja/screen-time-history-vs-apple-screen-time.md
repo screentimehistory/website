@@ -3,7 +3,7 @@ title: Screen Time HistoryとAppleのスクリーンタイムの違い
 description: Appleのスクリーンタイムは約4週間分を残し、制限やペアレンタルコントロールの機能があります。Screen Time Historyはインストール日からの毎日を残しますが、制限機能はありません。
 question: Screen Time HistoryとAppleのスクリーンタイムは何が違う？
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **役割が違い、組み合わせて使うものです。** Appleのスクリーンタイムは使用状況を計測し、それを管理する機能を備えています。許容時間やスクリーンタイムのスケジュール（iOS 26以前はアプリ使用時間の制限と休止時間）、通信/通話の制限、ペアレンタルコントロールなどです。ただし表示できるのは直近の約4週間分だけです。Screen Time Historyは、そのスクリーンタイムのデータを読み取って保存するMacアプリで、何ヶ月・何年たっても振り返れます。制限する機能は持っていません。Screen Time HistoryはAppleのスクリーンタイムに頼っているので、使っている人のほとんどはAppleのスクリーンタイムもオンのままにしています。

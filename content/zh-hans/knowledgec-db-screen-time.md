@@ -3,7 +3,7 @@ title: Mac 的 knowledgeC.db 是什么？怎么读取屏幕使用时间？
 description: knowledgeC.db 是 macOS 记录 App 使用活动的 SQLite 数据库，也是屏幕使用时间的数据来源之一。给终端完全磁盘访问权限后，可以复制数据库并用 sqlite3 查询。它没有公开文档，通常也只保留约四周，不是旧记录的隐藏存档；较新系统还把大量使用数据存放在 Biome 中，结果可能不完整。
 question: knowledgeC.db 是什么，怎么用它读取屏幕使用时间？
 updated: 2026-12-01
-related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, how-far-back-does-screen-time-go, keep-screen-time-history-forever
+related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, see-screen-time-from-months-ago, keep-screen-time-history-forever
 faq: true
 ---
 **knowledgeC.db 是 macOS 用来记录活动的 SQLite 数据库，例如哪个 App 在什么时间被使用。** 每位用户的副本位于 `~/Library/Application Support/Knowledge/knowledgeC.db`，它是屏幕使用时间的数据来源之一。给“终端”完全磁盘访问权限后，可以用自带的 `sqlite3` 工具读取，最好只查询副本。它没有公开文档，覆盖范围也与屏幕使用时间报告相近，约四周；较新的 macOS 已将大量使用数据转移到名为 Biome 的新存储中。

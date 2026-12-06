@@ -3,7 +3,7 @@ title: How to see total Screen Time across all your devices
 description: Turn on Share Across Devices on every device with the same Apple Account, then choose All Devices in Screen Time. How the combined total works and why it can look high.
 question: How do I see my total screen time across all my devices?
 updated: 2026-12-02
-related: share-across-devices-not-working, iphone-vs-mac-screen-time, screen-time-not-adding-up, how-to-check-screen-time-on-mac, total-screen-time-all-time, screen-time-not-syncing
+related: screen-time-not-syncing, iphone-vs-mac-screen-time, screen-time-not-adding-up, how-to-check-screen-time-on-mac, total-screen-time-all-time
 schema: howto
 ---
 **Turn on Share Across Devices on each device, then pick All Devices in the Screen Time report.** When your iPhone, iPad and Mac are signed in to the same Apple Account and each one has Share Across Devices on, Screen Time can show one combined total. On a Mac you choose **All Devices** in the **Device** pop-up menu; on iPhone you choose it from the device list at the top of the activity screen. Each device's time is simply added together.
@@ -48,7 +48,7 @@ If the combined number doesn't match what you add up by hand, it's usually sync 
 - The devices use different Apple Accounts.
 - Sync hasn't happened yet. It can take hours, especially if a device is asleep or offline.
 
-Step-by-step fixes: [Share Across Devices not working](/share-across-devices-not-working/) and [Screen Time not syncing](/screen-time-not-syncing/).
+Step-by-step fixes: [Share Across Devices not working](/screen-time-not-syncing/) and [Screen Time not syncing](/screen-time-not-syncing/).
 
 ## What you won't get
 

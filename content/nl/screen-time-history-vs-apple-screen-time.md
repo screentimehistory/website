@@ -3,7 +3,7 @@ title: Screen Time History tegenover Schermtijd van Apple
 description: Schermtijd bewaart ongeveer vier weken en biedt limieten en ouderlijk toezicht. Screen Time History bewaart elke dag vanaf installatie, zonder limieten.
 question: Wat is het verschil tussen Screen Time History en Schermtijd van Apple?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **Ze doen verschillende dingen en werken samen.** Schermtijd van Apple meet je gebruik en laat je dat begrenzen: met Tijdslimieten en Schema voor schermtijd (Applimieten en Apparaatvrije tijd in iOS 26 en ouder), communicatielimieten en ouderlijk toezicht. Het toont echter alleen ongeveer de laatste vier weken. Screen Time History is een Mac-app die dezelfde Schermtijdgegevens leest en bewaart, zodat je later maanden en jaren terug kunt kijken. De app heeft zelf geen functies om gebruik te beperken. De meeste gebruikers laten Schermtijd van Apple aanstaan, omdat Screen Time History daarvan afhankelijk is.

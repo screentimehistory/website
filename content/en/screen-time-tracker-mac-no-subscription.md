@@ -52,7 +52,7 @@ No noticeable effect. It's a system feature that runs whether or not you look at
 
 ### Can I see my iPhone time on the Mac without an app?
 
-Yes. Turn on Share Across Devices on both devices, then pick the iPhone from the device menu in **App & Website Activity**. If it doesn't appear, see [Share Across Devices not working](/share-across-devices-not-working/).
+Yes. Turn on Share Across Devices on both devices, then pick the iPhone from the device menu in **App & Website Activity**. If it doesn't appear, see [Share Across Devices not working](/screen-time-not-syncing/).
 
 ### Why does Screen Time show less than ActivityWatch (or the reverse)?
 

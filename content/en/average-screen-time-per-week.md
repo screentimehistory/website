@@ -3,7 +3,7 @@ title: Average screen time per week: about 30 to 35 hours online
 description: UK adults spend about 31.5 hours a week online and internet users worldwide about 34 hours, per Ofcom and DataReportal. How to find your own weekly total on iPhone and Mac.
 question: What is the average screen time per week?
 updated: 2026-12-02
-related: weekly-screen-time-report, see-last-week-screen-time, average-screen-time-adults, screen-time-calculator, daily-average-screen-time-explained, compare-screen-time-months
+related: screen-time-weekly-report-notification, see-last-week-screen-time, average-screen-time-adults, screen-time-calculator, daily-average-screen-time-explained, compare-screen-time-months
 faq: true
 ---
 **The average adult spends roughly 30–35 hours a week online, not counting regular TV.** DataReportal reports that the average internet user worldwide spends 34 hours 16 minutes a week consuming online media, and Ofcom's 4 hours 30 minutes a day for UK adults works out to 31½ hours a week. On a phone alone, Sensor Tower's average of about 3.6 hours a day in apps is about 25 hours a week. Apple's Screen Time shows your own weekly figure in the Week view.
@@ -39,7 +39,7 @@ If you only see a daily average, multiply it by 7 for the weekly total. The [Scr
 
 ## Why weekly numbers are more useful than daily ones
 
-Single days swing with work, weekends, travel and illness. A week evens most of that out, which is why Apple's report centres on the week and sends a [weekly report notification](/weekly-screen-time-report/). Two tips:
+Single days swing with work, weekends, travel and illness. A week evens most of that out, which is why Apple's report centres on the week and sends a [weekly report notification](/screen-time-weekly-report-notification/). Two tips:
 
 - **Compare finished weeks.** The current week's average is based on only the days so far; see [daily average explained](/daily-average-screen-time-explained/).
 - **Pick one device or all devices, and stick with it.** With Share Across Devices on, switching between views changes the total.

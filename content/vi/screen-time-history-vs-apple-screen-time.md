@@ -3,7 +3,7 @@ title: So sánh Screen Time History và Thời gian sử dụng của Apple
 description: Thời gian sử dụng của Apple lưu khoảng bốn tuần và có công cụ giới hạn. Screen Time History lưu từng ngày từ khi cài đặt nhưng không chặn ứng dụng.
 question: Screen Time History khác Thời gian sử dụng của Apple ở điểm nào?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **Hai công cụ làm những việc khác nhau và dùng được cùng nhau.** Thời gian sử dụng của Apple đo hoạt động và cho phép kiểm soát: Thời gian cho phép và Lịch trình Thời gian sử dụng (Giới hạn ứng dụng và Giờ nghỉ trên iOS 26 trở về trước), giới hạn liên lạc và kiểm soát của phụ huynh, nhưng chỉ hiển thị khoảng bốn tuần gần nhất. Screen Time History là ứng dụng Mac đọc và giữ lại chính dữ liệu Thời gian sử dụng đó để sau này bạn xem được các tháng, các năm; ứng dụng không có công cụ kiểm soát riêng. Phần lớn người dùng vẫn bật Thời gian sử dụng của Apple, vì Screen Time History phụ thuộc vào nó.

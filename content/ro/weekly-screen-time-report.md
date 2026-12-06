@@ -3,7 +3,7 @@ title: Raportul săptămânal Timp de utilizare pe iPhone
 description: iPhone-ul trimite de obicei duminica o notificare cu raportul săptămânal. Poți deschide oricând aceleași date din Timp de utilizare > Săptămână.
 question: Cum primesc raportul săptămânal Timp de utilizare pe iPhone?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Vine ca notificare o dată pe săptămână, dar poți deschide același raport oricând.** Când Timp de utilizare este activat, iPhone-ul afișează o notificare cu raportul săptămânal; majoritatea persoanelor o văd duminică dimineața. Dacă o apeși, se deschide rezumatul săptămânii. Dacă ai ratat-o, vizualizarea săptămânală completă este mereu în **Configurări > Timp de utilizare > Medie zilnică** (în iOS 26 și versiunile anterioare: **Afișați activitatea (aplicații/site‑uri web)**) > **Săptămână**.
@@ -54,7 +54,7 @@ Majoritatea persoanelor îl primesc duminica, adesea dimineața. Apple nu public
 
 ### Pot vedea raportul săptămânii trecute după ce dispare notificarea?
 
-Da, pentru o vreme. Mergi cu o săptămână înapoi în vizualizarea **Săptămână**. Apple păstrează aproximativ patru săptămâni, apoi raportul dispare. Vezi [cât istoric păstrează Timp de utilizare](/how-far-back-does-screen-time-go/).
+Da, pentru o vreme. Mergi cu o săptămână înapoi în vizualizarea **Săptămână**. Apple păstrează aproximativ patru săptămâni, apoi raportul dispare. Vezi [cât istoric păstrează Timp de utilizare](/see-screen-time-from-months-ago/).
 
 ### Există un raport lunar?
 

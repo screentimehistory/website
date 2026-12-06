@@ -3,7 +3,7 @@ title: Macでスクリーンタイムをオンにする方法と見方
 description: Macでは「システム設定」>「スクリーンタイム」>「アプリとウェブサイトのアクティビティ」でオンにします。「デバイス間で共有」をオンにすれば、iPhoneの使用時間もMacで見られます。
 question: Macでスクリーンタイムを見るには？
 updated: 2026-12-01
-related: mac-screen-time-history, share-across-devices-not-working, screen-time-by-app, screen-time-not-showing, screen-time-history-app-mac
+related: mac-screen-time-history, share-across-devices-not-working, screen-time-by-app, screen-time-not-showing-apps, screen-time-history-app-mac
 schema: howto
 ---
 **アップルメニュー > システム設定 > スクリーンタイムを開き、アプリとウェブサイトのアクティビティをクリックします。** まだオンになっていなければ **アプリとウェブサイトのアクティビティをオンにする** をクリックすると、Macがどのアプリやウェブサイトを使ったかの記録を始めます。iPhoneやiPadの分もMacで見たいときは、すべてのデバイスで同じApple Accountにサインインし、それぞれで **デバイス間で共有** をオンにします。iPhoneと同じく、Macで見られるのも直近の約4週間分だけです。

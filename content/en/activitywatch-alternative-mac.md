@@ -34,7 +34,7 @@ Optional paid support exists, but the app itself has no feature gates.
 2. On Mac, open **System Settings > Screen Time > App & Website Activity**.
 3. Choose **All Devices** or a single device from the device menu.
 
-You get time per app, website and category, pickups and notifications for each device. No window titles, and history is limited to about four weeks ([how far back it goes](/how-far-back-does-screen-time-go/)).
+You get time per app, website and category, pickups and notifications for each device. No window titles, and history is limited to about four weeks ([how far back it goes](/see-screen-time-from-months-ago/)).
 
 ### Project and client tracking: Timing or RescueTime
 

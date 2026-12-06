@@ -3,7 +3,7 @@ title: 아이폰 스크린타임 주간 리포트 보는 법과 알림 설정
 description: 스크린 타임 주간 리포트는 아이폰이 일주일에 한 번, 보통 일요일에 보내는 알림입니다. 설정 > 알림 > 스크린 타임에서 켜거나 끌 수 있습니다. 알림을 놓쳐도 스크린 타임의 주 보기에서 같은 리포트를 확인할 수 있으며, 알림만 꺼도 사용 기록은 계속됩니다.
 question: 아이폰 스크린타임 주간 리포트는 어떻게 받나요?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **일주일에 한 번 알림으로 오며, 같은 리포트를 언제든 직접 열 수 있습니다.** 스크린 타임이 켜져 있으면 아이폰이 주간 리포트 알림을 보냅니다. 대부분 일요일 아침에 받습니다. 탭하면 그 주의 요약이 열립니다. 놓쳤더라도 **설정 > 스크린 타임 > 일일 평균**(iOS 26 이전 버전: **앱 및 웹사이트 활동 모두 보기**) **> 주**에서 전체 주간 보기를 언제든 열 수 있습니다.
@@ -54,7 +54,7 @@ Apple은 정확한 요일과 시간을 공개하지 않으며 알림이 오지 �
 
 ### 알림이 사라진 뒤 지난주 리포트를 볼 수 있나요?
 
-한동안은 가능합니다. **주** 보기에서 한 주 뒤로 넘기세요. Apple이 약 4주만 보관하므로 이후에는 사라집니다. [스크린 타임 기록 보관 기간](/how-far-back-does-screen-time-go/)을 참고하세요.
+한동안은 가능합니다. **주** 보기에서 한 주 뒤로 넘기세요. Apple이 약 4주만 보관하므로 이후에는 사라집니다. [스크린 타임 기록 보관 기간](/see-screen-time-from-months-ago/)을 참고하세요.
 
 ### 월별 리포트도 있나요?
 

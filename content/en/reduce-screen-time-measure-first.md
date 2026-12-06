@@ -51,7 +51,7 @@ Look at the same numbers every week, with the same device selection. Expect nois
 
 - **The total didn't fall, but the target app did.** Time often moves to another app. Check Most Used for what grew, and decide whether that's fine.
 - **The limit is always ignored.** Make it more specific, or add friction that isn't a pop-up, like signing out of the app.
-- **Your starting week is gone.** Apple keeps about four weeks. Write the baseline down; see [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+- **Your starting week is gone.** Apple keeps about four weeks. Write the baseline down; see [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## Common questions
 

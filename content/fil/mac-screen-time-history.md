@@ -3,7 +3,7 @@ title: Paano makita ang Screen Time history sa Mac
 description: Nasa System Settings > Screen Time > App & Website Activity ang history sa Mac. Gamitin ang Date menu para balikan ang mga huling apat na linggo.
 question: Paano ko makikita ang Screen Time history ko sa Mac?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **Buksan ang System Settings > Screen Time > App & Website Activity, pagkatapos ay bumalik gamit ang mga arrow o Date pop-up menu.** Makikita mo ang indibidwal na araw o buong linggo, para sa Mac lang o lahat ng device mo. Mga apat na linggo lang ang naaabot ng history: binubura ng macOS ang mas lumang mga araw, at walang setting, export o iCloud copy na nagtatago sa mga ito nang mas matagal.
@@ -23,7 +23,7 @@ Kung wala ang iPhone sa **Device** pop-up menu, i-on ang **Share Across Devices*
 
 ## Gaano kalayo ang naaabot nito, at bakit
 
-Walang inilalathalang bilang ang Apple, pero halos kaparehong apat na linggo ng iPhone ang itinatago ng Mac report. Kapag masyado nang luma ang isang araw, nawawala ito sa **System Settings** pati sa database. Walang month o year view, kaya hindi masasagot ng report lang ng Apple ang “gaano katagal kong ginamit ang Mac noong Marso?” Higit pang detalye: [gaano katagal ang history ng Screen Time](/how-far-back-does-screen-time-go/).
+Walang inilalathalang bilang ang Apple, pero halos kaparehong apat na linggo ng iPhone ang itinatago ng Mac report. Kapag masyado nang luma ang isang araw, nawawala ito sa **System Settings** pati sa database. Walang month o year view, kaya hindi masasagot ng report lang ng Apple ang “gaano katagal kong ginamit ang Mac noong Marso?” Higit pang detalye: [gaano katagal ang history ng Screen Time](/see-screen-time-from-months-ago/).
 
 ## Saan nakaimbak ang history sa disk
 

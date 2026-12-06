@@ -2,11 +2,11 @@
 title: Screen Time not showing apps? Why apps are missing and how to fix it
 description: When Screen Time shows a total but no apps, or leaves some apps out, the list is usually cut off, filtered to another device or stuck. How to find the missing apps.
 question: Why is my Screen Time not showing apps?
-updated: 2026-12-02
-related: screen-time-not-showing, screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
+updated: 2026-12-06
+related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
 schema: howto
 ---
-**Most of the time the apps are there but hidden by how the list is shown.** Screen Time lists only the top apps until you tap **Show More**, can be filtered to a single device, and groups some time under websites or system items instead of an app name. If the report shows a total but the app list is completely empty, reporting is usually stuck, and a restart and software update fix it. If the whole report is blank, start with [Screen Time not showing](/screen-time-not-showing/) instead.
+**Most of the time the apps are there but hidden by how the list is shown.** Screen Time lists only the top apps until you tap **Show More**, can be filtered to a single device, and groups some time under websites or system items instead of an app name. If the report shows a total but the app list is completely empty, reporting is usually stuck, and a restart and software update fix it. If the whole report is blank, start with [Screen Time not showing](/screen-time-not-showing-apps/) instead.
 
 ## Find apps that seem to be missing
 
@@ -28,7 +28,7 @@ schema: howto
 
 ### The list is cut off
 
-Only the most-used apps show at first. An app you used for a few minutes may sit far down the list.
+Only the most-used apps show at first. An app you used for a few minutes may sit far down the list. An app won't appear for a day you didn't open it.
 
 ### You're looking at another device
 
@@ -54,7 +54,17 @@ This is a reporting glitch reported in Apple's forums, often after an update. Tr
 2. **Update** via **Settings > General > Software Update** (Mac: **System Settings > General > Software Update**).
 3. **Check that App & Website Activity is on** in **Settings > Screen Time**.
 4. **Turn Share Across Devices off and on** if the missing apps are from another device.
-5. As a last resort, **turn App & Website Activity off and on**. That deletes the device's Screen Time history and limits; see [Why did my Screen Time reset?](/screen-time-reset/) before doing it.
+5. As a last resort, **turn App & Website Activity off and on**. That deletes the device's Screen Time history and limits, so save screenshots first; see [Why did my Screen Time reset?](/screen-time-reset/) before doing it.
+
+For a permanently blank report, other community suggestions include signing out of and back into the Apple Account, then **Settings > General > Transfer or Reset iPhone > Reset > Reset All Settings** as a final step. This resets settings, not your data. If the report stays empty, contact Apple Support.
+
+## If the whole report is blank
+
+In **Settings > Screen Time** (Mac: **System Settings > Screen Time**), look for **Turn On App & Website Activity**. If it is off, turn it on: recording only starts then, and a recent reset can also leave little data yet.
+
+Open **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) and switch between **Day** and **Week**; sometimes one view loads when the other doesn't. On Mac, open **App & Website Activity** and check the **Device** menu. Restart, update, then wait a few minutes unlocked and on Wi-Fi before checking again. If only today is empty, see [Screen Time not updating](/screen-time-not-updating/).
+
+An iPhone missing from the Mac's **Device** menu needs **Share Across Devices** enabled on both devices, with the same Apple Account. If Screen Time itself is missing from Settings, a work or school organization may restrict it; a child account's options also depend on the family organizer.
 
 ## Apps missing when you set a limit
 
@@ -64,7 +74,11 @@ When you add a time allowance (App Limit on iOS 26 and earlier), the picker show
 
 ### Why do I see "Other" instead of app names?
 
-Some usage isn't tied to a recognisable app. If "Other" keeps growing for no reason, it's a known bug: restart and update. See [Is Screen Time wrong?](/screen-time-wrong/).
+Some usage isn't tied to a recognisable app. If "Other" keeps growing for no reason, it's a known bug: restart and update. See [Is Screen Time wrong?](/screen-time-not-adding-up/).
+
+### Why is a child's report missing on the parent's device?
+
+Family reports need the child's device online, signed in to their own Apple Account and running a recent iOS. Community suggestions include restarting the child's device or turning its **App & Website Activity** off and on. The latter clears the child's history on that device; these are community suggestions, not official Apple fixes.
 
 ### Can I see apps from a week ago?
 

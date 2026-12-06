@@ -3,7 +3,7 @@ title: How to see Screen Time for a specific day or date
 description: Use the Day view and step back with the arrows, or tap that day's bar in the Week view. Apple only keeps about four weeks, so you can't pick a date older than that.
 question: How do I see my Screen Time for a specific day?
 updated: 2026-12-02
-related: see-screen-time-yesterday, see-last-week-screen-time, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, screen-time-by-hour, keep-screen-time-history-forever
+related: see-screen-time-yesterday, see-last-week-screen-time, see-screen-time-from-months-ago, screen-time-by-hour, keep-screen-time-history-forever
 schema: howto
 ---
 **There's no date picker, but you can reach any day from the last four weeks in a few taps.** On iPhone, open **Settings** > **Screen Time** > **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**), tap **Week**, swipe back to the right week, and tap that day's bar. On Mac, open **System Settings** > **Screen Time** > **App & Website Activity** and click the left arrow until the date you want appears. Days older than about four weeks have been deleted and can't be opened.
@@ -32,7 +32,7 @@ What you see for that day: total time, an hour-by-hour chart, **Most Used** apps
 
 ## How far back you can go
 
-About four weeks. Apple doesn't publish an exact period, but on iPhone, iPad and Mac older days are pruned automatically. When the swipe or arrow stops working, you've reached the oldest day the device still has. There's no setting to extend this, and restoring a backup doesn't bring older days back. Details in [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+About four weeks. Apple doesn't publish an exact period, but on iPhone, iPad and Mac older days are pruned automatically. When the swipe or arrow stops working, you've reached the oldest day the device still has. There's no setting to extend this, and restoring a backup doesn't bring older days back. Details in [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 If the date you need is older, see [seeing Screen Time from months ago](/see-screen-time-from-months-ago/) for places the numbers might still exist, such as screenshots.
 

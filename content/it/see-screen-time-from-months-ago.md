@@ -3,7 +3,7 @@ title: Si può vedere il tempo di utilizzo di mesi fa?
 description: No: Tempo di utilizzo conserva circa quattro settimane. I dati di due, tre o sei mesi fa sono eliminati; puoi cercare schermate o registri salvati allora.
 question: Come vedo il mio tempo di utilizzo di mesi fa?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **Non puoi, almeno non in Tempo di utilizzo di Apple.** iPhone, iPad e Mac conservano all’incirca le ultime quattro settimane di utilizzo ed eliminano automaticamente i giorni più vecchi. Non esiste un’impostazione, un’opzione iCloud o un menu nascosto che recuperi dati di mesi fa. Puoi controllare quanto indietro arriva ancora il dispositivo, cercare registri che hai salvato e iniziare a conservare una cronologia da oggi.
@@ -41,7 +41,7 @@ Cosa non funziona: ripristinare un vecchio backup dell’iPhone non recupera i v
 
 ## Perché funziona così
 
-Tempo di utilizzo è pensato per rispondere a «come va questa settimana rispetto alla scorsa», non a «cosa ho fatto a marzo». I dati sono salvati localmente su ogni dispositivo ed eliminati man mano che invecchiano. Apple non pubblica un periodo preciso di conservazione, ma in pratica è di circa quattro settimane su ogni dispositivo. Condividi sui dispositivi sincronizza lo stesso intervallo tra i dispositivi: non è un archivio. Per i dettagli, vedi [quanto indietro arriva Tempo di utilizzo](/how-far-back-does-screen-time-go/).
+Tempo di utilizzo è pensato per rispondere a «come va questa settimana rispetto alla scorsa», non a «cosa ho fatto a marzo». I dati sono salvati localmente su ogni dispositivo ed eliminati man mano che invecchiano. Apple non pubblica un periodo preciso di conservazione, ma in pratica è di circa quattro settimane su ogni dispositivo. Condividi sui dispositivi sincronizza lo stesso intervallo tra i dispositivi: non è un archivio. Per i dettagli, vedi [quanto indietro arriva Tempo di utilizzo](/see-screen-time-from-months-ago/).
 
 ## Domande frequenti
 

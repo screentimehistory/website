@@ -2,8 +2,8 @@
 title: Screen Time weekly report notification: what it means and why it's missing
 description: What the Screen Time Weekly Report notification tells you, what the up or down percentage compares, when it arrives, and how to get it back if it stopped coming.
 question: Why am I not getting my Screen Time weekly report notification?
-updated: 2026-12-02
-related: weekly-screen-time-report, turn-off-weekly-screen-time-report, average-screen-time, screen-time-not-working, screen-time-reset
+updated: 2026-12-06
+related: turn-off-weekly-screen-time-report, average-screen-time, screen-time-not-working, screen-time-reset
 faq: true
 ---
 **The Screen Time Weekly Report is a single notification your iPhone or iPad posts at the start of each week, summarising the week that just ended.** It shows your daily average and whether it went up or down in percent compared with the week before; tapping it opens the full week in Screen Time. If it stopped arriving, the usual causes are Screen Time notifications being turned off, a Focus or notification summary hiding it, or Screen Time having little or no data for the week.
@@ -16,7 +16,7 @@ The notification is a short summary, not the whole report:
 - **Up or down percentage.** How that daily average compares with the previous week's daily average. "Down 20%" means you averaged 20% less per day than the week before, not 20% less in total minutes over two weeks.
 - **Which devices.** With **Share Across Devices** on, the numbers can include your other devices signed in to the same Apple Account, not just the phone the alert arrived on.
 
-Tap it to open the week. You'll see the total, categories, **Most Used** apps, **Pickups** and **Notifications** for that week. The same screen is always available in **Settings > Screen Time > Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) > **Week**, even if you dismissed the alert. More on reading it: [weekly Screen Time report](/weekly-screen-time-report/).
+Tap it to open the week. You'll see the total, categories, **Most Used** apps, **Pickups**, **First Used after Pickup** and **Notifications** for that week. The same screen is always available in **Settings > Screen Time > Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) > **Week**, even if you dismissed the alert. Swipe right on the chart to see an earlier week, within Apple's roughly four-week window. Use **Devices** at the top, where offered, to show one device if the combined totals look odd. More on reading it: [weekly Screen Time report](/screen-time-weekly-report-notification/).
 
 ## When it arrives
 
@@ -46,7 +46,7 @@ Then wait for the next week to start. You can't trigger the report manually.
 
 ### Does the Mac send a weekly Screen Time report?
 
-The notification is mainly an iPhone and iPad feature. On a Mac, open **System Settings > Screen Time > App & Website Activity** and switch to a week to see the same kind of summary.
+The notification is mainly an iPhone and iPad feature. On a Mac, open **System Settings > Screen Time > App & Website Activity** and use the date pop-up menu or arrows to switch to a week. With **Share Across Devices** on, choose your iPhone from the **Device** pop-up menu to see its summary.
 
 ### Can I change the day or time of the weekly report?
 
@@ -54,7 +54,15 @@ No. There's no setting for when it's delivered. Only the start of the week follo
 
 ### How do I stop the weekly report?
 
-Turn off Screen Time notifications. That stops the alert but keeps Screen Time recording. Step by step: [turn off the weekly Screen Time report](/turn-off-weekly-screen-time-report/).
+Turn off **Allow Notifications** in **Settings > Notifications > Screen Time**. That stops the alert but keeps Screen Time recording. **Turn Off App & Website Activity** stops recording too, but also clears that device's usage history. Step by step: [turn off the weekly Screen Time report](/turn-off-weekly-screen-time-report/).
+
+### Can I save or export the weekly report?
+
+There is no export button. Take a screenshot of the **Week** view each week, or write down the total and daily average before they disappear.
+
+### Is there a monthly report?
+
+No. Apple only offers **Day** and **Week** views. See [monthly Screen Time report](/monthly-screen-time-report/) for ways to work out a month.
 
 ## Where Screen Time History helps
 

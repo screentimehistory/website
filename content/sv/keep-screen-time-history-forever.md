@@ -3,7 +3,7 @@ title: Spara din skärmtidshistorik för alltid
 description: Skärmtid raderar dagar efter ungefär fyra veckor. Spara varje vecka innan den försvinner med skärmbilder, egna anteckningar eller en app som sparar dagligen.
 question: Hur sparar jag min skärmtidshistorik för alltid?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Spara uppgifterna innan Apple raderar dem.** Apples Skärmtid sparar bara ungefär fyra veckor och det finns ingen inställning som förlänger tiden. ”För alltid” innebär därför att kopiera uppgifterna någon annanstans minst med några veckors mellanrum: med skärmbilder, egna anteckningar eller en app som sparar automatiskt. Dagar som redan är borta går inte att rädda, så ju tidigare du börjar, desto längre blir historiken.

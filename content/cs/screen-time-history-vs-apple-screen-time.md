@@ -3,7 +3,7 @@ title: Screen Time History versus Čas u obrazovky od Applu
 description: Čas u obrazovky uchovává asi čtyři týdny a nabízí limity i rodičovskou kontrolu. Screen Time History ukládá každý den od instalace, ale nic neomezuje.
 question: Jaký je rozdíl mezi Screen Time History a Časem u obrazovky od Applu?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **Každá funkce má jiný účel a fungují společně.** Čas u obrazovky od Applu měří používání a umožňuje ho omezovat: Vymezený čas a Rozvrh Času u obrazovky (v iOS 26 a starších Limity pro aplikace a Klidový čas), omezení komunikace a rodičovská kontrola. Ukazuje ale jen přibližně poslední čtyři týdny. Screen Time History je aplikace pro Mac, která stejná data čte a uchovává pro pozdější pohled na měsíce a roky; vlastní omezující funkce nemá. Většina jejích uživatelů nechává Čas u obrazovky od Applu zapnutý, protože na něm Screen Time History závisí.

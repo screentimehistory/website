@@ -3,7 +3,7 @@ title: Come vedere il tempo di utilizzo totale di sempre
 description: Tempo di utilizzo non ha un totale di sempre: copre circa quattro settimane. Puoi stimarlo dalla media giornaliera o iniziare a sommare i dati da oggi.
 question: Come vedo il mio tempo di utilizzo totale di sempre?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **In Tempo di utilizzo non esiste un totale di sempre.** Il valore più esteso che Apple mostra è il totale di una settimana e il resoconto risale solo a circa quattro settimane. L’utilizzo di tutta la vita non è mai stato salvato in un posto a cui puoi accedere. Puoi stimarlo dalla media giornaliera oppure iniziare a tenere un totale progressivo da oggi, così il numero diventa reale nel tempo.
@@ -31,7 +31,7 @@ Se vuoi una stima per dispositivo, falla separatamente per iPhone e Mac e poi so
 
 ## Perché non c’è un contatore di tutta la vita
 
-Tempo di utilizzo salva i dati di ciascun dispositivo in database di sistema locali e rimuove i record vecchi dopo circa quattro settimane. È stato progettato per consapevolezza e limiti a breve termine, non per statistiche di lungo periodo. Apple non somma i dati più vecchi e Condividi sui dispositivi sincronizza solo lo stesso intervallo recente. Per approfondire, vedi [quanto indietro arriva Tempo di utilizzo](/how-far-back-does-screen-time-go/).
+Tempo di utilizzo salva i dati di ciascun dispositivo in database di sistema locali e rimuove i record vecchi dopo circa quattro settimane. È stato progettato per consapevolezza e limiti a breve termine, non per statistiche di lungo periodo. Apple non somma i dati più vecchi e Condividi sui dispositivi sincronizza solo lo stesso intervallo recente. Per approfondire, vedi [quanto indietro arriva Tempo di utilizzo](/see-screen-time-from-months-ago/).
 
 ## Iniziare un vero totale progressivo
 

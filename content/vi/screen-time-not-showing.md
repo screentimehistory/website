@@ -3,7 +3,7 @@ title: Thời gian sử dụng không hiện dữ liệu trên iPhone hoặc Mac
 description: Thời gian sử dụng trống thường do tắt Hoạt động ứng dụng & web, chọn sai thiết bị hoặc lỗi báo cáo. Hãy kiểm tra, khởi động lại và cập nhật máy.
 question: Vì sao Thời gian sử dụng không hiển thị gì?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **Trước tiên, kiểm tra Hoạt động ứng dụng & web đã bật chưa.** Nếu tắt, Thời gian sử dụng không ghi gì và báo cáo luôn trống. Nếu đã bật mà báo cáo vẫn trắng, nguyên nhân thường là chọn sai thiết bị (trên Mac), vừa đặt lại nên chưa có nhiều dữ liệu, hoặc lỗi báo cáo có thể hết sau khi khởi động lại hay cập nhật phần mềm. Thiếu những ngày cũ hơn khoảng bốn tuần là bình thường: Apple xóa chúng.

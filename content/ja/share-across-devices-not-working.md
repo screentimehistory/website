@@ -3,7 +3,7 @@ title: スクリーンタイムの「デバイス間で共有」ができない�
 description: 「デバイス間で共有」には、すべてのデバイスで同じApple Accountを使い、それぞれでスイッチをオンにすることが必要です。両方の確認方法と、同期が遅いときの対処を解説します。
 question: スクリーンタイムの「デバイス間で共有」がうまくいかないのはなぜ？
 updated: 2026-12-01
-related: screen-time-on-mac, screen-time-not-updating, screen-time-not-showing, mac-screen-time-history, screen-time-wrong
+related: screen-time-on-mac, screen-time-not-updating, screen-time-not-showing-apps, mac-screen-time-history, screen-time-wrong
 schema: howto
 ---
 **まず2つを確認してください。同じApple Accountかどうかと、すべてのデバイスでスイッチがオンかどうかです。** 「デバイス間で共有」がまとめるのは同じApple Accountでサインインしているデバイスだけで、Appleによると、含めたいデバイスそれぞれで個別にオンにする必要があります。どちらも問題なければ、原因はたいていタイミングです。使用状況はiCloud経由で同期されるので、特にデバイスがスリープ中、オフライン、低電力モードのときは数時間遅れることがあります。

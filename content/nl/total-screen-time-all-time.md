@@ -3,7 +3,7 @@ title: Je totale schermtijd aller tijden bekijken
 description: Schermtijd heeft geen totaal over de hele gebruiksduur en bewaart ongeveer vier weken. Maak een schatting met je daggemiddelde of houd vanaf nu een totaal bij.
 question: Hoe bekijk ik mijn totale schermtijd aller tijden?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **Schermtijd heeft geen totaal voor alle tijd.** Het grootste totaal dat Apple toont, is dat van één week. Het rapport gaat maar ongeveer vier weken terug. Je levenslange gebruik is nooit ergens opgeslagen waar je bij kunt. Je kunt het schatten met je daggemiddelde of vanaf vandaag een doorlopend totaal bijhouden, zodat er op termijn een echt cijfer ontstaat.
@@ -31,7 +31,7 @@ Wil je de schatting per apparaat maken? Doe dat apart voor iPhone en Mac en tel 
 
 ## Waarom is er geen levenslange teller?
 
-Schermtijd slaat gebruik per apparaat op in lokale systeemdatabases en verwijdert oude records na ongeveer vier weken. Het is ontworpen voor bewustwording en limieten op korte termijn, niet voor langetermijnstatistieken. Apple telt geen oudere gegevens op en Deel op alle apparaten synchroniseert alleen dezelfde recente periode. Meer uitleg op [hoever je terug kunt kijken in Schermtijd](/how-far-back-does-screen-time-go/).
+Schermtijd slaat gebruik per apparaat op in lokale systeemdatabases en verwijdert oude records na ongeveer vier weken. Het is ontworpen voor bewustwording en limieten op korte termijn, niet voor langetermijnstatistieken. Apple telt geen oudere gegevens op en Deel op alle apparaten synchroniseert alleen dezelfde recente periode. Meer uitleg op [hoever je terug kunt kijken in Schermtijd](/see-screen-time-from-months-ago/).
 
 ## Begin een echt doorlopend totaal
 

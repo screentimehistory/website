@@ -3,7 +3,7 @@ title: Screen Time History e Tempo di utilizzo di Apple a confronto
 description: Tempo di utilizzo conserva circa quattro settimane e offre limiti e controlli parentali. Screen Time History salva ogni giorno dall’installazione, senza limiti.
 question: Qual è la differenza tra Screen Time History e Tempo di utilizzo di Apple?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **Hanno compiti diversi e funzionano insieme.** Tempo di utilizzo di Apple misura l’utilizzo e ti permette di controllarlo: Limiti di tempo e Orari di ‘Tempo di utilizzo’ (Limitazioni app e Pausa di utilizzo su iOS 26 e precedenti), limitazioni comunicazioni e controlli parentali. Mostra però solo circa le ultime quattro settimane. Screen Time History è un’app per Mac che legge e conserva gli stessi dati, permettendoti di consultare mesi e anni in seguito; non offre controlli propri. La maggior parte di chi la usa lascia attivo Tempo di utilizzo di Apple, perché Screen Time History ne dipende.

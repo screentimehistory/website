@@ -3,7 +3,7 @@ title: iPad Screen Time not working? Fixes for reports and limits
 description: iPad Screen Time not working, not updating or not blocking apps? iPad-specific causes: shared iPads, Wi-Fi only sync, a child's account and Split View. Fixes in order.
 question: Why is Screen Time not working on my iPad?
 updated: 2026-12-02
-related: screen-time-not-working, screen-time-not-syncing, screen-time-not-updating, screen-time-not-available-7-days, screen-time-wrong
+related: screen-time-not-working, screen-time-not-syncing, screen-time-not-updating, screen-time-not-available-7-days, screen-time-not-adding-up
 schema: howto
 ---
 **Most iPad Screen Time problems come from how iPads are used, not from a fault.** An iPad is often shared, often Wi-Fi only and often a child's device, and each of those affects what Screen Time shows and blocks. First check that **App & Website Activity** is on and that the iPad is signed in to the Apple Account you expect. Then restart it and update iPadOS. Usage that doesn't reach another device is an iCloud sync problem; see [Screen Time not syncing](/screen-time-not-syncing/).
@@ -25,7 +25,7 @@ iPadOS has one Screen Time per Apple Account on the device, not per person. If t
 
 ### The iPad shows your iPhone's time too
 
-With **Share Across Devices** on, Screen Time on the iPad can show a total for all your devices. Tap **Devices** at the top of the activity screen and choose the iPad to see it alone. To see the activity screen, tap **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**). If the totals still don't match, see [Is Screen Time wrong?](/screen-time-wrong/).
+With **Share Across Devices** on, Screen Time on the iPad can show a total for all your devices. Tap **Devices** at the top of the activity screen and choose the iPad to see it alone. To see the activity screen, tap **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**). If the totals still don't match, see [Is Screen Time wrong?](/screen-time-not-adding-up/).
 
 ### Two apps on screen at once
 

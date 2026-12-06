@@ -3,7 +3,7 @@ title: 지난달 스크린타임 확인하는 방법
 description: 스크린 타임에는 월 보기가 없지만 최근 약 4주의 기록은 남아 있습니다. 아이폰이나 Mac에서 주별 합계를 더하고 월 경계의 날짜만 따로 계산하면 됩니다. 다만 달력상 지난달은 앞부분이 이미 삭제됐을 수 있습니다. 아직 보이는 범위를 확인하고 매주 저장하면 다음 달 비교가 쉬워집니다.
 question: 지난달 스크린타임을 어떻게 보나요?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **월 보기가 없으므로 주별 수치를 더해야 합니다.** Apple 스크린 타임은 일별·주별만 보여 주고 최근 약 4주를 보관합니다. ‘지난 한 달’이 최근 30일이라는 뜻이라면 주별 합계로 다시 계산할 수 있습니다. 몇 주 전에 끝난 달력상의 지난달을 뜻한다면 그 달 앞부분은 이미 삭제됐을 가능성이 큽니다.

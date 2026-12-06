@@ -3,7 +3,7 @@ title: Mac'te Ekran Süresi nasıl açılır ve nasıl görülür?
 description: Mac'te Sistem Ayarları > Ekran Süresi > Uygulama ve Web Sitesi Etkinliği'ni açın. iPhone kullanımınızı da Mac'te görmek için Tüm Aygıtlarla Paylaş'ı açın.
 question: Mac'te Ekran Süresi nasıl görülür?
 updated: 2026-12-01
-related: mac-screen-time-history, share-across-devices-not-working, screen-time-by-app, screen-time-not-showing, screen-time-history-app-mac
+related: mac-screen-time-history, share-across-devices-not-working, screen-time-by-app, screen-time-not-showing-apps, screen-time-history-app-mac
 schema: howto
 ---
 **Apple menüsü > Sistem Ayarları > Ekran Süresi'ni açın, ardından Uygulama ve Web Sitesi Etkinliği'ni tıklayın.** Henüz açık değilse **Uygulama ve Web Sitesi Etkinliğini Aç**'ı tıklayın; Mac, kullandığınız uygulamaları ve web sitelerini kaydetmeye başlar. iPhone'unuzu veya iPad'inizi de Mac'te görmek için tümü aynı Apple Hesabı'yla giriş yapmış her aygıtta **Tüm Aygıtlarla Paylaş**'ı açın. iPhone'da olduğu gibi Mac de yalnızca yaklaşık son dört haftayı gösterir.

@@ -3,7 +3,7 @@ title: Gesamte Bildschirmzeit seit Beginn anzeigen – geht das?
 description: Apple zeigt keine Bildschirmzeit-Gesamtsumme seit Beginn, nur etwa vier Wochen. Du kannst sie aus dem Tagesdurchschnitt schätzen oder ab heute selbst summieren.
 question: Wie sehe ich meine gesamte Bildschirmzeit seit Beginn?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **In der Bildschirmzeit gibt es keine Gesamtsumme seit Beginn.** Der größte Wert, den Apple zeigt, ist die Summe einer Woche. Der Bericht reicht nur etwa vier Wochen zurück. Deine Nutzung über die gesamte bisherige Zeit wurde nie an einem für dich zugänglichen Ort gespeichert. Du kannst sie aus deinem Tagesdurchschnitt schätzen oder ab heute eine fortlaufende Summe führen, damit daraus mit der Zeit ein echter Wert wird.
@@ -31,7 +31,7 @@ Möchtest du die Schätzung pro Gerät, rechne getrennt für iPhone und Mac und 
 
 ## Warum es keinen lebenslangen Zähler gibt
 
-Die Bildschirmzeit speichert Nutzung pro Gerät in lokalen Systemdatenbanken und entfernt alte Einträge nach etwa vier Wochen. Sie ist für kurzfristigen Überblick und Limits gedacht, nicht für Langzeitstatistiken. Apple summiert nichts Älteres, und „Geräteübergreifend teilen“ synchronisiert nur denselben aktuellen Zeitraum. Mehr dazu unter [Wie weit reicht die Bildschirmzeit zurück?](/how-far-back-does-screen-time-go/)
+Die Bildschirmzeit speichert Nutzung pro Gerät in lokalen Systemdatenbanken und entfernt alte Einträge nach etwa vier Wochen. Sie ist für kurzfristigen Überblick und Limits gedacht, nicht für Langzeitstatistiken. Apple summiert nichts Älteres, und „Geräteübergreifend teilen“ synchronisiert nur denselben aktuellen Zeitraum. Mehr dazu unter [Wie weit reicht die Bildschirmzeit zurück?](/see-screen-time-from-months-ago/)
 
 ## Eine echte fortlaufende Summe beginnen
 

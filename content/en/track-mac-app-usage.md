@@ -39,7 +39,7 @@ Websites visited in a browser can appear as separate lines by domain. See [Scree
 ## Things that affect the numbers
 
 - **Device selection.** **This Mac** vs **All Devices** changes every number. Keep it the same when comparing.
-- **App left in front.** An app left on screen while you step away can still count as use. See [Screen Time wrong](/screen-time-wrong/).
+- **App left in front.** An app left on screen while you step away can still count as use. See [Screen Time wrong](/screen-time-not-adding-up/).
 - **Multiple user accounts.** Each user has its own report.
 - **Four-week limit.** Older days are deleted. See [Mac Screen Time history](/mac-screen-time-history/).
 

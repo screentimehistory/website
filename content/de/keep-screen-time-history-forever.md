@@ -3,7 +3,7 @@ title: Bildschirmzeit-Verlauf dauerhaft speichern: So geht's
 description: Die Bildschirmzeit löscht Tage nach etwa vier Wochen. Um sie dauerhaft zu behalten, sicherst du jede Woche vorher: per Bildschirmfoto, Liste oder einer App.
 question: Wie speichere ich meinen Bildschirmzeit-Verlauf für immer?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Sichere sie, bevor Apple sie löscht.** Die Bildschirmzeit von Apple speichert nur etwa vier Wochen, und keine Einstellung bringt sie dazu, mehr zu behalten. „Für immer“ heißt also, die Daten mindestens alle paar Wochen woanders hin zu kopieren: per Bildschirmfoto, per Notiz oder mit einer App, die sie automatisch speichert. Tage, die schon weg sind, kann nichts mehr retten. Je früher du anfängst, desto länger wird dein Verlauf.

@@ -3,7 +3,7 @@ title: iPhone की साप्ताहिक Screen Time रिपोर्�
 description: iPhone हफ़्ते में एक बार, आम तौर पर रविवार को स्क्रीन टाइम रिपोर्ट की सूचना भेजता है। सेटिंग > सूचनाएँ > स्क्रीन टाइम में इसे चालू या बंद करें।
 question: iPhone पर साप्ताहिक Screen Time रिपोर्ट कैसे पाएँ?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **यह हफ़्ते में एक बार सूचना के रूप में आती है और वही रिपोर्ट कभी भी खोल सकते हैं।** स्क्रीन टाइम चालू होने पर iPhone “Screen Time Weekly Report” की सूचना भेजता है। ज़्यादातर लोगों को रविवार सुबह दिखती है। टैप करने पर हफ़्ते का सारांश खुलता है। छूट गई हो, तो पूरा साप्ताहिक व्यू हमेशा **सेटिंग > स्क्रीन टाइम > दैनिक औसत** (iOS 26 और पहले: **सभी ऐप और वेबसाइट ऐक्टिविटी देखें**) **> सप्ताह** में है।
@@ -54,7 +54,7 @@ Apple सटीक दिन या समय नहीं बताता औ�
 
 ### सूचना हटने के बाद क्या पिछले हफ़्ते की रिपोर्ट देख सकते हैं?
 
-हाँ, कुछ समय तक। **सप्ताह** व्यू में एक हफ़्ता पीछे स्वाइप करें। Apple लगभग चार हफ़्ते रखता है, उसके बाद रिपोर्ट चली जाती है। [Screen Time कितनी पुरानी हिस्ट्री रखता है](/how-far-back-does-screen-time-go/) देखें।
+हाँ, कुछ समय तक। **सप्ताह** व्यू में एक हफ़्ता पीछे स्वाइप करें। Apple लगभग चार हफ़्ते रखता है, उसके बाद रिपोर्ट चली जाती है। [Screen Time कितनी पुरानी हिस्ट्री रखता है](/see-screen-time-from-months-ago/) देखें।
 
 ### क्या मासिक रिपोर्ट है?
 

@@ -3,7 +3,7 @@ title: مدة استخدام الجهاز لا تعرض بيانات على iPho
 description: إذا لم تظهر بيانات مدة استخدام الجهاز، فتحقّق من تشغيل تسجيل النشاط واختيار الجهاز الصحيح، ثم أعد التشغيل وحدّث النظام لمعالجة التقرير الفارغ أو المتوقف.
 question: لماذا لا تعرض مدة استخدام الجهاز أي بيانات؟
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **ابدأ بالتأكد من تشغيل نشاط التطبيقات والمواقع الإلكترونية.** إن كان متوقفًا، فلا تُسجَّل بيانات ويبقى التقرير فارغًا. وإن كان مشغّلًا والتقرير لا يزال فارغًا، فالأسباب المعتادة هي اختيار الجهاز الخطأ على Mac، أو إعادة تعيين حديثة لم يتكوّن بعدها سجل كافٍ، أو خلل في التقرير يُحل بإعادة التشغيل أو تحديث النظام. غياب الأيام الأقدم من نحو أربعة أسابيع طبيعي؛ تحذفها Apple.

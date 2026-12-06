@@ -3,7 +3,7 @@ title: Frühere Bildschirmzeit auf dem Mac anschauen
 description: Den Bildschirmzeit-Verlauf am Mac findest du in den Systemeinstellungen. Über die Datumsauswahl gehst du zurück, allerdings nur etwa vier Wochen.
 question: Wo kann ich auf dem Mac frühere Bildschirmzeit anschauen?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **Öffne Systemeinstellungen > Bildschirmzeit > App- & Websiteaktivität und wähle ein früheres Datum.** Mit den Pfeilen oder dem Einblendmenü für das Datum kannst du einzelne Tage und ganze Wochen anschauen – nur für den Mac oder für alle deine Geräte. Nach ungefähr vier Wochen löscht macOS ältere Tage. Weder eine Einstellung noch ein Export oder eine iCloud-Kopie innerhalb von Apples Bildschirmzeit bewahrt sie länger auf.
@@ -23,7 +23,7 @@ Fehlt dein iPhone im Einblendmenü **Gerät**, aktiviere auf dem iPhone und auf 
 
 ## Wie weit der Verlauf zurückreicht – und warum
 
-Apple nennt keine feste Dauer, aber der Mac-Bericht bewahrt ungefähr dieselben vier Wochen wie das iPhone auf. Sobald ein Tag zu alt ist, verschwindet er aus den Systemeinstellungen und aus der zugrunde liegenden Datenbank. Eine Monats- oder Jahresansicht gibt es nicht. Fragen wie «Wie viel habe ich meinen Mac im März benutzt?» lassen sich mit Apples Bericht allein deshalb nicht beantworten. Mehr dazu: [Wie weit reicht die Bildschirmzeit zurück?](/how-far-back-does-screen-time-go/)
+Apple nennt keine feste Dauer, aber der Mac-Bericht bewahrt ungefähr dieselben vier Wochen wie das iPhone auf. Sobald ein Tag zu alt ist, verschwindet er aus den Systemeinstellungen und aus der zugrunde liegenden Datenbank. Eine Monats- oder Jahresansicht gibt es nicht. Fragen wie «Wie viel habe ich meinen Mac im März benutzt?» lassen sich mit Apples Bericht allein deshalb nicht beantworten. Mehr dazu: [Wie weit reicht die Bildschirmzeit zurück?](/see-screen-time-from-months-ago/)
 
 ## Wo macOS den Verlauf ablegt
 

@@ -30,7 +30,7 @@ On iPhone, open **Settings > Screen Time > Daily Average** (on iOS 26 and earlie
 ## Why a remote worker's Mac total looks so high
 
 - **Every work hour counts.** Video calls, documents and email all add up. A 9-hour Mac day is ordinary for full-time remote work.
-- **The app in front keeps counting** while you think, take a phone call or step away, until the display sleeps. Shorter display sleep settings make the number more accurate; see [why Screen Time can be wrong](/screen-time-wrong/).
+- **The app in front keeps counting** while you think, take a phone call or step away, until the display sleeps. Shorter display sleep settings make the number more accurate; see [why Screen Time can be wrong](/screen-time-not-adding-up/).
 - **Weekdays and weekends differ a lot.** Your weekend number is the clearer picture of leisure use; see [weekend vs weekday screen time](/weekend-vs-weekday-screen-time/).
 
 ## Use Screen Time to keep work from spreading

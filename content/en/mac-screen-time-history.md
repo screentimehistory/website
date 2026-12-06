@@ -3,7 +3,7 @@ title: How to see Screen Time history on a Mac
 description: On a Mac, Screen Time history is in System Settings > Screen Time > App & Website Activity, using the Date pop-up menu. It goes back about four weeks.
 question: How do I see my Screen Time history on Mac?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **Open System Settings > Screen Time > App & Website Activity, then step back with the arrows or the Date pop-up menu.** You can view single days or whole weeks, for the Mac alone or for all your devices. The history only goes back about four weeks: older days are deleted by macOS, and there's no setting, export or iCloud copy that keeps them longer.
@@ -23,7 +23,7 @@ If your iPhone isn't in the **Device** pop-up menu, turn on **Share Across Devic
 
 ## How far back it goes, and why
 
-Apple doesn't publish a number, but the Mac report keeps roughly the same four weeks as iPhone. Once a day ages out it's gone from System Settings and from the underlying database. There's no month or year view, so questions like "how much did I use my Mac in March?" can't be answered from Apple's report alone. More detail: [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+Apple doesn't publish a number, but the Mac report keeps roughly the same four weeks as iPhone. Once a day ages out it's gone from System Settings and from the underlying database. There's no month or year view, so questions like "how much did I use my Mac in March?" can't be answered from Apple's report alone. More detail: [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## Where the history lives on disk
 

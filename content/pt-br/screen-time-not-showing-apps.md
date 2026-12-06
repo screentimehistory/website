@@ -3,10 +3,10 @@ title: Tempo de Uso não mostra os apps? Veja como encontrar os que faltam
 description: Se o Tempo de Uso mostra o total, mas faltam apps, a lista pode estar cortada, em outro dispositivo ou travada. Veja como encontrar os apps que sumiram.
 question: Por que o Tempo de Uso não mostra os apps?
 updated: 2026-12-02
-related: screen-time-not-showing, screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
+related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
 schema: howto
 ---
-**Na maioria das vezes, os apps estão lá, mas a forma de exibir a lista acaba escondendo alguns.** O Tempo de Uso só mostra os principais até você tocar em **Mostrar Mais**, pode estar filtrado para um único dispositivo e atribui parte do tempo a sites ou itens do sistema, em vez de ao nome de um app. Se aparece um total, mas a lista de apps está completamente vazia, o relatório costuma estar travado; reiniciar e atualizar o sistema resolve. Se o relatório inteiro estiver em branco, comece por [Tempo de Uso não aparece](/screen-time-not-showing/).
+**Na maioria das vezes, os apps estão lá, mas a forma de exibir a lista acaba escondendo alguns.** O Tempo de Uso só mostra os principais até você tocar em **Mostrar Mais**, pode estar filtrado para um único dispositivo e atribui parte do tempo a sites ou itens do sistema, em vez de ao nome de um app. Se aparece um total, mas a lista de apps está completamente vazia, o relatório costuma estar travado; reiniciar e atualizar o sistema resolve. Se o relatório inteiro estiver em branco, comece por [Tempo de Uso não aparece](/screen-time-not-showing-apps/).
 
 ## Encontre os apps que parecem ter sumido
 

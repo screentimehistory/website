@@ -18,7 +18,7 @@ What it does:
 
 Where to find it: **Settings** > **Screen Time** > **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**). On Mac: **System Settings > Screen Time > App & Website Activity**.
 
-Its limit is memory: about four weeks. It's good for "how was this week" and weak for "am I better than in spring". See [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+Its limit is memory: about four weeks. It's good for "how was this week" and weak for "am I better than in spring". See [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## Limits: what Screen Time can restrict
 

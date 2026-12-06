@@ -3,7 +3,7 @@ title: スクリーンタイムのカテゴリとは？分類の仕組みと確�
 description: スクリーンタイムのカテゴリは、SNS・ゲーム・エンターテイメントなど、主にApp Storeでの分類に基づきます。iPhone・Macでカテゴリ別の時間を見る手順と、思った分類に入らない理由を解説。利用状況レポートではアプリの移動はできず、iOS 27の制限用カテゴリとは別です。
 question: スクリーンタイムのカテゴリは何を基準に決まる?
 updated: 2026-12-02
-related: screen-time-by-app, most-used-apps-iphone, average-screen-time, screen-time-not-showing-apps, change-screen-time-settings-mac
+related: screen-time-by-app, average-screen-time, screen-time-not-showing-apps, change-screen-time-settings-mac
 faq: true
 ---
 **スクリーンタイムはアプリやウェブサイトを、SNS、ゲーム、エンターテイメント、仕事効率化とファイナンス、教育などに分類し、「よく使われたもの」の一覧の上にカテゴリ別の時間を表示します。** 分類は自分がどう使ったかではなく、主にApp Storeなどでそのアプリがどう分類されているかで決まります。レポートはアプリ別とカテゴリ別で切り替えられますが、利用状況レポート内でアプリを別のカテゴリに移すことはできません。
@@ -67,7 +67,7 @@ AppleのMacユーザガイドでは、アプリ・カテゴリ・制限でレポ
 
 ### 先月のカテゴリ別の合計は見られる?
 
-約4週間の範囲で、週ごとにしか見られません。[スクリーンタイムはどこまで遡れるか](/how-far-back-does-screen-time-go/) を参照してください。
+約4週間の範囲で、週ごとにしか見られません。[スクリーンタイムはどこまで遡れるか](/see-screen-time-from-months-ago/) を参照してください。
 
 ## Screen Time Historyでできること
 

@@ -3,7 +3,7 @@ title: Bildschirmzeit auf dem Mac aktivieren und ansehen
 description: Aktiviere die Bildschirmzeit unter Systemeinstellungen > Bildschirmzeit > App- & Websiteaktivität. „Geräteübergreifend teilen“ zeigt auch deine iPhone-Nutzung.
 question: Wie sehe ich die Bildschirmzeit auf meinem Mac?
 updated: 2026-12-01
-related: mac-screen-time-history, share-across-devices-not-working, screen-time-by-app, screen-time-not-showing, screen-time-history-app-mac
+related: mac-screen-time-history, share-across-devices-not-working, screen-time-by-app, screen-time-not-showing-apps, screen-time-history-app-mac
 schema: howto
 ---
 **Öffne Apple-Menü > Systemeinstellungen > Bildschirmzeit und klicke auf App- & Websiteaktivität.** Ist die Funktion noch aus, klicke auf **App- & Websiteaktivität aktivieren**. Der Mac beginnt dann aufzuzeichnen, welche Apps und Websites du nutzt. Um auch dein iPhone oder iPad auf dem Mac zu sehen, aktiviere **Geräteübergreifend teilen** auf jedem Gerät, jeweils mit demselben Apple Account. Wie auf dem iPhone zeigt der Mac nur etwa die letzten vier Wochen.

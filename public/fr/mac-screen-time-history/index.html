@@ -172,7 +172,7 @@ nav.crumbs { font-size: small; }
 <p>Pour l’historique des activations et des notifications, reviens au volet Temps d’écran et ouvre <b>Activations</b> ou <b>Notifications</b> : les commandes de date sont similaires.</p>
 <p>Si ton iPhone n’apparaît pas dans le menu local <b>Appareil</b>, active <b>Partager entre les appareils</b> sur l’iPhone et le Mac. Les étapes sont dans <a href="/fr/screen-time-on-mac/">Temps d’écran sur Mac</a>.</p>
 <h2>Jusqu’où remonte l’historique, et pourquoi</h2>
-<p>Apple ne publie pas de durée précise, mais le rapport du Mac conserve à peu près les mêmes quatre semaines que l’iPhone. Quand une journée devient trop ancienne, elle disparaît de Réglages Système et de la base de données sous-jacente. Il n’y a pas de vue mensuelle ou annuelle : le rapport Apple seul ne permet donc pas de répondre à « combien ai-je utilisé mon Mac en mars ? ». Plus de détails : <a href="/fr/how-far-back-does-screen-time-go/">jusqu’où remonte Temps d’écran</a>.</p>
+<p>Apple ne publie pas de durée précise, mais le rapport du Mac conserve à peu près les mêmes quatre semaines que l’iPhone. Quand une journée devient trop ancienne, elle disparaît de Réglages Système et de la base de données sous-jacente. Il n’y a pas de vue mensuelle ou annuelle : le rapport Apple seul ne permet donc pas de répondre à « combien ai-je utilisé mon Mac en mars ? ». Plus de détails : <a href="/fr/see-screen-time-from-months-ago/">jusqu’où remonte Temps d’écran</a>.</p>
 <h2>Où l’historique est stocké sur le disque</h2>
 <p>Sur Mac, les données de Temps d’écran sont dans des bases système, pas dans un fichier que tu peux simplement ouvrir. Historiquement, la principale est <code>knowledgeC.db</code>, dans <code>~/Library/Application Support/Knowledge/</code>. L’usage des apps se trouve dans la table <code>ZOBJECT</code>, sous des noms de flux comme <code>/app/usage</code>. Depuis macOS 13, Apple enregistre aussi une grande partie de ces données dans Biome (<code>~/Library/Biome</code>), dont les formats ne sont pas documentés et changent selon les versions.</p>
 <p>Lire ces fichiers demande d’accorder l’accès complet au disque à Terminal ou à un autre outil. Si tu essaies, copie d’abord le fichier et interroge la copie. Les enregistrements couvrent la même courte période : tu ne retrouveras donc pas d’historique plus ancien par ce moyen. Consulte <a href="/fr/knowledgec-db-screen-time/">knowledgeC.db et Temps d’écran</a>.</p>
@@ -195,7 +195,7 @@ nav.crumbs { font-size: small; }
 <h2>Questions liées</h2>
 <ul>
 <li><a href="/fr/screen-time-on-mac/">Comment activer et consulter Temps d’écran sur Mac</a></li>
-<li><a href="/fr/how-far-back-does-screen-time-go/">Temps d’écran sur iPhone et Mac : jusqu’à quand peut-on remonter ?</a></li>
+<li><a href="/fr/see-screen-time-from-months-ago/">Peut-on voir son temps d’écran d’il y a plusieurs mois ?</a></li>
 <li><a href="/fr/knowledgec-db-screen-time/">knowledgeC.db et Temps d’écran sur Mac, comment ça marche ?</a></li>
 <li><a href="/fr/export-screen-time-data-mac/">Exporter les données Temps d’écran sur Mac</a></li>
 <li><a href="/fr/keep-screen-time-history-forever/">Garder son historique Temps d’écran pour toujours (iPhone et Mac)</a></li>

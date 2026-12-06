@@ -3,7 +3,7 @@ title: Average social media screen time per day: adults and teens
 description: Social media takes about 1.5 to 2.75 hours a day for the average user, depending on the source; US teens report far more. Sourced figures, what was measured, and how to check yours.
 question: How much time does the average person spend on social media per day?
 updated: 2026-12-02
-related: average-phone-screen-time, screen-time-categories, most-used-apps-iphone, good-daily-screen-time, average-screen-time-by-age, first-app-after-pickup
+related: average-phone-screen-time, screen-time-categories, screen-time-by-app, good-daily-screen-time, average-screen-time-by-age, first-app-after-pickup
 faq: true
 ---
 **The average person spends roughly 1½ to 2¾ hours a day on social media, depending on how it's measured.** Sensor Tower's app data shows mobile users averaged 90 minutes a day in social media apps in 2025. GWI's survey data, reported by DataReportal, puts it at 19 hours 18 minutes a week (about 2 hours 45 minutes a day), counting video platforms like YouTube and TikTok. Teens report much more: Gallup found US teens averaged 4.8 hours a day across seven platforms in 2023.

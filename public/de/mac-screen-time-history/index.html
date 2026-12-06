@@ -172,7 +172,7 @@ nav.crumbs { font-size: small; }
 <p>Für den Verlauf der Aktivierungen und Mitteilungen gehst du zur Übersicht der Bildschirmzeit zurück und öffnest <b>Aktivierungen</b> oder <b>Mitteilungen</b>. Dort gibt es eine ähnliche Datumsauswahl.</p>
 <p>Fehlt dein iPhone im Einblendmenü <b>Gerät</b>, aktiviere auf dem iPhone und auf dem Mac <b>Geräteübergreifend teilen</b>. Die Einrichtung erklärt <a href="/de/screen-time-on-mac/">Bildschirmzeit auf dem Mac</a>.</p>
 <h2>Wie weit der Verlauf zurückreicht – und warum</h2>
-<p>Apple nennt keine feste Dauer, aber der Mac-Bericht bewahrt ungefähr dieselben vier Wochen wie das iPhone auf. Sobald ein Tag zu alt ist, verschwindet er aus den Systemeinstellungen und aus der zugrunde liegenden Datenbank. Eine Monats- oder Jahresansicht gibt es nicht. Fragen wie „Wie viel habe ich meinen Mac im März benutzt?“ lassen sich mit Apples Bericht allein deshalb nicht beantworten. Mehr dazu: <a href="/de/how-far-back-does-screen-time-go/">Wie weit reicht die Bildschirmzeit zurück?</a></p>
+<p>Apple nennt keine feste Dauer, aber der Mac-Bericht bewahrt ungefähr dieselben vier Wochen wie das iPhone auf. Sobald ein Tag zu alt ist, verschwindet er aus den Systemeinstellungen und aus der zugrunde liegenden Datenbank. Eine Monats- oder Jahresansicht gibt es nicht. Fragen wie „Wie viel habe ich meinen Mac im März benutzt?“ lassen sich mit Apples Bericht allein deshalb nicht beantworten. Mehr dazu: <a href="/de/see-screen-time-from-months-ago/">Wie weit reicht die Bildschirmzeit zurück?</a></p>
 <h2>Wo der Verlauf auf dem Mac gespeichert wird</h2>
 <p>Bildschirmzeit-Daten liegen auf dem Mac in Systemdatenbanken, nicht in einer Datei, die du einfach öffnen kannst. Lange war die wichtigste davon <code>knowledgeC.db</code> unter <code>~/Library/Application Support/Knowledge/</code>. Darin steht die App-Nutzung in der Tabelle <code>ZOBJECT</code> unter Stream-Namen wie <code>/app/usage</code>. Seit macOS 13 zeichnet Apple viele dieser Daten auch in Biome (<code>~/Library/Biome</code>) auf. Die Formate sind undokumentiert und ändern sich zwischen den Versionen.</p>
 <p>Um diese Dateien zu lesen, musst du Terminal oder einem anderen Werkzeug Festplattenvollzugriff erteilen. Wenn du es versuchst, kopiere die Datei zuerst und frage nur die Kopie ab. Die Einträge umfassen denselben kurzen Zeitraum, du findest dadurch also keinen älteren Verlauf. Siehe <a href="/de/knowledgec-db-screen-time/">knowledgeC.db und Bildschirmzeit</a>.</p>
@@ -195,7 +195,7 @@ nav.crumbs { font-size: small; }
 <h2>Ähnliche Fragen</h2>
 <ul>
 <li><a href="/de/screen-time-on-mac/">Bildschirmzeit auf dem Mac aktivieren und ansehen</a></li>
-<li><a href="/de/how-far-back-does-screen-time-go/">Bildschirmzeit älter als 4 Wochen anzeigen: Wie weit reicht sie zurück?</a></li>
+<li><a href="/de/see-screen-time-from-months-ago/">Bildschirmzeit älter als vier Wochen anzeigen – geht das?</a></li>
 <li><a href="/de/knowledgec-db-screen-time/">knowledgeC.db und Bildschirmzeit auf dem Mac erklärt</a></li>
 <li><a href="/de/export-screen-time-data-mac/">Bildschirmzeit-Daten auf dem Mac exportieren: 3 Wege</a></li>
 <li><a href="/de/keep-screen-time-history-forever/">Bildschirmzeit-Verlauf dauerhaft speichern: So geht&#x27;s</a></li>

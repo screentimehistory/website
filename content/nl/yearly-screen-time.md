@@ -3,7 +3,7 @@ title: Je schermtijd per jaar bekijken op iPhone of Mac
 description: Schermtijd heeft geen jaarweergave en bewaart ongeveer vier weken. Begin nu een logboek voor een jaartotaal of maak een schatting met je daggemiddelde.
 question: Kan ik mijn schermtijd voor het hele jaar bekijken?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Niet in Schermtijd van Apple.** iPhone, iPad en Mac hebben alleen de weergaven **Dag** en **Week**. Oudere dagen worden na ongeveer vier weken verwijderd. Er is geen jaaroverzicht, geen jaartotaal en geen manier om eerdere maanden terug te halen. Je kunt een jaarcijfer schatten met je huidige gemiddelde of nu beginnen met bijhouden, zodat je volgend jaar een echt cijfer hebt.

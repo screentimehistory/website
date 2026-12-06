@@ -3,7 +3,7 @@ title: Screen Time not working on Mac? Fixes for zero data and limits
 description: Screen Time on Mac showing zero, missing your iPhone, or not enforcing limits? Check App & Website Activity, the Device menu and your Apple Account, then try these fixes.
 question: Why is Screen Time not working on my Mac?
 updated: 2026-12-02
-related: screen-time-on-mac, how-to-check-screen-time-on-mac, screen-time-not-syncing, share-across-devices-not-working, screen-time-not-working, mac-screen-time-history
+related: screen-time-on-mac, how-to-check-screen-time-on-mac, screen-time-not-syncing, screen-time-not-working, mac-screen-time-history
 schema: howto
 ---
 **On a Mac, Screen Time usually "stops working" in one of three ways: the report shows zero, your iPhone is missing, or limits don't block anything.** Start by checking that **App & Website Activity** is turned on in **System Settings > Screen Time** and that you're looking at the right device in the **Device** pop-up menu. If both are right, a restart and a macOS update fix most cases. Missing iPhone data is a sync problem with Share Across Devices, not a Mac problem.
@@ -55,7 +55,7 @@ It's in System Settings on current macOS versions; on older ones it's in System 
 
 ### Why is my Mac's Screen Time higher than I expected?
 
-Check whether **All Devices** is selected. That adds your iPhone and iPad to the Mac's total. See [Is Screen Time wrong?](/screen-time-wrong/).
+Check whether **All Devices** is selected. That adds your iPhone and iPad to the Mac's total. See [Is Screen Time wrong?](/screen-time-not-adding-up/).
 
 ## Where Screen Time History helps
 

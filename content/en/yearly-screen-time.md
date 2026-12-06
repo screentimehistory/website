@@ -2,8 +2,8 @@
 title: How to see your yearly Screen Time on iPhone or Mac
 description: Apple has no yearly Screen Time view and keeps only about four weeks, so a year total isn't available. You can start a log now or estimate from your average.
 question: Can I see my Screen Time for the whole year?
-updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+updated: 2026-12-06
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Not in Apple's Screen Time.** iPhone, iPad and Mac only show **Day** and **Week** views, and older days are deleted after about four weeks. There is no year-in-review, no annual total and no way to restore earlier months. You can estimate a yearly figure from your current average, or start recording now so that next year you have a real number.
@@ -33,6 +33,12 @@ If you want an actual number for next year, the data has to be saved while Apple
 
 Missing one week isn't fatal if you catch it within about four weeks, but after that it's gone. A monthly subtotal row makes it easy to see [how months compare](/compare-screen-time-months/).
 
+## Look for numbers you saved last year
+
+For actual past usage, check Photos for Screen Time screenshots, Messages for totals you shared, and journals or habit apps for notes. Weekly screenshots of the **Week** view and **Most Used** list can be kept in a dedicated album alongside your spreadsheet.
+
+A child's report in Family Sharing has the same roughly four-week limit, so it only helps with last year if you saved it at the time.
+
 ## Why there is no annual summary
 
 Screen Time is built as a short-term tool: today, this week and last week. The data is stored on each device and old records are cleaned out automatically. **Share Across Devices** syncs recent usage between your devices, but it follows the same short window, so iCloud isn't a long-term archive either. Apple's Screen Time also has no export button.
@@ -41,7 +47,7 @@ Screen Time is built as a short-term tool: today, this week and last week. The d
 
 ### Is there a Screen Time "Wrapped" for the year?
 
-Not from Apple. Some apps (for example music or fitness apps) make their own yearly summaries, but Screen Time doesn't.
+Not from Apple. Some apps (for example music or fitness apps) make their own yearly summaries, but those cover only that service and use its own records, not Screen Time.
 
 ### Can Apple Support recover last year's Screen Time?
 

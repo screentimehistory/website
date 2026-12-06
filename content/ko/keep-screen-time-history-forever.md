@@ -3,7 +3,7 @@ title: 스크린타임 기록을 계속 보관하는 방법
 description: 스크린 타임은 약 4주가 지나면 기록을 삭제하므로 계속 보관하려면 사라지기 전에 따로 저장해야 합니다. 매주 스크린샷을 찍거나 사용 시간을 직접 기록하고, 매일 저장하는 앱을 이용할 수도 있습니다. 이미 삭제된 날짜는 어떤 방법으로도 되살릴 수 없습니다.
 question: 스크린타임 기록을 영구적으로 보관하려면 어떻게 하나요?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Apple이 삭제하기 전에 저장하세요.** Apple 스크린 타임은 약 4주만 보관하며 보관 기간을 늘리는 설정은 없습니다. 따라서 계속 보관하려면 적어도 몇 주에 한 번씩 다른 곳에 옮겨야 합니다. 스크린샷을 찍거나, 직접 적거나, 자동 저장 앱을 사용할 수 있습니다. 이미 사라진 날짜는 저장할 수 없으므로 빨리 시작할수록 더 긴 기록이 남습니다.

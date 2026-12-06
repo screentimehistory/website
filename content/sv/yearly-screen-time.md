@@ -3,7 +3,7 @@ title: Se din skärmtid för hela året på iPhone eller Mac
 description: Apple har ingen årsvy för Skärmtid och sparar bara ungefär fyra veckor. Börja logga nu för en riktig årssumma eller uppskatta den från ditt genomsnitt.
 question: Kan jag se min skärmtid för hela året?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Inte i Apples Skärmtid.** iPhone, iPad och Mac har bara vyerna **Dag** och **Vecka**, och äldre dagar raderas efter ungefär fyra veckor. Det finns ingen årssammanfattning, ingen årssumma och inget sätt att återställa tidigare månader. Du kan uppskatta en årssiffra från ditt nuvarande genomsnitt eller börja spara nu så att du har en riktig siffra nästa år.

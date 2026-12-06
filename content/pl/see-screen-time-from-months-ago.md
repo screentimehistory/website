@@ -3,7 +3,7 @@ title: Czy można sprawdzić Czas przed ekranem sprzed kilku miesięcy?
 description: Nie w funkcji Apple: zachowuje tylko około czterech tygodni. Dane sprzed dwóch, trzech czy sześciu miesięcy zniknęły, chyba że zapisano je osobno.
 question: Jak sprawdzić mój Czas przed ekranem sprzed kilku miesięcy?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **Nie da się — przynajmniej w Czasie przed ekranem Apple.** iPhone, iPad i Mac zachowują mniej więcej ostatnie cztery tygodnie użycia i automatycznie usuwają starsze dni. Nie ma ustawienia, opcji iCloud ani ukrytego menu przywracającego dane sprzed miesięcy. Możesz sprawdzić, jak daleko sięga obecna historia, poszukać własnych zapisów i zacząć zachowywać dane od dzisiaj.
@@ -41,7 +41,7 @@ Co nie zadziała: odtworzenie starej kopii iPhone’a nie przywraca dawnych rapo
 
 ## Dlaczego to tak działa
 
-Czas przed ekranem odpowiada na pytanie „jak ten tydzień wypada w porównaniu z poprzednim”, a nie „co działo się w marcu”. Dane są przechowywane lokalnie na każdym urządzeniu i usuwane z upływem czasu. Apple nie podaje dokładnego okresu przechowywania, ale w praktyce to około czterech tygodni na każdym urządzeniu. Opcja Na wszystkich urządzeniach synchronizuje ten sam zakres, nie tworzy archiwum. Szczegóły znajdziesz na stronie [jak daleko sięga historia Czasu przed ekranem](/how-far-back-does-screen-time-go/).
+Czas przed ekranem odpowiada na pytanie „jak ten tydzień wypada w porównaniu z poprzednim”, a nie „co działo się w marcu”. Dane są przechowywane lokalnie na każdym urządzeniu i usuwane z upływem czasu. Apple nie podaje dokładnego okresu przechowywania, ale w praktyce to około czterech tygodni na każdym urządzeniu. Opcja Na wszystkich urządzeniach synchronizuje ten sam zakres, nie tworzy archiwum. Szczegóły znajdziesz na stronie [jak daleko sięga historia Czasu przed ekranem](/see-screen-time-from-months-ago/).
 
 ## Częste pytania
 

@@ -3,7 +3,7 @@ title: iPhone 屏幕使用时间周报几点推送，在哪里查看？
 description: 屏幕使用时间周报每周以通知形式推送，多数人在周日早上收到，但 Apple 没有公布固定时间。错过通知也能随时在“设置 > 屏幕使用时间”的每周视图查看。通知可在“设置 > 通知 > 屏幕使用时间”开关；关闭通知不会停止统计。周报显示总时长、日均和上周对比，历史约保留四周，需提前截图保存。
 question: 怎么查看或开启 iPhone 的屏幕使用时间周报？
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **每周会收到一条通知，同一份报告也可以随时打开。** 开启屏幕使用时间后，iPhone 会推送屏幕使用时间周报通知，多数人在周日早上看到。轻点通知即可打开周汇总。错过也没关系，完整每周视图一直在**设置 > 屏幕使用时间 > 日均**（iOS 26 及更早版本为**查看所有 App 与网站活动**）> **每周**中。
@@ -54,7 +54,7 @@ Apple 没有说明确切的日期和时间，也经常有用户反馈某一周�
 
 ### 通知消失后还能看上周的报告吗？
 
-可以，但有时间限制。在**每周**视图往前翻一周即可。Apple 约保留四周，之后报告就没了。参见[屏幕使用时间能查到多久以前](/how-far-back-does-screen-time-go/)。
+可以，但有时间限制。在**每周**视图往前翻一周即可。Apple 约保留四周，之后报告就没了。参见[屏幕使用时间能查到多久以前](/see-screen-time-from-months-ago/)。
 
 ### 有月报吗？
 

@@ -3,7 +3,7 @@ title: Come vedere la cronologia di Tempo di utilizzo sul Mac
 description: Sul Mac trovi la cronologia in Impostazioni di Sistema > Tempo di utilizzo > Attività app e siti web. Con il menu Data risali a circa quattro settimane.
 question: Come vedo la cronologia di Tempo di utilizzo sul Mac?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **Apri Impostazioni di Sistema > Tempo di utilizzo > Attività app e siti web, poi torna indietro con le frecce o il menu a comparsa Data.** Puoi vedere singoli giorni o settimane intere, solo per il Mac o per tutti i tuoi dispositivi. La cronologia arriva indietro solo di circa quattro settimane: macOS elimina i giorni più vecchi e non c’è un’impostazione, un’esportazione o una copia iCloud che li conservi più a lungo.
@@ -23,7 +23,7 @@ Se l’iPhone non compare nel menu a comparsa **Dispositivi**, attiva **Condivid
 
 ## Quanto indietro arriva, e perché
 
-Apple non pubblica un numero, ma il resoconto del Mac conserva all’incirca le stesse quattro settimane dell’iPhone. Quando un giorno diventa troppo vecchio, scompare sia da Impostazioni di Sistema sia dal database sottostante. Non esiste una vista mensile o annuale, quindi il solo resoconto di Apple non può rispondere a domande come «quanto ho usato il Mac a marzo?». Per approfondire, vedi [quanto indietro arriva Tempo di utilizzo](/how-far-back-does-screen-time-go/).
+Apple non pubblica un numero, ma il resoconto del Mac conserva all’incirca le stesse quattro settimane dell’iPhone. Quando un giorno diventa troppo vecchio, scompare sia da Impostazioni di Sistema sia dal database sottostante. Non esiste una vista mensile o annuale, quindi il solo resoconto di Apple non può rispondere a domande come «quanto ho usato il Mac a marzo?». Per approfondire, vedi [quanto indietro arriva Tempo di utilizzo](/see-screen-time-from-months-ago/).
 
 ## Dove si trova la cronologia sul disco
 

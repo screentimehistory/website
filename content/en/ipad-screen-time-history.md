@@ -3,7 +3,7 @@ title: iPad Screen Time history: how to see, clear and keep it
 description: How to see Screen Time history on an iPad, see it from an iPhone or Mac, clear it, and why it only goes back about four weeks.
 question: How do I see Screen Time history on my iPad?
 updated: 2026-12-02
-related: ipad-screen-time-not-working, how-far-back-does-screen-time-go, share-across-devices-not-working, see-screen-time-specific-day, keep-screen-time-history-forever
+related: ipad-screen-time-not-working, see-screen-time-from-months-ago, screen-time-not-syncing, see-screen-time-specific-day, keep-screen-time-history-forever
 faq: true
 ---
 **On iPad, Screen Time history is in Settings > Screen Time.** Tap the activity report, choose Day or Week, and swipe back through the chart to see earlier days. Like iPhone and Mac, the iPad keeps only about four weeks; older days are deleted automatically. With Share Across Devices on, you can also see the iPad's usage from your iPhone or Mac.
@@ -25,13 +25,13 @@ If the iPad, iPhone and Mac are signed in to the same Apple Account and **Share 
 - **On iPhone:** open the Screen Time report and pick the iPad from the device selector at the top (or **Devices** in the report).
 - **On Mac:** open **System Settings > Screen Time > App & Website Activity** and choose the iPad from the **Device** pop-up menu.
 
-If the iPad doesn't appear, check that it's on the same Apple Account and that the toggle is on there too; see [Share Across Devices not working](/share-across-devices-not-working/).
+If the iPad doesn't appear, check that it's on the same Apple Account and that the toggle is on there too; see [Share Across Devices not working](/screen-time-not-syncing/).
 
 A child's iPad is different: a parent sees it through Family Sharing, not Share Across Devices. See [how to see your child's Screen Time history](/see-child-screen-time-history/).
 
 ## How far back iPad Screen Time goes
 
-About four weeks, the same as on iPhone. Apple doesn't publish an exact number, and there's no setting to keep more. Share Across Devices syncs the same short window between devices; it isn't an archive. Details: [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+About four weeks, the same as on iPhone. Apple doesn't publish an exact number, and there's no setting to keep more. Share Across Devices syncs the same short window between devices; it isn't an archive. Details: [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## How to clear Screen Time history on iPad
 

@@ -3,7 +3,7 @@ title: "Bildschirmzeit-Kategorien: Bedeutung und Zuordnung der Apps"
 description: Bildschirmzeit ordnet Apps nach ihrer Einstufung, meist im App Store, Kategorien zu. So siehst du Zeiten je Kategorie und verstehst die Zuordnung.
 question: Welche Kategorien gibt es in Bildschirmzeit und wie werden Apps zugeordnet?
 updated: 2026-12-02
-related: screen-time-by-app, most-used-apps-iphone, average-screen-time, screen-time-not-showing-apps, change-screen-time-settings-mac
+related: screen-time-by-app, average-screen-time, screen-time-not-showing-apps, change-screen-time-settings-mac
 faq: true
 ---
 **Bildschirmzeit ordnet jede App und Website einer Kategorie zu, etwa „Soziale Netze“, „Spiele“, „Unterhaltung“, „Produktivität & Finanzen“ oder „Bildung“. Deine Zeit pro Kategorie steht oberhalb der Liste „Am häufigsten verwendet“.** Die Zuordnung richtet sich nach der Einstufung der App, überwiegend ihrer App-Store-Kategorie, nicht nach deiner Nutzung. Du kannst den Bericht zwischen Apps und Kategorien umschalten. Eine App im Nutzungsbericht in eine andere Kategorie zu verschieben ist aber nicht möglich.
@@ -67,7 +67,7 @@ Der Entwickler oder der App Store hat es so eingestuft. Bildschirmzeit übernimm
 
 ### Kann ich die Gesamtzeit pro Kategorie vom letzten Monat sehen?
 
-Nur Woche für Woche und für ungefähr vier Wochen. Siehe [Wie weit reicht Bildschirmzeit zurück?](/how-far-back-does-screen-time-go/).
+Nur Woche für Woche und für ungefähr vier Wochen. Siehe [Wie weit reicht Bildschirmzeit zurück?](/see-screen-time-from-months-ago/).
 
 ## Wo Screen Time History hilft
 

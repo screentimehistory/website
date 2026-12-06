@@ -3,7 +3,7 @@ title: 几个月前的屏幕使用时间还能查到吗？
 description: 不能在 Apple 的屏幕使用时间中查看两三个月或半年前的记录，它通常只保留约四周，旧日期会自动删除。没有隐藏设置、iCloud 恢复或第三方工具能带回已删数据。可以检查目前最早的记录，并到照片、聊天和自己的表格里找旧截图或数字；想以后跨月回顾，需要从现在起在每周记录消失前保存。
 question: 怎么查看几个月前的屏幕使用时间？
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **查不到，至少 Apple 的屏幕使用时间里不行。** iPhone、iPad 和 Mac 大约保留最近四周的用量，旧日期会自动删除。没有设置、iCloud 选项或隐藏菜单能找回几个月前的数据。现在能做的是确认设备还保留多久的记录，寻找自己以前存下的内容，并从今天开始积累历史。
@@ -41,7 +41,7 @@ Apple 的帮助页面也说明了这些控件：[在 Mac 上的“屏幕使用�
 
 ## 为什么会这样
 
-屏幕使用时间用来回答“这周比上周怎么样”，而不是“三月做了什么”。数据保存在各设备本地，随着时间推移清理旧记录。Apple 没有公布确切保留期限，但实际在每台设备上都约为四周。“在设备之间共享”只同步同一个时间范围，并不是归档。详见[屏幕使用时间能查到多久以前](/how-far-back-does-screen-time-go/)。
+屏幕使用时间用来回答“这周比上周怎么样”，而不是“三月做了什么”。数据保存在各设备本地，随着时间推移清理旧记录。Apple 没有公布确切保留期限，但实际在每台设备上都约为四周。“在设备之间共享”只同步同一个时间范围，并不是归档。详见[屏幕使用时间能查到多久以前](/see-screen-time-from-months-ago/)。
 
 ## 常见问题
 

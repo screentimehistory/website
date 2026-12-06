@@ -3,7 +3,7 @@ title: knowledgeC.db e o Tempo de Uso no Mac, explicado
 description: O knowledgeC.db é o banco SQLite do macOS que registra o uso de apps por trás do Tempo de Uso. Onde fica, como ler com segurança e por que só tem semanas.
 question: O que é o knowledgeC.db e como ler dados do Tempo de Uso nele?
 updated: 2026-12-01
-related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, how-far-back-does-screen-time-go, keep-screen-time-history-forever
+related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, see-screen-time-from-months-ago, keep-screen-time-history-forever
 faq: true
 ---
 **O knowledgeC.db é um banco de dados SQLite em que o macOS registra atividades como qual app estava em uso e quando.** A cópia de cada usuário fica em `~/Library/Application Support/Knowledge/knowledgeC.db` e é uma das fontes por trás do Tempo de Uso. Você pode lê-lo com a ferramenta nativa `sqlite3` depois de dar Acesso Total ao Disco ao Terminal, de preferência numa cópia. Ele não é documentado, cobre só mais ou menos as mesmas quatro semanas do relatório do Tempo de Uso e, nas versões recentes do macOS, boa parte dos dados de uso passou para um armazenamento mais novo chamado Biome.

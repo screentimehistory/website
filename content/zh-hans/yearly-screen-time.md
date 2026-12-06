@@ -3,7 +3,7 @@ title: iPhone 和 Mac 能查看全年屏幕使用时间吗？
 description: Apple 的屏幕使用时间没有年度报告或全年总数，只能按天和周查看，旧日期约四周后删除。可以把最近几周的日均时长取平均，再乘以 365，估算一年用了多少小时，但这不是实测结果。若想明年有真实全年数据，就需要从现在起每周保存总时长和日期，或用 App 自动记录；iCloud 同步不是长期存档。
 question: 能查看一整年的屏幕使用时间吗？
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Apple 的屏幕使用时间里不能。** iPhone、iPad 和 Mac 只有**每天**和**每周**视图，旧日期约四周后删除。没有年度回顾、全年总数，也无法恢复更早的月份。可以用当前平均值估算全年，或从现在开始记录，让明年拥有真实数字。

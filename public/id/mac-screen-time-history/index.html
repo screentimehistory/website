@@ -171,7 +171,7 @@ nav.crumbs { font-size: small; }
 <p>Untuk riwayat layar bangun dan notifikasi, kembali ke panel Durasi Layar lalu buka <b>Layar Bangun</b> atau <b>Notifikasi</b>; kontrol tanggalnya serupa.</p>
 <p>Jika iPhone tidak ada di menu pop-up <b>Perangkat</b>, aktifkan <b>Bagikan di Semua Perangkat</b> di iPhone dan Mac. Lihat <a href="/id/screen-time-on-mac/">Durasi Layar di Mac</a> untuk pengaturannya.</p>
 <h2>Batas riwayat dan alasannya</h2>
-<p>Apple tidak memublikasikan angka pasti, tetapi laporan Mac menyimpan kira-kira empat minggu, sama seperti iPhone. Saat suatu hari melewati batas, datanya hilang dari Pengaturan Sistem dan database sumber. Tidak ada tampilan bulan atau tahun, sehingga pertanyaan seperti “berapa lama saya memakai Mac pada bulan Maret?” tidak bisa dijawab dari laporan Apple saja. Selengkapnya: <a href="/id/how-far-back-does-screen-time-go/">batas riwayat Durasi Layar</a>.</p>
+<p>Apple tidak memublikasikan angka pasti, tetapi laporan Mac menyimpan kira-kira empat minggu, sama seperti iPhone. Saat suatu hari melewati batas, datanya hilang dari Pengaturan Sistem dan database sumber. Tidak ada tampilan bulan atau tahun, sehingga pertanyaan seperti “berapa lama saya memakai Mac pada bulan Maret?” tidak bisa dijawab dari laporan Apple saja. Selengkapnya: <a href="/id/see-screen-time-from-months-ago/">batas riwayat Durasi Layar</a>.</p>
 <h2>Lokasi penyimpanan riwayat di disk</h2>
 <p>Data Durasi Layar Mac disimpan dalam database sistem, bukan berkas yang bisa langsung dibuka. Secara historis, database utamanya adalah <code>knowledgeC.db</code> di <code>~/Library/Application Support/Knowledge/</code>, dengan penggunaan app di tabel <code>ZOBJECT</code> dalam stream seperti <code>/app/usage</code>. Sejak macOS 13, Apple juga mencatat banyak data ini di Biome (<code>~/Library/Biome</code>), dengan format yang tidak didokumentasikan dan berubah antarversi.</p>
 <p>Untuk membacanya, Terminal atau alat lain harus diberi Akses Disk Penuh. Jika ingin mencoba, salin berkasnya dahulu dan jalankan kueri pada salinan. Catatan hanya mencakup rentang singkat yang sama, jadi cara ini tidak menemukan riwayat yang lebih lama. Lihat <a href="/id/knowledgec-db-screen-time/">knowledgeC.db dan Durasi Layar</a>.</p>
@@ -194,7 +194,7 @@ nav.crumbs { font-size: small; }
 <h2>Pertanyaan terkait</h2>
 <ul>
 <li><a href="/id/screen-time-on-mac/">Cara mengaktifkan dan melihat Screen Time di Mac</a></li>
-<li><a href="/id/how-far-back-does-screen-time-go/">Berapa lama riwayat Screen Time di iPhone dan Mac tersimpan?</a></li>
+<li><a href="/id/see-screen-time-from-months-ago/">Bisakah melihat riwayat Screen Time beberapa bulan lalu?</a></li>
 <li><a href="/id/knowledgec-db-screen-time/">Mengenal knowledgeC.db dan Durasi Layar di Mac</a></li>
 <li><a href="/id/export-screen-time-data-mac/">Cara ekspor data Screen Time di Mac</a></li>
 <li><a href="/id/keep-screen-time-history-forever/">Cara menyimpan riwayat Screen Time selamanya</a></li>

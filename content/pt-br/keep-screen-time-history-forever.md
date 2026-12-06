@@ -3,7 +3,7 @@ title: Como guardar o histórico do Tempo de Uso para sempre
 description: O Tempo de Uso apaga os dias após umas quatro semanas. Para guardar para sempre, salve cada semana antes: com print, anotações ou um app que salva todo dia.
 question: Como guardar meu histórico do Tempo de Uso para sempre?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Salve antes que a Apple apague.** O Tempo de Uso da Apple guarda só umas quatro semanas, e não há ajuste que faça ele guardar mais. Então "para sempre" significa copiar os dados para outro lugar pelo menos uma vez a cada poucas semanas: com captura de tela, anotando ou com um app que guarda tudo automaticamente. Nada consegue salvar dias que já se foram, por isso quanto antes você começar, maior será o seu histórico.

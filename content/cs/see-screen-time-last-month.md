@@ -3,7 +3,7 @@ title: Jak zobrazit Čas u obrazovky za minulý měsíc
 description: Čas u obrazovky nemá měsíční přehled, ale drží asi čtyři týdny. Sečtěte týdenní údaje na iPhonu nebo Macu, pokud už požadované dny nejsou smazané.
 question: Jak zobrazím svůj Čas u obrazovky za minulý měsíc?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Sečtěte týdny, protože měsíční přehled neexistuje.** Čas u obrazovky od Applu zobrazuje jen dny a týdny a uchovává přibližně poslední čtyři týdny. Pokud „minulým měsícem“ myslíte posledních 30 dnů, můžete ho sestavit z týdenních součtů. Pokud myslíte kalendářní měsíc, který skončil před více než několika týdny, jeho začátek už bude nejspíš smazaný.

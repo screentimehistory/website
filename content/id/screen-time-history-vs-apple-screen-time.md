@@ -3,7 +3,7 @@ title: Screen Time History vs Durasi Layar Apple
 description: Durasi Layar Apple menyimpan sekitar empat minggu dengan batas dan kontrol orang tua. Screen Time History menyimpan sejak dipasang, tanpa kontrol penggunaan.
 question: Apa perbedaan Screen Time History dan Durasi Layar Apple?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **Fungsinya berbeda dan saling melengkapi.** Durasi Layar Apple mengukur penggunaan dan memungkinkan Anda mengaturnya: Alokasi Waktu dan Jadwal Durasi Layar (Batas App dan Waktu Henti di iOS 26 dan versi sebelumnya), batas komunikasi, serta pengawasan orang tua. Namun, laporan hanya mencakup sekitar empat minggu terakhir. Screen Time History adalah app Mac yang membaca dan menyimpan data Durasi Layar yang sama agar bisa dilihat berbulan-bulan atau bertahun-tahun kemudian; app ini tidak memiliki kontrol penggunaan sendiri. Kebanyakan penggunanya tetap mengaktifkan Durasi Layar Apple karena Screen Time History bergantung padanya.

@@ -3,7 +3,7 @@ title: Aylar önceki ekran süresi görülebilir mi?
 description: Hayır. Ekran Süresi yalnızca yaklaşık dört haftayı saklar; iki, üç veya altı ay önceki günler silinmiştir. Hâlâ neler bulunur ve nasıl saklanır, burada.
 question: Aylar önceki ekran süremi nasıl görebilirim?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **Göremezsiniz; en azından Apple'ın Ekran Süresi'nde.** iPhone, iPad ve Mac kabaca son dört haftanın kullanımını saklar, daha eski günler otomatik olarak silinir. Aylar önceki verileri geri getiren bir ayar, iCloud seçeneği ya da gizli bir menü yok. Yapabilecekleriniz şunlar: aygıtınızın hâlâ ne kadar geriye gittiğini kontrol etmek, kendi tuttuğunuz kayıtları aramak ve bugünden itibaren bir geçmiş tutmaya başlamak.
@@ -41,7 +41,7 @@ Ekran Süresi'nin kendisinde yoklar, ama başka yerlerde iz bırakmış olabilir
 
 ## Neden böyle çalışıyor?
 
-Ekran Süresi, "Mart'ta ne yaptım" sorusuna değil, "bu hafta geçen haftaya göre nasılım" sorusuna cevap vermek için tasarlandı. Veriler her aygıtta yerel olarak saklanır ve eskidikçe budanır. Apple kesin bir saklama süresi yayımlamıyor, ama pratikte her aygıtta yaklaşık dört hafta. Tüm Aygıtlarla Paylaş da aynı süreyi aygıtlarınız arasında eşzamanlar; bir arşiv değildir. Ayrıntılar için [Ekran Süresi ne kadar geriye gider](/how-far-back-does-screen-time-go/) sayfasına bakın.
+Ekran Süresi, "Mart'ta ne yaptım" sorusuna değil, "bu hafta geçen haftaya göre nasılım" sorusuna cevap vermek için tasarlandı. Veriler her aygıtta yerel olarak saklanır ve eskidikçe budanır. Apple kesin bir saklama süresi yayımlamıyor, ama pratikte her aygıtta yaklaşık dört hafta. Tüm Aygıtlarla Paylaş da aynı süreyi aygıtlarınız arasında eşzamanlar; bir arşiv değildir. Ayrıntılar için [Ekran Süresi ne kadar geriye gider](/see-screen-time-from-months-ago/) sayfasına bakın.
 
 ## Sık sorulan sorular
 

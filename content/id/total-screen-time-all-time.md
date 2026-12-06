@@ -3,7 +3,7 @@ title: Cara melihat total Screen Time sepanjang waktu
 description: Durasi Layar tidak punya total sepanjang waktu, hanya sekitar empat minggu. Perkirakan dari rata-rata harian atau mulai simpan total kumulatif hari ini.
 question: Bagaimana cara melihat total Durasi Layar sepanjang waktu?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **Tidak ada total sepanjang waktu dalam Durasi Layar.** Angka terbesar yang ditampilkan Apple adalah total satu minggu, dan laporan hanya menjangkau sekitar empat minggu ke belakang. Penggunaan seumur hidup tidak pernah disimpan di tempat yang dapat Anda akses. Anda bisa memperkirakannya dari rata-rata harian, atau mulai mencatat total kumulatif hari ini agar kelak angkanya berdasarkan data nyata.
@@ -31,7 +31,7 @@ Jika ingin perkiraan per perangkat, hitung iPhone dan Mac secara terpisah lalu j
 
 ## Mengapa tidak ada penghitung seumur hidup?
 
-Durasi Layar menyimpan penggunaan per perangkat dalam database sistem lokal dan menghapus catatan lama setelah kira-kira empat minggu. Fitur ini dirancang untuk kesadaran dan batas penggunaan jangka pendek, bukan statistik jangka panjang. Apple tidak menjumlahkan data yang lebih lama, dan Bagikan di Semua Perangkat hanya menyinkronkan rentang terbaru yang sama. Selengkapnya di [batas riwayat Durasi Layar](/how-far-back-does-screen-time-go/).
+Durasi Layar menyimpan penggunaan per perangkat dalam database sistem lokal dan menghapus catatan lama setelah kira-kira empat minggu. Fitur ini dirancang untuk kesadaran dan batas penggunaan jangka pendek, bukan statistik jangka panjang. Apple tidak menjumlahkan data yang lebih lama, dan Bagikan di Semua Perangkat hanya menyinkronkan rentang terbaru yang sama. Selengkapnya di [batas riwayat Durasi Layar](/see-screen-time-from-months-ago/).
 
 ## Mulai total kumulatif yang benar-benar tercatat
 

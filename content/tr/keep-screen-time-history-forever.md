@@ -3,7 +3,7 @@ title: Ekran Süresi geçmişini kalıcı olarak saklama
 description: Ekran Süresi günleri yaklaşık dört hafta sonra siler. Kalıcı tutmak için her haftayı silinmeden kaydedin: ekran görüntüsü, basit kayıt veya otomatik uygulama.
 question: Ekran Süresi geçmişini sonsuza kadar nasıl saklarım?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Apple silmeden önce kaydedin.** Apple'ın Ekran Süresi yalnızca yaklaşık dört haftayı saklar ve daha uzun tutmasını sağlayan bir ayar yok. Yani "kalıcı olarak" demek, verileri en az birkaç haftada bir başka bir yere kopyalamak demek: ekran görüntüsüyle, not alarak ya da otomatik saklayan bir uygulamayla. Zaten silinmiş günleri hiçbir şey kurtaramaz; ne kadar erken başlarsanız geçmişiniz o kadar uzun olur.

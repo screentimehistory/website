@@ -3,7 +3,7 @@ title: Що таке knowledgeC.db і як вона пов’язана з Ек�
 description: knowledgeC.db — база SQLite у macOS із записами використання програм. Її можна читати з повним доступом до диска, але вона зберігає лише кілька тижнів.
 question: Що таке knowledgeC.db і як прочитати з неї дані Екранного часу?
 updated: 2026-12-01
-related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, how-far-back-does-screen-time-go, keep-screen-time-history-forever
+related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, see-screen-time-from-months-ago, keep-screen-time-history-forever
 faq: true
 ---
 **knowledgeC.db — база SQLite, у якій macOS записує активність, зокрема яку програму й коли використовували.** Копія для окремого користувача міститься в `~/Library/Application Support/Knowledge/knowledgeC.db`. Це одне з джерел Екранного часу. Її можна прочитати вбудованим інструментом `sqlite3`, надавши Терміналу повний доступ до диска; краще працювати з копією. База не задокументована, охоплює приблизно ті самі чотири тижні, що й звіт Екранного часу, а в новіших macOS значна частина даних перейшла до нового сховища Biome.

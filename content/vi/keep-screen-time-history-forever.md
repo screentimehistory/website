@@ -3,7 +3,7 @@ title: Cách lưu lịch sử Thời gian sử dụng lâu dài
 description: Thời gian sử dụng xóa dữ liệu sau khoảng bốn tuần. Muốn lưu lâu dài, hãy chụp màn hình, ghi chép mỗi tuần hoặc dùng ứng dụng tự lưu hằng ngày.
 question: Làm sao để giữ lịch sử Thời gian sử dụng mãi mãi?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Hãy lưu trước khi Apple xóa.** Thời gian sử dụng của Apple chỉ giữ khoảng bốn tuần và không có cài đặt nào để giữ nhiều hơn. Vì vậy, giữ “mãi mãi” nghĩa là sao chép dữ liệu sang nơi khác ít nhất một lần mỗi vài tuần: chụp màn hình, ghi lại hoặc dùng ứng dụng tự lưu. Không cách nào giữ được những ngày đã mất, nên bắt đầu càng sớm thì lịch sử càng dài.

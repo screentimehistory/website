@@ -3,7 +3,7 @@ title: How to turn off Screen Time on Mac (but keep it on iPhone)
 description: Turn off Screen Time on a Mac in System Settings > Screen Time > App & Website Activity. How to turn it off on the Mac only, stop iPhone usage showing up on the Mac, and what gets deleted.
 question: How do I turn off Screen Time on my Mac?
 updated: 2026-12-02
-related: turn-off-screen-time, change-screen-time-settings-mac, share-across-devices-not-working, where-is-screen-time-on-mac, screen-time-reset, iphone-vs-mac-screen-time
+related: turn-off-screen-time, change-screen-time-settings-mac, screen-time-not-syncing, where-is-screen-time-on-mac, screen-time-reset, iphone-vs-mac-screen-time
 schema: howto
 ---
 **On a Mac, choose Apple menu > System Settings > Screen Time, click App & Website Activity, and turn it off.** That stops Screen Time on this Mac, switches off its schedule and limits, and clears the usage history stored on the Mac. If you only want the Mac out of your iPhone's reports (or your iPhone out of the Mac's), you don't need to turn Screen Time off at all: turn off **Share Across Devices** on the Mac instead.
@@ -61,7 +61,7 @@ It can, if Share Across Devices is on, because settings are shared. Turn sharing
 
 ### Will I lose my Mac Screen Time history?
 
-Yes, the history on that Mac is cleared, and turning it back on starts from zero. Save anything you want first. Apple only keeps about four weeks anyway; see [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+Yes, the history on that Mac is cleared, and turning it back on starts from zero. Save anything you want first. Apple only keeps about four weeks anyway; see [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ### Does Screen Time slow down my Mac?
 

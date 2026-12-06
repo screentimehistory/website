@@ -3,7 +3,7 @@ title: Je Schermtijdgeschiedenis voor altijd bewaren
 description: Schermtijd verwijdert dagen na ongeveer vier weken. Bewaar elke week op tijd met een schermafbeelding, een logboek of een app die alles dagelijks opslaat.
 question: Hoe bewaar ik mijn Schermtijdgeschiedenis voor altijd?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Sla je gegevens op voordat Apple ze verwijdert.** Schermtijd van Apple bewaart maar ongeveer vier weken en er is geen instelling om dat te verlengen. 'Voor altijd' bewaren betekent dus dat je de gegevens minstens eens in de paar weken ergens anders opslaat: als schermafbeelding, door ze te noteren of met een app die dat automatisch doet. Dagen die al weg zijn, kun je niet meer bewaren. Hoe eerder je begint, hoe langer je geschiedenis wordt.

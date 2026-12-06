@@ -35,7 +35,7 @@ faq: true
 
 - **La escala de grises no va ligada a la hora de dormir por omisión.** Puedes automatizarla con la app Atajos si quieres un horario.
 - **Los límites para adultos son fáciles de saltar.** En Android, al agotarse el temporizador, la app se cierra y su icono queda atenuado hasta medianoche; en el iPhone puedes tocar para ignorar el límite, salvo que otra persona configure el código de Tiempo de uso.
-- **El historial dura unas cuatro semanas.** Los días anteriores se borran. Consulta [cuánto historial guarda Tiempo de uso](/how-far-back-does-screen-time-go/).
+- **El historial dura unas cuatro semanas.** Los días anteriores se borran. Consulta [cuánto historial guarda Tiempo de uso](/see-screen-time-from-months-ago/).
 - **Las apps de seguimiento de terceros funcionan de otra manera.** En Android pueden obtener permiso para acceder a las estadísticas de uso; las apps del iPhone no pueden leer el historial de Tiempo de uso, solo registrar desde su instalación. Más en [StayFree en el iPhone](/stayfree-iphone-alternative/).
 - **El Mac también cuenta.** Con **Compartir entre dispositivos** activado, el informe combina iPhone, iPad y Mac.
 

@@ -3,7 +3,7 @@ title: Paano makita ang Screen Time noong nakaraang buwan
 description: Walang month view ang Screen Time, pero mga apat na linggo pa ang data nito. Pagsamahin ang weekly total sa iPhone o Mac kung hindi pa masyadong luma.
 question: Paano ko makikita ang Screen Time ko noong nakaraang buwan?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Pagsamahin ang mga linggo, dahil walang month view.** Araw at linggo lang ang ipinapakita ng **Screen Time** ng Apple, at mga huling apat na linggo lang ang itinatago nito. Kung ang “nakaraang buwan” ay ang nakaraang 30 araw, puwede mong buuin iyon mula sa mga weekly total. Kung kalendaryong buwan na natapos ilang linggo na ang nakalipas ang ibig mong sabihin, malamang nabura na ang unang bahagi nito.

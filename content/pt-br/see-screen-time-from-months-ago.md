@@ -3,7 +3,7 @@ title: Dá para ver o Tempo de Uso de meses atrás?
 description: Não. O Tempo de Uso da Apple guarda só cerca de quatro semanas; dias de dois, três ou seis meses atrás já foram apagados. Veja o que ainda dá para achar.
 question: Como ver o tempo de uso de meses atrás?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **Não dá, pelo menos não no Tempo de Uso da Apple.** iPhone, iPad e Mac guardam mais ou menos as últimas quatro semanas de uso, e os dias mais antigos são apagados automaticamente. Não existe ajuste, opção do iCloud ou menu escondido que traga de volta dados de meses atrás. O que você pode fazer é conferir até onde o seu aparelho ainda vai, procurar registros que você mesmo fez e começar a guardar um histórico a partir de hoje.
@@ -41,7 +41,7 @@ O que não funciona: restaurar um backup antigo do iPhone não restaura relatór
 
 ## Por que funciona assim
 
-O Tempo de Uso foi feito para responder "como estou nesta semana comparado com a semana passada", e não "o que eu fiz em março". Os dados ficam guardados localmente em cada aparelho e são descartados conforme envelhecem. A Apple não divulga um prazo exato de retenção, mas na prática são cerca de quatro semanas em todos os aparelhos. Sincronizar Entre Dispositivos sincroniza essa mesma janela entre seus aparelhos; não é um arquivo. Para os detalhes, veja [até quando o Tempo de Uso guarda os dados](/how-far-back-does-screen-time-go/).
+O Tempo de Uso foi feito para responder "como estou nesta semana comparado com a semana passada", e não "o que eu fiz em março". Os dados ficam guardados localmente em cada aparelho e são descartados conforme envelhecem. A Apple não divulga um prazo exato de retenção, mas na prática são cerca de quatro semanas em todos os aparelhos. Sincronizar Entre Dispositivos sincroniza essa mesma janela entre seus aparelhos; não é um arquivo. Para os detalhes, veja [até quando o Tempo de Uso guarda os dados](/see-screen-time-from-months-ago/).
 
 ## Perguntas frequentes
 

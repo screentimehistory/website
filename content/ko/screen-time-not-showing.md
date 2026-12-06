@@ -3,7 +3,7 @@ title: 아이폰·Mac 스크린타임 안 나옴 해결 방법
 description: 스크린 타임에 데이터가 안 나오면 앱 및 웹사이트 활동이 꺼졌거나, 다른 기기를 선택했거나, 리포트 표시가 멈췄을 수 있습니다. 설정을 확인한 뒤 재시작하고 최신 버전으로 업데이트하세요. 약 4주보다 오래된 날짜가 없는 것은 정상이며, 껐다 켜면 기존 기록이 삭제됩니다.
 question: 스크린타임에 아무것도 안 나오는 이유는 뭔가요?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **먼저 앱 및 웹사이트 활동이 켜져 있는지 확인하세요.** 꺼져 있으면 스크린 타임은 아무것도 기록하지 않아 리포트가 비어 있습니다. 켜져 있는데도 비어 있다면 Mac에서 다른 기기를 선택했거나, 최근 초기화로 데이터가 적거나, 재시작이나 소프트웨어 업데이트로 해결되는 표시 오류인 경우가 많습니다. 약 4주보다 오래된 날짜가 없는 것은 정상입니다. Apple이 삭제하기 때문입니다.

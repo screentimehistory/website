@@ -3,7 +3,7 @@ title: Screen Time History kumpara sa Screen Time ng Apple
 description: Mga apat na linggo lang ang history ng Screen Time ng Apple, na may limit at parental control. Itinatago ng Screen Time History ang bawat araw mula install.
 question: Ano ang kaibahan ng Screen Time History at Screen Time ng Apple?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **Magkaiba ang trabaho nila, at puwede silang magtulungan.** Sinusukat ng **Screen Time** ng Apple ang paggamit mo at may mga control ito: **Time Allowances** at **Screen Time Schedule** (**App Limits** at **Downtime** sa iOS 26 at mas luma), communication limit at parental control. Pero mga huling apat na linggo lang ang ipinapakita nito. Mac app ang Screen Time History na nagbabasa at nagtatago ng parehong **Screen Time** data para mabalikan mo ang mga buwan at taon; wala itong sariling control. Karamihan sa gumagamit nito ay iniiwang naka-on ang **Screen Time** ng Apple dahil nakasalalay rito ang Screen Time History.

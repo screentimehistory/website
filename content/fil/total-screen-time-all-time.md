@@ -3,7 +3,7 @@ title: Paano makita ang kabuuang Screen Time mula noon hanggang ngayon
 description: Walang all-time total ang Screen Time ng Apple; mga apat na linggo lang ang sakop. Tantiyahin mula sa daily average o magsimulang mag-ipon ng total ngayon.
 question: Paano ko makikita ang kabuuang screen time ko mula noon hanggang ngayon?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **Walang all-time total sa Screen Time.** Isang linggong total ang pinakamalaking numerong ipinapakita ng Apple, at mga apat na linggo lang ang naaabot ng report. Hindi kailanman naitago ang panghabambuhay mong usage sa lugar na maa-access mo. Puwede mo itong tantiyahin mula sa daily average, o magsimulang mag-ipon ng total mula ngayon para maging tunay na tala ang numero sa paglipas ng panahon.
@@ -31,7 +31,7 @@ Kung gusto mo ng tantiya kada device, hiwalay na kuwentahin ang iPhone at Mac at
 
 ## Bakit walang panghabambuhay na counter
 
-Itinatago ng **Screen Time** ang usage kada device sa mga lokal na system database at inaalis ang lumang record pagkatapos ng mga apat na linggo. Dinisenyo ito para sa panandaliang kamalayan at mga limit, hindi pangmatagalang estadistika. Hindi pinagsasama ng Apple ang anumang mas luma, at pareho lang ang kamakailang panahong sini-sync ng **Share Across Devices**. Mas detalyado ito sa [gaano katagal ang history ng Screen Time](/how-far-back-does-screen-time-go/).
+Itinatago ng **Screen Time** ang usage kada device sa mga lokal na system database at inaalis ang lumang record pagkatapos ng mga apat na linggo. Dinisenyo ito para sa panandaliang kamalayan at mga limit, hindi pangmatagalang estadistika. Hindi pinagsasama ng Apple ang anumang mas luma, at pareho lang ang kamakailang panahong sini-sync ng **Share Across Devices**. Mas detalyado ito sa [gaano katagal ang history ng Screen Time](/see-screen-time-from-months-ago/).
 
 ## Magsimula ng tunay na naiipong total
 

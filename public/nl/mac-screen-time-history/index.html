@@ -171,7 +171,7 @@ nav.crumbs { font-size: small; }
 <p>Voor de geschiedenis van activeringen en meldingen ga je terug naar het Schermtijd-paneel en open je <b>Activeringen</b> of <b>Meldingen</b>. Die hebben vergelijkbare datumkiezers.</p>
 <p>Staat je iPhone niet in het venstermenu <b>Apparaat</b>? Zet dan <b>Deel op alle apparaten</b> aan op zowel de iPhone als de Mac. Zie <a href="/nl/screen-time-on-mac/">Schermtijd op de Mac</a> voor het instellen.</p>
 <h2>Hoever kun je terug, en waarom?</h2>
-<p>Apple noemt geen exacte termijn, maar het Mac-rapport bewaart grofweg dezelfde vier weken als de iPhone. Zodra een dag te oud wordt, verdwijnt die uit Systeeminstellingen én uit de onderliggende database. Er is geen maand- of jaarweergave. Vragen als 'hoeveel gebruikte ik mijn Mac in maart?' kun je dus niet beantwoorden met alleen het Apple-rapport. Meer uitleg: <a href="/nl/how-far-back-does-screen-time-go/">hoever je terug kunt kijken in Schermtijd</a>.</p>
+<p>Apple noemt geen exacte termijn, maar het Mac-rapport bewaart grofweg dezelfde vier weken als de iPhone. Zodra een dag te oud wordt, verdwijnt die uit Systeeminstellingen én uit de onderliggende database. Er is geen maand- of jaarweergave. Vragen als 'hoeveel gebruikte ik mijn Mac in maart?' kun je dus niet beantwoorden met alleen het Apple-rapport. Meer uitleg: <a href="/nl/see-screen-time-from-months-ago/">hoever je terug kunt kijken in Schermtijd</a>.</p>
 <h2>Waar staat de geschiedenis op de schijf?</h2>
 <p>Schermtijdgegevens op een Mac staan in systeemdatabases, niet in een bestand dat je zomaar kunt openen. Van oudsher is de belangrijkste <code>knowledgeC.db</code> in <code>~/Library/Application Support/Knowledge/</code>, met appgebruik in de tabel <code>ZOBJECT</code> onder streamnamen zoals <code>/app/usage</code>. Sinds macOS 13 legt Apple ook veel hiervan vast in Biome (<code>~/Library/Biome</code>). De formaten daarvan zijn niet gedocumenteerd en veranderen tussen versies.</p>
 <p>Om deze bestanden te lezen, moet je Terminal of een ander hulpmiddel Volledige schijftoegang geven. Als je het probeert, kopieer het bestand dan eerst en voer query's uit op de kopie. De records beslaan dezelfde korte periode. Je ontdekt dus geen oudere geschiedenis. Zie <a href="/nl/knowledgec-db-screen-time/">knowledgeC.db en Schermtijd</a>.</p>
@@ -194,7 +194,7 @@ nav.crumbs { font-size: small; }
 <h2>Gerelateerde vragen</h2>
 <ul>
 <li><a href="/nl/screen-time-on-mac/">Schermtijd op de Mac inschakelen en bekijken</a></li>
-<li><a href="/nl/how-far-back-does-screen-time-go/">Hoever kun je terugkijken in Schermtijd op iPhone en Mac?</a></li>
+<li><a href="/nl/see-screen-time-from-months-ago/">Kun je schermtijd van maanden geleden bekijken?</a></li>
 <li><a href="/nl/knowledgec-db-screen-time/">knowledgeC.db en Schermtijd op de Mac uitgelegd</a></li>
 <li><a href="/nl/export-screen-time-data-mac/">Schermtijdgegevens exporteren op de Mac</a></li>
 <li><a href="/nl/keep-screen-time-history-forever/">Je Schermtijdgeschiedenis voor altijd bewaren</a></li>

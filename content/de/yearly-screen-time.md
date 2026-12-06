@@ -3,7 +3,7 @@ title: Jährliche Bildschirmzeit auf iPhone oder Mac anzeigen
 description: Apple bietet keine Jahresansicht der Bildschirmzeit und speichert nur etwa vier Wochen. Schätze den Jahreswert aus deinem Durchschnitt oder führe ein Protokoll.
 question: Kann ich meine Bildschirmzeit für das ganze Jahr sehen?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Nicht in Apples Bildschirmzeit.** iPhone, iPad und Mac bieten nur die Ansichten **Tag** und **Woche**. Ältere Tage werden nach etwa vier Wochen gelöscht. Es gibt keinen Jahresrückblick, keine Jahressumme und keine Möglichkeit, frühere Monate wiederherzustellen. Du kannst einen Jahreswert aus deinem aktuellen Durchschnitt schätzen oder jetzt mit dem Aufzeichnen beginnen, damit du nächstes Jahr eine echte Zahl hast.

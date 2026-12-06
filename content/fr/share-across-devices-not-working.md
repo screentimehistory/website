@@ -3,7 +3,7 @@ title: Partager entre les appareils ne fonctionne pas dans Temps d’écran
 description: Le partage de Temps d’écran exige le même compte Apple et l’option activée sur chaque appareil. Vérifie ces réglages, puis laisse le temps à la synchronisation.
 question: Pourquoi Partager entre les appareils ne fonctionne-t-il pas dans Temps d’écran ?
 updated: 2026-12-01
-related: screen-time-on-mac, screen-time-not-updating, screen-time-not-showing, mac-screen-time-history, screen-time-wrong
+related: screen-time-on-mac, screen-time-not-updating, screen-time-not-showing-apps, mac-screen-time-history, screen-time-wrong
 schema: howto
 ---
 **Vérifie d’abord deux choses : le même compte Apple et l’option activée sur chaque appareil.** Partager entre les appareils ne regroupe que les appareils connectés au même compte Apple. Apple précise que l’option doit être activée séparément sur chacun des appareils à inclure. Si tout est correct, c’est généralement une question de délai : les données passent par iCloud et peuvent avoir plusieurs heures de retard, surtout si un appareil est en veille, hors ligne ou en mode économie d’énergie.

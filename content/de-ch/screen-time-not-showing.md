@@ -3,7 +3,7 @@ title: Bildschirmzeit zeigt keine Daten: Was hilft auf iPhone und Mac?
 description: Wenn die Bildschirmzeit leer bleibt, prüfe die App- & Websiteaktivität und das gewählte Gerät. Danach helfen oft ein Neustart oder ein Softwareupdate.
 question: Weshalb zeigt meine Bildschirmzeit keine Daten an?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **Schau zuerst nach, ob die App- & Websiteaktivität eingeschaltet ist.** Ohne sie wird nichts aufgezeichnet und der Bericht bleibt leer. Ist sie aktiv, kommen ein falsch ausgewähltes Gerät auf dem Mac, ein kürzliches Zurücksetzen mit noch wenigen Daten oder ein Anzeigefehler infrage. Solche Fehler lassen sich oft mit einem Neustart oder Softwareupdate beheben. Dass Tage nach ungefähr vier Wochen fehlen, ist hingegen normal: Apple löscht sie.

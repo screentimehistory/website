@@ -3,7 +3,7 @@ title: Timp de utilizare nu afișează date pe iPhone sau Mac?
 description: Dacă Timp de utilizare este gol, verifică dacă înregistrarea este activă și dispozitivul corect este selectat. Apoi repornește și actualizează sistemul.
 question: De ce Timp de utilizare nu afișează nimic?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **Verifică mai întâi dacă Activitate aplicații și site‑uri web este activată.** Dacă nu, Timp de utilizare nu înregistrează nimic și raportul rămâne gol. Dacă este activată și raportul tot nu arată date, cauzele obișnuite sunt dispozitivul greșit selectat pe Mac, o resetare recentă după care încă nu s-au adunat date sau o eroare de raportare care se rezolvă prin repornire ori actualizare software. Este normal să lipsească zilele mai vechi de aproximativ patru săptămâni: Apple le șterge.

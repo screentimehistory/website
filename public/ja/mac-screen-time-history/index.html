@@ -172,7 +172,7 @@ nav.crumbs { font-size: small; }
 <p>持ち上げ/再開や通知の履歴を見るには、スクリーンタイムの画面に戻って <b>持ち上げ/再開</b> か <b>通知</b> を開きます。同じような日付のコントロールがあります。</p>
 <p><b>デバイス</b> ポップアップメニューにiPhoneがない場合は、iPhoneとMacの両方で <b>デバイス間で共有</b> をオンにします。設定方法は <a href="/ja/screen-time-on-mac/">Macのスクリーンタイム</a> を参照してください。</p>
 <h2>どこまで遡れるか、その理由</h2>
-<p>Appleは日数を公表していませんが、MacのレポートもiPhoneとほぼ同じ約4週間分を残します。期間を過ぎた日はシステム設定からも元のデータベースからも消えます。月や年の表示もないので、「3月にどれだけMacを使ったか」といった疑問にはAppleのレポートだけでは答えられません。詳しくは <a href="/ja/how-far-back-does-screen-time-go/">スクリーンタイムはどこまで遡れる？</a> へ。</p>
+<p>Appleは日数を公表していませんが、MacのレポートもiPhoneとほぼ同じ約4週間分を残します。期間を過ぎた日はシステム設定からも元のデータベースからも消えます。月や年の表示もないので、「3月にどれだけMacを使ったか」といった疑問にはAppleのレポートだけでは答えられません。詳しくは <a href="/ja/see-screen-time-from-months-ago/">スクリーンタイムはどこまで遡れる？</a> へ。</p>
 <h2>履歴がディスクのどこにあるか</h2>
 <p>Macのスクリーンタイムのデータは、開けるファイルではなくシステムのデータベースに保存されています。昔からのメインは <code>~/Library/Application Support/Knowledge/</code> にある <code>knowledgeC.db</code> で、アプリの使用状況は <code>ZOBJECT</code> テーブルに <code>/app/usage</code> などのストリーム名で入っています。macOS 13以降はその多くがBiome（<code>~/Library/Biome</code>）にも記録されていて、形式は非公開でバージョンごとに変わります。</p>
 <p>これらのファイルを読むには、ターミナルなどのツールにフルディスクアクセスを許可する必要があります。試すなら、まずファイルをコピーしてコピーに対してクエリを実行してください。記録されている期間は同じく短いので、これで古い履歴が見つかるわけではありません。<a href="/ja/knowledgec-db-screen-time/">knowledgeC.dbとスクリーンタイム</a> を参照してください。</p>
@@ -195,7 +195,7 @@ nav.crumbs { font-size: small; }
 <h2>関連する質問</h2>
 <ul>
 <li><a href="/ja/screen-time-on-mac/">Macでスクリーンタイムをオンにする方法と見方</a></li>
-<li><a href="/ja/how-far-back-does-screen-time-go/">スクリーンタイムはどこまで遡れる？過去の履歴は何日前まで見られるか</a></li>
+<li><a href="/ja/see-screen-time-from-months-ago/">数ヶ月前のスクリーンタイムは見られる？過去の履歴を確認する方法</a></li>
 <li><a href="/ja/knowledgec-db-screen-time/">knowledgeC.dbとは？Macのスクリーンタイムのデータベースを解説</a></li>
 <li><a href="/ja/export-screen-time-data-mac/">Macのスクリーンタイムのデータを書き出す方法</a></li>
 <li><a href="/ja/keep-screen-time-history-forever/">スクリーンタイムの履歴をずっと残す方法（消える前に保存）</a></li>

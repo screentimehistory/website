@@ -3,7 +3,7 @@ title: Bildschirmzeit pro Jahr: Jahressumme berechnen oder schätzen
 description: Apple zeigt keine Bildschirmzeit fürs ganze Jahr, nur etwa vier Wochen. Schätze den Jahreswert mit deinem Durchschnitt oder beginne eine eigene Aufzeichnung.
 question: Wie kann ich meine Bildschirmzeit für ein ganzes Jahr ermitteln?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Eine Jahresansicht gibt es in Apples Bildschirmzeit nicht.** Auf iPhone, iPad und Mac stehen nur **Tag** und **Woche** zur Auswahl. Nach ungefähr vier Wochen werden ältere Tage entfernt. Du bekommst weder einen Jahresrückblick noch eine Jahressumme und kannst frühere Monate nicht wiederherstellen. Möglich ist eine Schätzung mit deinem aktuellen Tagesdurchschnitt. Für einen echten Jahreswert beginnst du jetzt, die Daten laufend zu sichern.

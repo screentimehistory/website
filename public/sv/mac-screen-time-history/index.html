@@ -171,7 +171,7 @@ nav.crumbs { font-size: small; }
 <p>För historik över väckningar och notiser går du tillbaka till panelen Skärmtid och öppnar <b>Väckningar</b> eller <b>Notiser</b>. Där finns liknande datumreglage.</p>
 <p>Om din iPhone saknas i popupmenyn <b>Enhet</b> aktiverar du <b>Dela mellan enheter</b> på både iPhone och Mac. Se <a href="/sv/screen-time-on-mac/">Skärmtid på Mac</a> för inställningarna.</p>
 <h2>Hur långt bakåt historiken går och varför</h2>
-<p>Apple anger ingen siffra, men Mac-rapporten sparar ungefär samma fyra veckor som iPhone. När en dag blir för gammal försvinner den både från Systeminställningar och den bakomliggande databasen. Det finns ingen månads- eller årsvy. Frågor som ”hur mycket använde jag min Mac i mars?” kan därför inte besvaras med enbart Apples rapport. Läs mer om <a href="/sv/how-far-back-does-screen-time-go/">hur långt bakåt Skärmtid går</a>.</p>
+<p>Apple anger ingen siffra, men Mac-rapporten sparar ungefär samma fyra veckor som iPhone. När en dag blir för gammal försvinner den både från Systeminställningar och den bakomliggande databasen. Det finns ingen månads- eller årsvy. Frågor som ”hur mycket använde jag min Mac i mars?” kan därför inte besvaras med enbart Apples rapport. Läs mer om <a href="/sv/see-screen-time-from-months-ago/">hur långt bakåt Skärmtid går</a>.</p>
 <h2>Var historiken finns på disken</h2>
 <p>Skärmtidsdata på Mac lagras i systemdatabaser, inte i en fil du kan öppna direkt. Historiskt är huvudkällan <code>knowledgeC.db</code> i <code>~/Library/Application Support/Knowledge/</code>, med appanvändning i tabellen <code>ZOBJECT</code> under strömnamn som <code>/app/usage</code>. Sedan macOS 13 registrerar Apple också mycket av detta i Biome (<code>~/Library/Biome</code>), vars format är odokumenterade och ändras mellan versioner.</p>
 <p>För att läsa filerna måste Terminal eller ett annat verktyg ha full skivtillgång. Om du vill prova bör du kopiera filen först och läsa kopian. Posterna täcker samma korta period, så det här avslöjar ingen äldre historik. Se <a href="/sv/knowledgec-db-screen-time/">knowledgeC.db och Skärmtid</a>.</p>
@@ -194,7 +194,7 @@ nav.crumbs { font-size: small; }
 <h2>Relaterade frågor</h2>
 <ul>
 <li><a href="/sv/screen-time-on-mac/">Aktivera och se Skärmtid på Mac</a></li>
-<li><a href="/sv/how-far-back-does-screen-time-go/">Hur långt bakåt går Skärmtid på iPhone och Mac?</a></li>
+<li><a href="/sv/see-screen-time-from-months-ago/">Kan man se skärmtid från flera månader tillbaka?</a></li>
 <li><a href="/sv/knowledgec-db-screen-time/">knowledgeC.db och Skärmtid på Mac – så fungerar det</a></li>
 <li><a href="/sv/export-screen-time-data-mac/">Exportera skärmtidsdata på Mac</a></li>
 <li><a href="/sv/keep-screen-time-history-forever/">Spara din skärmtidshistorik för alltid</a></li>

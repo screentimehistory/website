@@ -3,7 +3,7 @@ title: كيف أحتفظ بسجل مدة استخدام الجهاز دائمً�
 description: تُحذف بيانات مدة استخدام الجهاز بعد نحو أربعة أسابيع. للاحتفاظ بها، احفظ تقرير كل أسبوع بلقطة شاشة أو سجل يدوي أو تطبيق يخزّن البيانات يوميًا قبل حذفها.
 question: كيف أحتفظ بسجل مدة استخدام الجهاز إلى الأبد؟
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **احفظ البيانات قبل أن تحذفها Apple.** تحتفظ مدة استخدام الجهاز بنحو أربعة أسابيع فقط، ولا يوجد إعداد لزيادة المدة. لذلك يعني الاحتفاظ بها «إلى الأبد» نسخها إلى مكان آخر مرة على الأقل كل بضعة أسابيع: بلقطات شاشة أو بالتدوين أو بتطبيق يحفظها تلقائيًا. لا يمكن حفظ أيام اختفت بالفعل؛ وكلما بدأت أبكر، طال سجلك.

@@ -3,7 +3,7 @@ title: Mengapa Screen Time direset? Ini penyebab dan caranya
 description: Durasi Layar mulai dari nol tiap tengah malam dan minggu baru. Jika seluruh riwayat hilang, penyebabnya bisa fitur dimatikan, akun berubah, atau perangkat baru.
 question: Mengapa Durasi Layar saya direset?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **Biasanya ini hanya pergantian hari atau minggu yang normal.** Hitungan “hari ini” dimulai lagi pada tengah malam, dan tampilan mingguan memulai minggu baru setiap tujuh hari. Jadi, angka kembali ke nol adalah hal wajar. Jika seluruh riwayat hilang, ada yang menghapusnya: Aktivitas App & Situs Web dimatikan, Akun Apple berubah, atau perangkat dihapus maupun diganti. Jika ingin sengaja mereset Durasi Layar, matikan lalu aktifkan Aktivitas App & Situs Web, tetapi tindakan ini juga menghapus riwayat pada perangkat itu.
@@ -12,7 +12,7 @@ faq: true
 
 - **Setiap tengah malam**, total hari ini dimulai dari nol. Data kemarin tetap ada pada tampilan **Hari** dalam laporan.
 - **Setiap minggu baru**, grafik mingguan dimulai kosong dan rata-rata harian dihitung ulang. Minggu lalu bisa dilihat dengan mundur satu langkah.
-- **Hari lama** hilang setelah sekitar empat minggu. Ini bukan reset, melainkan batas penyimpanan Apple; lihat [batas riwayat Durasi Layar](/how-far-back-does-screen-time-go/).
+- **Hari lama** hilang setelah sekitar empat minggu. Ini bukan reset, melainkan batas penyimpanan Apple; lihat [batas riwayat Durasi Layar](/see-screen-time-from-months-ago/).
 
 Jika Anda melintasi zona waktu, “tengah malam” ikut bergeser, sehingga satu hari bisa terlihat pendek atau panjang.
 
@@ -23,7 +23,7 @@ Jika Anda melintasi zona waktu, “tengah malam” ikut bergeser, sehingga satu 
 - **Menghapus perangkat atau menyiapkan perangkat baru.** Durasi Layar dimulai lagi; penggunaan lama umumnya tidak kembali dari cadangan.
 - **Orang tua atau pengelola mengubah pengaturan** akun anak di Keluarga Berbagi.
 
-Jika salah satunya terjadi, hari yang dihapus tidak bisa dipulihkan. [Mengapa riwayat Durasi Layar hilang](/screen-time-history-disappeared/) membahas setiap penyebabnya.
+Jika salah satunya terjadi, hari yang dihapus tidak bisa dipulihkan. [Mengapa riwayat Durasi Layar hilang](/keep-screen-time-history-forever/) membahas setiap penyebabnya.
 
 ## Cara sengaja mereset Durasi Layar
 

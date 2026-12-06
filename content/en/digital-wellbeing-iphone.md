@@ -35,7 +35,7 @@ faq: true
 
 - **Grayscale isn't tied to bedtime by default.** You can automate it with the Shortcuts app if you want it on a schedule.
 - **Limits are soft for adults.** On Android, when an app timer runs out the app closes and its icon dims until midnight; on iPhone you can tap to ignore the limit unless someone else sets the Screen Time passcode.
-- **History is about four weeks.** Days older than that are deleted. See [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+- **History is about four weeks.** Days older than that are deleted. See [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 - **Third-party trackers work differently.** Android apps can be granted access to usage statistics; iPhone apps can't read Screen Time history, only track from install. More in [StayFree on iPhone](/stayfree-iphone-alternative/).
 - **Mac counts too.** With **Share Across Devices** on, the report combines iPhone, iPad and Mac.
 

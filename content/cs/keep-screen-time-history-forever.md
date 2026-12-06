@@ -3,7 +3,7 @@ title: Jak uchovat historii Času u obrazovky napořád
 description: Čas u obrazovky maže dny asi po čtyřech týdnech. Uchovejte je včas pomocí týdenních snímků, vlastních záznamů nebo aplikace s denním ukládáním.
 question: Jak si uchovám historii Času u obrazovky napořád?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Uložte ji dřív, než ji Apple smaže.** Čas u obrazovky uchovává jen přibližně čtyři týdny a žádným nastavením to neprodloužíte. Uchování „napořád“ tedy znamená alespoň jednou za pár týdnů zkopírovat data jinam: snímkem obrazovky, zápisem nebo aplikací, která je ukládá automaticky. Už smazané dny nezachrání nic. Čím dřív začnete, tím delší historii budete mít.

@@ -3,7 +3,7 @@ title: スクリーンタイムを年間で見るには？iPhone・Macで1年分
 description: Appleのスクリーンタイムに年間表示はなく、残るのは約4週間分だけです。過去の月を復元して年間合計を出すことはできません。今の1日の平均から年間の使用時間を見積もる方法と、毎週の合計を記録して来年は実際の数字で1年を振り返るための手順を紹介します。
 question: スクリーンタイムを1年分まとめて見ることはできる？
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Appleのスクリーンタイムでは見られません。** iPhone、iPad、Macにあるのは **日** と **週** の表示だけで、約4週間を過ぎた日のデータは削除されます。年間の振り返りも年間合計もなく、過去の月を復元する方法もありません。今の平均から年間の数字を見積もるか、今から記録を始めて、来年は実際の数字で振り返れるようにしましょう。

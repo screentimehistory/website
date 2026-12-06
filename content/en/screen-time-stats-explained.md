@@ -60,7 +60,7 @@ No. It counts time the app was on screen while the device was in use. An app sit
 
 ### Why are my iPhone and Mac stats different?
 
-Each device records its own usage, and Share Across Devices syncs with a delay. Make sure you're comparing the same device selection. See [Screen Time wrong](/screen-time-wrong/).
+Each device records its own usage, and Share Across Devices syncs with a delay. Make sure you're comparing the same device selection. See [Screen Time wrong](/screen-time-not-adding-up/).
 
 ### What's a "good" number?
 

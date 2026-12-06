@@ -3,7 +3,7 @@ title: How to turn off Screen Time on iPhone and Mac (and what you lose)
 description: Turn off Screen Time in Settings > Screen Time > Manage Screen Time > Turn Off App & Website Activity. What it deletes, and how to switch off only limits instead.
 question: How do I turn off Screen Time?
 updated: 2026-12-02
-related: screen-time-reset, turn-off-weekly-screen-time-report, forgot-screen-time-passcode, keep-screen-time-history-forever, screen-time-history-disappeared, change-screen-time-settings-mac
+related: screen-time-reset, turn-off-weekly-screen-time-report, forgot-screen-time-passcode, keep-screen-time-history-forever, change-screen-time-settings-mac
 schema: howto
 ---
 **On iOS 27, go to Settings > Screen Time > Manage Screen Time and tap Turn Off App & Website Activity** (on iOS 26 and earlier: scroll to the bottom of Settings > Screen Time and tap the same option). This stops the usage report and switches off your Screen Time Schedule, Time Allowances and Always Allowed list. It's widely reported to erase the usage history stored on that device too, so if you only want the limits gone, turn those off one by one instead.

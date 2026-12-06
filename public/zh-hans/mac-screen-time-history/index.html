@@ -171,7 +171,7 @@ nav.crumbs { font-size: small; }
 <p>要看拿起次数和通知的历史，回到屏幕使用时间面板，打开<b>拿起次数</b>或<b>通知</b>；它们也有类似的日期控件。</p>
 <p>如果<b>设备</b>弹出式菜单中没有 iPhone，请在 iPhone 和 Mac 上都开启<b>在设备之间共享</b>。设置方法见<a href="/zh-hans/screen-time-on-mac/">Mac 上的屏幕使用时间</a>。</p>
 <h2>能查多久以前，为什么</h2>
-<p>Apple 没有公布确切数字，但 Mac 报告与 iPhone 一样，大约保留四周。某天超出保留范围后，会同时从“系统设置”和底层数据库中消失。没有月视图或年视图，因此仅靠 Apple 报告无法回答“三月用了多久 Mac”这类问题。详见<a href="/zh-hans/how-far-back-does-screen-time-go/">屏幕使用时间能查到多久以前</a>。</p>
+<p>Apple 没有公布确切数字，但 Mac 报告与 iPhone 一样，大约保留四周。某天超出保留范围后，会同时从“系统设置”和底层数据库中消失。没有月视图或年视图，因此仅靠 Apple 报告无法回答“三月用了多久 Mac”这类问题。详见<a href="/zh-hans/see-screen-time-from-months-ago/">屏幕使用时间能查到多久以前</a>。</p>
 <h2>历史记录存放在磁盘哪里</h2>
 <p>Mac 的屏幕使用时间数据存放在系统数据库中，不是可以直接打开查看的普通文件。过去主要是 <code>~/Library/Application Support/Knowledge/</code> 下的 <code>knowledgeC.db</code>，App 使用情况位于 <code>ZOBJECT</code> 表中，以 <code>/app/usage</code> 等流名称保存。自 macOS 13 起，Apple 也把大量数据记录在 Biome（<code>~/Library/Biome</code>）中，其格式没有公开，并会随版本改变。</p>
 <p>读取这些文件，需要给“终端”或其他工具完全磁盘访问权限。如果尝试，请先复制文件，只查询副本。记录覆盖的仍然是相同短期范围，因此无法从这里发现更早的历史。参见<a href="/zh-hans/knowledgec-db-screen-time/">knowledgeC.db 与屏幕使用时间</a>。</p>
@@ -194,7 +194,7 @@ nav.crumbs { font-size: small; }
 <h2>相关问题</h2>
 <ul>
 <li><a href="/zh-hans/screen-time-on-mac/">Mac 屏幕使用时间在哪里，怎么开启和查看？</a></li>
-<li><a href="/zh-hans/how-far-back-does-screen-time-go/">屏幕使用时间能查多久以前的记录？</a></li>
+<li><a href="/zh-hans/see-screen-time-from-months-ago/">几个月前的屏幕使用时间还能查到吗？</a></li>
 <li><a href="/zh-hans/knowledgec-db-screen-time/">Mac 的 knowledgeC.db 是什么？怎么读取屏幕使用时间？</a></li>
 <li><a href="/zh-hans/export-screen-time-data-mac/">Mac 屏幕使用时间怎么导出？</a></li>
 <li><a href="/zh-hans/keep-screen-time-history-forever/">怎么永久保存屏幕使用时间历史记录？</a></li>

@@ -3,7 +3,7 @@ title: Jak zobrazit historii Času u obrazovky na Macu
 description: Historii najdete v Nastavení systému > Čas u obrazovky > Aktivita v aplikacích a na webových stránkách. Sahá přibližně čtyři týdny zpět.
 question: Jak zobrazím historii Času u obrazovky na Macu?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **Otevřete Nastavení systému > Čas u obrazovky > Aktivita v aplikacích a na webových stránkách a vraťte se zpět šipkami nebo místní nabídkou data.** Můžete zobrazit jednotlivé dny i celé týdny za samotný Mac nebo všechna svá zařízení. Historie sahá jen asi čtyři týdny zpět: starší dny macOS maže a žádné nastavení, export ani kopie na iCloudu je neuchovává déle.
@@ -23,7 +23,7 @@ Pokud iPhone není v místní nabídce **Zařízení**, zapněte **Sdílet mezi 
 
 ## Jak daleko historie sahá a proč
 
-Apple přesný počet dnů nezveřejňuje, ale přehled na Macu uchovává zhruba stejné čtyři týdny jako iPhone. Jakmile den zestárne, zmizí z Nastavení systému i podkladové databáze. Měsíční ani roční přehled neexistuje, takže otázku „kolik jsem používal Mac v březnu?“ samotný přehled Applu nezodpoví. Více v článku [jak daleko sahá historie Času u obrazovky](/how-far-back-does-screen-time-go/).
+Apple přesný počet dnů nezveřejňuje, ale přehled na Macu uchovává zhruba stejné čtyři týdny jako iPhone. Jakmile den zestárne, zmizí z Nastavení systému i podkladové databáze. Měsíční ani roční přehled neexistuje, takže otázku „kolik jsem používal Mac v březnu?“ samotný přehled Applu nezodpoví. Více v článku [jak daleko sahá historie Času u obrazovky](/see-screen-time-from-months-ago/).
 
 ## Kde je historie uložená na disku
 

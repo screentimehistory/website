@@ -3,7 +3,7 @@ title: Como ver o tempo de tela total de todos os tempos
 description: O Tempo de Uso da Apple não tem total de todos os tempos; cobre cerca de quatro semanas. Estime um número pela média diária ou comece um total acumulado hoje.
 question: Como ver meu tempo de tela total desde sempre?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **Não existe um total de todos os tempos no Tempo de Uso.** O maior número que a Apple mostra é o total de uma semana, e o relatório só volta cerca de quatro semanas. O seu uso ao longo da vida nunca foi guardado em nenhum lugar que você consiga acessar. Você pode estimar a partir da sua média diária, ou começar a manter um total acumulado a partir de hoje para que o número fique real com o tempo.
@@ -31,7 +31,7 @@ Se quiser a estimativa por aparelho, faça separadamente para o iPhone e para o 
 
 ## Por que não existe um contador vitalício
 
-O Tempo de Uso guarda o uso de cada aparelho em bancos de dados locais do sistema e remove os registros antigos depois de mais ou menos quatro semanas. Ele foi feito para dar consciência do uso e definir limites no curto prazo, não para estatísticas de longo prazo. A Apple não soma nada mais antigo, e o Sincronizar Entre Dispositivos só sincroniza a mesma janela recente. Mais detalhes em [até quando o Tempo de Uso guarda os dados](/how-far-back-does-screen-time-go/).
+O Tempo de Uso guarda o uso de cada aparelho em bancos de dados locais do sistema e remove os registros antigos depois de mais ou menos quatro semanas. Ele foi feito para dar consciência do uso e definir limites no curto prazo, não para estatísticas de longo prazo. A Apple não soma nada mais antigo, e o Sincronizar Entre Dispositivos só sincroniza a mesma janela recente. Mais detalhes em [até quando o Tempo de Uso guarda os dados](/see-screen-time-from-months-ago/).
 
 ## Comece um total acumulado de verdade
 

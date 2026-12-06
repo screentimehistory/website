@@ -3,7 +3,7 @@ title: Czas przed ekranem nie pokazuje danych — co zrobić?
 description: Pusty raport zwykle oznacza wyłączoną aktywność, złe urządzenie lub błąd raportowania. Sprawdź ustawienia, uruchom ponownie i zaktualizuj system.
 question: Dlaczego Czas przed ekranem nic nie pokazuje?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **Najpierw sprawdź, czy aktywność w aplikacjach i witrynach jest włączona.** Jeśli nie, Czas przed ekranem niczego nie rejestruje i raport pozostaje pusty. Jeśli jest włączona, zwykle chodzi o złe urządzenie wybrane na Macu, niedawne wyzerowanie z niewielką ilością nowych danych lub błąd raportowania, który znika po ponownym uruchomieniu albo aktualizacji. Brak dni starszych niż około cztery tygodnie jest normalny — Apple je usuwa.

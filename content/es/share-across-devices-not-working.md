@@ -3,7 +3,7 @@ title: Compartir entre dispositivos de Tiempo de uso no funciona: soluciones
 description: Compartir entre dispositivos necesita la misma cuenta de Apple en todos los dispositivos y la opción activada en cada uno. Cómo comprobarlo y qué hacer si sincroniza lento.
 question: ¿Por qué no funciona Compartir entre dispositivos en Tiempo de uso?
 updated: 2026-12-01
-related: screen-time-on-mac, screen-time-not-updating, screen-time-not-showing, mac-screen-time-history, screen-time-wrong
+related: screen-time-on-mac, screen-time-not-updating, screen-time-not-showing-apps, mac-screen-time-history, screen-time-wrong
 schema: howto
 ---
 **Comprueba primero dos cosas: la misma cuenta de Apple y la opción activada en cada dispositivo.** Compartir entre dispositivos solo combina dispositivos con sesión iniciada en la misma cuenta de Apple, y Apple indica que la opción se tiene que activar por separado en cada dispositivo que quieras incluir. Si las dos cosas están bien, el problema suele ser de tiempos: el uso se sincroniza a través de iCloud y puede ir con horas de retraso, sobre todo cuando un dispositivo está en reposo, sin conexión o en modo de bajo consumo.

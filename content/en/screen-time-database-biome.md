@@ -3,7 +3,7 @@ title: Where is the Screen Time database on Mac? (Biome and knowledgeC)
 description: On recent macOS, Screen Time usage is stored in Biome streams under ~/Library/Biome as well as knowledgeC.db. Where the files are, what format they use, and how long they keep data.
 question: Where is Screen Time data stored on a Mac?
 updated: 2026-12-02
-related: knowledgec-db-screen-time, screen-time-csv-export, export-screen-time-data-mac, how-far-back-does-screen-time-go, screen-time-shortcuts-automation
+related: knowledgec-db-screen-time, screen-time-csv-export, export-screen-time-data-mac, see-screen-time-from-months-ago, screen-time-shortcuts-automation
 faq: true
 ---
 **Screen Time on a Mac is built from two kinds of local storage: the older knowledgeC.db SQLite database and the newer Biome streams under `~/Library/Biome`.** Since macOS 13 Apple has moved more usage data into Biome, which uses an undocumented binary format (often called SEGB) rather than SQLite. Both are protected by macOS and need Full Disk Access to read, and both keep only about the same few weeks as the Screen Time report.
@@ -38,7 +38,7 @@ Never edit or delete files in `~/Library/Biome` or the Knowledge folder. That ca
 
 ## How long Biome keeps Screen Time data
 
-About the same as Screen Time itself: a few weeks. Biome isn't a long-term archive; old segments are pruned automatically. If you want months or years of history, it has to be copied out regularly before it's removed. See [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+About the same as Screen Time itself: a few weeks. Biome isn't a long-term archive; old segments are pruned automatically. If you want months or years of history, it has to be copied out regularly before it's removed. See [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## Is there a Screen Time database on iPhone?
 

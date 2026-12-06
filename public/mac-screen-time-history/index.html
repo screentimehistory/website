@@ -172,7 +172,7 @@ nav.crumbs { font-size: small; }
 <p>For pickups and notifications history, go back to the Screen Time pane and open <b>Pickups</b> or <b>Notifications</b>; they have similar date controls.</p>
 <p>If your iPhone isn't in the <b>Device</b> pop-up menu, turn on <b>Share Across Devices</b> on both the iPhone and the Mac. See <a href="/screen-time-on-mac/">Screen Time on Mac</a> for setup.</p>
 <h2>How far back it goes, and why</h2>
-<p>Apple doesn't publish a number, but the Mac report keeps roughly the same four weeks as iPhone. Once a day ages out it's gone from System Settings and from the underlying database. There's no month or year view, so questions like "how much did I use my Mac in March?" can't be answered from Apple's report alone. More detail: <a href="/how-far-back-does-screen-time-go/">how far back Screen Time goes</a>.</p>
+<p>Apple doesn't publish a number, but the Mac report keeps roughly the same four weeks as iPhone. Once a day ages out it's gone from System Settings and from the underlying database. There's no month or year view, so questions like "how much did I use my Mac in March?" can't be answered from Apple's report alone. More detail: <a href="/see-screen-time-from-months-ago/">how far back Screen Time goes</a>.</p>
 <h2>Where the history lives on disk</h2>
 <p>Screen Time data on a Mac is stored in system databases, not in a file you can open. Historically the main one is <code>knowledgeC.db</code> in <code>~/Library/Application Support/Knowledge/</code>, with app usage in the <code>ZOBJECT</code> table under stream names like <code>/app/usage</code>. Since macOS 13 Apple also records much of this in Biome (<code>~/Library/Biome</code>), whose formats are undocumented and change between versions.</p>
 <p>Reading these files requires granting Full Disk Access to Terminal or another tool. If you try it, copy the file first and query the copy. The records cover the same short window, so this doesn't uncover older history. See <a href="/knowledgec-db-screen-time/">knowledgeC.db and Screen Time</a>.</p>
@@ -195,7 +195,7 @@ nav.crumbs { font-size: small; }
 <h2>Related questions</h2>
 <ul>
 <li><a href="/screen-time-on-mac/">How to turn on and check Screen Time on a Mac</a></li>
-<li><a href="/how-far-back-does-screen-time-go/">How far back does Screen Time go on iPhone and Mac?</a></li>
+<li><a href="/see-screen-time-from-months-ago/">Can you see Screen Time from months ago?</a></li>
 <li><a href="/knowledgec-db-screen-time/">knowledgeC.db and Screen Time on Mac, explained</a></li>
 <li><a href="/export-screen-time-data-mac/">How to export Screen Time data on a Mac</a></li>
 <li><a href="/keep-screen-time-history-forever/">How to keep your Screen Time history forever</a></li>

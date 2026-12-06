@@ -3,7 +3,7 @@ title: Perché Tempo di utilizzo si è azzerato e come azzerarlo
 description: Tempo di utilizzo riparte da zero a mezzanotte e ogni nuova settimana. Se sparisce tutta la cronologia, può dipendere da disattivazione, account o dispositivo.
 question: Perché Tempo di utilizzo si è azzerato?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **Di solito è il normale passaggio a un nuovo giorno o a una nuova settimana.** Il conteggio di «oggi» riparte a mezzanotte e la vista settimanale inizia una nuova settimana ogni sette giorni: è quindi normale che i numeri tornino a zero. Se invece è scomparsa tutta la cronologia, qualcosa l’ha cancellata: Attività app e siti web è stato disattivato, l’Apple Account è cambiato oppure il dispositivo è stato inizializzato o sostituito. Se vuoi azzerare Tempo di utilizzo di proposito, puoi disattivare e riattivare Attività app e siti web, ma così elimini anche la cronologia di quel dispositivo.
@@ -12,7 +12,7 @@ faq: true
 
 - **Ogni giorno a mezzanotte** il totale di oggi riparte da zero. Ieri resta disponibile nella vista **Giorno** del resoconto.
 - **All’inizio di ogni settimana** il grafico settimanale riparte vuoto e la media giornaliera viene ricalcolata. La settimana scorsa è a un tocco di distanza, tornando indietro.
-- **I giorni più vecchi** scompaiono dopo circa quattro settimane. Non è un azzeramento, ma il limite di conservazione di Apple: vedi [quanto indietro arriva Tempo di utilizzo](/how-far-back-does-screen-time-go/).
+- **I giorni più vecchi** scompaiono dopo circa quattro settimane. Non è un azzeramento, ma il limite di conservazione di Apple: vedi [quanto indietro arriva Tempo di utilizzo](/see-screen-time-from-months-ago/).
 
 Se hai cambiato fuso orario, la mezzanotte segue l’ora locale: una giornata può quindi sembrare più corta o più lunga.
 
@@ -23,7 +23,7 @@ Se hai cambiato fuso orario, la mezzanotte segue l’ora locale: una giornata pu
 - **Inizializzare il dispositivo o configurarne uno nuovo.** Tempo di utilizzo ricomincia da capo; i vecchi dati in genere non tornano da un backup.
 - **Un genitore o chi organizza il gruppo cambia le impostazioni** dell’account di un minore in In famiglia.
 
-Se è successo uno di questi eventi, i giorni eliminati non possono essere ripristinati. [Perché scompare la cronologia di Tempo di utilizzo](/screen-time-history-disappeared/) approfondisce ogni causa.
+Se è successo uno di questi eventi, i giorni eliminati non possono essere ripristinati. [Perché scompare la cronologia di Tempo di utilizzo](/keep-screen-time-history-forever/) approfondisce ogni causa.
 
 ## Come azzerare Tempo di utilizzo di proposito
 

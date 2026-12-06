@@ -3,7 +3,7 @@ title: Экранное время не показывает данные на i
 description: Если отчет пуст, проверьте учет активности и выбранное устройство. Затем перезагрузите устройство и обновите систему — это часто устраняет сбой отчета.
 question: Почему Экранное время ничего не показывает?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **Сначала проверьте, включен ли учет активности приложений и сайтов.** Если нет, Экранное время ничего не записывает и отчет остается пустым. Если учет включен, обычные причины — неверно выбранное устройство на Mac, недавний сброс, после которого еще мало данных, или сбой отчета, который устраняется перезагрузкой либо обновлением. Отсутствие дней старше примерно четырех недель нормально: Apple их удаляет.

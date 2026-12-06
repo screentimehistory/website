@@ -3,7 +3,7 @@ title: Relatório semanal do Tempo de Uso no iPhone: quando chega e como ver
 description: O Relatório Semanal do Tempo de Uso chega como notificação uma vez por semana, geralmente no domingo. Ative em Ajustes > Notificações > Tempo de Uso.
 question: Como receber o relatório semanal do Tempo de Uso no iPhone?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Ele chega como uma notificação uma vez por semana, e você pode abrir o mesmo relatório quando quiser.** Com o Tempo de Uso ativado, o iPhone mostra uma notificação de "Relatório Semanal do Tempo de Uso", que a maioria das pessoas vê no domingo de manhã. Tocar nela abre o resumo da semana. Se você perdeu, a visualização semanal completa está sempre em **Ajustes > Tempo de Uso > Média Diária** (no iOS 26 e anteriores: **Ver Todas as Atividades em Apps e Sites**) **> Semana**.
@@ -54,7 +54,7 @@ A maioria das pessoas recebe no domingo, muitas vezes de manhã. A Apple não di
 
 ### Dá para ver o relatório da semana passada depois que a notificação sumiu?
 
-Sim, por um tempo. Volte uma semana na visualização **Semana**. A Apple guarda cerca de quatro semanas, então depois disso o relatório some. Veja [até quando o Tempo de Uso guarda os dados](/how-far-back-does-screen-time-go/).
+Sim, por um tempo. Volte uma semana na visualização **Semana**. A Apple guarda cerca de quatro semanas, então depois disso o relatório some. Veja [até quando o Tempo de Uso guarda os dados](/see-screen-time-from-months-ago/).
 
 ### Existe relatório mensal?
 

@@ -3,7 +3,7 @@ title: Screen Time not updating? Why totals get stuck and how to fix it
 description: Screen Time can stop updating after a software update, in Low Power Mode or when sync is slow. Restart, update and check Share Across Devices to fix it.
 question: Why is my Screen Time not updating?
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing-apps, screen-time-not-syncing, screen-time-not-adding-up, screen-time-reset, screen-time-on-mac
 schema: howto
 ---
 **It's usually a delay, not lost data.** Screen Time on the device itself normally updates within minutes, but the report can freeze after a software update, while the device is short on power, or when usage from another device hasn't synced yet. A restart fixes most cases on a single device. If the stuck numbers are for another device (your iPhone viewed on a Mac, or a child's phone viewed on a parent's), the cause is almost always sync, which can lag by hours.
@@ -47,7 +47,7 @@ If the report hasn't moved for days:
 - Turn **App & Website Activity** off and on. This is commonly suggested in Apple's community forums and does restart reporting, but it deletes the history on that device.
 - Contact Apple Support if neither helps.
 
-Save screenshots of anything you want to keep before trying these. For a report that's empty rather than frozen, see [Screen Time not showing](/screen-time-not-showing/).
+Save screenshots of anything you want to keep before trying these. For a report that's empty rather than frozen, see [Screen Time not showing](/screen-time-not-showing-apps/).
 
 ## Where Screen Time History helps
 

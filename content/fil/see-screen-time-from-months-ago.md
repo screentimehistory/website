@@ -3,7 +3,7 @@ title: Makikita pa ba ang Screen Time mula sa mga nakaraang buwan?
 description: Hindi. Mga apat na linggo lang ang itinatago ng Screen Time, kaya wala na ang data mula ilang buwan na ang nakalipas. Alamin kung ano pa ang mahahanap mo.
 question: Paano ko makikita ang Screen Time ko mula sa mga nakaraang buwan?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **Hindi na, kahit sa Screen Time ng Apple.** Mga huling apat na linggong usage ang itinatago ng iPhone, iPad at Mac, at awtomatikong binubura ang mas lumang mga araw. Walang setting, iCloud option o nakatagong menu na makapagbabalik ng data mula ilang buwan na ang nakalipas. Ang puwede mong gawin ay tingnan kung hanggang saan pa ang naaabot ng device, maghanap ng sarili mong mga tala, at simulan ang pagtatago ng history ngayon.
@@ -41,7 +41,7 @@ Mga hindi gagana: hindi ibinabalik ng pag-restore ng lumang iPhone backup ang lu
 
 ## Bakit ganito ang takbo nito
 
-Ginawa ang **Screen Time** para sagutin ang “kumusta ako ngayong linggo kumpara sa nakaraang linggo,” hindi “ano ang ginawa ko noong Marso.” Lokal na nakaimbak ang data sa bawat device at nililinis habang naluluma. Walang inilalathalang eksaktong retention period ang Apple, pero sa aktuwal na paggamit, mga apat na linggo ito sa bawat device. Parehong panahong iyon ang sini-sync ng **Share Across Devices** sa mga device mo; hindi ito archive. Para sa detalye, tingnan kung [gaano katagal ang history ng Screen Time](/how-far-back-does-screen-time-go/).
+Ginawa ang **Screen Time** para sagutin ang “kumusta ako ngayong linggo kumpara sa nakaraang linggo,” hindi “ano ang ginawa ko noong Marso.” Lokal na nakaimbak ang data sa bawat device at nililinis habang naluluma. Walang inilalathalang eksaktong retention period ang Apple, pero sa aktuwal na paggamit, mga apat na linggo ito sa bawat device. Parehong panahong iyon ang sini-sync ng **Share Across Devices** sa mga device mo; hindi ito archive. Para sa detalye, tingnan kung [gaano katagal ang history ng Screen Time](/see-screen-time-from-months-ago/).
 
 ## Mga karaniwang tanong
 

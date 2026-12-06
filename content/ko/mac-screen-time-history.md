@@ -3,7 +3,7 @@ title: 맥북·Mac 스크린타임 기록 보는 법
 description: Mac의 스크린 타임 기록은 시스템 설정 > 스크린 타임 > 앱 및 웹사이트 활동에서 날짜 팝업 메뉴로 확인합니다. Mac만 보거나 모든 기기를 합산해 일별·주별로 볼 수 있습니다. 기록은 약 4주까지만 남으며, 그보다 오래된 날짜를 보관하는 월별·연도별 보기는 없습니다.
 question: Mac에서 지난 스크린타임 기록을 어떻게 보나요?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **시스템 설정 > 스크린 타임 > 앱 및 웹사이트 활동을 연 뒤 화살표나 날짜 팝업 메뉴로 이전 기록으로 이동하세요.** Mac만 또는 모든 기기를 합쳐 하루씩이나 주별로 볼 수 있습니다. 기록은 약 4주 전까지만 남습니다. 더 오래된 날짜는 macOS가 삭제하며, 설정이나 내보내기 기능, iCloud 사본으로 보관 기간을 늘릴 수는 없습니다.
@@ -23,7 +23,7 @@ faq: true
 
 ## 얼마나 오래된 기록까지 남나요?
 
-Apple은 기간을 공개하지 않지만, Mac 리포트도 아이폰처럼 약 4주를 보관합니다. 날짜가 보관 범위를 벗어나면 시스템 설정과 기반 데이터베이스에서 모두 사라집니다. 월별·연도별 보기는 없으므로 ‘3월에 Mac을 얼마나 썼지?’ 같은 질문은 Apple 리포트만으로 답할 수 없습니다. 자세한 내용은 [스크린 타임 기록 보관 기간](/how-far-back-does-screen-time-go/)을 참고하세요.
+Apple은 기간을 공개하지 않지만, Mac 리포트도 아이폰처럼 약 4주를 보관합니다. 날짜가 보관 범위를 벗어나면 시스템 설정과 기반 데이터베이스에서 모두 사라집니다. 월별·연도별 보기는 없으므로 ‘3월에 Mac을 얼마나 썼지?’ 같은 질문은 Apple 리포트만으로 답할 수 없습니다. 자세한 내용은 [스크린 타임 기록 보관 기간](/see-screen-time-from-months-ago/)을 참고하세요.
 
 ## 기록은 디스크 어디에 있나요?
 

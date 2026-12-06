@@ -3,7 +3,7 @@ title: Jak zjistit roční čas u obrazovky na iPhonu nebo Macu
 description: Apple roční Čas u obrazovky neukazuje a uchovává jen asi čtyři týdny. Roční součet odhadnete z průměru nebo si odteď začnete vést záznamy.
 question: Mohu zobrazit svůj Čas u obrazovky za celý rok?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **V Času u obrazovky od Applu ne.** iPhone, iPad a Mac ukazují jen přehledy **Den** a **Týden** a starší dny přibližně po čtyřech týdnech mažou. Žádné ohlédnutí za rokem, roční součet ani obnovení předchozích měsíců neexistuje. Roční údaj můžete odhadnout z aktuálního průměru nebo začít zapisovat teď, abyste příští rok měli skutečné číslo.

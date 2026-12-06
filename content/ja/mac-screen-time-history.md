@@ -3,7 +3,7 @@ title: Macでスクリーンタイムの履歴を見る方法
 description: Macのスクリーンタイムの履歴は、システム設定 > スクリーンタイム > アプリとウェブサイトのアクティビティで、日付ポップアップメニューを使って確認します。遡れるのは約4週間です。
 question: Macでスクリーンタイムの履歴を見るにはどうすればいいですか？
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **システム設定 > スクリーンタイム > アプリとウェブサイトのアクティビティを開き、矢印か日付ポップアップメニューで前に戻ります。** 1日ずつでも1週間単位でも、Macだけでもすべてのデバイスでも見られます。ただし遡れるのは約4週間まで。それより古い日はmacOSが削除し、長く残すための設定も書き出しもiCloudのコピーもありません。
@@ -23,7 +23,7 @@ faq: true
 
 ## どこまで遡れるか、その理由
 
-Appleは日数を公表していませんが、MacのレポートもiPhoneとほぼ同じ約4週間分を残します。期間を過ぎた日はシステム設定からも元のデータベースからも消えます。月や年の表示もないので、「3月にどれだけMacを使ったか」といった疑問にはAppleのレポートだけでは答えられません。詳しくは [スクリーンタイムはどこまで遡れる？](/how-far-back-does-screen-time-go/) へ。
+Appleは日数を公表していませんが、MacのレポートもiPhoneとほぼ同じ約4週間分を残します。期間を過ぎた日はシステム設定からも元のデータベースからも消えます。月や年の表示もないので、「3月にどれだけMacを使ったか」といった疑問にはAppleのレポートだけでは答えられません。詳しくは [スクリーンタイムはどこまで遡れる？](/see-screen-time-from-months-ago/) へ。
 
 ## 履歴がディスクのどこにあるか
 

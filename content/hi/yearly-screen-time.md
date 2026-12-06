@@ -3,7 +3,7 @@ title: iPhone या Mac पर पूरे साल का Screen Time कै
 description: Apple में सालाना Screen Time व्यू नहीं है और लगभग चार हफ़्ते ही रहते हैं। साल का कुल समय नहीं मिलेगा; अभी रिकॉर्ड शुरू करें या औसत से अनुमान लगाएँ।
 question: क्या पूरे साल का अपना Screen Time देख सकते हैं?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Apple के स्क्रीन टाइम में नहीं।** iPhone, iPad और Mac में सिर्फ़ **दिन** और **सप्ताह** व्यू हैं। लगभग चार हफ़्तों बाद पुराने दिन मिट जाते हैं। न साल की झलक मिलती है, न साल का कुल समय, न पुराने महीने रीस्टोर करने का तरीक़ा। मौजूदा औसत से साल का अनुमान लगा सकते हैं या अब रिकॉर्ड शुरू करें ताकि अगले साल असली आँकड़ा हो।

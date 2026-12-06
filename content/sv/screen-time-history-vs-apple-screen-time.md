@@ -3,7 +3,7 @@ title: Screen Time History jämfört med Apples Skärmtid
 description: Apples Skärmtid sparar ungefär fyra veckor och har gränser och föräldrakontroll. Screen Time History sparar varje dag från installationen men saknar kontroller.
 question: Vad är skillnaden mellan Screen Time History och Apples Skärmtid?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **De gör olika saker och fungerar tillsammans.** Apples Skärmtid mäter användningen och låter dig styra den med Tidsbegränsningar och Skärmtidsschema (Appbegränsningar och Skärmfri tid i iOS 26 och tidigare), kommunikationsgränser och föräldrakontroll. Men den visar bara ungefär de senaste fyra veckorna. Screen Time History är en Mac-app som läser samma skärmtidsdata och sparar dem så att du kan se månader och år senare. Den har inga egna kontroller. De flesta som använder appen behåller Apples Skärmtid aktiverat, eftersom Screen Time History är beroende av den.

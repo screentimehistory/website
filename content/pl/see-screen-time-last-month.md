@@ -3,7 +3,7 @@ title: Jak sprawdzić Czas przed ekranem z poprzedniego miesiąca?
 description: Czas przed ekranem nie ma widoku miesiąca i zachowuje około czterech tygodni. Zsumuj tygodnie na iPhonie lub Macu, dopóki dane są dostępne.
 question: Jak sprawdzić mój Czas przed ekranem z poprzedniego miesiąca?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Dodaj tygodnie — widoku miesiąca nie ma.** Czas przed ekranem Apple pokazuje tylko dni i tygodnie, a zachowuje mniej więcej ostatnie cztery tygodnie. Jeśli przez „ostatni miesiąc” rozumiesz ostatnie 30 dni, możesz odtworzyć wynik z sum tygodniowych. Jeśli chodzi o miesiąc kalendarzowy zakończony ponad kilka tygodni temu, jego początek prawdopodobnie został już usunięty.

@@ -3,7 +3,7 @@ title: How to turn off the weekly Screen Time report on iPhone
 description: Turn off the Screen Time Weekly Report by switching off Screen Time notifications in Settings > Notifications. Screen Time keeps recording and your history stays.
 question: How do I turn off the weekly Screen Time report?
 updated: 2026-12-02
-related: screen-time-weekly-report-notification, weekly-screen-time-report, screen-time-reset, screen-time-widget-iphone, average-screen-time
+related: screen-time-weekly-report-notification, screen-time-reset, screen-time-widget-iphone, average-screen-time
 schema: howto
 ---
 **Turn off notifications for Screen Time: Settings > Notifications > Screen Time > Allow Notifications off.** That stops the weekly report alert without turning off Screen Time itself, so your usage keeps being recorded and the Week view still works. Don't use **Turn Off App & Website Activity** for this: it stops the report too, but it also deletes your usage history and switches off your limits.

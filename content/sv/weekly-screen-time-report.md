@@ -3,7 +3,7 @@ title: Veckorapport för Skärmtid på iPhone – när den kommer och hur du ser
 description: Veckorapporten för Skärmtid kommer som en notis på iPhone en gång i veckan, oftast på söndagen. Slå av eller på den i Inställningar > Notiser > Skärmtid.
 question: Hur får jag min veckorapport för Skärmtid på iPhone?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Den kommer som en notis en gång i veckan, och samma rapport kan öppnas när som helst.** När Skärmtid är aktiverat skickar din iPhone en notis med veckorapporten, som de flesta ser på söndagsmorgonen. Ett tryck öppnar veckans sammanfattning. Om du missade den finns hela veckovyn alltid i **Inställningar > Skärmtid > Dagligt genomsnitt** (i iOS 26 och tidigare: **Visa all app- och webbplatsaktivitet**) **> Vecka**.
@@ -54,7 +54,7 @@ De flesta får den på söndagen, ofta på morgonen. Apple anger inget fast sche
 
 ### Kan jag se förra veckans rapport när notisen är borta?
 
-Ja, ett tag. Svep en vecka bakåt i vyn **Vecka**. Apple sparar ungefär fyra veckor och därefter är rapporten borta. Se [hur långt bakåt Skärmtid går](/how-far-back-does-screen-time-go/).
+Ja, ett tag. Svep en vecka bakåt i vyn **Vecka**. Apple sparar ungefär fyra veckor och därefter är rapporten borta. Se [hur långt bakåt Skärmtid går](/see-screen-time-from-months-ago/).
 
 ### Finns det en månadsrapport?
 

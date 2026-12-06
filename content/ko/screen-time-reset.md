@@ -3,7 +3,7 @@ title: 스크린타임 초기화되는 이유와 직접 초기화하는 법
 description: 스크린 타임은 매일 자정과 새 주가 시작될 때 수치를 새로 계산합니다. 전체 기록이 0으로 초기화됐다면 기능을 껐거나 Apple 계정·기기를 바꾼 경우일 수 있습니다. 앱 및 웹사이트 활동을 껐다 켜면 직접 초기화할 수 있지만 해당 기기의 사용 기록도 함께 삭제됩니다.
 question: 스크린타임이 왜 초기화됐나요?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **대부분은 정상적인 일별·주별 전환입니다.** 스크린 타임의 ‘오늘’ 수치는 자정에 다시 시작하고 주 보기도 7일마다 새 주를 시작하므로 숫자가 0이 되는 것은 자연스럽습니다. 전체 기록이 사라졌다면 앱 및 웹사이트 활동을 껐거나, Apple 계정을 바꿨거나, 기기를 지우거나 교체한 것입니다. 의도적으로 초기화하려면 앱 및 웹사이트 활동을 껐다 켜면 되지만, 해당 기기의 기록도 함께 삭제됩니다.
@@ -12,7 +12,7 @@ faq: true
 
 - **매일 자정**에 오늘 합계가 0부터 시작합니다. 어제 기록은 리포트의 **일** 보기에 남아 있습니다.
 - **새 주가 시작되면** 주간 차트가 비어 있는 상태로 시작하고 일일 평균을 다시 계산합니다. 한 번 뒤로 넘기면 지난주가 있습니다.
-- **오래된 날짜**는 약 4주 뒤 사라집니다. 초기화가 아니라 Apple의 보관 제한입니다. [스크린 타임 기록 보관 기간](/how-far-back-does-screen-time-go/)을 참고하세요.
+- **오래된 날짜**는 약 4주 뒤 사라집니다. 초기화가 아니라 Apple의 보관 제한입니다. [스크린 타임 기록 보관 기간](/see-screen-time-from-months-ago/)을 참고하세요.
 
 시간대가 다른 곳으로 이동했다면 자정도 현지 시각을 따르므로 하루가 짧거나 길어 보일 수 있습니다.
 
@@ -23,7 +23,7 @@ faq: true
 - **기기 지우기 또는 새 기기 설정.** 스크린 타임이 처음부터 시작하며 이전 사용량은 일반적으로 백업에서 돌아오지 않습니다.
 - 가족 공유의 자녀 계정에서 **부모나 가족 대표가 설정 변경**.
 
-이런 일이 있었다면 삭제된 날짜는 복원할 수 없습니다. 원인별 설명은 [스크린 타임 기록이 사라지는 이유](/screen-time-history-disappeared/)에 있습니다.
+이런 일이 있었다면 삭제된 날짜는 복원할 수 없습니다. 원인별 설명은 [스크린 타임 기록이 사라지는 이유](/keep-screen-time-history-forever/)에 있습니다.
 
 ## 스크린타임 직접 초기화하기
 

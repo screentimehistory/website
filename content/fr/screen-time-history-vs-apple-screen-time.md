@@ -3,7 +3,7 @@ title: Screen Time History ou Temps d’écran d’Apple : quelles différences 
 description: « Temps d’écran » d’Apple garde environ 4 semaines et offre limites et contrôle parental. Screen Time History garde chaque jour, mais sans contrôles.
 question: Quelle est la différence entre Screen Time History et Temps d’écran d’Apple ?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **Ils n’ont pas le même rôle, et ils fonctionnent ensemble.** « Temps d’écran » d’Apple mesure ton utilisation et te permet de la contrôler : temps accordés et programme de temps d’écran (limites d’app et temps d’arrêt sous iOS 26 et versions antérieures), limites de communication et contrôle parental, mais il n’affiche qu’environ les quatre dernières semaines. Screen Time History est une app Mac qui lit ces mêmes données « Temps d’écran » et les conserve, pour que tu puisses consulter des mois et des années plus tard ; elle n’a aucun contrôle propre. La plupart des personnes qui l’utilisent laissent « Temps d’écran » d’Apple activé, car Screen Time History en dépend.

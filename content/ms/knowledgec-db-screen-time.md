@@ -3,7 +3,7 @@ title: knowledgeC.db dan Masa Skrin pada Mac, diterangkan
 description: knowledgeC.db ialah pangkalan data SQLite macOS yang merekodkan penggunaan app. Ketahui lokasinya, cara membacanya dan mengapa rekodnya hanya beberapa minggu.
 question: Apakah knowledgeC.db dan bagaimana saya membaca data Masa Skrin daripadanya?
 updated: 2026-12-01
-related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, how-far-back-does-screen-time-go, keep-screen-time-history-forever
+related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, see-screen-time-from-months-ago, keep-screen-time-history-forever
 faq: true
 ---
 **knowledgeC.db ialah pangkalan data SQLite tempat macOS merekodkan aktiviti seperti app yang sedang digunakan dan waktunya.** Salinan bagi setiap pengguna berada di `~/Library/Application Support/Knowledge/knowledgeC.db`, dan ia ialah salah satu sumber data Masa Skrin. Anda boleh membacanya menggunakan alat terbina dalam `sqlite3` setelah Terminal mendapat Akses Cakera Penuh, sebaik-baiknya pada salinan. Ia tidak didokumentasikan, meliputi kira-kira empat minggu yang sama seperti laporan Masa Skrin, dan pada versi macOS terkini, banyak data penggunaan telah berpindah ke stor baharu bernama Biome.

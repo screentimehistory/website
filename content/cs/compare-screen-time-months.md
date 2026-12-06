@@ -32,7 +32,7 @@ I bez vlastních záznamů můžete porovnat týdny, které Apple ještě uchov�
 - Poznamenejte si denní průměr každého týdne.
 - Porovnejte dva nejnovější týdny se dvěma nejstaršími.
 
-To odpovídá zhruba srovnání „tento měsíc versus konec minulého“, dál se ale nedostanete. Viz [jak daleko sahá historie Času u obrazovky](/how-far-back-does-screen-time-go/).
+To odpovídá zhruba srovnání „tento měsíc versus konec minulého“, dál se ale nedostanete. Viz [jak daleko sahá historie Času u obrazovky](/see-screen-time-from-months-ago/).
 
 ## Porovnání jednotlivých aplikací mezi měsíci
 

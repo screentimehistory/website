@@ -3,7 +3,7 @@ title: Mac 怎么查看以前的屏幕使用时间？
 description: 在 Mac 打开“系统设置 > 屏幕使用时间 > App 与网站活动”，用日期旁的箭头或日期弹出式菜单查看过去某天或某周。设备菜单可选择本机、iPhone 或所有设备，但记录通常只保留约四周，没有月视图或年视图。更早的日期会从报告和底层数据库中删除，iCloud 也不会为它们保留长期副本。
 question: 怎么查看 Mac 的屏幕使用时间历史记录？
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **打开“系统设置 > 屏幕使用时间 > App 与网站活动”，用箭头或日期弹出式菜单往前查看。** 可以查看单日或整周，也可以只看 Mac 或查看所有设备。历史只能追溯到约四周前：更早的日期会被 macOS 删除，没有设置、导出选项或 iCloud 副本能让它们保留更久。
@@ -23,7 +23,7 @@ faq: true
 
 ## 能查多久以前，为什么
 
-Apple 没有公布确切数字，但 Mac 报告与 iPhone 一样，大约保留四周。某天超出保留范围后，会同时从“系统设置”和底层数据库中消失。没有月视图或年视图，因此仅靠 Apple 报告无法回答“三月用了多久 Mac”这类问题。详见[屏幕使用时间能查到多久以前](/how-far-back-does-screen-time-go/)。
+Apple 没有公布确切数字，但 Mac 报告与 iPhone 一样，大约保留四周。某天超出保留范围后，会同时从“系统设置”和底层数据库中消失。没有月视图或年视图，因此仅靠 Apple 报告无法回答“三月用了多久 Mac”这类问题。详见[屏幕使用时间能查到多久以前](/see-screen-time-from-months-ago/)。
 
 ## 历史记录存放在磁盘哪里
 

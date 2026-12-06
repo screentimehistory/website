@@ -3,7 +3,7 @@ title: How to do a Screen Time year in review
 description: Apple has no annual Screen Time recap, but you can still review your year: what the last four weeks show, where older numbers may be saved, questions to ask, and how to set up next year.
 question: How can I do a year-in-review of my screen time?
 updated: 2026-12-02
-related: yearly-screen-time, see-screen-time-last-year, screen-time-wrapped, screen-time-journal, compare-screen-time-months, keep-screen-time-history-forever
+related: yearly-screen-time, screen-time-wrapped, screen-time-journal, compare-screen-time-months, keep-screen-time-history-forever
 faq: true
 ---
 **Apple's Screen Time doesn't produce a year in review, and it only keeps about four weeks, so a full-year review has to be pieced together.** Use the last four weeks as a detailed snapshot, add any older numbers you saved (screenshots, notes, a journal), answer a handful of questions about what changed and why, and set up a simple way to keep next year's data. The review is still worth doing; it just needs a different method than a single annual report.

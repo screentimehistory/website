@@ -3,7 +3,7 @@ title: Comment voir son temps d’écran du mois dernier
 description: Temps d’écran n’a pas de vue mensuelle. Additionne les semaines encore disponibles sur iPhone ou Mac : les journées trop anciennes sont déjà supprimées.
 question: Comment voir mon temps d’écran du mois dernier ?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Additionne les semaines, car il n’existe pas de vue mensuelle.** Temps d’écran d’Apple n’affiche que des jours et des semaines, et conserve environ les quatre dernières semaines. Si « le mois dernier » signifie les 30 derniers jours, tu peux le reconstituer à partir des totaux hebdomadaires. S’il s’agit d’un mois civil terminé depuis plus de quelques semaines, le début de ce mois a probablement déjà été supprimé.

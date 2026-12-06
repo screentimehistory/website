@@ -3,7 +3,7 @@ title: Tempo di utilizzo non mostra dati su iPhone o Mac: cosa fare
 description: Se Tempo di utilizzo è vuoto, verifica Attività app e siti web e il dispositivo selezionato. Poi riavvia e aggiorna per sbloccare il resoconto.
 question: Perché Tempo di utilizzo non mostra niente?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **Per prima cosa controlla che Attività app e siti web sia attivo.** Se è disattivato, Tempo di utilizzo non registra nulla e il resoconto resta vuoto. Se è attivo ma il resoconto è ancora vuoto, le cause abituali sono un dispositivo selezionato per errore sul Mac, un azzeramento recente che ha lasciato pochi dati oppure un problema del resoconto risolvibile con un riavvio o un aggiornamento. È normale che manchino i giorni più vecchi di circa quattro settimane: Apple li elimina.

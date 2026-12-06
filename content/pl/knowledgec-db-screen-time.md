@@ -3,7 +3,7 @@ title: knowledgeC.db a Czas przed ekranem na Macu — co warto wiedzieć?
 description: knowledgeC.db to baza SQLite macOS z danymi użycia aplikacji. Sprawdź, gdzie jest, jak bezpiecznie ją odczytać i dlaczego zawiera tylko kilka tygodni.
 question: Czym jest knowledgeC.db i jak odczytać z niej dane Czasu przed ekranem?
 updated: 2026-12-01
-related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, how-far-back-does-screen-time-go, keep-screen-time-history-forever
+related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, see-screen-time-from-months-ago, keep-screen-time-history-forever
 faq: true
 ---
 **knowledgeC.db to baza SQLite, w której macOS zapisuje aktywność, na przykład kiedy i z jakiej aplikacji korzystano.** Kopia użytkownika znajduje się w `~/Library/Application Support/Knowledge/knowledgeC.db` i jest jednym ze źródeł Czasu przed ekranem. Możesz ją odczytać wbudowanym narzędziem `sqlite3`, gdy Terminal otrzyma pełny dostęp do dysku — najlepiej pracować na kopii. Baza nie jest udokumentowana, obejmuje mniej więcej te same cztery tygodnie co raport, a w nowszych wersjach macOS wiele danych użycia trafiło do nowszego magazynu Biome.

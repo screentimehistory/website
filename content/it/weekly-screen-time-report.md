@@ -3,7 +3,7 @@ title: Resoconto settimanale di Tempo di utilizzo su iPhone: dove trovarlo
 description: iPhone invia il resoconto di Tempo di utilizzo una volta a settimana, di solito la domenica. Puoi attivarlo o disattivarlo nelle impostazioni delle notifiche.
 question: Come ricevo il resoconto settimanale di Tempo di utilizzo sull’iPhone?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Arriva come notifica una volta a settimana e puoi aprire lo stesso resoconto in qualsiasi momento.** Quando Tempo di utilizzo è attivo, l’iPhone invia una notifica con il resoconto settimanale; la maggior parte delle persone la vede la domenica mattina. Toccandola si apre il riepilogo della settimana. Se l’hai persa, trovi sempre la vista completa in **Impostazioni > Tempo di utilizzo > Media giornaliera** (su iOS 26 e precedenti: **Visualizza attività su app e siti web**) **> Settimana**.
@@ -54,7 +54,7 @@ La maggior parte delle persone lo riceve la domenica, spesso al mattino. Apple n
 
 ### Posso vedere il resoconto della settimana scorsa dopo che la notifica è scomparsa?
 
-Sì, per un po’. Torna indietro di una settimana nella vista **Settimana**. Apple conserva circa quattro settimane, poi il resoconto scompare. Vedi [quanto indietro arriva Tempo di utilizzo](/how-far-back-does-screen-time-go/).
+Sì, per un po’. Torna indietro di una settimana nella vista **Settimana**. Apple conserva circa quattro settimane, poi il resoconto scompare. Vedi [quanto indietro arriva Tempo di utilizzo](/see-screen-time-from-months-ago/).
 
 ### C’è un resoconto mensile?
 

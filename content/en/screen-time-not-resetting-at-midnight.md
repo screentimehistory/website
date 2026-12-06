@@ -3,7 +3,7 @@ title: Screen Time not resetting at midnight? Why and what to do
 description: If today still shows last night's usage or app limits stay locked in the morning, check the clock and time zone, wait for sync, then restart and update.
 question: Why is my Screen Time not resetting at midnight?
 updated: 2026-12-02
-related: screen-time-reset, screen-time-not-updating, screen-time-wrong, screen-time-not-working, screen-time-not-adding-up
+related: screen-time-reset, screen-time-not-updating, screen-time-not-adding-up, screen-time-not-working
 schema: howto
 ---
 **Screen Time is supposed to start a new day at midnight, local time on the device.** When it doesn't seem to, there are usually three causes. The device's clock or time zone is off, so "midnight" comes at the wrong hour. You're looking at another device's usage that hasn't synced yet. Or Time Allowances (App Limits on iOS 26 and earlier) are stuck from the previous day, a bug Apple users have reported repeatedly. A restart usually clears it for the day, and a software update often clears it for good.

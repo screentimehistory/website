@@ -3,7 +3,7 @@ title: Screen Time History 與 Apple 螢幕使用時間有什麼不同？
 description: Apple 的螢幕使用時間會記錄使用情況，提供使用限制與分級保護控制，但只保留約四週。Screen Time History 則是讀取相同資料的 Mac App，從安裝當天起長期保存，提供每月、每年檢視、比較和匯出，不會封鎖或限制 App。兩者用途不同，可以一起使用；後者需要前者持續開啟，也不能找回已刪除日期。
 question: Screen Time History 和 Apple 內建螢幕使用時間差在哪裡？
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **用途不同，而且可以一起使用。** Apple 的螢幕使用時間會測量使用情況，也能進行控制：「使用時限」與「螢幕使用時間排程」（iOS 26 或更早版本為「App 限制」與「停用時間」）、通訊限制及分級保護控制，但只顯示最近約四週。Screen Time History 是讀取並保存相同資料的 Mac App，讓你日後回顧幾個月或幾年的紀錄；它本身沒有控制功能。多數使用者會繼續開啟 Apple 的螢幕使用時間，因為 Screen Time History 依賴它運作。

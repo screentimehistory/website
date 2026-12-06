@@ -3,7 +3,7 @@ title: Comment activer et consulter Temps d’écran sur Mac
 description: Active Temps d’écran dans Réglages Système > Temps d’écran. Active aussi Partager entre les appareils pour consulter l’usage de ton iPhone sur le Mac.
 question: Comment voir mon temps d’écran sur Mac ?
 updated: 2026-12-01
-related: mac-screen-time-history, share-across-devices-not-working, screen-time-by-app, screen-time-not-showing, screen-time-history-app-mac
+related: mac-screen-time-history, share-across-devices-not-working, screen-time-by-app, screen-time-not-showing-apps, screen-time-history-app-mac
 schema: howto
 ---
 **Ouvre menu Pomme > Réglages Système > Temps d’écran, puis clique sur Activité dans les apps et sur les sites web.** Si ce n’est pas encore activé, clique sur **Activer Activité dans les apps et sur les sites web** : le Mac commence à enregistrer les apps et les sites que tu utilises. Pour voir aussi ton iPhone ou ton iPad sur le Mac, active **Partager entre les appareils** sur chaque appareil, tous connectés au même compte Apple. Comme sur iPhone, le Mac n’affiche qu’environ les quatre dernières semaines.

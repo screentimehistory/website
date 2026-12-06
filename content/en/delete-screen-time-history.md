@@ -3,7 +3,7 @@ title: How to delete Screen Time history on iPhone and Mac
 description: The only way to delete Screen Time history is to turn off App & Website Activity. It clears all usage on that device; you can't delete a single day or app.
 question: How do I delete my Screen Time history?
 updated: 2026-12-02
-related: screen-time-reset, delete-screen-time-one-app, clear-screen-time-ipad, screen-time-history-disappeared, keep-screen-time-history-forever
+related: screen-time-reset, delete-screen-time-one-app, clear-screen-time-ipad, keep-screen-time-history-forever
 schema: howto
 ---
 **Turn off App & Website Activity, then turn it back on.** Apple has no "Clear History" button for Screen Time. Switching App & Website Activity off deletes the usage report stored on that device, and with Share Across Devices on, the other devices stop receiving it too. It is all or nothing: there is no way to remove one day, one week or one app.
@@ -40,7 +40,7 @@ The passcode and restrictions are separate settings, so a parent's restrictions 
 
 No. You can't delete a single day, a week, or one app's time. Apple doesn't offer editing of the report, and there's no hidden setting for it. If one app is the problem, [hiding one app from Screen Time](/delete-screen-time-one-app/) explains what you can and can't do.
 
-Also note that you don't have to delete anything for old data to go away: Apple removes days on its own after about four weeks. See [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+Also note that you don't have to delete anything for old data to go away: Apple removes days on its own after about four weeks. See [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## "Clear History" in Safari is a different thing
 

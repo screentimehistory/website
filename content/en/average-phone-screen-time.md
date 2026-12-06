@@ -3,7 +3,7 @@ title: Average phone screen time per day (phone only, not all screens)
 description: People spend about 3.6 hours a day in phone apps on average, per Sensor Tower's 2026 report; UK adults do 77% of their online time on mobile. How to compare your iPhone number.
 question: What is the average phone screen time per day?
 updated: 2026-12-02
-related: average-screen-time-adults, see-average-screen-time-iphone, iphone-pickups, most-used-apps-iphone, average-social-media-screen-time, daily-average-screen-time-explained
+related: average-screen-time-adults, see-average-screen-time-iphone, iphone-pickups, screen-time-by-app, average-social-media-screen-time, daily-average-screen-time-explained
 faq: true
 ---
 **The best measured figure is about 3.6 hours a day: that's the average time per mobile user spent in apps in 2025, according to Sensor Tower's State of Mobile 2026.** Heavier groups are well above that. In the UK, adults spend 4 hours 30 minutes a day online and 77% of it is on mobile (Ofcom, 2025), which works out to roughly 3½ hours on the phone. So an iPhone daily average of 3–4 hours is typical for an adult; 5+ hours is above average.
@@ -33,7 +33,7 @@ The ~3.6-hour figure is time inside apps. Apple's Screen Time on your iPhone cou
 3. Tap **Week**. The large number is your daily average; the percentage compares it with last week.
 4. Scroll down to see **Most Used** apps, **Pickups** and **Notifications**.
 
-Pickups are worth a look next to the hours: many short checks can add up to less time but feel more disruptive than one long session. See [iPhone pickups](/iphone-pickups/) and [most used apps on iPhone](/most-used-apps-iphone/).
+Pickups are worth a look next to the hours: many short checks can add up to less time but feel more disruptive than one long session. See [iPhone pickups](/iphone-pickups/) and [most used apps on iPhone](/screen-time-by-app/).
 
 ## What counts toward phone screen time
 

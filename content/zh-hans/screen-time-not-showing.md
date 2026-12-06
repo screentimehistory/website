@@ -3,7 +3,7 @@ title: 屏幕使用时间不显示数据怎么办？iPhone 和 Mac 排查方法
 description: 屏幕使用时间一片空白，先确认“App 与网站活动”已开启，再检查日期视图和所选设备。刚开启或刚重置时，本来就没有旧数据；已开启却仍空白，可尝试重启和更新系统。Mac 看不到 iPhone 时要检查设备共享。关闭再开启可能清除历史，应先截图保存；超过约四周的日期消失则属于正常清理。
 question: 为什么屏幕使用时间什么数据都不显示？
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **先检查“App 与网站活动”是否开启。** 关闭时，屏幕使用时间不会记录任何内容，报告自然为空。如果已开启却仍空白，常见原因是 Mac 选错设备、近期刚重置所以数据还很少，或报告出现故障，需要重启或更新系统。约四周前的日期缺失是正常现象，Apple 会删除它们。

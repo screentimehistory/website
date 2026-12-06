@@ -3,7 +3,7 @@ title: Screen Time categories explained
 description: Screen Time groups apps into categories like Social, Games and Entertainment, based on the App Store. How to see time by category and why an app lands where it does.
 question: What are the categories in Screen Time and how are they decided?
 updated: 2026-12-02
-related: screen-time-by-app, most-used-apps-iphone, average-screen-time, screen-time-not-showing-apps, change-screen-time-settings-mac
+related: screen-time-by-app, average-screen-time, screen-time-not-showing-apps, change-screen-time-settings-mac
 faq: true
 ---
 **Screen Time sorts every app and website into a category, such as Social, Games, Entertainment, Productivity & Finance or Education, and shows your time per category above the Most Used list.** The category comes from how the app is classified, largely its App Store category, not from how you use it. You can switch the report between apps and categories, but you can't move an app to a different category in the usage report.
@@ -67,7 +67,7 @@ Its developer or the App Store classified it that way. Screen Time uses that cla
 
 ### Can I see category totals for last month?
 
-Only week by week, for about four weeks. See [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+Only week by week, for about four weeks. See [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## Where Screen Time History helps
 

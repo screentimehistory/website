@@ -3,7 +3,7 @@ title: How to clear Screen Time on iPad
 description: Clear Screen Time on iPad by turning App & Website Activity off and on. Plus why Safari's Clear History is greyed out when Screen Time restrictions are on.
 question: How do I clear Screen Time history on my iPad?
 updated: 2026-12-02
-related: delete-screen-time-history, delete-screen-time-one-app, ipad-screen-time-not-working, screen-time-reset, share-across-devices-not-working
+related: delete-screen-time-history, delete-screen-time-one-app, ipad-screen-time-not-working, screen-time-reset, screen-time-not-syncing
 schema: howto
 ---
 **On iPad, Screen Time is cleared the same way as on iPhone: turn App & Website Activity off, then on.** That deletes the iPad's usage report in one go; you can't clear a single day or app. If what you actually want to clear is Safari's browsing history and the button is greyed out, that's a Screen Time web restriction, not the usage report; the fix is further down.

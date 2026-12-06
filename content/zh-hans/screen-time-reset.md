@@ -3,7 +3,7 @@ title: 屏幕使用时间为什么重置了？怎么手动清零？
 description: 屏幕使用时间每天午夜会从零开始，新的一周也会重新统计，这不代表旧记录被删。如果整个历史都没了，通常与关闭活动统计、更换 Apple 账户或设备有关。想主动清零，可以关闭再开启“App 与网站活动”，但这会清除该设备的历史，并关闭已设置的限额；操作前先截图保存，已删除日期无法恢复。
 question: 我的屏幕使用时间为什么突然清零了？
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **通常只是正常的每日或每周重新统计。** 屏幕使用时间的“今天”会在午夜从零开始，每周视图也每七天进入新的一周，所以数字归零是正常的。如果整个历史都没了，则是某个操作清除了它：关闭“App 与网站活动”、更改 Apple 账户，或抹掉、更换设备。如果想主动重置，关闭再开启“App 与网站活动”即可，但也会删除这台设备的历史。
@@ -12,7 +12,7 @@ faq: true
 
 - **每天午夜**，当天总时长从零开始。昨天仍可在报告的**每天**视图找到。
 - **进入新的一周**，每周图表从空白开始，日均时长重新计算。往前翻一次还能看到上周。
-- **旧日期**约四周后会消失。这不是重置，而是 Apple 的保留限制，参见[屏幕使用时间能查到多久以前](/how-far-back-does-screen-time-go/)。
+- **旧日期**约四周后会消失。这不是重置，而是 Apple 的保留限制，参见[屏幕使用时间能查到多久以前](/see-screen-time-from-months-ago/)。
 
 跨时区后，“午夜”会随当地时间改变，因此某一天看起来可能更短或更长。
 
@@ -23,7 +23,7 @@ faq: true
 - **抹掉设备或设置新设备。** 屏幕使用时间重新开始，旧使用情况通常不会从备份恢复。
 - 在“家人共享”中，**家长或组织者更改儿童账户设置**。
 
-发生这些情况后，删除的日期无法恢复。[屏幕使用时间历史为什么会消失](/screen-time-history-disappeared/)逐项解释了原因。
+发生这些情况后，删除的日期无法恢复。[屏幕使用时间历史为什么会消失](/keep-screen-time-history-forever/)逐项解释了原因。
 
 ## 怎么主动重置屏幕使用时间
 

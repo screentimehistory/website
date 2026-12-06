@@ -3,7 +3,7 @@ title: Jak sprawdzić roczny czas przed ekranem na iPhonie i Macu?
 description: Apple nie ma widoku rocznego i zachowuje tylko około czterech tygodni. Oszacuj rok ze średniej lub zacznij zapisywać dane, by mieć dokładną sumę.
 question: Czy można sprawdzić Czas przed ekranem za cały rok?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Nie w Czasie przed ekranem Apple.** iPhone, iPad i Mac mają tylko widoki **Dzień** i **Tydzień**, a starsze dni są usuwane po około czterech tygodniach. Nie ma podsumowania roku, sumy rocznej ani sposobu przywrócenia wcześniejszych miesięcy. Możesz oszacować roczny wynik z bieżącej średniej albo zacząć zapisywać dane teraz, by za rok mieć rzeczywistą liczbę.

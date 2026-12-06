@@ -3,7 +3,7 @@ title: iPhone ekran süresine nasıl bakılır? (iOS 27 ve iOS 26)
 description: iPhone ekran süresini Ayarlar > Ekran Süresi > Günlük Ortalama'dan görün. Bugün, hafta, uygulama süreleri, uyandırmalar ve bildirimler için adımlar.
 question: iPhone'da ekran süreme nasıl bakabilirim?
 updated: 2026-12-02
-related: see-average-screen-time-iphone, see-screen-time-yesterday, most-used-apps-iphone, screen-time-widget-iphone, what-is-screen-time, screen-time-not-showing
+related: see-average-screen-time-iphone, see-screen-time-yesterday, screen-time-by-app, screen-time-widget-iphone, what-is-screen-time, screen-time-not-showing-apps
 schema: howto
 ---
 **Ayarlar'ı açın, Ekran Süresi'ne, ardından Günlük Ortalama'ya dokunun** (iOS 26 ve öncesinde: **Tüm Etkinlikleri Gör**). Bugün için **Gün**, son yedi gün için **Hafta**'yı seçin; uygulama süreleri, uyandırmalar ve bildirimler için aşağı kaydırın. Rapor görünmüyorsa Uygulama ve Web Sitesi Etkinliği kapalıdır; önce açmanız gerekir.
@@ -22,7 +22,7 @@ Bu adımlar Apple'ın [iOS 27 iPhone Kullanma Kılavuzu'na](https://support.appl
 
 ## Her uygulamanın süresini görün
 
-Ekran Süresi, grafiğin altında en çok kullandığınız uygulamaları ve web sitelerini listeler. Tam liste için **Daha Fazla Göster**'e dokunun (etiket sürüme göre değişebilir); günlük kullanımını, uyandırmalarını ve bildirimlerini görmek için bir uygulamaya dokunun. Listeyi filtrelemek için grafiğin üzerindeki **Sosyal** gibi bir kategoriye dokunun. Ayrıntılar: [iPhone'da en çok kullanılan uygulamalar](/most-used-apps-iphone/) ve [uygulamaya göre Ekran Süresi](/screen-time-by-app/).
+Ekran Süresi, grafiğin altında en çok kullandığınız uygulamaları ve web sitelerini listeler. Tam liste için **Daha Fazla Göster**'e dokunun (etiket sürüme göre değişebilir); günlük kullanımını, uyandırmalarını ve bildirimlerini görmek için bir uygulamaya dokunun. Listeyi filtrelemek için grafiğin üzerindeki **Sosyal** gibi bir kategoriye dokunun. Ayrıntılar: [iPhone'da en çok kullanılan uygulamalar](/screen-time-by-app/) ve [uygulamaya göre Ekran Süresi](/screen-time-by-app/).
 
 ## Belirli bir günü görün
 
@@ -43,8 +43,8 @@ Aile Paylaşımı kullanan ebeveynler, çocuğun raporunu kendi iPhone'larında 
 
 ## Rapor yoksa
 
-- **“Uygulama ve Web Sitesi Etkinliği’ni Aç” görünüyor:** raporlama kapalıdır, dolayısıyla hiçbir şey kaydedilmemiştir. Açın; veriler o andan itibaren oluşur. [iPhone'da Ekran Süresi'ni ayarlama](/set-up-screen-time-iphone/) sayfasına bakın.
-- **Rapor boş veya sıfır:** [Ekran Süresi görünmüyor](/screen-time-not-showing/) sayfasına bakın.
+- **“Uygulama ve Web Sitesi Etkinliği’ni Aç” görünüyor:** raporlama kapalıdır, dolayısıyla hiçbir şey kaydedilmemiştir. Açın; veriler o andan itibaren oluşur. [iPhone'da Ekran Süresi'ni ayarlama](/how-to-check-screen-time-iphone/) sayfasına bakın.
+- **Rapor boş veya sıfır:** [Ekran Süresi görünmüyor](/screen-time-not-showing-apps/) sayfasına bakın.
 - **Rakamlar değişmeyi bıraktı:** [Ekran Süresi güncellenmiyor](/screen-time-not-updating/) sayfasına bakın.
 - **Bazı uygulamalar eksik:** [Ekran Süresi uygulamaları göstermiyor](/screen-time-not-showing-apps/) sayfasına bakın.
 

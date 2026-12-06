@@ -32,7 +32,7 @@ En månad har 28 till 31 dagar. En månad med 31 dagar får nästan alltid en h�
 - Anteckna varje veckas dagliga genomsnitt.
 - Jämför de två senaste veckorna med de två äldsta.
 
-Det blir ungefär ”den här månaden jämfört med slutet av förra månaden”, men längre tillbaka kommer du inte. Se [hur långt bakåt Skärmtid går](/how-far-back-does-screen-time-go/).
+Det blir ungefär ”den här månaden jämfört med slutet av förra månaden”, men längre tillbaka kommer du inte. Se [hur långt bakåt Skärmtid går](/see-screen-time-from-months-ago/).
 
 ## Jämföra enskilda appar mellan månader
 

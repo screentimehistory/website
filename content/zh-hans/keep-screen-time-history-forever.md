@@ -3,7 +3,7 @@ title: 怎么永久保存屏幕使用时间历史记录？
 description: Apple 的屏幕使用时间约四周后就会删除旧日期，没有设置可以延长保留期限。想长期保存，需要在记录消失前定期截图、把每周总时长和日均记入表格，或使用每天自动保存的 Mac App。保存得越早，能积累的历史越长；已经删除的记录无法补回，iCloud 的设备间同步也不等于长期备份。
 question: 怎么让屏幕使用时间历史一直保留下来？
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **在 Apple 删除之前，把数据另存下来。** Apple 的屏幕使用时间只保留约四周，没有设置能让它多保留。“永久保存”意味着至少每隔几周，把数据通过截图、手动记录或自动保存 App 复制到别处。已经消失的日期无法保存，所以开始得越早，历史就越长。

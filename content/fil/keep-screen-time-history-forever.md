@@ -3,7 +3,7 @@ title: Paano permanenteng itago ang Screen Time history
 description: Nabubura ang Screen Time makalipas ang mga apat na linggo. I-save ang bawat linggo bago mawala gamit ang screenshot, sariling tala, o app na nagtatago nito.
 question: Paano ko permanenteng maitatago ang Screen Time history ko?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **I-save ito bago burahin ng Apple.** Mga apat na linggo lang ang itinatago ng **Screen Time** ng Apple, at walang setting para pahabain iyon. Kaya ang “permanenteng itago” ay nangangahulugang pagkopya ng data sa ibang lugar kahit minsan kada ilang linggo: sa screenshot, sariling tala, o app na awtomatikong nagtatago nito. Walang makapagse-save ng mga araw na wala na, kaya mas maaga kang magsimula, mas mahaba ang history mo.

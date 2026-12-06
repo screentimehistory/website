@@ -3,7 +3,7 @@ title: Cómo ver tu Tiempo de uso del mes pasado
 description: Tiempo de uso no tiene vista mensual, pero guarda unas cuatro semanas. Suma los totales semanales en el iPhone o el Mac para obtener el mes pasado, si no es muy antiguo.
 question: ¿Cómo veo mi Tiempo de uso del mes pasado?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Suma las semanas, porque no hay vista mensual.** Tiempo de uso de Apple solo muestra días y semanas, y guarda más o menos las últimas cuatro semanas. Si por "el mes pasado" entiendes los últimos 30 días, puedes reconstruirlo con los totales semanales. Si te refieres a un mes natural que terminó hace más de unas semanas, lo más probable es que la primera parte de ese mes ya se haya borrado.

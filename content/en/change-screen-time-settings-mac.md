@@ -3,7 +3,7 @@ title: How to change Screen Time settings on a Mac
 description: Change Screen Time on a Mac in System Settings > Screen Time. Edit Screen Time Schedule, Time Allowances, Always Allowed, the passcode, Share Across Devices, or turn it off.
 question: How do I change Screen Time settings on my Mac?
 updated: 2026-12-02
-related: where-is-screen-time-on-mac, screen-time-on-mac, how-to-check-screen-time-on-mac, share-across-devices-not-working, screen-time-reset
+related: where-is-screen-time-on-mac, screen-time-on-mac, how-to-check-screen-time-on-mac, screen-time-not-syncing, screen-time-reset
 schema: howto
 ---
 **Every Screen Time setting on a Mac lives in Apple menu > System Settings > Screen Time.** Click the section you want to change, such as **Screen Time Schedule** or **Time Allowances** (on macOS 26 and earlier: **Downtime** or **App Limits**), edit it, and the change applies straight away. If you set a Screen Time passcode, you'll need it to change anything. If you're a parent, choose the child from the **Family Member** pop-up menu first.
@@ -44,7 +44,7 @@ Forgot the passcode? Apple lets you reset it with the Apple Account that set it;
 
 ## Change which devices are included
 
-Turn **Share Across Devices** on or off in the Screen Time pane. When it's on, the Mac shows usage from your iPhone and iPad too, and limits you set can apply across devices signed in to the same Apple Account. It must be on in each device. Problems: [Share Across Devices not working](/share-across-devices-not-working/).
+Turn **Share Across Devices** on or off in the Screen Time pane. When it's on, the Mac shows usage from your iPhone and iPad too, and limits you set can apply across devices signed in to the same Apple Account. It must be on in each device. Problems: [Share Across Devices not working](/screen-time-not-syncing/).
 
 ## Turn Screen Time off
 

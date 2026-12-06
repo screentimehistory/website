@@ -3,7 +3,7 @@ title: iPhone 螢幕使用時間每週報告怎麼看？何時會通知？
 description: iPhone 的螢幕使用時間每週報告以通知送達，多數人會在週日早上收到，但 Apple 沒有公布固定時程。錯過通知也能隨時到「設定 > 螢幕使用時間」打開每週檢視。想開啟或關閉提醒，前往「設定 > 通知 > 螢幕使用時間」即可；關閉通知不會停止記錄，但報告本身仍只保留約四週。
 question: 如何在 iPhone 收到並查看螢幕使用時間每週報告？
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **每週會透過通知送達，你也能隨時自行打開相同報告。** 開啟螢幕使用時間後，iPhone 會發送「螢幕使用時間每週報告」通知，多數人在週日早上看到。點通知就能打開該週摘要。如果錯過，完整每週檢視仍在**設定 > 螢幕使用時間 > 每日平均**（iOS 26 或更早版本：**查看所有 App 與網站活動**）> **週**。
@@ -54,7 +54,7 @@ Apple 沒有公開確切日期與時間，使用者也常反映有些週沒通�
 
 ### 通知消失後還能看上週報告嗎？
 
-可以，但有期限。在**週**檢視往回滑一週即可。Apple 約保留四週，之後報告就會消失。詳見[螢幕使用時間能查到多久以前](/how-far-back-does-screen-time-go/)。
+可以，但有期限。在**週**檢視往回滑一週即可。Apple 約保留四週，之後報告就會消失。詳見[螢幕使用時間能查到多久以前](/see-screen-time-from-months-ago/)。
 
 ### 有每月報告嗎？
 

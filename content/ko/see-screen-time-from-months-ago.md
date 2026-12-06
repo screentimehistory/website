@@ -3,7 +3,7 @@ title: 몇 달 전 스크린타임 기록을 볼 수 있나요?
 description: Apple 스크린 타임은 약 4주만 보관하므로 두세 달 전이나 반년 전 기록은 볼 수 없습니다. 설정이나 iCloud로 삭제된 날짜를 복구할 수도 없습니다. 남은 범위를 확인하고 직접 저장한 스크린샷이나 메모를 찾아보세요. 오늘부터 보관하면 앞으로의 데이터는 남길 수 있습니다.
 question: 몇 달 전 스크린타임을 어떻게 확인하나요?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **적어도 Apple 스크린 타임에서는 볼 수 없습니다.** 아이폰, 아이패드, Mac은 최근 약 4주의 사용량만 보관하며 오래된 날짜는 자동 삭제됩니다. 몇 달 전 데이터를 되살리는 설정이나 iCloud 옵션, 숨겨진 메뉴는 없습니다. 할 수 있는 일은 기기에 남아 있는 범위를 확인하고, 직접 남긴 기록을 찾고, 오늘부터 보관을 시작하는 것입니다.
@@ -41,7 +41,7 @@ Apple 도움말에도 각 항목이 설명되어 있습니다. [Mac용 스크린
 
 ## 왜 이렇게 작동하나요?
 
-스크린 타임은 ‘3월에 뭘 했지?’가 아니라 ‘이번 주는 지난주와 비교해 어떤가?’에 답하도록 만들어졌습니다. 데이터는 각 기기에 로컬로 저장되며 오래되면 정리됩니다. Apple은 정확한 보관 기간을 공개하지 않지만 실제로는 모든 기기에서 약 4주입니다. 모든 기기에서 공유도 같은 기간을 기기 간에 동기화할 뿐 보관소가 아닙니다. 자세한 내용은 [스크린 타임 기록 보관 기간](/how-far-back-does-screen-time-go/)을 참고하세요.
+스크린 타임은 ‘3월에 뭘 했지?’가 아니라 ‘이번 주는 지난주와 비교해 어떤가?’에 답하도록 만들어졌습니다. 데이터는 각 기기에 로컬로 저장되며 오래되면 정리됩니다. Apple은 정확한 보관 기간을 공개하지 않지만 실제로는 모든 기기에서 약 4주입니다. 모든 기기에서 공유도 같은 기간을 기기 간에 동기화할 뿐 보관소가 아닙니다. 자세한 내용은 [스크린 타임 기록 보관 기간](/see-screen-time-from-months-ago/)을 참고하세요.
 
 ## 자주 묻는 질문
 

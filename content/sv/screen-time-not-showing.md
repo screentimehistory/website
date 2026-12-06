@@ -3,7 +3,7 @@ title: Skärmtid visar inga data på iPhone eller Mac – så löser du det
 description: Om Skärmtid är tomt är App- och webbplatsaktivitet ofta avstängt, fel enhet vald eller rapporten låst. Kontrollera det, starta om och uppdatera enheten.
 question: Varför visar Skärmtid ingenting?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **Börja med att kontrollera att App- och webbplatsaktivitet är aktiverat.** Om funktionen är avstängd registrerar Skärmtid ingenting och rapporten förblir tom. Är den på men rapporten ändå tom är vanliga orsaker att fel enhet valts på Mac, att en nylig nollställning gjort att det ännu finns lite data eller att ett rapporteringsfel kan lösas med omstart eller uppdatering. Att dagar äldre än ungefär fyra veckor saknas är normalt. Apple raderar dem.

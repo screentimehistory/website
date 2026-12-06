@@ -2,8 +2,8 @@
 title: How to keep your Screen Time history forever
 description: Screen Time deletes days after about four weeks. To keep it forever, save each week before it goes: a screenshot, a simple log, or an app that stores it daily.
 question: How do I keep my Screen Time history forever?
-updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+updated: 2026-12-06
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Save it before Apple deletes it.** Apple's Screen Time keeps only about four weeks, and there is no setting to make it keep more. So "forever" means copying the data somewhere else at least once every few weeks: by screenshot, by writing it down, or with an app that stores it automatically. Nothing can save days that are already gone, so the earlier you start, the longer your history.
@@ -42,12 +42,23 @@ A Mac app with Full Disk Access can read the same Screen Time data and store eac
 
 ## Things that can break your history
 
-- **Turning off Screen Time.** **Turn Off App & Website Activity** clears the history on that device. Save what you need first.
+- **Turning off Screen Time.** **Turn Off App & Website Activity** clears the history on that device and stops reporting, Screen Time Schedule and Time Allowances (on iOS 26 and earlier: Downtime and App Limits). Turning it back on starts an empty report. Someone with your Screen Time passcode, or a family organizer, can also turn it off. Save what you need first.
 - **A new device.** A new iPhone or Mac usually starts Screen Time from zero, even after a restore.
 - **Changing Apple Account.** Signing out, or using Screen Time under a different account, can reset the report.
 - **Share Across Devices off.** Without it, your Mac can't see your iPhone's usage, so any Mac-based saving only covers the Mac.
 
 iCloud sync of Screen Time is not a backup. It shares the same recent window between devices and deletes old days on the same schedule.
+
+## If your history has already disappeared
+
+Open **Settings > Screen Time > Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**), or **System Settings > Screen Time > App & Website Activity** on Mac. Choose **Week** and step back through the dates.
+
+- **Only older weeks are missing:** normal expiry. If everything before one date is missing, Screen Time may have reset on that date.
+- **Today or this week is empty or stuck:** this may be a reporting or sync problem rather than deleted history. On Mac, an iPhone missing from the **Device** menu points to sharing. Check **Share Across Devices** on every device and use the same Apple Account.
+- **The report went blank after an update:** some people report this after major iOS or macOS updates, though Apple doesn't document it. It often fills in over the next day; truly deleted days stay gone.
+- **Days shifted after travel or a clock change:** usage may be under a different day rather than missing. Use **Settings > General > Date & Time > Set Automatically** to avoid manual clock changes.
+
+Apple Support has no separate copy of deleted usage to restore, and an old backup is not a reliable way to recover it.
 
 ## What "forever" can't include
 

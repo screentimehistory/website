@@ -3,7 +3,7 @@ title: Screen Time Wrapped: how to make your own recap
 description: Apple has no Screen Time Wrapped. How to build your own Wrapped-style recap from Screen Time on iPhone and Mac: which stats to pull, how to present them, and what to keep private.
 question: Is there a Screen Time Wrapped, and how do I make one?
 updated: 2026-12-02
-related: screen-time-year-in-review, yearly-screen-time, screen-time-stats-explained, most-used-apps-iphone, first-app-after-pickup, screen-time-privacy-who-can-see
+related: screen-time-year-in-review, yearly-screen-time, screen-time-stats-explained, screen-time-by-app, first-app-after-pickup, screen-time-privacy-who-can-see
 faq: true
 ---
 **There's no official Screen Time Wrapped from Apple.** Screen Time has no yearly or monthly recap and keeps only about four weeks of data. You can still make a Wrapped-style summary yourself: pull a handful of stats from the weeks Screen Time still has (top app, total hours, pickups, first app after pickup, busiest hour), put them on a few cards or slides, and share only what you're comfortable with. For a genuine full-year version, the data has to be saved through the year.
@@ -43,7 +43,7 @@ Open the data on iPhone at **Settings** > **Screen Time** > **Daily Average** (o
 
 ## Why Apple doesn't have one
 
-Screen Time is designed around today and this week, and older days are deleted after about four weeks. With no long-term data, there's nothing for a yearly recap to summarize. For the details, see [how far back Screen Time goes](/how-far-back-does-screen-time-go/) and [yearly Screen Time](/yearly-screen-time/).
+Screen Time is designed around today and this week, and older days are deleted after about four weeks. With no long-term data, there's nothing for a yearly recap to summarize. For the details, see [how far back Screen Time goes](/see-screen-time-from-months-ago/) and [yearly Screen Time](/yearly-screen-time/).
 
 ## Common questions
 

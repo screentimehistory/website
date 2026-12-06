@@ -3,10 +3,10 @@ title: Bildschirmzeit zeigt keine Apps an? Ursachen und Lösungen
 description: Fehlen Apps in der Bildschirmzeit, ist die Liste oft gekürzt, auf ein anderes Gerät gefiltert oder hängt fest. So findest du die fehlenden Apps.
 question: Warum zeigt meine Bildschirmzeit keine Apps an?
 updated: 2026-12-02
-related: screen-time-not-showing, screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
+related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
 schema: howto
 ---
-**Meist sind die Apps vorhanden, werden aber durch die Darstellung der Liste ausgeblendet.** Die Bildschirmzeit zeigt zunächst nur die meistgenutzten Apps, bis du auf **Mehr anzeigen** tippst. Außerdem kann der Bericht auf ein einzelnes Gerät gefiltert sein. Manche Nutzungszeit erscheint unter Websites oder Systemeinträgen statt unter einem App-Namen. Zeigt der Bericht eine Gesamtzeit, aber eine völlig leere App-Liste, hängt meist die Berichterstellung. Ein Neustart und ein Softwareupdate helfen dann oft. Ist der gesamte Bericht leer, beginne stattdessen bei [Bildschirmzeit wird nicht angezeigt](/screen-time-not-showing/).
+**Meist sind die Apps vorhanden, werden aber durch die Darstellung der Liste ausgeblendet.** Die Bildschirmzeit zeigt zunächst nur die meistgenutzten Apps, bis du auf **Mehr anzeigen** tippst. Außerdem kann der Bericht auf ein einzelnes Gerät gefiltert sein. Manche Nutzungszeit erscheint unter Websites oder Systemeinträgen statt unter einem App-Namen. Zeigt der Bericht eine Gesamtzeit, aber eine völlig leere App-Liste, hängt meist die Berichterstellung. Ein Neustart und ein Softwareupdate helfen dann oft. Ist der gesamte Bericht leer, beginne stattdessen bei [Bildschirmzeit wird nicht angezeigt](/screen-time-not-showing-apps/).
 
 ## Scheinbar fehlende Apps finden
 

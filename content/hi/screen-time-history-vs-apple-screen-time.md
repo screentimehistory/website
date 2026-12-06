@@ -3,7 +3,7 @@ title: Screen Time History और Apple Screen Time में क्या फ�
 description: Apple का स्क्रीन टाइम लगभग चार हफ़्ते रखता है और सीमाएँ व पैरेंटल कंट्रोल देता है। Screen Time History इंस्टॉल होने से हर दिन रखता है, कंट्रोल नहीं देता।
 question: Screen Time History और Apple के स्क्रीन टाइम में क्या अंतर है?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **दोनों का काम अलग है और वे साथ काम करते हैं।** Apple का स्क्रीन टाइम इस्तेमाल मापता है और उस पर कंट्रोल देता है: समय में छूट और स्क्रीन टाइम शेड्यूल (iOS 26 और पहले: ऐप सीमा और डाउनटाइम), संचार की सीमाएँ और पैरेंटल कंट्रोल। लेकिन इसमें सिर्फ़ लगभग पिछले चार हफ़्ते दिखते हैं। Screen Time History एक Mac ऐप है जो वही स्क्रीन टाइम डेटा पढ़कर रखता है, ताकि बाद में महीने और साल देख सकें; इसके अपने कोई कंट्रोल नहीं हैं। इसे इस्तेमाल करने वाले ज़्यादातर लोग Apple का स्क्रीन टाइम चालू रखते हैं, क्योंकि Screen Time History उसी पर निर्भर है।

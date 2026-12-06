@@ -3,7 +3,7 @@ title: Cómo ver tu Tiempo de uso total de siempre
 description: Tiempo de uso de Apple no tiene un total histórico; cubre unas cuatro semanas. Calcula una cifra aproximada con tu promedio diario o empieza hoy un total acumulado.
 question: ¿Cómo veo mi tiempo de uso total desde siempre?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **Tiempo de uso no tiene un total de siempre.** La cifra más grande que muestra Apple es el total de una semana, y el informe solo llega a unas cuatro semanas atrás. Tu uso de toda la vida nunca se ha guardado en ningún sitio al que puedas acceder. Puedes estimarlo a partir de tu promedio diario, o empezar hoy un total acumulado para que la cifra sea real con el tiempo.
@@ -31,7 +31,7 @@ Si quieres la estimación por dispositivo, hazla por separado para el iPhone y e
 
 ## Por qué no hay un contador de toda la vida
 
-Tiempo de uso guarda el uso de cada dispositivo en bases de datos locales del sistema y elimina los registros antiguos al cabo de unas cuatro semanas. Está pensado para tomar conciencia a corto plazo y poner límites, no para estadísticas a largo plazo. Apple no suma nada más antiguo, y Compartir entre dispositivos solo sincroniza esa misma ventana reciente. Tienes más detalles en [hasta cuándo llega Tiempo de uso](/how-far-back-does-screen-time-go/).
+Tiempo de uso guarda el uso de cada dispositivo en bases de datos locales del sistema y elimina los registros antiguos al cabo de unas cuatro semanas. Está pensado para tomar conciencia a corto plazo y poner límites, no para estadísticas a largo plazo. Apple no suma nada más antiguo, y Compartir entre dispositivos solo sincroniza esa misma ventana reciente. Tienes más detalles en [hasta cuándo llega Tiempo de uso](/see-screen-time-from-months-ago/).
 
 ## Empieza un total acumulado real
 

@@ -3,7 +3,7 @@ title: Tygodniowy raport Czasu przed ekranem — kiedy przychodzi i gdzie go zna
 description: iPhone wysyła raport Czasu przed ekranem raz w tygodniu, zwykle w niedzielę. Powiadomienie włączysz w Ustawienia > Powiadomienia > Czas przed ekranem.
 question: Jak otrzymać tygodniowy raport Czasu przed ekranem na iPhonie?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Przychodzi jako powiadomienie raz w tygodniu, a ten sam raport możesz otworzyć w dowolnej chwili.** Przy włączonym Czasie przed ekranem iPhone wyświetla powiadomienie z podsumowaniem tygodniowym — większość osób widzi je w niedzielę rano. Stuknięcie otwiera podsumowanie tygodnia. Jeśli je przegapisz, pełny widok tygodniowy zawsze jest w **Ustawienia > Czas przed ekranem > Średnia dzienna** (w iOS 26 i starszych: **Cała aktywność (aplikacje i witryny)**) **> Tydzień**.
@@ -54,7 +54,7 @@ Większość osób dostaje go w niedzielę, często rano. Apple nie publikuje st
 
 ### Czy po zniknięciu powiadomienia mogę zobaczyć raport z zeszłego tygodnia?
 
-Tak, przez pewien czas. Cofnij się o tydzień w widoku **Tydzień**. Apple zachowuje około czterech tygodni, potem raport znika. Zobacz [jak daleko sięga historia Czasu przed ekranem](/how-far-back-does-screen-time-go/).
+Tak, przez pewien czas. Cofnij się o tydzień w widoku **Tydzień**. Apple zachowuje około czterech tygodni, potem raport znika. Zobacz [jak daleko sięga historia Czasu przed ekranem](/see-screen-time-from-months-ago/).
 
 ### Czy jest raport miesięczny?
 

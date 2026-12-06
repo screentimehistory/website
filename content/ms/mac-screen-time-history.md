@@ -3,7 +3,7 @@ title: Cara melihat sejarah Masa Skrin pada Mac
 description: Buka Seting Sistem > Masa Skrin > Aktiviti App & Tapak Web dan gunakan menu Tarikh. Sejarah pada Mac hanya meliputi kira-kira empat minggu terakhir.
 question: Bagaimanakah saya melihat sejarah Masa Skrin pada Mac?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **Buka Seting Sistem > Masa Skrin > Aktiviti App & Tapak Web, kemudian berundur menggunakan anak panah atau menu timbul Tarikh.** Anda boleh melihat hari tertentu atau minggu penuh, untuk Mac sahaja atau semua peranti. Sejarah hanya meliputi kira-kira empat minggu: hari yang lebih lama dipadamkan oleh macOS, dan tiada seting, eksport atau salinan iCloud yang menyimpannya lebih lama.
@@ -23,7 +23,7 @@ Jika iPhone tiada dalam menu timbul **Peranti**, aktifkan **Kongsi Merentas Pera
 
 ## Sejauh mana sejarahnya boleh dilihat, dan mengapa
 
-Apple tidak menerbitkan angka tertentu, tetapi laporan Mac menyimpan kira-kira empat minggu yang sama seperti iPhone. Apabila sesuatu hari terlalu lama, ia hilang daripada Seting Sistem dan pangkalan data asasnya. Tiada paparan bulan atau tahun, jadi soalan seperti “berapa lama saya menggunakan Mac pada bulan Mac?” tidak dapat dijawab menggunakan laporan Apple sahaja. Maklumat lanjut: [sejauh mana sejarah Masa Skrin boleh dilihat](/how-far-back-does-screen-time-go/).
+Apple tidak menerbitkan angka tertentu, tetapi laporan Mac menyimpan kira-kira empat minggu yang sama seperti iPhone. Apabila sesuatu hari terlalu lama, ia hilang daripada Seting Sistem dan pangkalan data asasnya. Tiada paparan bulan atau tahun, jadi soalan seperti “berapa lama saya menggunakan Mac pada bulan Mac?” tidak dapat dijawab menggunakan laporan Apple sahaja. Maklumat lanjut: [sejauh mana sejarah Masa Skrin boleh dilihat](/see-screen-time-from-months-ago/).
 
 ## Di mana sejarah disimpan pada cakera
 

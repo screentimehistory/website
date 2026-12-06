@@ -32,7 +32,7 @@ Mesmo sem um registro, você pode comparar as semanas que a Apple ainda tem:
 - Anote a média diária de cada semana.
 - Compare as duas semanas mais recentes com as duas mais antigas.
 
-Isso equivale mais ou menos a "este mês vs. o fim do mês passado", e não vai além disso. Veja [até quando o Tempo de Uso guarda o histórico](/how-far-back-does-screen-time-go/).
+Isso equivale mais ou menos a "este mês vs. o fim do mês passado", e não vai além disso. Veja [até quando o Tempo de Uso guarda o histórico](/see-screen-time-from-months-ago/).
 
 ## Como comparar apps específicos entre meses
 

@@ -2,8 +2,8 @@
 title: Can you see Screen Time from months ago?
 description: No. Apple's Screen Time keeps only about four weeks, so days from two, three or six months ago are gone. Here is what you can still find and how to keep it.
 question: How do I see my Screen Time from months ago?
-updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+updated: 2026-12-06
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **You can't, at least not in Apple's Screen Time.** iPhone, iPad and Mac keep roughly the last four weeks of usage, and older days are deleted automatically. There is no setting, iCloud option or hidden menu that brings back data from months ago. What you can do is check how far back your device still goes, look for records you made yourself, and start keeping a history from today.
@@ -17,7 +17,7 @@ faq: true
 3. Tap **Week** at the top.
 4. Swipe right on the chart, or tap the back arrow, until you can't go further.
 
-The earliest week you reach is the limit. Anything before it is no longer stored on the device.
+The earliest week you reach is the limit. Anything before it is no longer stored on the device. Switch to **Day** to see individual days within that range.
 
 ### On Mac
 
@@ -41,7 +41,13 @@ What won't work: restoring an old iPhone backup does not restore old Screen Time
 
 ## Why it works this way
 
-Screen Time is built to answer "how am I doing this week compared with last week", not "what did I do in March". The data is stored locally on each device and pruned as it ages. Apple doesn't publish an exact retention period, but in practice it is about four weeks on every device. Share Across Devices syncs that same window between your devices; it is not an archive. For the details, see [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+Screen Time is built to answer "how am I doing this week compared with last week", not "what did I do in March". The data is stored locally on each device and pruned as it ages. Apple doesn't publish an exact retention period, but in practice it is about four weeks on every device. Share Across Devices syncs that same window between your devices; it is not an archive. For the details, see [how far back Screen Time goes](/see-screen-time-from-months-ago/).
+
+## Why your history might be shorter than four weeks
+
+- **Turning off App & Website Activity** clears usage history on that device. On iOS 27, the control is in **Settings > Screen Time > Manage Screen Time > Turn Off App & Website Activity**; on iOS 26 and earlier, it is directly in **Settings > Screen Time**.
+- **Setting up a new phone** without restoring the same data usually starts Screen Time from zero.
+- **Signing out of your Apple Account**, or changing the account Screen Time uses, can reset the report.
 
 ## Common questions
 

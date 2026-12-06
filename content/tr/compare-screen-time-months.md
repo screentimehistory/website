@@ -32,7 +32,7 @@ Kayıt tutmadan da Apple'ın hâlâ sakladığı haftaları karşılaştırabili
 - Her haftanın günlük ortalamasını not edin.
 - En son iki haftayı en eski iki haftayla karşılaştırın.
 
-Bu kabaca "bu ay ile geçen ayın sonu" karşılaştırmasıdır, daha geriye gidemez. Bkz. [Ekran Süresi ne kadar geriye gider](/how-far-back-does-screen-time-go/).
+Bu kabaca "bu ay ile geçen ayın sonu" karşılaştırmasıdır, daha geriye gidemez. Bkz. [Ekran Süresi ne kadar geriye gider](/see-screen-time-from-months-ago/).
 
 ## Tek tek uygulamaları aylara göre karşılaştırma
 

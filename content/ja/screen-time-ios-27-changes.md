@@ -54,7 +54,7 @@ faq: true
 
 ## 変わっていないこと
 
-- **履歴の長さ。** 月別・年別の表示は引き続きありません。[スクリーンタイムはどこまで遡れるか](/how-far-back-does-screen-time-go/) を参照してください。
+- **履歴の長さ。** 月別・年別の表示は引き続きありません。[スクリーンタイムはどこまで遡れるか](/see-screen-time-from-months-ago/) を参照してください。
 - **大人が自分にかける制限。** TechRadarなどは、自分のパスコードを知っている大人は今でも簡単に制限を解除できると指摘しています（[TechRadar](https://techradar.com/phones/ios/ios-27s-screen-time-update-looks-impressive-but-it-didnt-wow-me-like-android-17s-pause-point)）。
 - **Apple TV。** tvOSには引き続き機能制限しかありません。[Apple TVのスクリーンタイム](/screen-time-apple-tv/) を参照してください。
 

@@ -3,7 +3,7 @@ title: スクリーンタイムが更新されない・反映されない原因�
 description: スクリーンタイムはアップデート後や低電力モード中、同期が遅いときに更新が止まることがあります。再起動、アップデート、「デバイス間で共有」の確認で直ります。
 question: スクリーンタイムが更新されないのはなぜ？
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing-apps, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
 schema: howto
 ---
 **たいていは遅れているだけで、データが消えたわけではありません。** そのデバイス自身のスクリーンタイムは通常数分以内に更新されますが、ソフトウェアアップデートのあと、バッテリー残量が少ないとき、ほかのデバイスの使用状況がまだ同期されていないときには、レポートが止まることがあります。1台のデバイスだけの問題なら、ほとんどは再起動で直ります。止まっている数字がほかのデバイスのもの（Macで見るiPhoneの分、保護者のデバイスで見る子どものiPhoneの分）なら、原因はほぼ確実に同期で、数時間遅れることもあります。
@@ -47,7 +47,7 @@ schema: howto
 - **アプリとウェブサイトのアクティビティ** をオフにしてからオンに戻します。Appleのコミュニティフォーラムでよく勧められる方法で、確かに記録は再開されますが、そのデバイスの履歴は削除されます。
 - どちらでも直らなければ、Appleサポートに問い合わせてください。
 
-試す前に、残しておきたいものはスクリーンショットを撮っておきましょう。止まっているのではなく空になっている場合は、[スクリーンタイムが表示されないとき](/screen-time-not-showing/) を参照してください。
+試す前に、残しておきたいものはスクリーンショットを撮っておきましょう。止まっているのではなく空になっている場合は、[スクリーンタイムが表示されないとき](/screen-time-not-showing-apps/) を参照してください。
 
 ## Screen Time Historyでできること
 

@@ -3,7 +3,7 @@ title: Daily average Screen Time explained: what the number means
 description: Screen Time's daily average is a week's total divided by the days in that week so far. Why it jumps early in the week, what it includes, and why it can differ between devices.
 question: What does daily average mean in Screen Time?
 updated: 2026-12-02
-related: see-average-screen-time-iphone, average-screen-time, screen-time-wrong, screen-time-not-adding-up, see-last-week-screen-time, compare-screen-time-months
+related: see-average-screen-time-iphone, average-screen-time, screen-time-not-adding-up, see-last-week-screen-time, compare-screen-time-months
 faq: true
 ---
 **The daily average is the total screen time for the selected week divided by the number of days counted in that week.** For a finished week, that's the week's total divided by seven. For the current week, it's only the days so far, which is why the number can swing on Monday and settle by the weekend. The percentage next to it compares this average with the previous week's. You find it in **Settings** > **Screen Time** > **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity** > **Week**), and in the week view of **App & Website Activity** on a Mac.
@@ -35,7 +35,7 @@ Next to the average you'll see something like "↑ 12% from last week". It compa
 ## Why the average can look wrong
 
 - **Different devices on iPhone and Mac.** One may show **All Devices**, the other only itself.
-- **A screen left on.** An unlocked phone playing video, or a Mac app in front while you're away, adds hours. See [why Screen Time can be wrong](/screen-time-wrong/).
+- **A screen left on.** An unlocked phone playing video, or a Mac app in front while you're away, adds hours. See [why Screen Time can be wrong](/screen-time-not-adding-up/).
 - **App totals don't add up to the daily total.** Adding the apps in Most Used rarely matches the day's total exactly. See [Screen Time not adding up](/screen-time-not-adding-up/).
 - **Midnight and time zones.** Usage after midnight belongs to the next day, and travel can stretch or shrink a day.
 

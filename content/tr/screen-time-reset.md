@@ -3,7 +3,7 @@ title: Ekran süresi neden sıfırlandı? (ve bilerek nasıl sıfırlanır)
 description: Ekran Süresi her gece yarısı ve her yeni haftada zaten sıfırlanır. Tamamen sıfırlanma; kapatma, Apple Hesabı değişikliği veya yeni aygıttan kaynaklanır.
 question: Ekran süresi neden sıfırlandı?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **Çoğu zaman bu, olağan günlük veya haftalık yenilenmedir.** Ekran Süresi'ndeki "bugün" sayacı gece yarısı baştan başlar, hafta görünümü de her yedi günde bir yeni haftaya geçer; yani rakamların sıfıra düşmesi beklenen bir şeydir. Ama geçmişinizin tamamı gittiyse onu bir şey silmiştir: Uygulama ve Web Sitesi Etkinliği kapatılmış, Apple Hesabı değişmiş ya da aygıt silinmiş veya değiştirilmiştir. Ekran Süresi'ni bilerek sıfırlamak istiyorsanız Uygulama ve Web Sitesi Etkinliği'ni kapatıp yeniden açmak bunu yapar; ancak o aygıttaki geçmişi de siler.
@@ -12,7 +12,7 @@ faq: true
 
 - **Her gün gece yarısı** bugünün toplamı sıfırdan başlar. Dün, raporda **Gün** altında hâlâ duruyor.
 - **Her yeni haftada** hafta grafiği boş başlar ve günlük ortalama yeniden hesaplanır. Geçen hafta bir dokunuş geride.
-- **Eski günler** yaklaşık dört hafta sonra düşer. Bu bir sıfırlama değil, Apple'ın saklama sınırıdır; [Ekran Süresi ne kadar geriye gider](/how-far-back-does-screen-time-go/) sayfasına bakın.
+- **Eski günler** yaklaşık dört hafta sonra düşer. Bu bir sıfırlama değil, Apple'ın saklama sınırıdır; [Ekran Süresi ne kadar geriye gider](/see-screen-time-from-months-ago/) sayfasına bakın.
 
 Saat dilimi değiştirdiyseniz "gece yarısı" da sizinle birlikte kayar; bu yüzden bir gün kısa ya da uzun görünebilir.
 
@@ -23,7 +23,7 @@ Saat dilimi değiştirdiyseniz "gece yarısı" da sizinle birlikte kayar; bu yü
 - **Aygıtı silmek veya yeni bir aygıt ayarlamak.** Ekran Süresi baştan başlar; eski kullanım genelde bir yedeklemeden geri gelmez.
 - Aile Paylaşımı'nda **bir ebeveynin veya düzenleyicinin** çocuğun hesabındaki ayarları değiştirmesi.
 
-Bunlardan biri olduysa silinen günler geri getirilemez. [Ekran Süresi geçmişi neden kaybolur](/screen-time-history-disappeared/) sayfası her nedeni tek tek ele alıyor.
+Bunlardan biri olduysa silinen günler geri getirilemez. [Ekran Süresi geçmişi neden kaybolur](/keep-screen-time-history-forever/) sayfası her nedeni tek tek ele alıyor.
 
 ## Ekran Süresi'ni bilerek sıfırlama
 

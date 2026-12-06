@@ -3,7 +3,7 @@ title: Je schermtijd van vorige maand bekijken
 description: Schermtijd heeft geen maandweergave, maar bewaart ongeveer vier weken. Tel de weektotalen op je iPhone of Mac op zolang de gewenste dagen er nog zijn.
 question: Hoe bekijk ik mijn schermtijd van vorige maand?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Tel de weken op, want er is geen maandweergave.** Schermtijd van Apple toont alleen dagen en weken en bewaart grofweg de laatste vier weken. Bedoel je met 'vorige maand' de afgelopen 30 dagen? Dan kun je die uit de weektotalen reconstrueren. Bedoel je een kalendermaand die meer dan een paar weken geleden eindigde? Dan is het eerste deel van die maand waarschijnlijk al verwijderd.

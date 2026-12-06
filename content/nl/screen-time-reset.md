@@ -3,7 +3,7 @@ title: Waarom is mijn Schermtijd gereset? En hoe reset je die zelf?
 description: Schermtijd begint elke nacht en nieuwe week opnieuw. Een volledige reset komt door uitschakelen, een andere Apple Account of een nieuw apparaat.
 question: Waarom is mijn Schermtijd gereset?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **Meestal begint er gewoon een nieuwe dag of week.** De teller voor 'vandaag' begint om middernacht opnieuw en de weekweergave begint elke zeven dagen aan een nieuwe week. Dat cijfers naar nul gaan, is dus normaal. Is je hele geschiedenis weg? Dan is die gewist: App- en websiteactiviteit is uitgezet, de Apple Account is gewijzigd of het apparaat is gewist of vervangen. Wil je Schermtijd bewust resetten? Zet App- en websiteactiviteit uit en weer aan. Dat wist ook de geschiedenis op dat apparaat.
@@ -12,7 +12,7 @@ faq: true
 
 - **Elke dag om middernacht** begint het dagtotaal vanaf nul. Gisteren staat nog steeds onder **Dag** in het rapport.
 - **Elke nieuwe week** begint de weekgrafiek leeg en wordt het daggemiddelde opnieuw berekend. Vorige week is één tik terug.
-- **Oude dagen** verdwijnen na ongeveer vier weken. Dat is geen reset, maar Apples bewaarlimiet. Zie [hoever je terug kunt kijken in Schermtijd](/how-far-back-does-screen-time-go/).
+- **Oude dagen** verdwijnen na ongeveer vier weken. Dat is geen reset, maar Apples bewaarlimiet. Zie [hoever je terug kunt kijken in Schermtijd](/see-screen-time-from-months-ago/).
 
 Als je naar een andere tijdzone reist, verschuift 'middernacht' met je mee. Daardoor kan een dag kort of lang lijken.
 
@@ -23,7 +23,7 @@ Als je naar een andere tijdzone reist, verschuift 'middernacht' met je mee. Daar
 - **Het apparaat wissen of een nieuw apparaat instellen.** Schermtijd begint opnieuw; oud gebruik komt doorgaans niet terug uit een reservekopie.
 - **Een ouder of gezinshoofd die instellingen wijzigt** voor een kinderaccount in Delen met gezin.
 
-Is een van deze dingen gebeurd? Dan kun je de verwijderde dagen niet herstellen. [Waarom je Schermtijdgeschiedenis verdwijnt](/screen-time-history-disappeared/) bespreekt elke oorzaak.
+Is een van deze dingen gebeurd? Dan kun je de verwijderde dagen niet herstellen. [Waarom je Schermtijdgeschiedenis verdwijnt](/keep-screen-time-history-forever/) bespreekt elke oorzaak.
 
 ## Schermtijd bewust resetten
 

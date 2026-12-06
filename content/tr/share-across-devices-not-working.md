@@ -3,7 +3,7 @@ title: Ekran Süresi Tüm Aygıtlarla Paylaş çalışmıyor mu? Çözümler
 description: Tüm Aygıtlarla Paylaş için her aygıtta aynı Apple Hesabı ve açık bir anahtar gerekir. İkisini nasıl kontrol edersiniz, eşzamanlama yavaşsa ne yapılır.
 question: Ekran Süresi'nde Tüm Aygıtlarla Paylaş neden çalışmıyor?
 updated: 2026-12-01
-related: screen-time-on-mac, screen-time-not-updating, screen-time-not-showing, mac-screen-time-history, screen-time-wrong
+related: screen-time-on-mac, screen-time-not-updating, screen-time-not-showing-apps, mac-screen-time-history, screen-time-wrong
 schema: howto
 ---
 **Önce iki şeyi kontrol edin: aynı Apple Hesabı ve her aygıtta açık olan anahtar.** Tüm Aygıtlarla Paylaş yalnızca aynı Apple Hesabı'na giriş yapmış aygıtları birleştirir ve Apple'a göre bu seçeneğin dahil etmek istediğiniz her aygıtta ayrı ayrı açılması gerekir. İkisi de doğruysa sorun genellikle zamanlamadadır: kullanım iCloud üzerinden eşzamanlanır ve özellikle aygıt uyku modundaysa, çevrimdışıysa ya da Düşük Güç Modu'ndaysa saatlerce gecikebilir.

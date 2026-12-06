@@ -3,7 +3,7 @@ title: Screen Time reset after an iOS update? What happened
 description: An iOS update shouldn't erase Screen Time, but people do report empty or wrong reports afterward. How to tell a display glitch from real data loss, and what to try.
 question: Why did my Screen Time reset after updating iOS?
 updated: 2026-12-02
-related: screen-time-reset, screen-time-history-disappeared, screen-time-not-updating, screen-time-wrong, share-across-devices-not-working, keep-screen-time-history-forever
+related: screen-time-reset, keep-screen-time-history-forever, screen-time-not-updating, screen-time-not-adding-up, screen-time-not-syncing
 faq: true
 ---
 **An iOS update isn't supposed to clear Screen Time, but after major updates some people do find the report empty, partly missing or showing odd totals.** Often it's temporary: the report rebuilds or catches up within a day once the phone has finished its post-update work. Sometimes the earlier days really are gone. Apple doesn't document either case, so start by checking which one you have.
@@ -32,7 +32,7 @@ Avoid turning App & Website Activity off and on as a "fix": that deletes whateve
 
 With **Share Across Devices** on, your iPhone's earlier usage may still be visible on a Mac or iPad that wasn't updated at the same time. On Mac: **System Settings > Screen Time > App & Website Activity**, then pick the iPhone from the **Device** pop-up menu. That copy follows the same four-week window, so screenshot anything you want to keep.
 
-If the devices are on very different versions (say, an iPhone on iOS 27 and a Mac on an older macOS), sync between them can be inconsistent until both are current. More in [Share Across Devices not working](/share-across-devices-not-working/).
+If the devices are on very different versions (say, an iPhone on iOS 27 and a Mac on an older macOS), sync between them can be inconsistent until both are current. More in [Share Across Devices not working](/screen-time-not-syncing/).
 
 ## Why this happens
 

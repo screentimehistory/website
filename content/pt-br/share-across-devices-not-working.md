@@ -3,7 +3,7 @@ title: Sincronizar Entre Dispositivos do Tempo de Uso não funciona? Soluções
 description: Sincronizar Entre Dispositivos exige a mesma Conta Apple e a opção ativada em cada aparelho. Veja como conferir os dois e o que fazer quando a sincronia demora.
 question: Por que o Sincronizar Entre Dispositivos do Tempo de Uso não funciona?
 updated: 2026-12-01
-related: screen-time-on-mac, screen-time-not-updating, screen-time-not-showing, mac-screen-time-history, screen-time-wrong
+related: screen-time-on-mac, screen-time-not-updating, screen-time-not-showing-apps, mac-screen-time-history, screen-time-wrong
 schema: howto
 ---
 **Confira duas coisas primeiro: a mesma Conta Apple e a opção ativada em todos os aparelhos.** Sincronizar Entre Dispositivos só junta aparelhos com sessão iniciada na mesma Conta Apple, e a Apple diz que a opção precisa ser ativada separadamente em cada aparelho que você quer incluir. Se as duas coisas estão certas, o problema geralmente é de tempo: o uso é sincronizado pelo iCloud e pode atrasar horas, principalmente quando um aparelho está em repouso, offline ou no Modo Pouca Energia.

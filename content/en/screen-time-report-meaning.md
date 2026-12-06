@@ -3,7 +3,7 @@ title: What your Screen Time report means, section by section
 description: The Screen Time report shows total screen time, daily average, most used apps, pickups and notifications. What each number measures and what it doesn't on iPhone and Mac.
 question: What does my Screen Time report actually mean?
 updated: 2026-12-02
-related: screen-time-graph-explained, daily-average-screen-time-explained, weekly-screen-time-report, iphone-pickups, screen-time-notifications-count, screen-time-not-adding-up
+related: screen-time-graph-explained, daily-average-screen-time-explained, screen-time-weekly-report-notification, iphone-pickups, screen-time-notifications-count, screen-time-not-adding-up
 faq: true
 ---
 **Your Screen Time report is a summary of how long the screen was on and in use, broken down by app, plus how often you picked the device up and how many notifications arrived.** The big number is the time for the selected day or week; the daily average is that week's total divided by the days counted so far; the percentage compares it with the previous week. Everything below it (Most Used, Pickups, Notifications) explains where that time and attention went.
@@ -13,7 +13,7 @@ faq: true
 - **iPhone or iPad:** **Settings** > **Screen Time** > **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**). Switch between **Week** and **Day** at the top.
 - **Mac:** **System Settings > Screen Time > App & Website Activity**. Use the date arrows and the **Device** menu to pick a day, week or device.
 
-The weekly notification on iPhone is only a teaser; tapping it opens this same report. See [the weekly Screen Time report](/weekly-screen-time-report/) for when it arrives.
+The weekly notification on iPhone is only a teaser; tapping it opens this same report. See [the weekly Screen Time report](/screen-time-weekly-report-notification/) for when it arrives.
 
 ## Each section, and what it measures
 
@@ -46,7 +46,7 @@ If you use Time Allowances (on iOS 26 and earlier: App Limits), the report shows
 - **Whether the time was "good".** An hour in a reading app and an hour in a video app look the same, apart from the category color.
 - **Background audio.** Music or a podcast playing with the screen off mostly isn't counted as screen time.
 - **Exact matching across devices.** With Share Across Devices on and **All Devices** selected, totals combine devices, and sync can lag, so iPhone and Mac may disagree for a few hours.
-- **Anything older than about four weeks.** The report has no month or year view; older days are deleted. See [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+- **Anything older than about four weeks.** The report has no month or year view; older days are deleted. See [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## Reading it usefully
 

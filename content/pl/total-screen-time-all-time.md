@@ -3,7 +3,7 @@ title: Jak sprawdzić łączny czas przed ekranem od początku?
 description: Czas przed ekranem Apple nie podaje sumy od początku, tylko około czterech tygodni. Oszacuj ją ze średniej dziennej lub zacznij zapisywać wyniki.
 question: Jak sprawdzić całkowity czas przed ekranem ze wszystkich lat?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **Czas przed ekranem nie ma sumy za cały okres używania.** Największa suma pokazywana przez Apple dotyczy jednego tygodnia, a raport sięga tylko około czterech tygodni wstecz. Całe użycie z poprzednich lat nigdy nie było przechowywane w dostępnym dla Ciebie miejscu. Możesz je oszacować ze średniej dziennej albo od dzisiaj prowadzić narastającą sumę, która z czasem będzie oparta na rzeczywistych danych.
@@ -31,7 +31,7 @@ Jeśli chcesz oszacować wynik według urządzeń, policz osobno iPhone’a i Ma
 
 ## Dlaczego nie ma licznika od początku
 
-Czas przed ekranem przechowuje użycie osobno na urządzeniach, w lokalnych bazach systemowych, i usuwa stare rekordy po około czterech tygodniach. Został zaprojektowany do bieżącego śledzenia nawyków i limitów, nie do wieloletnich statystyk. Apple nie sumuje starszych danych, a Na wszystkich urządzeniach synchronizuje tylko ten sam ostatni okres. Szczegóły znajdziesz na stronie [jak daleko sięga historia Czasu przed ekranem](/how-far-back-does-screen-time-go/).
+Czas przed ekranem przechowuje użycie osobno na urządzeniach, w lokalnych bazach systemowych, i usuwa stare rekordy po około czterech tygodniach. Został zaprojektowany do bieżącego śledzenia nawyków i limitów, nie do wieloletnich statystyk. Apple nie sumuje starszych danych, a Na wszystkich urządzeniach synchronizuje tylko ten sam ostatni okres. Szczegóły znajdziesz na stronie [jak daleko sięga historia Czasu przed ekranem](/see-screen-time-from-months-ago/).
 
 ## Zacznij prowadzić rzeczywistą sumę narastającą
 

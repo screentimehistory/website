@@ -3,7 +3,7 @@ title: Come conservare per sempre la cronologia di Tempo di utilizzo
 description: Tempo di utilizzo elimina i giorni dopo circa quattro settimane. Per conservarli, salva ogni settimana con schermate, un registro o un’app automatica.
 question: Come conservo per sempre la cronologia di Tempo di utilizzo?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Salvala prima che Apple la elimini.** Tempo di utilizzo di Apple conserva solo circa quattro settimane e non c’è un’impostazione per aumentarle. «Per sempre» significa quindi copiare i dati altrove almeno ogni poche settimane: con schermate, annotazioni o un’app che li archivia automaticamente. Non si possono salvare i giorni già scomparsi: prima inizi, più lunga sarà la tua cronologia.

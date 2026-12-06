@@ -3,7 +3,7 @@ title: Как узнать экранное время за год на iPhone �
 description: У Apple нет годового отчета Экранного времени, а данные хранятся около четырех недель. Начните вести записи или оцените год по текущему среднему за день.
 question: Можно ли посмотреть свое экранное время за весь год?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **В Экранном времени Apple — нет.** На iPhone, iPad и Mac есть только отчеты **День** и **Неделя**, а старые дни удаляются примерно через четыре недели. Нет ни итогов года, ни годовой суммы, ни способа вернуть предыдущие месяцы. Можно оценить год по текущему среднему или начать сохранять данные сейчас, чтобы в следующем году иметь настоящий результат.

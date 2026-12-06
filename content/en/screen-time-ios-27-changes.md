@@ -54,7 +54,7 @@ Screen Time opens to an at-a-glance view with your daily average and most-used a
 
 ## What didn't change
 
-- **History length.** There's still no monthly or yearly view; see [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+- **History length.** There's still no monthly or yearly view; see [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 - **Self-limits for adults.** Commentary from TechRadar and others notes that an adult who knows their own passcode can still dismiss limits easily ([TechRadar](https://techradar.com/phones/ios/ios-27s-screen-time-update-looks-impressive-but-it-didnt-wow-me-like-android-17s-pause-point)).
 - **Apple TV.** tvOS still has only Restrictions; see [Screen Time on Apple TV](/screen-time-apple-tv/).
 

@@ -3,7 +3,7 @@ title: Mengenal knowledgeC.db dan Durasi Layar di Mac
 description: knowledgeC.db adalah database SQLite macOS yang mencatat penggunaan app. Pelajari lokasi, cara aman membacanya, dan batas riwayat beberapa minggu.
 question: Apa itu knowledgeC.db dan bagaimana cara membaca data Durasi Layar darinya?
 updated: 2026-12-01
-related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, how-far-back-does-screen-time-go, keep-screen-time-history-forever
+related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, see-screen-time-from-months-ago, keep-screen-time-history-forever
 faq: true
 ---
 **knowledgeC.db adalah database SQLite tempat macOS mencatat aktivitas, seperti app yang digunakan dan waktunya.** Salinan per pengguna berada di `~/Library/Application Support/Knowledge/knowledgeC.db` dan merupakan salah satu sumber data Durasi Layar. Anda bisa membacanya dengan alat bawaan `sqlite3` setelah Terminal mendapat Akses Disk Penuh; sebaiknya gunakan salinan. Database ini tidak didokumentasikan, hanya mencakup sekitar empat minggu seperti laporan Durasi Layar, dan pada macOS versi terbaru banyak data penggunaan sudah dipindahkan ke penyimpanan baru bernama Biome.

@@ -3,7 +3,7 @@ title: Screen Time History и Экранное время Apple — в чем р
 description: Экранное время Apple хранит около четырех недель и позволяет ограничивать использование. Screen Time History сохраняет каждый день с установки, без ограничений.
 question: Чем Screen Time History отличается от Экранного времени Apple?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **Они решают разные задачи и работают вместе.** Экранное время Apple измеряет использование и позволяет управлять им: есть функции «Лимиты времени» и «Расписание экранного времени» («Лимиты приложений» и «В покое» в iOS 26 и более ранних версиях), ограничения общения и родительский контроль. Но показывает оно лишь примерно последние четыре недели. Screen Time History — приложение для Mac, которое читает те же данные и сохраняет их, чтобы позже можно было смотреть месяцы и годы. Собственных средств ограничения у него нет. Большинство пользователей оставляют Экранное время Apple включенным: Screen Time History от него зависит.

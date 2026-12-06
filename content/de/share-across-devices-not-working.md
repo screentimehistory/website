@@ -3,7 +3,7 @@ title: Bildschirmzeit synchronisiert nicht? Geräteübergreifend teilen prüfen
 description: „Geräteübergreifend teilen“ braucht denselben Apple Account und muss auf jedem Gerät aktiv sein. Stimmt beides, ist die Synchronisierung oft nur verzögert.
 question: Warum funktioniert „Geräteübergreifend teilen“ bei der Bildschirmzeit nicht?
 updated: 2026-12-01
-related: screen-time-on-mac, screen-time-not-updating, screen-time-not-showing, mac-screen-time-history, screen-time-wrong
+related: screen-time-on-mac, screen-time-not-updating, screen-time-not-showing-apps, mac-screen-time-history, screen-time-wrong
 schema: howto
 ---
 **Prüfe zuerst zwei Dinge: denselben Apple Account und den Schalter auf jedem Gerät.** „Geräteübergreifend teilen“ fasst nur Geräte zusammen, die mit demselben Apple Account angemeldet sind. Laut Apple muss die Option auf jedem gewünschten Gerät einzeln aktiviert werden. Stimmt beides, liegt es meist an einer Verzögerung: Die Nutzung wird über iCloud synchronisiert und kann Stunden hinterherhinken, besonders wenn ein Gerät im Ruhezustand, offline oder im Stromsparmodus ist.

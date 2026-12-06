@@ -3,7 +3,7 @@ title: Cum vezi timpul total de utilizare de la început
 description: Timp de utilizare nu are un total pentru toată perioada, ci doar circa patru săptămâni. Poți estima din media zilnică sau începe o evidență de azi.
 question: Cum văd timpul total de utilizare din toate timpurile?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **Timp de utilizare nu are un total pentru întreaga perioadă.** Cea mai mare valoare afișată de Apple este totalul unei săptămâni, iar raportul ajunge doar cu aproximativ patru săptămâni în urmă. Utilizarea din toți anii nu a fost niciodată stocată într-un loc la care poți avea acces. O poți estima din media zilnică sau poți începe un total cumulativ de azi, ca în timp să obții o valoare reală.
@@ -31,7 +31,7 @@ Dacă vrei estimarea pe dispozitiv, fă-o separat pentru iPhone și Mac și adun
 
 ## De ce nu există un contor pe viață
 
-Timp de utilizare stochează activitatea fiecărui dispozitiv în baze de date locale ale sistemului și elimină înregistrările vechi după aproximativ patru săptămâni. A fost conceput pentru conștientizare și limite pe termen scurt, nu pentru statistici pe termen lung. Apple nu adună nimic mai vechi, iar Partajare între dispozitive sincronizează doar același interval recent. Vezi detalii în [cât istoric păstrează Timp de utilizare](/how-far-back-does-screen-time-go/).
+Timp de utilizare stochează activitatea fiecărui dispozitiv în baze de date locale ale sistemului și elimină înregistrările vechi după aproximativ patru săptămâni. A fost conceput pentru conștientizare și limite pe termen scurt, nu pentru statistici pe termen lung. Apple nu adună nimic mai vechi, iar Partajare între dispozitive sincronizează doar același interval recent. Vezi detalii în [cât istoric păstrează Timp de utilizare](/see-screen-time-from-months-ago/).
 
 ## Începe un total cumulativ real
 

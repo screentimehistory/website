@@ -3,7 +3,7 @@ title: Báo cáo Thời gian sử dụng hằng tuần trên iPhone: khi nào c�
 description: iPhone gửi thông báo báo cáo Thời gian sử dụng mỗi tuần, thường vào Chủ nhật. Bật hoặc tắt tại Cài đặt > Thông báo > Thời gian sử dụng.
 question: Làm sao để nhận báo cáo Thời gian sử dụng hằng tuần trên iPhone?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Báo cáo đến dưới dạng thông báo mỗi tuần, và bạn có thể mở cùng báo cáo đó bất cứ lúc nào.** Khi Thời gian sử dụng được bật, iPhone gửi thông báo báo cáo hằng tuần; phần lớn người dùng thấy vào sáng Chủ nhật. Chạm thông báo sẽ mở phần tổng kết tuần. Nếu bỏ lỡ, chế độ xem tuần đầy đủ luôn có tại **Cài đặt > Thời gian sử dụng > Trung bình hàng ngày** (trên iOS 26 trở về trước: **Xem Hoạt động ứng dụng & web**) **> Tuần**.
@@ -54,7 +54,7 @@ Phần lớn người dùng nhận vào Chủ nhật, thường là buổi sáng
 
 ### Thông báo mất rồi có xem được báo cáo tuần trước không?
 
-Có, trong một thời gian. Lùi một tuần trong chế độ **Tuần**. Apple giữ khoảng bốn tuần, sau đó báo cáo sẽ mất. Xem [Thời gian sử dụng xem lại được bao lâu](/how-far-back-does-screen-time-go/).
+Có, trong một thời gian. Lùi một tuần trong chế độ **Tuần**. Apple giữ khoảng bốn tuần, sau đó báo cáo sẽ mất. Xem [Thời gian sử dụng xem lại được bao lâu](/see-screen-time-from-months-ago/).
 
 ### Có báo cáo theo tháng không?
 

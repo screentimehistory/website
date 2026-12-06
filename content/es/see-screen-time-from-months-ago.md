@@ -3,7 +3,7 @@ title: ¿Se puede ver el Tiempo de uso de hace meses?
 description: No. Tiempo de uso de Apple solo guarda unas cuatro semanas, así que los días de hace dos, tres o seis meses ya no están. Qué puedes encontrar aún y cómo guardarlo.
 question: ¿Cómo veo mi Tiempo de uso de hace meses?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **No se puede, al menos en Tiempo de uso de Apple.** El iPhone, el iPad y el Mac guardan más o menos las últimas cuatro semanas de uso, y los días más antiguos se borran automáticamente. No hay ningún ajuste, opción de iCloud ni menú oculto que recupere datos de hace meses. Lo que sí puedes hacer es comprobar hasta dónde llega todavía tu dispositivo, buscar registros que hayas hecho tú y empezar a guardar el historial desde hoy.
@@ -41,7 +41,7 @@ Lo que no funciona: restaurar una copia de seguridad antigua del iPhone no resta
 
 ## Por qué funciona así
 
-Tiempo de uso está pensado para responder "¿cómo voy esta semana comparado con la anterior?", no "¿qué hice en marzo?". Los datos se guardan localmente en cada dispositivo y se eliminan a medida que envejecen. Apple no publica un periodo de conservación exacto, pero en la práctica son unas cuatro semanas en todos los dispositivos. Compartir entre dispositivos sincroniza esa misma ventana entre tus dispositivos; no es un archivo. Para más detalles, consulta [hasta cuándo llega Tiempo de uso](/how-far-back-does-screen-time-go/).
+Tiempo de uso está pensado para responder "¿cómo voy esta semana comparado con la anterior?", no "¿qué hice en marzo?". Los datos se guardan localmente en cada dispositivo y se eliminan a medida que envejecen. Apple no publica un periodo de conservación exacto, pero en la práctica son unas cuatro semanas en todos los dispositivos. Compartir entre dispositivos sincroniza esa misma ventana entre tus dispositivos; no es un archivo. Para más detalles, consulta [hasta cuándo llega Tiempo de uso](/see-screen-time-from-months-ago/).
 
 ## Preguntas frecuentes
 

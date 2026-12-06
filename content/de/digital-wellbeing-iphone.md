@@ -35,7 +35,7 @@ faq: true
 
 - **Graustufen sind nicht standardmäßig an die Schlafenszeit gekoppelt.** Wenn du sie nach Zeitplan einschalten möchtest, kannst du das mit der App „Kurzbefehle“ automatisieren.
 - **Limits sind für Erwachsene leicht zu umgehen.** Unter Android schließt sich eine App nach Ablauf des Timers und ihr Symbol bleibt bis Mitternacht ausgegraut. Auf dem iPhone kannst du das Limit per Tippen ignorieren, sofern nicht jemand anderes den Bildschirmzeit-Code festlegt.
-- **Der Verlauf umfasst ungefähr vier Wochen.** Ältere Tage werden gelöscht. Siehe [Wie weit reicht Bildschirmzeit zurück?](/how-far-back-does-screen-time-go/).
+- **Der Verlauf umfasst ungefähr vier Wochen.** Ältere Tage werden gelöscht. Siehe [Wie weit reicht Bildschirmzeit zurück?](/see-screen-time-from-months-ago/).
 - **Tracking-Apps anderer Anbieter funktionieren anders.** Android-Apps können Zugriff auf Nutzungsstatistiken erhalten. iPhone-Apps können den Bildschirmzeit-Verlauf nicht lesen, sondern nur ab der Installation erfassen. Mehr unter [StayFree auf dem iPhone](/stayfree-iphone-alternative/).
 - **Der Mac zählt mit.** Bei aktiviertem **Geräteübergreifend teilen** fasst der Bericht iPhone, iPad und Mac zusammen.
 

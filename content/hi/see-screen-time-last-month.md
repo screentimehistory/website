@@ -3,7 +3,7 @@ title: पिछले महीने का Screen Time कैसे देख
 description: स्क्रीन टाइम में महीने का व्यू नहीं, पर लगभग चार हफ़्ते मिलते हैं। iPhone या Mac के हफ़्तों का समय जोड़ें, अगर ज़रूरी दिन अभी मिटे न हों।
 question: पिछले महीने का अपना Screen Time कैसे देखें?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **हफ़्तों का समय जोड़ें, क्योंकि महीने का व्यू नहीं है।** Apple का स्क्रीन टाइम सिर्फ़ दिन और हफ़्ते दिखाता है और लगभग पिछले चार हफ़्ते रखता है। “पिछले महीने” से मतलब बीते 30 दिन हो, तो साप्ताहिक कुल समय से उसे बना सकते हैं। मतलब ऐसा कैलेंडर महीना हो जिसे ख़त्म हुए कुछ हफ़्तों से ज़्यादा हो गए, तो उसका शुरुआती हिस्सा शायद पहले ही मिट चुका है।

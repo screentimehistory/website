@@ -3,7 +3,7 @@ title: 如何查看上個月的螢幕使用時間？
 description: 螢幕使用時間沒有每月檢視，只保留最近約四週。你可以在 iPhone 或 Mac 加總每週資料，再用每日數字處理月初、月底跨週的部分，算出尚未被刪除的月份總時間。如果上個月已結束好幾週，月初資料很可能已消失。請先確認最早一週是否完整，並固定選擇相同裝置，避免重複計算或漏算。
 question: 如何查看我上個月的螢幕使用時間？
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **加總各週，因為沒有每月檢視。** Apple 的螢幕使用時間只顯示每天與每週，大致保留最近四週。如果「上個月」指過去 30 天，可以從每週總時間重建。如果指的是已結束好幾週的日曆月份，那個月前段的資料很可能已被刪除。

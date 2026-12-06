@@ -3,7 +3,7 @@ title: Schermtijd toont geen gegevens op iPhone of Mac: zo los je het op
 description: Toont Schermtijd geen gegevens? Controleer App- en websiteactiviteit en het gekozen apparaat. Start daarna opnieuw op en installeer updates.
 question: Waarom laat Schermtijd niets zien?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **Controleer eerst of App- en websiteactiviteit aanstaat.** Als dat uitstaat, legt Schermtijd niets vast en blijft het rapport leeg. Staat het aan en is het rapport toch leeg? Meestal is op de Mac het verkeerde apparaat geselecteerd, is er na een recente reset nog weinig data of is er een rapportagefout die verdwijnt na een herstart of software-update. Ontbrekende dagen ouder dan ongeveer vier weken zijn normaal: Apple verwijdert die.

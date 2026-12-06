@@ -51,7 +51,7 @@
  "description": "Go to Settings > Screen Time > See All App & Website Activity and scroll to Most Used. Tap an app to see its daily or weekly time, pickups and notifications.",
  "inLanguage": "en",
  "url": "https://screentimehistory.com/screen-time-by-app/",
- "dateModified": "2026-12-01",
+ "dateModified": "2026-12-06",
  "step": [
   {
    "@type": "HowToStep",
@@ -61,7 +61,7 @@
   {
    "@type": "HowToStep",
    "position": 2,
-   "text": "Tap See All App & Website Activity."
+   "text": "Tap Daily Average (on iOS 26 and earlier: See All App & Website Activity)."
   },
   {
    "@type": "HowToStep",
@@ -133,13 +133,13 @@ nav.crumbs { font-size: small; }
 <main>
 <article>
 <h1>How to see Screen Time by app on iPhone and Mac</h1>
-<p><small>Updated <time datetime="2026-12-01">2026-12-01</time></small></p>
+<p><small>Updated <time datetime="2026-12-06">2026-12-06</time></small></p>
 <p><b>Look at the Most Used list in Screen Time.</b> On iPhone, open <b>Settings &gt; Screen Time &gt; Daily Average</b> (on iOS 26 and earlier: <b>See All App &amp; Website Activity</b>), choose <b>Day</b> or <b>Week</b>, and scroll to <b>Most Used</b>. Each app and website is listed with its time, longest first. Tap an app to see its own chart and details.</p>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest"><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <h2>How to see time per app on iPhone</h2>
 <ol>
 <li>Open <b>Settings</b> and tap <b>Screen Time</b>.</li>
-<li>Tap <b>See All App &amp; Website Activity</b>.</li>
+<li>Tap <b>Daily Average</b> (on iOS 26 and earlier: <b>See All App &amp; Website Activity</b>).</li>
 <li>Choose <b>Week</b> or <b>Day</b> at the top. Swipe right to go to an earlier day or week.</li>
 <li>Scroll down to <b>Most Used</b>. Tap <b>Show More</b> to see the full list.</li>
 <li>Tap an app's name to open its detail page: time per day or week, the daily average, and its pickups and notifications.</li>
@@ -153,24 +153,31 @@ nav.crumbs { font-size: small; }
 <li>Pick a day or week with the date controls at the top.</li>
 <li>Look at the list below the chart. On recent versions you can switch between <b>Apps</b> and <b>Categories</b>, and select a row to see its time in the chart.</li>
 </ol>
+<h2>A second view when Screen Time is off</h2>
+<p>Open <b>Settings &gt; Battery</b>, choose <b>Last 24 Hours</b> or <b>Last 10 Days</b>, then scroll to the apps and tap <b>Show Activity</b>. This shows on-screen and background time even if Screen Time has never been turned on.</p>
+<p>Battery ranks apps by power use first, not time. Navigation or video can look more "used" because they consume more power, so compare the on-screen times. This view only covers up to ten days.</p>
 <h2>Reading the per-app numbers</h2>
 <ul>
 <li><b>Websites appear separately.</b> Time in Safari can show both as Safari and as individual websites. Don't add them together.</li>
 <li><b>Devices are combined by default.</b> With <b>Share Across Devices</b> on, an app used on both iPhone and Mac can show the sum. Choose one device under <b>Devices</b> to separate them.</li>
 <li><b>Background use doesn't count.</b> Screen Time measures time an app is on screen. Music or a podcast playing while you do something else counts toward whatever app is visible.</li>
 <li><b>Uninstalled apps.</b> An app you deleted may still appear for the days it was used, until those days age out.</li>
+<li><b>Week is better for a typical ranking.</b> One long film or call can dominate a day. Websites are ranked by domain and can outrank apps; Home Screen, Phone and Settings can appear too.</li>
+<li><b>Frequent checks may rank low.</b> An app opened many times for a few seconds can be low in <b>Most Used</b> but high in <b>First Used after Pickup</b>. See <a href="/first-app-after-pickup/">first app after pickup</a>.</li>
 </ul>
 <h2>How far back the per-app list goes</h2>
 <p>The same limit applies as for everything else in Screen Time: about four weeks. You can step back week by week until the arrows stop. If you need per-app numbers for a longer period, you have to save them while they are still there, for example with a weekly screenshot of the <b>Most Used</b> list. Apple has no export button; see <a href="/export-screen-time-data-iphone/">export Screen Time data from iPhone</a> for the options.</p>
+<p>There is no built-in monthly or yearly app ranking. For a month's top apps, add up the weekly lists yourself.</p>
 <h2>If an app's time looks wrong</h2>
-<p>A few common causes:</p>
+<p>If <b>Most Used</b> is empty, <b>App &amp; Website Activity</b> may be off or newly enabled; the list fills as you use the phone. For a missing app, see <a href="/screen-time-not-showing-apps/">Screen Time not showing apps</a>.</p>
+<p>A few common causes of incorrect times:</p>
 <ul>
 <li>The phone wasn't locked, and the app stayed on screen.</li>
 <li>Picture in Picture or navigation kept running.</li>
 <li>Two devices are being combined.</li>
 <li>Screen Time is still catching up; synced numbers from other devices can arrive late.</li>
 </ul>
-<p>See <a href="/screen-time-wrong/">Screen Time wrong</a> for more fixes. To see when during the day you used an app, use the hourly chart in the <b>Day</b> view, explained in <a href="/screen-time-by-hour/">Screen Time by hour</a>.</p>
+<p>See <a href="/screen-time-not-adding-up/">Screen Time wrong</a> for more fixes. To see when during the day you used an app, use the hourly chart in the <b>Day</b> view, explained in <a href="/screen-time-by-hour/">Screen Time by hour</a>.</p>
 <h2>Where Screen Time History helps</h2>
 <p><a href="/">Screen Time History</a> is a Mac app that keeps every day of Screen Time from the day you install it and shows the most-used apps for any day, week, month or year, including your iPhone when Share Across Devices is on. It can also export daily per-app time for the whole history it has saved. It doesn't go back further than install day.</p>
 </article>
@@ -186,7 +193,7 @@ nav.crumbs { font-size: small; }
 <li><a href="/screen-time-by-hour/">How to see Screen Time by hour on iPhone</a></li>
 <li><a href="/first-app-after-pickup/">First Used after Pickup in Screen Time explained</a></li>
 <li><a href="/export-screen-time-data-iphone/">How to export Screen Time data from your iPhone</a></li>
-<li><a href="/screen-time-wrong/">Is Screen Time wrong? Why your total looks too high or low</a></li>
+<li><a href="/screen-time-not-adding-up/">Why doesn&#x27;t my Screen Time add up? App times vs. the total</a></li>
 </ul>
 </nav>
 </main>

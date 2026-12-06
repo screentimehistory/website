@@ -27,8 +27,8 @@
  "inLanguage": "en",
  "url": "https://screentimehistory.com/screen-time-not-adding-up/",
  "mainEntityOfPage": "https://screentimehistory.com/screen-time-not-adding-up/",
- "dateModified": "2026-12-02",
- "datePublished": "2026-12-02",
+ "dateModified": "2026-12-06",
+ "datePublished": "2026-12-06",
  "about": "Why does my Screen Time not add up?",
  "image": "https://screentimehistory.com/assets/icon-512.png",
  "author": {
@@ -67,6 +67,14 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "The daily average is the week's total divided by the days of that week counted so far. A week with a very heavy day or a missing day will look off compared with \"normal\" days. See average Screen Time."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why are my pickups high when my total is low?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A pickup counts when you wake and look at the phone, even just to check the time or a notification. Many short checks can mean high pickups with little total time. See iPhone pickups."
    }
   },
   {
@@ -132,7 +140,7 @@ nav.crumbs { font-size: small; }
 <main>
 <article>
 <h1>Why doesn&#x27;t my Screen Time add up? App times vs. the total</h1>
-<p><small>Updated <time datetime="2026-12-02">2026-12-02</time></small></p>
+<p><small>Updated <time datetime="2026-12-06">2026-12-06</time></small></p>
 <p><b>The app list and the total measure slightly different things, so they almost never match exactly.</b> The total is how long the screen was in use. The app list adds up how long each app was on screen. Several things push the two apart: websites are listed as separate rows next to the browser they ran in, two apps can be on screen at the same time, and time on the Home Screen, Lock Screen or system screens doesn't belong to any app. If you are comparing a single device with a total for all devices, the gap can be hours.</p>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest"><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <h2>First, make sure you're comparing the same thing</h2>
@@ -157,13 +165,22 @@ nav.crumbs { font-size: small; }
 <p>Very short sessions in many small apps can add up to a lot. They only appear after <b>Show More</b>.</p>
 <h3>Usage that hasn't synced yet</h3>
 <p>For another device's usage, the total and the app list can update at different moments. Wait a while and check again; see <a href="/screen-time-not-updating/">Screen Time not updating</a>.</p>
+<h2>When the total itself looks wrong</h2>
+<p>In <b>Day</b> view, tap the app or website responsible in <b>Most Used</b>, then check the hourly chart for use while you were asleep or away.</p>
+<ul>
+<li><b>An app stayed on screen.</b> Video, navigation or a recipe left open can count even when you aren't looking. Check <b>Settings &gt; Display &amp; Brightness &gt; Auto-Lock</b> if it is set to <b>Never</b>. An app left in front on an awake Mac can also add time.</li>
+<li><b>Background audio is an exception to check.</b> Music or podcasts with the screen locked generally aren't counted, according to community reports. Some people still see background audio, CarPlay or location-using apps counted. Apple doesn't document the exact boundaries.</li>
+<li><b>Usage landed on the wrong day.</b> Travel or a manually changed clock can shift usage into a neighboring day. Turn on <b>Settings &gt; General &gt; Date &amp; Time &gt; Set Automatically</b>.</li>
+</ul>
 <h2>When it's a real bug</h2>
-<p>Sometimes one row grows without stopping, often a system item such as Settings or "Other", and the total grows with it. Apple Community has many threads like this (<a href="https://discussions.apple.com/thread/256311937" rel="nofollow noopener">example</a>). Restart the device and update iOS or macOS. If the inflated number stays, note that it only affects that day's report. <a href="/screen-time-wrong/">Is Screen Time wrong?</a> covers more cases where the total itself looks off.</p>
+<p>Sometimes one row grows without stopping, often a system item such as Settings or "Other", and the total grows with it, even overnight or after an update. Apple Community has many threads like this (<a href="https://discussions.apple.com/thread/256311937" rel="nofollow noopener">example</a>). Restart the device and update iOS or macOS. If it keeps happening, a community-suggested last resort is turning <b>App &amp; Website Activity</b> off and on, but this deletes the history on that device. <a href="/screen-time-not-adding-up/">Is Screen Time wrong?</a> covers more cases where the total itself looks off.</p>
 <h2>Common questions</h2>
 <h3>Do category totals add up to the total?</h3>
 <p>Not always. An app sits in one category, but websites and system time are handled differently, so the categories don't have to sum to the device total.</p>
 <h3>Why does my weekly average not match the days I see?</h3>
 <p>The daily average is the week's total divided by the days of that week counted so far. A week with a very heavy day or a missing day will look off compared with "normal" days. See <a href="/average-screen-time/">average Screen Time</a>.</p>
+<h3>Why are my pickups high when my total is low?</h3>
+<p>A pickup counts when you wake and look at the phone, even just to check the time or a notification. Many short checks can mean high pickups with little total time. See <a href="/iphone-pickups/">iPhone pickups</a>.</p>
 <h3>Which number should I trust?</h3>
 <p>Use the device total for "how long was I on my phone" and the app list for "where did it go". Just don't expect them to sum exactly.</p>
 <h2>Where Screen Time History helps</h2>
@@ -177,7 +194,6 @@ nav.crumbs { font-size: small; }
 <nav>
 <h2>Related questions</h2>
 <ul>
-<li><a href="/screen-time-wrong/">Is Screen Time wrong? Why your total looks too high or low</a></li>
 <li><a href="/screen-time-by-app/">How to see Screen Time by app on iPhone and Mac</a></li>
 <li><a href="/screen-time-not-showing-apps/">Screen Time not showing apps? Why apps are missing and how to fix it</a></li>
 <li><a href="/average-screen-time/">How to see your average Screen Time on iPhone and Mac</a></li>

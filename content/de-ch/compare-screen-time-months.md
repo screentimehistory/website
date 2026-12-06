@@ -32,7 +32,7 @@ Auch ohne Aufzeichnungen kannst du die Wochen vergleichen, die Apple noch hat:
 - Notiere den Tagesdurchschnitt jeder Woche.
 - Vergleich die zwei jüngsten Wochen mit den zwei ältesten.
 
-Das entspricht ungefähr «dieser Monat gegen das Ende des letzten Monats», weiter geht es nicht. Siehe [wie weit die Bildschirmzeit zurückreicht](/how-far-back-does-screen-time-go/).
+Das entspricht ungefähr «dieser Monat gegen das Ende des letzten Monats», weiter geht es nicht. Siehe [wie weit die Bildschirmzeit zurückreicht](/see-screen-time-from-months-ago/).
 
 ## Einzelne Apps über Monate vergleichen
 

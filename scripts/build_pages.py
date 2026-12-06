@@ -69,6 +69,8 @@ LANG = {c: {"code": c, "hreflang": h, "name": n, "dir": d} for c, h, n, d in LAN
 # names that already exist at the site root (or are reserved), so no slug may use them
 RESERVED = {"faq", "assets", "download", "privacy", "index", "api", "sitemap", "llms", "robots",
             "appcast", "favicon", "apple-touch-icon"} | set(LANG)
+# English pages merged into a sibling (EN 301s to it); their translations stay live where that language has no sibling
+MERGED_EN = {"share-across-devices-not-working", "screen-time-wrong", "weekly-screen-time-report", "screen-time-not-showing"}
 KNOWN_SLUGS = set()  # every concept id in content/themes.json (filled in main)
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 REQUIRED = ("title", "description", "question", "updated")
@@ -157,7 +159,7 @@ def load_pages():
     for lang in pages:
         if lang != "en":
             for slug in pages[lang]:
-                if slug not in pages.get("en", {}):
+                if slug not in pages.get("en", {}) and slug not in MERGED_EN:
                     die("%s/%s.md has no English original (slugs are shared concept ids)" % (lang, slug))
     return pages
 
@@ -182,7 +184,7 @@ def local_link(url):
     translated page when it exists, otherwise they stay on the English page."""
     m = re.match(r"^/([a-z0-9-]+)/?(#.*)?$", url)
     lang = LINK_CTX["lang"]
-    if lang != "en" and m and m.group(1) in LINK_CTX["en"]:
+    if lang != "en" and m and (m.group(1) in LINK_CTX["en"] or m.group(1) in LINK_CTX["have"]):
         if m.group(1) in LINK_CTX["have"]:
             return page_path(lang, m.group(1)) + (m.group(2) or "")
         return page_path("en", m.group(1)) + (m.group(2) or "")

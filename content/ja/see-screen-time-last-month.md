@@ -3,7 +3,7 @@ title: 先月のスクリーンタイムを見る方法
 description: スクリーンタイムに月の表示はありませんが、約4週間分は残っています。iPhoneやMacで週ごとの合計を足せば、古すぎなければ先月の使用時間がわかります。
 question: 先月のスクリーンタイムを見るには？
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **月の表示はないので、週ごとの合計を足し合わせます。** Appleのスクリーンタイムには日と週の表示しかなく、残っているのはおおむね直近4週間分です。「先月」が直近30日のことなら、週ごとの合計から計算できます。数週間以上前に終わったカレンダー上の月のことなら、その月の前半はおそらくもう削除されています。

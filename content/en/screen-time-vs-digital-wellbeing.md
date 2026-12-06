@@ -3,7 +3,7 @@ title: Apple Screen Time vs Google Digital Wellbeing: differences
 description: Apple Screen Time and Android's Digital Wellbeing both track usage and set limits. How they differ on reports, limits, history length, other devices and third-party apps.
 question: What is the difference between Screen Time and Digital Wellbeing?
 updated: 2026-12-02
-related: digital-wellbeing-iphone, free-screen-time-app, screen-time-limits-vs-tracking, how-far-back-does-screen-time-go, see-child-screen-time-history, screen-time-tracker-app
+related: digital-wellbeing-iphone, free-screen-time-app, screen-time-limits-vs-tracking, see-screen-time-from-months-ago, see-child-screen-time-history, screen-time-tracker-app
 faq: true
 ---
 **They're the built-in answers of Apple and Google to the same question, and they cover the basics equally: time per app, unlocks or pickups, notifications and daily limits.** The real differences are elsewhere. Apple's Screen Time combines iPhone, iPad and Mac in one report and adds pickup details; Android's app timers are firmer for adults; and Android lets third-party apps read usage statistics, while iOS keeps Screen Time data closed to other apps. Neither keeps long history or exports a report.
@@ -47,7 +47,7 @@ This is why Android has many detailed tracker apps and iPhone mostly has blocker
 
 ### History
 
-Neither is a long-term archive. Apple keeps about four weeks ([how far back](/how-far-back-does-screen-time-go/)); Digital Wellbeing focuses on recent days. For a monthly or yearly view, you need to save the data yourself or use another tool.
+Neither is a long-term archive. Apple keeps about four weeks ([how far back](/see-screen-time-from-months-ago/)); Digital Wellbeing focuses on recent days. For a monthly or yearly view, you need to save the data yourself or use another tool.
 
 ## Mixed iPhone and Android households
 

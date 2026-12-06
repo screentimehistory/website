@@ -3,7 +3,7 @@ title: Se skärmtidshistorik på Mac
 description: På Mac finns historiken i Systeminställningar > Skärmtid > App- och webbplatsaktivitet. Välj datum i popupmenyn. Historiken går ungefär fyra veckor bakåt.
 question: Hur ser jag min skärmtidshistorik på Mac?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **Öppna Systeminställningar > Skärmtid > App- och webbplatsaktivitet och gå bakåt med pilarna eller datumpopupmenyn.** Du kan se enskilda dagar eller hela veckor, för bara Mac eller för alla dina enheter. Historiken går bara ungefär fyra veckor bakåt. Äldre dagar raderas av macOS och det finns ingen inställning, export eller iCloud-kopia som behåller dem längre.
@@ -23,7 +23,7 @@ Om din iPhone saknas i popupmenyn **Enhet** aktiverar du **Dela mellan enheter**
 
 ## Hur långt bakåt historiken går och varför
 
-Apple anger ingen siffra, men Mac-rapporten sparar ungefär samma fyra veckor som iPhone. När en dag blir för gammal försvinner den både från Systeminställningar och den bakomliggande databasen. Det finns ingen månads- eller årsvy. Frågor som ”hur mycket använde jag min Mac i mars?” kan därför inte besvaras med enbart Apples rapport. Läs mer om [hur långt bakåt Skärmtid går](/how-far-back-does-screen-time-go/).
+Apple anger ingen siffra, men Mac-rapporten sparar ungefär samma fyra veckor som iPhone. När en dag blir för gammal försvinner den både från Systeminställningar och den bakomliggande databasen. Det finns ingen månads- eller årsvy. Frågor som ”hur mycket använde jag min Mac i mars?” kan därför inte besvaras med enbart Apples rapport. Läs mer om [hur långt bakåt Skärmtid går](/see-screen-time-from-months-ago/).
 
 ## Var historiken finns på disken
 

@@ -35,7 +35,7 @@ faq: true
 
 - **Gri tonlar varsayılan olarak uyku vaktine bağlı değildir.** Zamanlamaya bağlamak isterseniz Kestirmeler uygulamasıyla otomatikleştirebilirsiniz.
 - **Yetişkinler için sınırlar esnektir.** Android'de uygulama zamanlayıcısı dolduğunda uygulama kapanır, simgesi gece yarısına kadar soluklaşır. iPhone'da Ekran Süresi parolasını başka biri belirlemediyse dokunarak sınırı yok sayabilirsiniz.
-- **Geçmiş yaklaşık dört haftadır.** Daha eski günler silinir. [Ekran Süresi ne kadar geriye gider?](/how-far-back-does-screen-time-go/) sayfasına bakın.
+- **Geçmiş yaklaşık dört haftadır.** Daha eski günler silinir. [Ekran Süresi ne kadar geriye gider?](/see-screen-time-from-months-ago/) sayfasına bakın.
 - **Üçüncü taraf takip uygulamaları farklı çalışır.** Android uygulamalarına kullanım istatistiklerine erişim izni verilebilir; iPhone uygulamaları Ekran Süresi geçmişini okuyamaz, yalnızca kurulumdan itibaren takip edebilir. Ayrıntılar: [iPhone'da StayFree](/stayfree-iphone-alternative/).
 - **Mac de sayılır.** **Tüm Aygıtlarla Paylaş** açıkken rapor iPhone, iPad ve Mac'i birleştirir.
 

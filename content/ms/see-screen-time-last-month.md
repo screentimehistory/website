@@ -3,7 +3,7 @@ title: Cara melihat Masa Skrin bulan lalu
 description: Masa Skrin tiada paparan bulan tetapi menyimpan kira-kira empat minggu. Jumlahkan penggunaan mingguan pada iPhone atau Mac selagi data masih ada.
 question: Bagaimanakah saya melihat Masa Skrin bulan lalu?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Jumlahkan minggu-minggunya kerana tiada paparan bulan.** Masa Skrin Apple hanya memaparkan hari dan minggu, serta menyimpan kira-kira empat minggu terakhir. Jika “bulan lalu” bermaksud 30 hari lepas, anda boleh membina semulanya daripada jumlah mingguan. Jika maksudnya bulan kalendar yang berakhir lebih daripada beberapa minggu lalu, bahagian awal bulan itu mungkin sudah dipadamkan.

@@ -3,7 +3,7 @@ title: Bildschirmzeit von vor Monaten anschauen – was geht noch?
 description: Werte von vor zwei, drei oder sechs Monaten fehlen in Apples Bildschirmzeit: Sie speichert nur etwa vier Wochen. Suche nach eigenen alten Aufzeichnungen.
 question: Kann ich meine Bildschirmzeit von vor mehreren Monaten noch anschauen?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **In Apples Bildschirmzeit geht das nicht.** iPhone, iPad und Mac behalten nur ungefähr die letzten vier Wochen. Ältere Tage werden automatisch entfernt; weder eine Einstellung noch iCloud oder ein verstecktes Menü bringt Monate zurück. Du kannst aber prüfen, welche Wochen dein Gerät noch zeigt, nach eigenen Aufzeichnungen suchen und die Werte ab heute für später sichern.
@@ -41,7 +41,7 @@ Was nicht funktioniert: Ein altes iPhone-Backup stellt keine alten Bildschirmzei
 
 ## Weshalb Apple keinen längeren Verlauf zeigt
 
-Die Bildschirmzeit soll beantworten: «Wie läuft diese Woche im Vergleich zur letzten?» und nicht: «Was habe ich im März gemacht?» Die Daten werden auf jedem Gerät lokal gespeichert und mit zunehmendem Alter gelöscht. Apple nennt keine genaue Aufbewahrungsdauer, in der Praxis sind es aber auf jedem Gerät etwa vier Wochen. «Geräteübergreifend teilen» synchronisiert denselben Zeitraum zwischen deinen Geräten; es ist kein Archiv. Mehr dazu unter [Wie weit reicht die Bildschirmzeit zurück?](/how-far-back-does-screen-time-go/)
+Die Bildschirmzeit soll beantworten: «Wie läuft diese Woche im Vergleich zur letzten?» und nicht: «Was habe ich im März gemacht?» Die Daten werden auf jedem Gerät lokal gespeichert und mit zunehmendem Alter gelöscht. Apple nennt keine genaue Aufbewahrungsdauer, in der Praxis sind es aber auf jedem Gerät etwa vier Wochen. «Geräteübergreifend teilen» synchronisiert denselben Zeitraum zwischen deinen Geräten; es ist kein Archiv. Mehr dazu unter [Wie weit reicht die Bildschirmzeit zurück?](/see-screen-time-from-months-ago/)
 
 ## Häufige Fragen
 

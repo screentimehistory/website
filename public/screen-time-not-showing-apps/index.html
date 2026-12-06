@@ -32,7 +32,7 @@
  "description": "When Screen Time shows a total but no apps, or leaves some apps out, the list is usually cut off, filtered to another device or stuck. How to find the missing apps.",
  "inLanguage": "en",
  "url": "https://screentimehistory.com/screen-time-not-showing-apps/",
- "dateModified": "2026-12-02",
+ "dateModified": "2026-12-06",
  "step": [
   {
    "@type": "HowToStep",
@@ -114,8 +114,8 @@ nav.crumbs { font-size: small; }
 <main>
 <article>
 <h1>Screen Time not showing apps? Why apps are missing and how to fix it</h1>
-<p><small>Updated <time datetime="2026-12-02">2026-12-02</time></small></p>
-<p><b>Most of the time the apps are there but hidden by how the list is shown.</b> Screen Time lists only the top apps until you tap <b>Show More</b>, can be filtered to a single device, and groups some time under websites or system items instead of an app name. If the report shows a total but the app list is completely empty, reporting is usually stuck, and a restart and software update fix it. If the whole report is blank, start with <a href="/screen-time-not-showing/">Screen Time not showing</a> instead.</p>
+<p><small>Updated <time datetime="2026-12-06">2026-12-06</time></small></p>
+<p><b>Most of the time the apps are there but hidden by how the list is shown.</b> Screen Time lists only the top apps until you tap <b>Show More</b>, can be filtered to a single device, and groups some time under websites or system items instead of an app name. If the report shows a total but the app list is completely empty, reporting is usually stuck, and a restart and software update fix it. If the whole report is blank, start with <a href="/screen-time-not-showing-apps/">Screen Time not showing</a> instead.</p>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest"><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <h2>Find apps that seem to be missing</h2>
 <h3>On iPhone or iPad</h3>
@@ -134,7 +134,7 @@ nav.crumbs { font-size: small; }
 </ol>
 <h2>Why apps don't appear</h2>
 <h3>The list is cut off</h3>
-<p>Only the most-used apps show at first. An app you used for a few minutes may sit far down the list.</p>
+<p>Only the most-used apps show at first. An app you used for a few minutes may sit far down the list. An app won't appear for a day you didn't open it.</p>
 <h3>You're looking at another device</h3>
 <p>On a Mac showing your iPhone, or the other way round, the list only contains apps used on the selected device. Apps used on an iPad won't appear when the iPhone is selected.</p>
 <h3>The time went to a website or system screen</h3>
@@ -150,13 +150,20 @@ nav.crumbs { font-size: small; }
 <li><b>Update</b> via <b>Settings &gt; General &gt; Software Update</b> (Mac: <b>System Settings &gt; General &gt; Software Update</b>).</li>
 <li><b>Check that App &amp; Website Activity is on</b> in <b>Settings &gt; Screen Time</b>.</li>
 <li><b>Turn Share Across Devices off and on</b> if the missing apps are from another device.</li>
-<li>As a last resort, <b>turn App &amp; Website Activity off and on</b>. That deletes the device's Screen Time history and limits; see <a href="/screen-time-reset/">Why did my Screen Time reset?</a> before doing it.</li>
+<li>As a last resort, <b>turn App &amp; Website Activity off and on</b>. That deletes the device's Screen Time history and limits, so save screenshots first; see <a href="/screen-time-reset/">Why did my Screen Time reset?</a> before doing it.</li>
 </ol>
+<p>For a permanently blank report, other community suggestions include signing out of and back into the Apple Account, then <b>Settings &gt; General &gt; Transfer or Reset iPhone &gt; Reset &gt; Reset All Settings</b> as a final step. This resets settings, not your data. If the report stays empty, contact Apple Support.</p>
+<h2>If the whole report is blank</h2>
+<p>In <b>Settings &gt; Screen Time</b> (Mac: <b>System Settings &gt; Screen Time</b>), look for <b>Turn On App &amp; Website Activity</b>. If it is off, turn it on: recording only starts then, and a recent reset can also leave little data yet.</p>
+<p>Open <b>Daily Average</b> (on iOS 26 and earlier: <b>See All App &amp; Website Activity</b>) and switch between <b>Day</b> and <b>Week</b>; sometimes one view loads when the other doesn't. On Mac, open <b>App &amp; Website Activity</b> and check the <b>Device</b> menu. Restart, update, then wait a few minutes unlocked and on Wi-Fi before checking again. If only today is empty, see <a href="/screen-time-not-updating/">Screen Time not updating</a>.</p>
+<p>An iPhone missing from the Mac's <b>Device</b> menu needs <b>Share Across Devices</b> enabled on both devices, with the same Apple Account. If Screen Time itself is missing from Settings, a work or school organization may restrict it; a child account's options also depend on the family organizer.</p>
 <h2>Apps missing when you set a limit</h2>
 <p>When you add a time allowance (App Limit on iOS 26 and earlier), the picker shows categories and the apps installed on that device. An app only installed on another device won't appear there. Install it first, or set the limit on the device where it's installed.</p>
 <h2>Common questions</h2>
 <h3>Why do I see "Other" instead of app names?</h3>
-<p>Some usage isn't tied to a recognisable app. If "Other" keeps growing for no reason, it's a known bug: restart and update. See <a href="/screen-time-wrong/">Is Screen Time wrong?</a>.</p>
+<p>Some usage isn't tied to a recognisable app. If "Other" keeps growing for no reason, it's a known bug: restart and update. See <a href="/screen-time-not-adding-up/">Is Screen Time wrong?</a>.</p>
+<h3>Why is a child's report missing on the parent's device?</h3>
+<p>Family reports need the child's device online, signed in to their own Apple Account and running a recent iOS. Community suggestions include restarting the child's device or turning its <b>App &amp; Website Activity</b> off and on. The latter clears the child's history on that device; these are community suggestions, not official Apple fixes.</p>
 <h3>Can I see apps from a week ago?</h3>
 <p>Yes, for about four weeks. Tap back in <b>Week</b> or <b>Day</b> view. Older days are deleted by Apple.</p>
 <h2>Where Screen Time History helps</h2>
@@ -170,7 +177,6 @@ nav.crumbs { font-size: small; }
 <nav>
 <h2>Related questions</h2>
 <ul>
-<li><a href="/screen-time-not-showing/">Screen Time not showing data on iPhone or Mac? How to fix it</a></li>
 <li><a href="/screen-time-by-app/">How to see Screen Time by app on iPhone and Mac</a></li>
 <li><a href="/screen-time-not-adding-up/">Why doesn&#x27;t my Screen Time add up? App times vs. the total</a></li>
 <li><a href="/screen-time-not-updating/">Screen Time not updating? Why totals get stuck and how to fix it</a></li>

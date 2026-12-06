@@ -3,7 +3,7 @@ title: Mac'te knowledgeC.db ve Ekran Süresi verileri
 description: knowledgeC.db, Ekran Süresi'nin arkasındaki uygulama kullanımını tutan macOS SQLite veritabanıdır. Nerede durur, nasıl okunur, neden birkaç hafta tutar?
 question: knowledgeC.db nedir ve Ekran Süresi verilerini oradan nasıl okurum?
 updated: 2026-12-01
-related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, how-far-back-does-screen-time-go, keep-screen-time-history-forever
+related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, see-screen-time-from-months-ago, keep-screen-time-history-forever
 faq: true
 ---
 **knowledgeC.db, macOS'in hangi uygulamanın ne zaman kullanıldığı gibi etkinlikleri kaydettiği bir SQLite veritabanıdır.** Kullanıcıya ait kopyası `~/Library/Application Support/Knowledge/knowledgeC.db` konumundadır ve Ekran Süresi'nin veri kaynaklarından biridir. Terminal'e Tam Disk Erişimi verdikten sonra yerleşik `sqlite3` aracıyla, tercihen bir kopyası üzerinde okuyabilirsiniz. Belgelenmemiştir, Ekran Süresi raporuyla aşağı yukarı aynı dört haftayı kapsar ve yeni macOS sürümlerinde kullanım verilerinin çoğu Biome adlı daha yeni bir depoya taşınmıştır.

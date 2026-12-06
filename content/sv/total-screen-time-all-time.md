@@ -3,7 +3,7 @@ title: Se din totala skärmtid genom tiderna
 description: Apples Skärmtid har ingen totalsumma för all tid, bara ungefär fyra veckor. Uppskatta från ditt dagliga genomsnitt eller börja spara en löpande summa nu.
 question: Hur ser jag min totala skärmtid genom tiderna?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **Skärmtid har ingen totalsumma för all tid.** Den största summan Apple visar är en veckas total, och rapporten går bara ungefär fyra veckor bakåt. Din sammanlagda användning genom livet har aldrig sparats någonstans där du kan komma åt den. Du kan uppskatta den utifrån ditt dagliga genomsnitt eller börja spara en löpande summa från i dag, så att siffran med tiden bygger på verkliga uppgifter.
@@ -31,7 +31,7 @@ Vill du ha uppskattningen per enhet gör du den separat för iPhone och Mac och 
 
 ## Varför det inte finns en livstidsräknare
 
-Skärmtid lagrar användning per enhet i lokala systemdatabaser och tar bort äldre poster efter ungefär fyra veckor. Funktionen är byggd för kortsiktig överblick och gränser, inte långsiktig statistik. Apple summerar inget äldre, och Dela mellan enheter synkar bara samma senaste period. Läs mer om [hur långt bakåt Skärmtid går](/how-far-back-does-screen-time-go/).
+Skärmtid lagrar användning per enhet i lokala systemdatabaser och tar bort äldre poster efter ungefär fyra veckor. Funktionen är byggd för kortsiktig överblick och gränser, inte långsiktig statistik. Apple summerar inget äldre, och Dela mellan enheter synkar bara samma senaste period. Läs mer om [hur långt bakåt Skärmtid går](/see-screen-time-from-months-ago/).
 
 ## Börja spara en riktig löpande summa
 

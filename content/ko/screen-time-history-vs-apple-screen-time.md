@@ -3,7 +3,7 @@ title: Screen Time History와 Apple 스크린 타임 차이
 description: Apple 스크린 타임은 약 4주의 기록과 앱 제한·자녀 보호 기능을 제공합니다. Screen Time History는 설치일부터 매일 기록을 보관하는 Mac 앱으로, 월별·연도별 보기와 내보내기를 지원하지만 제한 기능은 없습니다. Apple이 기록한 데이터를 읽으므로 함께 사용합니다.
 question: Screen Time History와 Apple 스크린 타임은 무엇이 다른가요?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **역할이 다르며 함께 사용하는 도구입니다.** Apple 스크린 타임은 사용량을 측정하고 제어합니다. 허용 시간, 스크린 타임 시간 지정(iOS 26 이전 버전: 앱 시간 제한과 다운타임), 커뮤니케이션 제한, 자녀 보호 기능이 있지만 최근 약 4주만 보여 줍니다. Screen Time History는 같은 데이터를 읽어 보관하는 Mac 앱으로, 나중에 월별·연도별로 볼 수 있지만 자체 제어 기능은 없습니다. Apple 스크린 타임에 의존하므로 대부분 함께 켜 두고 사용합니다.

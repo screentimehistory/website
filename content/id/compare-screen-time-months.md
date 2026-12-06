@@ -32,7 +32,7 @@ Meski belum punya catatan, Anda masih bisa membandingkan minggu-minggu yang data
 - Catat rata-rata harian tiap minggu.
 - Bandingkan dua minggu terbaru dengan dua minggu terlama.
 
-Kira-kira ini membandingkan “bulan ini dengan akhir bulan lalu”, tetapi tidak bisa lebih jauh. Lihat [batas riwayat Durasi Layar](/how-far-back-does-screen-time-go/).
+Kira-kira ini membandingkan “bulan ini dengan akhir bulan lalu”, tetapi tidak bisa lebih jauh. Lihat [batas riwayat Durasi Layar](/see-screen-time-from-months-ago/).
 
 ## Membandingkan app tertentu antarbulan
 

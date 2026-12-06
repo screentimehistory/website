@@ -3,7 +3,7 @@ title: How to see Screen Time per app on a Mac
 description: On a Mac, open System Settings > Screen Time > App & Website Activity, choose Show Apps below the chart and select an app to see its time for a day or week.
 question: How do I see how much time I spend on each app on my Mac?
 updated: 2026-12-02
-related: screen-time-by-app, how-to-check-screen-time-on-mac, screen-time-categories, export-screen-time-data-mac, screen-time-wrong, mac-screen-time-history
+related: screen-time-by-app, how-to-check-screen-time-on-mac, screen-time-categories, export-screen-time-data-mac, screen-time-not-adding-up, mac-screen-time-history
 schema: howto
 ---
 **Open System Settings > Screen Time > App & Website Activity and look at the list under the chart.** Choose **Show Apps** in the pop-up menu below the chart and every app you used is listed with its time, longest first. Select one app and the chart shows only that app, so you can see when you used it and how much on each day of the week.
@@ -39,7 +39,7 @@ Switch the **Device** pop-up menu between **This Mac** and your iPhone with the 
 
 ## Why an app's number may look wrong
 
-- **The app was in front while you were away.** Screen Time counts the app you're actively using; an app left open in front of an idle screen can add time until the display sleeps. See [why Screen Time can be wrong](/screen-time-wrong/).
+- **The app was in front while you were away.** Screen Time counts the app you're actively using; an app left open in front of an idle screen can add time until the display sleeps. See [why Screen Time can be wrong](/screen-time-not-adding-up/).
 - **You're looking at All Devices.** The same app on iPhone and Mac is added together.
 - **Another user account.** Screen Time on a Mac is per user. If you use two macOS accounts, each has its own report.
 - **The app is missing.** If an app never appears, see [Screen Time not showing apps](/screen-time-not-showing-apps/).

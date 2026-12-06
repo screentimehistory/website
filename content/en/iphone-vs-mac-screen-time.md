@@ -3,7 +3,7 @@ title: iPhone vs Mac Screen Time: how to see each one separately
 description: Screen Time can combine iPhone and Mac. Pick one device in the Device menu to separate them, and read the two numbers differently: phone time and computer time mean different things.
 question: How do I see my iPhone and Mac Screen Time separately?
 updated: 2026-12-02
-related: total-screen-time-all-devices, share-across-devices-not-working, mac-screen-time-by-app, how-to-check-screen-time-on-mac, screen-time-not-adding-up
+related: total-screen-time-all-devices, screen-time-not-syncing, mac-screen-time-by-app, how-to-check-screen-time-on-mac, screen-time-not-adding-up
 faq: true
 ---
 **Use the device selector instead of All Devices.** On a Mac, open **System Settings > Screen Time > App & Website Activity** and choose your Mac or your iPhone in the **Device** pop-up menu. On iPhone, tap **Devices** at the top of the activity screen and pick one. If you'd rather each device only ever shows its own usage, turn off **Share Across Devices** on that device.
@@ -41,7 +41,7 @@ A 4-hour iPhone day and a 9-hour Mac day aren't comparable at face value.
 
 ### Why is my Mac screen time higher than my iPhone?
 
-Usually because a workday happens on the Mac, and the Mac counts the app in front for as long as you're using the computer. That's normal. If the number seems too high even for a workday, check for an app left in front while you were away; see [why Screen Time can be wrong](/screen-time-wrong/).
+Usually because a workday happens on the Mac, and the Mac counts the app in front for as long as you're using the computer. That's normal. If the number seems too high even for a workday, check for an app left in front while you were away; see [why Screen Time can be wrong](/screen-time-not-adding-up/).
 
 ### Why does my iPhone show my Mac's apps?
 

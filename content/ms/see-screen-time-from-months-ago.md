@@ -3,7 +3,7 @@ title: Bolehkah saya melihat Masa Skrin beberapa bulan lalu?
 description: Tidak. Masa Skrin Apple hanya menyimpan kira-kira empat minggu; data dua, tiga atau enam bulan lalu sudah tiada. Semak rekod lain dan mula menyimpan.
 question: Bagaimanakah saya melihat Masa Skrin beberapa bulan lalu?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **Tidak boleh, sekurang-kurangnya bukan dalam Masa Skrin Apple.** iPhone, iPad dan Mac menyimpan kira-kira empat minggu penggunaan terakhir, dan hari yang lebih lama dipadamkan secara automatik. Tiada seting, pilihan iCloud atau menu tersembunyi yang mengembalikan data beberapa bulan lalu. Yang boleh anda lakukan ialah menyemak sejauh mana sejarah masih ada pada peranti, mencari rekod yang anda buat sendiri dan mula menyimpan sejarah mulai hari ini.
@@ -41,7 +41,7 @@ Perkara yang tidak berkesan: memulihkan sandaran iPhone lama tidak memulihkan la
 
 ## Mengapa ia berfungsi begini
 
-Masa Skrin direka untuk menjawab “bagaimana penggunaan saya minggu ini berbanding minggu lalu”, bukan “apa yang saya lakukan pada bulan Mac”. Data disimpan secara setempat pada setiap peranti dan dibuang apabila terlalu lama. Apple tidak menerbitkan tempoh penyimpanan yang tepat, tetapi dalam penggunaan sebenar ia kira-kira empat minggu pada setiap peranti. Kongsi Merentas Peranti menyegerakkan tempoh yang sama antara peranti; ia bukan arkib. Untuk butiran, lihat [sejauh mana sejarah Masa Skrin boleh dilihat](/how-far-back-does-screen-time-go/).
+Masa Skrin direka untuk menjawab “bagaimana penggunaan saya minggu ini berbanding minggu lalu”, bukan “apa yang saya lakukan pada bulan Mac”. Data disimpan secara setempat pada setiap peranti dan dibuang apabila terlalu lama. Apple tidak menerbitkan tempoh penyimpanan yang tepat, tetapi dalam penggunaan sebenar ia kira-kira empat minggu pada setiap peranti. Kongsi Merentas Peranti menyegerakkan tempoh yang sama antara peranti; ia bukan arkib. Untuk butiran, lihat [sejauh mana sejarah Masa Skrin boleh dilihat](/see-screen-time-from-months-ago/).
 
 ## Soalan lazim
 

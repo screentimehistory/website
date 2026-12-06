@@ -3,7 +3,7 @@ title: 아이폰·Mac 1년 스크린타임 확인하는 법
 description: Apple 스크린 타임은 연도별 보기가 없고 약 4주만 보관하므로 연간 합계를 확인할 수 없습니다. 현재 일일 평균으로 대략 추정하거나 지금부터 주별 기록을 모아 실제 합계를 만들 수 있습니다. 이미 삭제된 달은 복원할 수 없으며 iCloud도 장기 보관소는 아닙니다.
 question: 한 해 전체 스크린타임을 볼 수 있나요?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Apple 스크린 타임에서는 볼 수 없습니다.** 아이폰, 아이패드, Mac에는 **일**과 **주** 보기만 있고 오래된 날짜는 약 4주 뒤 삭제됩니다. 연말 돌아보기나 연간 합계도 없고 이전 달을 복원할 수도 없습니다. 현재 평균으로 연간 수치를 추정하거나, 지금부터 기록해 내년에는 실제 수치를 얻을 수 있습니다.

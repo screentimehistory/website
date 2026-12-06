@@ -3,7 +3,7 @@ title: Is there a monthly Screen Time report on iPhone?
 description: No. Apple's Screen Time only has Day and Week views, no monthly report. You can add up four or five weekly totals before they expire, or keep a log.
 question: How do I see my monthly Screen Time on iPhone?
 updated: 2026-12-01
-related: see-screen-time-last-month, weekly-screen-time-report, compare-screen-time-months, yearly-screen-time, keep-screen-time-history-forever
+related: see-screen-time-last-month, screen-time-weekly-report-notification, compare-screen-time-months, yearly-screen-time, keep-screen-time-history-forever
 schema: howto
 ---
 **No, Apple doesn't make a monthly report.** Screen Time on iPhone, iPad and Mac only has **Day** and **Week** views, and it keeps about four weeks. To get a monthly number you have to build it yourself from the weekly or daily totals, and you have to do it before the oldest weeks drop off.

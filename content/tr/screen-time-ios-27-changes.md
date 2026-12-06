@@ -54,7 +54,7 @@ Ekran Süresi, günlük ortalamanızı ve en çok kullandığınız uygulamalar�
 
 ## Neler değişmedi?
 
-- **Geçmişin uzunluğu.** Hâlâ aylık veya yıllık görünüm yok; [Ekran Süresi ne kadar geriye gider?](/how-far-back-does-screen-time-go/) sayfasına bakın.
+- **Geçmişin uzunluğu.** Hâlâ aylık veya yıllık görünüm yok; [Ekran Süresi ne kadar geriye gider?](/see-screen-time-from-months-ago/) sayfasına bakın.
 - **Yetişkinlerin kendilerine koyduğu sınırlar.** TechRadar ve diğer yayınların yorumları, kendi parolasını bilen bir yetişkinin sınırları hâlâ kolayca aşabildiğini belirtiyor ([TechRadar](https://techradar.com/phones/ios/ios-27s-screen-time-update-looks-impressive-but-it-didnt-wow-me-like-android-17s-pause-point)).
 - **Apple TV.** tvOS'te hâlâ yalnızca Sınırlamalar var; [Apple TV'de Ekran Süresi](/screen-time-apple-tv/) sayfasına bakın.
 

@@ -3,7 +3,7 @@ title: Gesamte Bildschirmzeit seit dem ersten Tag: Gibt es einen Zähler?
 description: Einen Zähler für die gesamte Bildschirmzeit gibt es bei Apple nicht. Du kannst den Wert aus deinem Tagesdurchschnitt schätzen oder ab heute selber summieren.
 question: Kann ich meine gesamte bisherige Bildschirmzeit irgendwo sehen?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **Eine Gesamtsumme seit dem ersten Tag zeigt Apples Bildschirmzeit nicht.** Der grösste angezeigte Zeitraum ist eine Woche, und der Verlauf reicht nur ungefähr vier Wochen zurück. Die gesamte bisherige Nutzung wurde nie an einem Ort gespeichert, auf den du zugreifen kannst. Du kannst sie anhand deines Tagesdurchschnitts schätzen. Oder du beginnst heute, die Werte laufend zu addieren, damit mit der Zeit eine tatsächlich gemessene Summe entsteht.
@@ -31,7 +31,7 @@ Möchtest du die Schätzung pro Gerät, rechne getrennt für iPhone und Mac und 
 
 ## Weshalb Apple keinen Gesamtzähler führt
 
-Die Bildschirmzeit speichert Nutzung pro Gerät in lokalen Systemdatenbanken und entfernt alte Einträge nach etwa vier Wochen. Sie ist für kurzfristigen Überblick und Limits gedacht, nicht für Langzeitstatistiken. Apple summiert nichts Älteres, und «Geräteübergreifend teilen» synchronisiert nur denselben aktuellen Zeitraum. Mehr dazu unter [Wie weit reicht die Bildschirmzeit zurück?](/how-far-back-does-screen-time-go/)
+Die Bildschirmzeit speichert Nutzung pro Gerät in lokalen Systemdatenbanken und entfernt alte Einträge nach etwa vier Wochen. Sie ist für kurzfristigen Überblick und Limits gedacht, nicht für Langzeitstatistiken. Apple summiert nichts Älteres, und «Geräteübergreifend teilen» synchronisiert nur denselben aktuellen Zeitraum. Mehr dazu unter [Wie weit reicht die Bildschirmzeit zurück?](/see-screen-time-from-months-ago/)
 
 ## Ab heute eine gemessene Gesamtsumme aufbauen
 

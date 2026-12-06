@@ -32,7 +32,7 @@ Anche senza un registro, puoi confrontare le settimane ancora disponibili:
 - Annota la media giornaliera di ciascuna.
 - Confronta le due settimane più recenti con le due più vecchie.
 
-È all’incirca un confronto tra «questo mese e la fine del mese scorso», ma non puoi andare oltre. Vedi [quanto indietro arriva Tempo di utilizzo](/how-far-back-does-screen-time-go/).
+È all’incirca un confronto tra «questo mese e la fine del mese scorso», ma non puoi andare oltre. Vedi [quanto indietro arriva Tempo di utilizzo](/see-screen-time-from-months-ago/).
 
 ## Confrontare le singole app tra un mese e l’altro
 

@@ -3,7 +3,7 @@ title: Screen Time History ile Apple Ekran Süresi arasındaki fark
 description: Apple'ın Ekran Süresi yaklaşık dört haftayı saklar, sınır ve ebeveyn denetimi sunar. Screen Time History yüklemeden beri her günü saklar, denetim içermez.
 question: Screen Time History ile Apple'ın Ekran Süresi arasındaki fark nedir?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **Farklı işler yaparlar ve birlikte çalışırlar.** Apple'ın Ekran Süresi kullanımınızı ölçer ve onu denetlemenizi sağlar: Süre İzinleri ve Ekran Süresi Zamanlaması (iOS 26 ve öncesinde Uygulama Sınırları ve Atıl Süre), iletişim sınırları ve ebeveyn denetimleri; ama yalnızca son dört hafta kadarını gösterir. Screen Time History ise aynı Ekran Süresi verisini okuyup saklayan bir Mac uygulamasıdır; böylece aylar ve yıllar sonra da geriye bakabilirsiniz. Kendine ait bir denetimi yoktur. Kullananların çoğu Apple'ın Ekran Süresi'ni açık tutar, çünkü Screen Time History ona bağlıdır.

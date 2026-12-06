@@ -3,7 +3,7 @@ title: knowledgeC.db et Temps d’écran sur Mac, comment ça marche ?
 description: knowledgeC.db enregistre l’usage des apps sur Mac pour Temps d’écran. Voici où la trouver, comment la lire sans risque et pourquoi elle garde si peu de données.
 question: Qu’est-ce que knowledgeC.db et comment y lire les données de Temps d’écran ?
 updated: 2026-12-01
-related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, how-far-back-does-screen-time-go, keep-screen-time-history-forever
+related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, see-screen-time-from-months-ago, keep-screen-time-history-forever
 faq: true
 ---
 **knowledgeC.db est une base SQLite où macOS enregistre des activités, notamment l’app utilisée et le moment de son utilisation.** La copie propre à ton compte se trouve dans `~/Library/Application Support/Knowledge/knowledgeC.db`. C’est l’une des sources de Temps d’écran. Tu peux la lire avec l’outil intégré `sqlite3`, après avoir accordé l’accès complet au disque à Terminal, de préférence en travaillant sur une copie. Elle n’est pas documentée et couvre à peu près les mêmes quatre semaines que le rapport Temps d’écran. Sur les versions récentes de macOS, une grande partie des données d’utilisation a été déplacée vers un nouveau système de stockage appelé Biome.

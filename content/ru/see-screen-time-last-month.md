@@ -3,7 +3,7 @@ title: Как посмотреть экранное время за прошлы
 description: Месячного отчета нет, но Экранное время хранит около четырех недель. Сложите недельные итоги на iPhone или Mac, пока нужные дни еще не удалены.
 question: Как узнать свое экранное время за прошлый месяц?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Сложите недели: отчета за месяц нет.** Экранное время Apple показывает только дни и недели и хранит примерно последние четыре недели. Если под «прошлым месяцем» вы имеете в виду последние 30 дней, его можно собрать из недельных итогов. Если это календарный месяц, закончившийся больше нескольких недель назад, начало, скорее всего, уже удалено.

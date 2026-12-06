@@ -3,7 +3,7 @@ title: iPhoneのスクリーンタイムの見方（iOS 27・iOS 26）
 description: iPhoneのスクリーンタイムは「設定 > スクリーンタイム > 1日の平均」から確認できます。今日・今週の合計、アプリ別の時間、持ち上げ/再開、通知を見る手順を解説。iOS 26以前との表示の違い、ほかのデバイスの切り替え、レポートが出ないときの確認点も紹介します。
 question: iPhoneでスクリーンタイムを確認するには?
 updated: 2026-12-02
-related: see-average-screen-time-iphone, see-screen-time-yesterday, most-used-apps-iphone, screen-time-widget-iphone, what-is-screen-time, screen-time-not-showing
+related: see-average-screen-time-iphone, see-screen-time-yesterday, screen-time-by-app, screen-time-widget-iphone, what-is-screen-time, screen-time-not-showing-apps
 schema: howto
 ---
 **「設定」を開き、「スクリーンタイム」から「1日の平均」をタップします**（iOS 26以前は **すべてのアプリとWebサイトのアクティビティを確認する**）。今日なら **日**、過去7日間なら **週** を選び、下へスクロールするとアプリ別の時間、持ち上げ/再開、通知がわかります。レポートが出ない場合は「アプリとウェブサイトのアクティビティ」がオフなので、先にオンにする必要があります。
@@ -22,7 +22,7 @@ Appleの [iOS 27用iPhoneユーザガイド](https://support.apple.com/guide/iph
 
 ## アプリごとの時間を見る
 
-グラフの下には、よく使ったアプリとウェブサイトが並んでいます。**さらに表示**（表記はバージョンによって異なることがあります）で全件を表示し、アプリをタップすると、日ごとの使用時間、持ち上げ/再開、通知がわかります。グラフの上の **SNS** などのカテゴリをタップすると、一覧を絞り込めます。詳しくは [iPhoneでよく使うアプリ](/most-used-apps-iphone/) と [アプリ別のスクリーンタイム](/screen-time-by-app/) を参照してください。
+グラフの下には、よく使ったアプリとウェブサイトが並んでいます。**さらに表示**（表記はバージョンによって異なることがあります）で全件を表示し、アプリをタップすると、日ごとの使用時間、持ち上げ/再開、通知がわかります。グラフの上の **SNS** などのカテゴリをタップすると、一覧を絞り込めます。詳しくは [iPhoneでよく使うアプリ](/screen-time-by-app/) と [アプリ別のスクリーンタイム](/screen-time-by-app/) を参照してください。
 
 ## 特定の日を見る
 
@@ -43,8 +43,8 @@ Appleの [iOS 27用iPhoneユーザガイド](https://support.apple.com/guide/iph
 
 ## レポートがないとき
 
-- **「アプリとウェブサイトのアクティビティをオンにする」が出る:** 記録がオフだったため、何も保存されていません。オンにすると、その時点からデータが蓄積されます。[iPhoneでスクリーンタイムを設定する方法](/set-up-screen-time-iphone/) を参照してください。
-- **レポートが空、または0になっている:** [スクリーンタイムが表示されないとき](/screen-time-not-showing/) を参照してください。
+- **「アプリとウェブサイトのアクティビティをオンにする」が出る:** 記録がオフだったため、何も保存されていません。オンにすると、その時点からデータが蓄積されます。[iPhoneでスクリーンタイムを設定する方法](/how-to-check-screen-time-iphone/) を参照してください。
+- **レポートが空、または0になっている:** [スクリーンタイムが表示されないとき](/screen-time-not-showing-apps/) を参照してください。
 - **数字が変わらなくなった:** [スクリーンタイムが更新されないとき](/screen-time-not-updating/) を参照してください。
 - **一部のアプリがない:** [スクリーンタイムにアプリが表示されないとき](/screen-time-not-showing-apps/) を参照してください。
 

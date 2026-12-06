@@ -54,7 +54,7 @@ Tiempo de uso se abre con un resumen del promedio diario y las apps más usadas.
 
 ## Lo que no ha cambiado
 
-- **La duración del historial.** Sigue sin haber vista mensual ni anual; consulta [cuánto historial guarda Tiempo de uso](/how-far-back-does-screen-time-go/).
+- **La duración del historial.** Sigue sin haber vista mensual ni anual; consulta [cuánto historial guarda Tiempo de uso](/see-screen-time-from-months-ago/).
 - **Los límites que se impone una persona adulta.** TechRadar y otros medios señalan que quien conoce su propio código sigue pudiendo saltarse los límites fácilmente ([TechRadar](https://techradar.com/phones/ios/ios-27s-screen-time-update-looks-impressive-but-it-didnt-wow-me-like-android-17s-pause-point)).
 - **Apple TV.** tvOS sigue teniendo solo restricciones; consulta [Tiempo de uso en Apple TV](/screen-time-apple-tv/).
 

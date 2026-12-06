@@ -3,7 +3,7 @@ title: 怎么查看上个月的屏幕使用时间？
 description: 屏幕使用时间没有月视图，但仍保留最近约四周，可以把各周总时长相加，跨月的周则切到每天，只统计属于目标月份的日期。若“上个月”指已结束的自然月，月初可能已经删除，最早一周也可能不完整。iPhone 和 Mac 的保留范围相近，换设备查看不会多出旧记录；以后想稳定统计月度数据，最好每周保存。
 question: 怎么查上个月一共用了多久手机？
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **把各周相加，因为没有月视图。** Apple 的屏幕使用时间只按天和周显示，大约保留最近四周。如果“上个月”指过去 30 天，可以用每周总数重新汇总。如果指一个结束于几周前的自然月，那个月较早的部分很可能已经删除。

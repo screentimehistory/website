@@ -3,7 +3,7 @@ title: Čas u obrazovky nezobrazuje data na iPhonu nebo Macu: co dělat
 description: Prázdný Čas u obrazovky bývá vypnutým měřením, špatným výběrem zařízení nebo zaseknutým přehledem. Ověřte nastavení, restartujte a aktualizujte.
 question: Proč Čas u obrazovky nic nezobrazuje?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **Nejdřív ověřte, že je zapnutá aktivita v aplikacích a na webových stránkách.** Pokud je vypnutá, Čas u obrazovky nic nezaznamenává a přehled zůstává prázdný. Je-li zapnutá, bývá příčinou prázdného přehledu nesprávně vybrané zařízení (na Macu), nedávné vynulování s malým množstvím nových dat nebo chyba, kterou vyřeší restart či aktualizace. Chybějící dny starší než přibližně čtyři týdny jsou normální: Apple je maže.

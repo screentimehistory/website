@@ -3,7 +3,7 @@ title: De ce s-a resetat Timp de utilizare și cum îl resetezi manual?
 description: Totalul zilnic revine la zero la miezul nopții, iar cel săptămânal la începutul săptămânii. Pierderea întregului istoric are alte cauze.
 question: De ce s-a resetat Timp de utilizare?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **De obicei este trecerea normală la o nouă zi sau săptămână.** Totalul pentru „azi” din Timp de utilizare pornește din nou la miezul nopții, iar vizualizarea săptămânală începe o săptămână nouă la fiecare șapte zile, deci revenirea la zero este de așteptat. Dacă a dispărut întregul istoric, ceva l-a șters: activitatea aplicațiilor și site-urilor web a fost dezactivată, contul Apple s-a schimbat sau dispozitivul a fost șters ori înlocuit. Dacă vrei să resetezi intenționat Timp de utilizare, dezactivarea și reactivarea activității aplicațiilor și site-urilor web face asta, dar șterge și istoricul de pe dispozitiv.
@@ -12,7 +12,7 @@ faq: true
 
 - **În fiecare zi la miezul nopții**, totalul zilei pornește de la zero. Ziua de ieri rămâne disponibilă în raport, în **Zi**.
 - **La fiecare săptămână nouă**, graficul săptămânal pornește gol și media zilnică este recalculată. Săptămâna trecută este la o apăsare înapoi.
-- **Zilele vechi** dispar după aproximativ patru săptămâni. Nu este o resetare, ci limita de păstrare Apple; vezi [cât istoric păstrează Timp de utilizare](/how-far-back-does-screen-time-go/).
+- **Zilele vechi** dispar după aproximativ patru săptămâni. Nu este o resetare, ci limita de păstrare Apple; vezi [cât istoric păstrează Timp de utilizare](/see-screen-time-from-months-ago/).
 
 Dacă ai trecut într-un alt fus orar, „miezul nopții” se mută odată cu tine, deci o zi poate părea mai scurtă sau mai lungă.
 
@@ -23,7 +23,7 @@ Dacă ai trecut într-un alt fus orar, „miezul nopții” se mută odată cu t
 - **Ștergerea dispozitivului sau configurarea unuia nou.** Timp de utilizare o ia de la capăt; utilizarea veche, în general, nu revine dintr-un backup.
 - **Schimbarea configurărilor de către un părinte sau organizator** pentru contul unui copil, în Partajare familială.
 
-Dacă s-a întâmplat una dintre acestea, zilele șterse nu pot fi restaurate. [De ce dispare istoricul Timp de utilizare](/screen-time-history-disappeared/) explică fiecare cauză.
+Dacă s-a întâmplat una dintre acestea, zilele șterse nu pot fi restaurate. [De ce dispare istoricul Timp de utilizare](/keep-screen-time-history-forever/) explică fiecare cauză.
 
 ## Cum resetezi intenționat Timp de utilizare
 

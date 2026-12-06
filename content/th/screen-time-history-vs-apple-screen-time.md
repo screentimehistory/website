@@ -3,7 +3,7 @@ title: Screen Time History ต่างจากเวลาหน้าจอ�
 description: เวลาหน้าจอของ Apple เก็บข้อมูลประมาณสี่สัปดาห์ พร้อมการจำกัดและการควบคุมโดยผู้ปกครอง ส่วน Screen Time History เก็บทุกวันตั้งแต่ติดตั้ง แต่ไม่มีตัวควบคุม
 question: Screen Time History กับเวลาหน้าจอของ Apple ต่างกันอย่างไร
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **ทั้งสองทำหน้าที่ต่างกัน และใช้ร่วมกันได้** เวลาหน้าจอของ Apple วัดการใช้งานและให้คุณควบคุมได้ ทั้งเวลาที่อนุญาตและกำหนดเวลาสำหรับเวลาหน้าจอ (การจำกัดการใช้แอปและเวลาไม่ใช้งานใน iOS 26 และก่อนหน้า) การจำกัดการสื่อสาร และการควบคุมโดยผู้ปกครอง แต่แสดงเพียงประมาณสี่สัปดาห์ล่าสุด Screen Time History เป็นแอป Mac ที่อ่านข้อมูลเวลาหน้าจอชุดเดียวกันแล้วเก็บไว้ให้ดูเป็นเดือนและปีในภายหลัง โดยไม่มีตัวควบคุมของตัวเอง คนที่ใช้แอปนี้ส่วนใหญ่ยังเปิดเวลาหน้าจอของ Apple ไว้ เพราะ Screen Time History ต้องอาศัยข้อมูลจากเวลาหน้าจอ

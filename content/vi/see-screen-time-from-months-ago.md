@@ -3,7 +3,7 @@ title: Có xem được Thời gian sử dụng từ nhiều tháng trước kh�
 description: Không. Thời gian sử dụng chỉ giữ khoảng bốn tuần, nên dữ liệu hai, ba hay sáu tháng trước đã mất. Bạn chỉ còn tìm bản ghi đã lưu từ trước.
 question: Làm sao để xem Thời gian sử dụng từ nhiều tháng trước?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **Không xem được, ít nhất là trong Thời gian sử dụng của Apple.** iPhone, iPad và Mac giữ khoảng bốn tuần sử dụng gần nhất, còn ngày cũ hơn bị xóa tự động. Không có cài đặt, tùy chọn iCloud hay menu ẩn nào lấy lại được dữ liệu từ nhiều tháng trước. Bạn có thể kiểm tra thiết bị còn xem được đến đâu, tìm những bản ghi tự lưu và bắt đầu giữ lịch sử từ hôm nay.
@@ -41,7 +41,7 @@ Những cách không hiệu quả: khôi phục bản sao lưu iPhone cũ không
 
 ## Vì sao tính năng hoạt động như vậy?
 
-Thời gian sử dụng được tạo để trả lời “tuần này so với tuần trước tôi thế nào?”, chứ không phải “tháng Ba tôi đã làm gì?”. Dữ liệu được lưu cục bộ trên mỗi thiết bị rồi dọn khi cũ đi. Apple không công bố thời hạn lưu chính xác, nhưng thực tế là khoảng bốn tuần trên mọi thiết bị. Chia sẻ trên các thiết bị đồng bộ cùng khoảng đó giữa các máy, không phải kho lưu trữ. Xem chi tiết tại [Thời gian sử dụng xem lại được bao lâu](/how-far-back-does-screen-time-go/).
+Thời gian sử dụng được tạo để trả lời “tuần này so với tuần trước tôi thế nào?”, chứ không phải “tháng Ba tôi đã làm gì?”. Dữ liệu được lưu cục bộ trên mỗi thiết bị rồi dọn khi cũ đi. Apple không công bố thời hạn lưu chính xác, nhưng thực tế là khoảng bốn tuần trên mọi thiết bị. Chia sẻ trên các thiết bị đồng bộ cùng khoảng đó giữa các máy, không phải kho lưu trữ. Xem chi tiết tại [Thời gian sử dụng xem lại được bao lâu](/see-screen-time-from-months-ago/).
 
 ## Câu hỏi thường gặp
 

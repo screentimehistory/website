@@ -3,7 +3,7 @@ title: 如何查看從以前到現在累計的螢幕使用總時間？
 description: Apple 的螢幕使用時間沒有歷來累計總數，最多顯示單週總時間，歷史也只保留約四週。你可以用最近幾週的每日平均乘以想涵蓋的天數，粗估一年或多年的使用量，但那不是實測資料。要有準確的長期總數，必須從現在起，在每週紀錄被刪除前保存再加總；Apple 帳號與 iCloud 也沒有隱藏的累計數字。
 question: 如何查看我至今累計的全部螢幕使用時間？
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **螢幕使用時間沒有歷來累計總數。** Apple 顯示的最大範圍是單週總時間，報告也只能回溯約四週。從以前到現在的全部使用量，從未保存在你能存取的地方。你可以用每日平均粗估，或從今天開始持續累計，讓這個數字逐漸成為真實紀錄。
@@ -31,7 +31,7 @@ faq: true
 
 ## 為什麼沒有終身累計計數器？
 
-螢幕使用時間把各裝置的使用資料存在本機系統資料庫，約四週後就移除舊紀錄。它是為了短期了解習慣與設定限制而設計，不是長期統計工具。Apple 不會加總更早資料，「在所有裝置上共享」也只同步同一段近期範圍。詳見[螢幕使用時間能查到多久以前](/how-far-back-does-screen-time-go/)。
+螢幕使用時間把各裝置的使用資料存在本機系統資料庫，約四週後就移除舊紀錄。它是為了短期了解習慣與設定限制而設計，不是長期統計工具。Apple 不會加總更早資料，「在所有裝置上共享」也只同步同一段近期範圍。詳見[螢幕使用時間能查到多久以前](/see-screen-time-from-months-ago/)。
 
 ## 從現在建立真實的累計總數
 

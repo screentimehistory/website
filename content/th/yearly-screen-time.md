@@ -3,7 +3,7 @@ title: ดูเวลาหน้าจอทั้งปีบน iPhone ห�
 description: Apple ไม่มีมุมมองเวลาหน้าจอรายปีและเก็บข้อมูลเพียงประมาณสี่สัปดาห์ จึงไม่มียอดทั้งปีให้ดู แต่เริ่มจดตอนนี้หรือประเมินจากค่าเฉลี่ยปัจจุบันได้
 question: ดูเวลาหน้าจอรวมทั้งปีได้ไหม
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **ดูในเวลาหน้าจอของ Apple ไม่ได้** iPhone, iPad และ Mac มีเพียงมุมมอง **วัน** กับ **สัปดาห์** และลบวันที่เก่ากว่าประมาณสี่สัปดาห์ ไม่มีสรุปประจำปี ไม่มียอดรวมทั้งปี และไม่มีวิธีกู้เดือนก่อนๆ คุณประเมินรายปีจากค่าเฉลี่ยปัจจุบัน หรือเริ่มบันทึกตอนนี้เพื่อให้ปีหน้ามีตัวเลขจริงได้

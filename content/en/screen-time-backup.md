@@ -3,7 +3,7 @@ title: Can you back up Screen Time history? What actually works
 description: iCloud and iPhone backups don't preserve old Screen Time reports, and sync isn't an archive. How to keep your own copy with screenshots, a log or a Mac app.
 question: How do I back up my Screen Time history?
 updated: 2026-12-02
-related: keep-screen-time-history-forever, screen-time-new-iphone, screen-time-history-disappeared, export-screen-time-data-mac, screen-time-history-privacy-local, how-far-back-does-screen-time-go
+related: keep-screen-time-history-forever, screen-time-new-iphone, export-screen-time-data-mac, screen-time-history-privacy-local, see-screen-time-from-months-ago
 faq: true
 ---
 **Apple gives you no way to back up Screen Time history.** The report keeps about four weeks and deletes older days, and restoring an iPhone backup or setting up a new device doesn't bring old reports back. iCloud's Share Across Devices syncs the same short window between your devices; it isn't an archive. To keep a copy, you have to save it yourself, by hand or with an app that records each day.
@@ -15,7 +15,7 @@ faq: true
 - **Time Machine on a Mac.** It copies your files, but Screen Time lives in protected system databases that macOS manages and prunes, and restoring old databases isn't a supported way to see old reports.
 - **Asking Apple Support.** Apple can't retrieve deleted usage data.
 
-Why Apple's data disappears in the first place: [why Screen Time history disappears](/screen-time-history-disappeared/).
+Why Apple's data disappears in the first place: [why Screen Time history disappears](/keep-screen-time-history-forever/).
 
 ## Ways to keep your own copy
 
@@ -63,7 +63,7 @@ Settings like limits can carry over with your Apple Account, but the old usage h
 
 ### Can I back up Screen Time from months ago?
 
-Only what's still in the report, about the last four weeks. Older days are already gone; see [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+Only what's still in the report, about the last four weeks. Older days are already gone; see [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## Where Screen Time History helps
 

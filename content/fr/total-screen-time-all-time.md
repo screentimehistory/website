@@ -3,7 +3,7 @@ title: Comment voir son temps d’écran total depuis le début
 description: Temps d’écran n’a pas de total depuis le début : il garde environ quatre semaines. Estime ce total avec ta moyenne ou commence à le suivre aujourd’hui.
 question: Comment voir mon temps d’écran total depuis toujours ?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **Temps d’écran ne propose pas de total depuis le début.** Le chiffre le plus global affiché par Apple est le total d’une semaine, et le rapport ne remonte qu’à environ quatre semaines. Ton usage cumulé depuis toujours n’a jamais été stocké à un endroit accessible. Tu peux l’estimer à partir de ta moyenne quotidienne ou commencer à tenir un total dès aujourd’hui, pour obtenir un vrai chiffre au fil du temps.
@@ -31,7 +31,7 @@ Pour une estimation par appareil, fais le calcul séparément pour l’iPhone et
 
 ## Pourquoi il n’y a pas de compteur à vie
 
-Temps d’écran stocke l’usage de chaque appareil dans des bases système locales et supprime les anciens enregistrements après environ quatre semaines. Il a été conçu pour prendre conscience de son usage à court terme et fixer des limites, pas pour les statistiques à long terme. Apple n’additionne rien de plus ancien, et Partager entre les appareils synchronise seulement cette même période récente. Plus de détails dans [jusqu’où remonte Temps d’écran](/how-far-back-does-screen-time-go/).
+Temps d’écran stocke l’usage de chaque appareil dans des bases système locales et supprime les anciens enregistrements après environ quatre semaines. Il a été conçu pour prendre conscience de son usage à court terme et fixer des limites, pas pour les statistiques à long terme. Apple n’additionne rien de plus ancien, et Partager entre les appareils synchronise seulement cette même période récente. Plus de détails dans [jusqu’où remonte Temps d’écran](/see-screen-time-from-months-ago/).
 
 ## Commencer un vrai total cumulé
 

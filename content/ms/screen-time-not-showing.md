@@ -3,7 +3,7 @@ title: Masa Skrin tidak memaparkan data pada iPhone atau Mac?
 description: Jika Masa Skrin kosong, semak Aktiviti App & Tapak Web dan pilihan peranti. Kemudian mulakan semula peranti serta pasang kemas kini perisian terkini.
 question: Mengapa Masa Skrin tidak memaparkan apa-apa?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **Mula dengan memastikan Aktiviti App & Tapak Web diaktifkan.** Jika tidak, Masa Skrin tidak merekodkan apa-apa dan laporan kekal kosong. Jika sudah aktif tetapi laporan masih kosong, punca biasa ialah peranti yang salah dipilih (pada Mac), penetapan semula baru-baru ini yang menyebabkan data masih sedikit, atau gangguan laporan yang boleh diselesaikan dengan memulakan semula peranti atau mengemas kini perisian. Hari yang lebih lama daripada kira-kira empat minggu memang lazimnya tiada: Apple memadamkannya.

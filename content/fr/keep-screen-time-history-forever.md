@@ -3,7 +3,7 @@ title: Garder son historique Temps d’écran pour toujours (iPhone et Mac)
 description: Temps d’écran efface les jours après environ quatre semaines. Pour les garder, enregistre chaque semaine avant : capture d’écran, relevé simple ou app qui sauvegarde chaque jour.
 question: Comment garder mon historique Temps d’écran pour toujours ?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Enregistre-le avant qu’Apple ne le supprime.** Temps d’écran d’Apple ne garde qu’environ quatre semaines, et aucun réglage ne permet d’en garder plus. « Pour toujours » veut donc dire copier les données ailleurs au moins une fois toutes les quelques semaines : par capture d’écran, en les notant ou avec une app qui les enregistre automatiquement. Rien ne peut sauver les jours déjà disparus : plus tu commences tôt, plus ton historique sera long.

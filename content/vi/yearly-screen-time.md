@@ -3,7 +3,7 @@ title: Cách xem Thời gian sử dụng cả năm trên iPhone hoặc Mac
 description: Apple không có chế độ Thời gian sử dụng theo năm và chỉ giữ khoảng bốn tuần. Bạn có thể ước tính từ mức trung bình hoặc bắt đầu lưu dữ liệu ngay.
 question: Có thể xem Thời gian sử dụng của cả năm không?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Không xem được trong Thời gian sử dụng của Apple.** iPhone, iPad và Mac chỉ có chế độ **Ngày** và **Tuần**, còn các ngày cũ bị xóa sau khoảng bốn tuần. Không có tổng kết năm, tổng thời gian cả năm hay cách khôi phục những tháng trước. Bạn có thể ước tính số liệu năm từ mức trung bình hiện tại, hoặc bắt đầu ghi lại ngay để năm sau có con số thực.

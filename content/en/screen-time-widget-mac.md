@@ -3,7 +3,7 @@ title: How to add a Screen Time widget on Mac
 description: Click the date and time in the menu bar, click Edit Widgets, search for Screen Time and add it. On macOS Sonoma and later you can drag it onto the desktop too.
 question: Is there a Screen Time widget for Mac?
 updated: 2026-12-02
-related: screen-time-widget-iphone, how-to-check-screen-time-on-mac, screen-time-on-mac, share-across-devices-not-working, mac-screen-time-history
+related: screen-time-widget-iphone, how-to-check-screen-time-on-mac, screen-time-on-mac, screen-time-not-syncing, mac-screen-time-history
 schema: howto
 ---
 **Yes. macOS has a built-in Screen Time widget for Notification Center, and on macOS Sonoma (14) and later you can place it on the desktop as well.** Click the date and time in the menu bar, click **Edit Widgets** at the bottom, search for **Screen Time** and add it. It shows today's usage at a glance; clicking it opens the full report in System Settings.
@@ -42,7 +42,7 @@ macOS Sonoma and later can also show widgets from your iPhone, if the iPhone is 
 ## If the widget is empty or wrong
 
 - **"Screen Time is off" or no data:** App & Website Activity isn't turned on for this user account.
-- **iPhone time missing:** check [Share Across Devices](/share-across-devices-not-working/). Sync goes through iCloud and can lag by hours.
+- **iPhone time missing:** check [Share Across Devices](/screen-time-not-syncing/). Sync goes through iCloud and can lag by hours.
 - **Numbers stale:** widgets refresh on a schedule. Open the Screen Time pane once and the widget usually updates.
 - **Screen Time not in the gallery:** make sure you're on a supported macOS version and logged in to your own user account, not a guest account.
 

@@ -2,8 +2,8 @@
 title: Screen Time not syncing between devices? How to fix it
 description: Screen Time not syncing between iPhone, iPad and Mac, or from a child's device to a parent's? Find which sync is broken, then fix the account, the toggle or iCloud.
 question: Why is Screen Time not syncing across my devices?
-updated: 2026-12-02
-related: share-across-devices-not-working, screen-time-not-available-7-days, screen-time-not-updating, screen-time-not-working, screen-time-not-working-mac, ipad-screen-time-not-working
+updated: 2026-12-06
+related: screen-time-not-available-7-days, screen-time-not-updating, screen-time-not-working, screen-time-not-working-mac, ipad-screen-time-not-working
 schema: howto
 ---
 **Screen Time syncs in two separate ways, and each breaks for different reasons.** Your own iPhone, iPad and Mac are combined by **Share Across Devices**, which needs the same Apple Account and the toggle on each device. A child's usage reaches a parent through **Family Sharing**, which needs the child's device online and signed in to iCloud. Both go through iCloud with no fixed schedule, so a delay of a few hours is normal; data that never arrives usually points to an account or setting mismatch.
@@ -16,14 +16,14 @@ schema: howto
 
 ## Step 2: Fix your own devices
 
-1. On each device, check the Apple Account at the top of **Settings** (iPhone, iPad) or **System Settings** (Mac). The email must be the same everywhere.
+1. On each device, check the Apple Account at the top of **Settings** (iPhone, iPad) or **System Settings** (Mac). The email must be the same everywhere. Check under your name for pending iCloud sign-in alerts or terms updates too: these can stall Screen Time sync.
 2. On iPhone and iPad, go to **Settings > Screen Time > Manage Screen Time** and turn on **Share Across Devices** (on iOS 26 and earlier, the toggle is directly in **Settings > Screen Time**).
 3. On Mac, go to **System Settings > Screen Time** and turn on **Share Across Devices**.
 4. Make sure **App & Website Activity** is on on every device. A device that doesn't record has nothing to share.
 5. Connect all devices to Wi-Fi, unlock them and leave them for an hour or so.
 6. Check the **Devices** menu at the top of the activity screen on iPhone, or the **Device** pop-up menu in **App & Website Activity** on Mac.
 
-The full checklist, with the mistakes people make most, is on [Share Across Devices not working](/share-across-devices-not-working/).
+The full checklist, with the mistakes people make most, is on [Share Across Devices not working](/screen-time-not-syncing/).
 
 ## Step 3: Fix a child's device in Family Sharing
 
@@ -66,7 +66,7 @@ It needs an internet connection, and cellular can work too. A device that stays 
 
 ### Does syncing keep my history longer?
 
-No. Synced data follows the same roughly four-week window as everything else in Screen Time. See [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+No. Synced data follows the same roughly four-week window as everything else in Screen Time. See [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## Where Screen Time History helps
 

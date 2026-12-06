@@ -35,7 +35,7 @@ faq: true
 
 - **Os tons de cinza não ficam vinculados à hora de dormir por padrão.** Se quiser uma programação, você pode automatizar pelo app Atalhos.
 - **Os limites são fáceis de contornar para adultos.** No Android, quando o temporizador termina, o app fecha e o ícone fica esmaecido até a meia-noite; no iPhone, é possível tocar para ignorar o limite, a menos que outra pessoa defina o código do Tempo de Uso.
-- **O histórico é de cerca de quatro semanas.** Os dias mais antigos são apagados. Veja [até quando o Tempo de Uso guarda os dados](/how-far-back-does-screen-time-go/).
+- **O histórico é de cerca de quatro semanas.** Os dias mais antigos são apagados. Veja [até quando o Tempo de Uso guarda os dados](/see-screen-time-from-months-ago/).
 - **Apps de monitoramento de terceiros funcionam de outro jeito.** No Android, apps podem receber acesso às estatísticas de uso; no iPhone, eles não podem ler o histórico do Tempo de Uso, apenas acompanhar o uso a partir da instalação. Mais em [StayFree no iPhone](/stayfree-iphone-alternative/).
 - **O Mac também entra na conta.** Com **Sincronizar Entre Dispositivos** ativado, o relatório combina iPhone, iPad e Mac.
 

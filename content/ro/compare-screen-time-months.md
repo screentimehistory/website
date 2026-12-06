@@ -32,7 +32,7 @@ Chiar și fără o evidență, poți compara săptămânile pe care Apple încă
 - Notează media zilnică a fiecărei săptămâni.
 - Compară cele mai recente două săptămâni cu cele mai vechi două.
 
-Obții aproximativ o comparație între „luna aceasta și sfârșitul lunii trecute”, dar nu poți merge mai departe. Vezi [cât istoric păstrează Timp de utilizare](/how-far-back-does-screen-time-go/).
+Obții aproximativ o comparație între „luna aceasta și sfârșitul lunii trecute”, dar nu poți merge mai departe. Vezi [cât istoric păstrează Timp de utilizare](/see-screen-time-from-months-ago/).
 
 ## Cum compari o anumită aplicație între luni
 

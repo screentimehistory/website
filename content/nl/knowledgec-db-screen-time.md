@@ -3,7 +3,7 @@ title: knowledgeC.db en Schermtijd op de Mac uitgelegd
 description: knowledgeC.db is een SQLite-database waarin macOS appgebruik vastlegt. Lees waar het bestand staat, hoe je het veilig uitleest en waarom het maar weken bevat.
 question: Wat is knowledgeC.db en hoe lees ik er Schermtijdgegevens uit?
 updated: 2026-12-01
-related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, how-far-back-does-screen-time-go, keep-screen-time-history-forever
+related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, see-screen-time-from-months-ago, keep-screen-time-history-forever
 faq: true
 ---
 **knowledgeC.db is een SQLite-database waarin macOS activiteit vastlegt, zoals welke app wanneer werd gebruikt.** De gebruikersversie staat op `~/Library/Application Support/Knowledge/knowledgeC.db` en is een van de bronnen achter Schermtijd. Je kunt het bestand met het ingebouwde programma `sqlite3` lezen zodra Terminal Volledige schijftoegang heeft. Werk bij voorkeur met een kopie. De database is niet gedocumenteerd en bevat ongeveer dezelfde vier weken als het Schermtijdrapport. In recente macOS-versies is bovendien veel gebruiksdata verhuisd naar een nieuwere opslag: Biome.

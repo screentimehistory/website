@@ -3,7 +3,7 @@ title: Screen Time tidak muncul di iPhone atau Mac? Ini solusinya
 description: Laporan Durasi Layar kosong? Periksa Aktivitas App & Situs Web, pilihan perangkat, lalu mulai ulang dan perbarui sistem untuk mengatasi laporan macet.
 question: Mengapa Durasi Layar tidak menampilkan data apa pun?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **Pertama, pastikan Aktivitas App & Situs Web aktif.** Jika mati, Durasi Layar tidak mencatat apa pun dan laporan tetap kosong. Jika sudah aktif tetapi masih kosong, penyebab umumnya adalah salah memilih perangkat (di Mac), baru direset sehingga belum banyak data, atau gangguan pelaporan yang bisa teratasi dengan memulai ulang atau memperbarui perangkat lunak. Hari yang lebih lama dari sekitar empat minggu memang wajar hilang: Apple menghapusnya.

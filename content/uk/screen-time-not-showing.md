@@ -3,7 +3,7 @@ title: Екранний час не показує дані на iPhone або M
 description: Якщо Екранний час порожній, перевірте ввімкнення активності й вибраний пристрій. Потім перезапустіть пристрій та встановіть доступні оновлення системи.
 question: Чому Екранний час нічого не показує?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **Спершу перевірте, чи ввімкнено активність у програмах і на вебсайтах.** Якщо ні, Екранний час нічого не записує й звіт лишається порожнім. Якщо так, але звіт усе ще порожній, типові причини — вибрано не той пристрій (на Mac), нещодавнє скидання, після якого ще мало даних, або збій звіту, що усувається перезапуском чи оновленням. Відсутність днів давніше приблизно чотирьох тижнів — нормальна: Apple їх видаляє.

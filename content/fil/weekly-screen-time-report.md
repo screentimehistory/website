@@ -3,7 +3,7 @@ title: Weekly Screen Time report sa iPhone — kailan at saan makikita
 description: Notification kada linggo ang Screen Time Weekly Report sa iPhone, karaniwan tuwing Linggo. I-on o i-off sa Settings > Notifications > Screen Time.
 question: Paano ko makukuha ang lingguhang Screen Time report sa iPhone?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Dumarating ito bilang notification kada linggo, at puwede mong buksan ang parehong report anumang oras.** Kapag naka-on ang **Screen Time**, nagpapadala ang iPhone ng “Screen Time Weekly Report” notification, na karaniwang nakikita tuwing Linggo ng umaga. Kapag na-tap, bubukas ang buod ng linggo. Kung nalampasan mo, laging nasa **Settings > Screen Time > Daily Average** (sa iOS 26 at mas luma: **See All App & Website Activity**) > **Week** ang buong lingguhang view.
@@ -54,7 +54,7 @@ Karaniwan tuwing Linggo, madalas sa umaga. Walang nakapirming iskedyul na inilal
 
 ### Makikita ko pa ba ang report noong nakaraang linggo kapag wala na ang notification?
 
-Oo, sa loob ng ilang panahon. Bumalik nang isang linggo sa **Week** view. Mga apat na linggo ang itinatago ng Apple, kaya pagkatapos noon, wala na ang report. Tingnan kung [gaano katagal ang history ng Screen Time](/how-far-back-does-screen-time-go/).
+Oo, sa loob ng ilang panahon. Bumalik nang isang linggo sa **Week** view. Mga apat na linggo ang itinatago ng Apple, kaya pagkatapos noon, wala na ang report. Tingnan kung [gaano katagal ang history ng Screen Time](/see-screen-time-from-months-ago/).
 
 ### May buwanang report ba?
 

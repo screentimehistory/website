@@ -3,7 +3,7 @@ title: Pourquoi Temps d’écran se réinitialise et comment le remettre à zér
 description: Temps d’écran repart à zéro chaque nuit et chaque semaine. Un effacement complet vient plutôt d’une désactivation, d’un autre compte ou d’un nouvel appareil.
 question: Pourquoi mon temps d’écran s’est-il réinitialisé ?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **Le plus souvent, c’est simplement le passage au jour ou à la semaine suivante.** Le compteur « aujourd’hui » de Temps d’écran repart à minuit et la vue hebdomadaire commence une nouvelle semaine tous les sept jours. Il est donc normal que les chiffres retombent à zéro. Si tout ton historique a disparu, quelque chose l’a effacé : l’activité dans les apps et sur les sites web a été désactivée, le compte Apple a changé, ou l’appareil a été effacé ou remplacé. Pour réinitialiser volontairement Temps d’écran, tu peux désactiver puis réactiver cette activité, mais cela supprime aussi l’historique sur cet appareil.
@@ -12,7 +12,7 @@ faq: true
 
 - **Chaque jour à minuit**, le total d’aujourd’hui repart de zéro. Hier est toujours accessible dans la vue **Jour** du rapport.
 - **À chaque nouvelle semaine**, le graphique hebdomadaire repart à vide et la moyenne quotidienne est recalculée. Un retour en arrière suffit pour retrouver la semaine précédente.
-- **Les journées anciennes** disparaissent après environ quatre semaines. Ce n’est pas une réinitialisation, mais la limite de conservation d’Apple ; consulte [jusqu’où remonte Temps d’écran](/how-far-back-does-screen-time-go/).
+- **Les journées anciennes** disparaissent après environ quatre semaines. Ce n’est pas une réinitialisation, mais la limite de conservation d’Apple ; consulte [jusqu’où remonte Temps d’écran](/see-screen-time-from-months-ago/).
 
 Si tu as changé de fuseau horaire, « minuit » se déplace avec toi : une journée peut alors sembler plus courte ou plus longue.
 
@@ -23,7 +23,7 @@ Si tu as changé de fuseau horaire, « minuit » se déplace avec toi : une jour
 - **Effacer l’appareil ou en configurer un nouveau.** Temps d’écran repart de zéro ; l’ancien usage ne revient généralement pas depuis une sauvegarde.
 - **Un parent ou la personne responsable du groupe modifie les réglages** du compte d’un enfant dans le partage familial.
 
-Si l’une de ces situations s’est produite, les journées supprimées ne peuvent pas être restaurées. [Pourquoi l’historique de Temps d’écran disparaît](/screen-time-history-disappeared/) détaille chaque cause.
+Si l’une de ces situations s’est produite, les journées supprimées ne peuvent pas être restaurées. [Pourquoi l’historique de Temps d’écran disparaît](/keep-screen-time-history-forever/) détaille chaque cause.
 
 ## Comment réinitialiser volontairement Temps d’écran
 

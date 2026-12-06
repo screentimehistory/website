@@ -3,7 +3,7 @@ title: كيف أعرف مدة استخدام الجهاز خلال سنة كام
 description: لا توفر Apple عرضًا سنويًا لمدة استخدام الجهاز، وتحتفظ بنحو أربعة أسابيع فقط. يمكنك تقدير إجمالي السنة من متوسطك، أو بدء سجل الآن للحصول على رقم فعلي لاحقًا.
 question: هل أستطيع عرض مدة استخدام الجهاز للسنة كاملة؟
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **ليس في مدة استخدام الجهاز من Apple.** لا يعرض iPhone وiPad وMac إلا **يوم** و**أسبوع**، وتُحذف الأيام الأقدم بعد نحو أربعة أسابيع. لا يوجد ملخص سنوي أو إجمالي للسنة أو طريقة لاستعادة الأشهر السابقة. يمكنك تقدير رقم سنوي من متوسطك الحالي، أو بدء التسجيل الآن ليكون لديك رقم فعلي العام المقبل.

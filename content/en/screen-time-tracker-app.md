@@ -17,7 +17,7 @@ Already on your devices, nothing to install. It shows daily and weekly totals, a
 - iPhone: **Settings > Screen Time > Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**).
 - Mac: **System Settings > Screen Time > App & Website Activity**.
 
-Its limit is time: older days are deleted after about four weeks. See [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+Its limit is time: older days are deleted after about four weeks. See [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ### 2. iPhone apps that track and block
 
@@ -52,7 +52,7 @@ Not on iPhone. iOS doesn't let third-party apps read past Screen Time history. O
 
 ### Is Apple's Screen Time accurate enough?
 
-For daily habits, yes. It counts time an app is on screen, so totals can differ slightly from other trackers that use idle detection. See [why Screen Time can look wrong](/screen-time-wrong/).
+For daily habits, yes. It counts time an app is on screen, so totals can differ slightly from other trackers that use idle detection. See [why Screen Time can look wrong](/screen-time-not-adding-up/).
 
 ### Do I need a tracker for my Mac separately?
 

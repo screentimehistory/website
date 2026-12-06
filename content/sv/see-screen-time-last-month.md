@@ -3,7 +3,7 @@ title: Se din skärmtid från förra månaden
 description: Skärmtid har ingen månadsvy men sparar ungefär fyra veckor. Summera vecko- eller dagssummorna på iPhone eller Mac innan de äldsta dagarna försvinner.
 question: Hur ser jag min skärmtid från förra månaden?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Lägg ihop veckorna, eftersom det inte finns någon månadsvy.** Apples Skärmtid visar bara dagar och veckor och sparar ungefär de senaste fyra veckorna. Om ”förra månaden” betyder de senaste 30 dagarna kan du återskapa summan från veckototalerna. Om du menar en kalendermånad som slutade för mer än några veckor sedan har början av den månaden troligen redan raderats.

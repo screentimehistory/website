@@ -51,7 +51,7 @@
  "description": "Screen Time deletes days after about four weeks. To keep it forever, save each week before it goes: a screenshot, a simple log, or an app that stores it daily.",
  "inLanguage": "en",
  "url": "https://screentimehistory.com/keep-screen-time-history-forever/",
- "dateModified": "2026-12-01",
+ "dateModified": "2026-12-06",
  "step": [
   {
    "@type": "HowToStep",
@@ -143,7 +143,7 @@ nav.crumbs { font-size: small; }
 <main>
 <article>
 <h1>How to keep your Screen Time history forever</h1>
-<p><small>Updated <time datetime="2026-12-01">2026-12-01</time></small></p>
+<p><small>Updated <time datetime="2026-12-06">2026-12-06</time></small></p>
 <p><b>Save it before Apple deletes it.</b> Apple's Screen Time keeps only about four weeks, and there is no setting to make it keep more. So "forever" means copying the data somewhere else at least once every few weeks: by screenshot, by writing it down, or with an app that stores it automatically. Nothing can save days that are already gone, so the earlier you start, the longer your history.</p>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest"><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <h2>A weekly routine that works without any app</h2>
@@ -169,12 +169,21 @@ nav.crumbs { font-size: small; }
 <p>A Mac app with Full Disk Access can read the same Screen Time data and store each day as it happens. This removes the "remember every Monday" problem and keeps per-app detail.</p>
 <h2>Things that can break your history</h2>
 <ul>
-<li><b>Turning off Screen Time.</b> <b>Turn Off App &amp; Website Activity</b> clears the history on that device. Save what you need first.</li>
+<li><b>Turning off Screen Time.</b> <b>Turn Off App &amp; Website Activity</b> clears the history on that device and stops reporting, Screen Time Schedule and Time Allowances (on iOS 26 and earlier: Downtime and App Limits). Turning it back on starts an empty report. Someone with your Screen Time passcode, or a family organizer, can also turn it off. Save what you need first.</li>
 <li><b>A new device.</b> A new iPhone or Mac usually starts Screen Time from zero, even after a restore.</li>
 <li><b>Changing Apple Account.</b> Signing out, or using Screen Time under a different account, can reset the report.</li>
 <li><b>Share Across Devices off.</b> Without it, your Mac can't see your iPhone's usage, so any Mac-based saving only covers the Mac.</li>
 </ul>
 <p>iCloud sync of Screen Time is not a backup. It shares the same recent window between devices and deletes old days on the same schedule.</p>
+<h2>If your history has already disappeared</h2>
+<p>Open <b>Settings &gt; Screen Time &gt; Daily Average</b> (on iOS 26 and earlier: <b>See All App &amp; Website Activity</b>), or <b>System Settings &gt; Screen Time &gt; App &amp; Website Activity</b> on Mac. Choose <b>Week</b> and step back through the dates.</p>
+<ul>
+<li><b>Only older weeks are missing:</b> normal expiry. If everything before one date is missing, Screen Time may have reset on that date.</li>
+<li><b>Today or this week is empty or stuck:</b> this may be a reporting or sync problem rather than deleted history. On Mac, an iPhone missing from the <b>Device</b> menu points to sharing. Check <b>Share Across Devices</b> on every device and use the same Apple Account.</li>
+<li><b>The report went blank after an update:</b> some people report this after major iOS or macOS updates, though Apple doesn't document it. It often fills in over the next day; truly deleted days stay gone.</li>
+<li><b>Days shifted after travel or a clock change:</b> usage may be under a different day rather than missing. Use <b>Settings &gt; General &gt; Date &amp; Time &gt; Set Automatically</b> to avoid manual clock changes.</li>
+</ul>
+<p>Apple Support has no separate copy of deleted usage to restore, and an old backup is not a reliable way to recover it.</p>
 <h2>What "forever" can't include</h2>
 <p>You can't add days from before you started saving. If you need older numbers, check your Photos and Messages for old screenshots. For what can and can't be recovered, see <a href="/see-screen-time-from-months-ago/">Screen Time from months ago</a>.</p>
 <h2>Where Screen Time History helps</h2>
@@ -188,9 +197,8 @@ nav.crumbs { font-size: small; }
 <nav>
 <h2>Related questions</h2>
 <ul>
-<li><a href="/how-far-back-does-screen-time-go/">How far back does Screen Time go on iPhone and Mac?</a></li>
-<li><a href="/screen-time-history-app-mac/">Screen Time History for Mac: what it does and how to set it up</a></li>
 <li><a href="/see-screen-time-from-months-ago/">Can you see Screen Time from months ago?</a></li>
+<li><a href="/screen-time-history-app-mac/">Screen Time History for Mac: what it does and how to set it up</a></li>
 <li><a href="/export-screen-time-data-mac/">How to export Screen Time data on a Mac</a></li>
 <li><a href="/screen-time-csv-export/">Can you export Screen Time to CSV?</a></li>
 <li><a href="/total-screen-time-all-time/">How to see your total Screen Time of all time</a></li>

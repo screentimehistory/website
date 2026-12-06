@@ -3,7 +3,7 @@ title: วิธีเก็บประวัติเวลาหน้าจ�
 description: เวลาหน้าจอลบข้อมูลหลังประมาณสี่สัปดาห์ ถ้าอยากเก็บไว้ตลอด ต้องบันทึกก่อนหาย จะจับภาพหน้าจอ จดรายสัปดาห์ หรือใช้แอปเก็บข้อมูลทุกวันก็ได้
 question: จะเก็บประวัติเวลาหน้าจอไว้ตลอดได้อย่างไร
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **บันทึกไว้ก่อน Apple ลบ** เวลาหน้าจอของ Apple เก็บข้อมูลเพียงประมาณสี่สัปดาห์ และไม่มีการตั้งค่าให้เก็บมากกว่านี้ ดังนั้นการเก็บ “ตลอดไป” หมายถึงคัดลอกไปที่อื่นอย่างน้อยทุกๆ ไม่กี่สัปดาห์ ด้วยภาพหน้าจอ การจด หรือแอปที่บันทึกอัตโนมัติ ไม่มีอะไรเก็บวันที่หายไปแล้วได้ ยิ่งเริ่มเร็ว ประวัติก็ยิ่งยาว

@@ -3,7 +3,7 @@ title: Screen Time website history: what it shows and where
 description: Screen Time lists websites you spent time on, with minutes per site, but it isn't a full browsing history. Where to find it on iPhone and Mac and its limits.
 question: Can I see website history in Screen Time?
 updated: 2026-12-02
-related: screen-time-by-app, screen-time-not-showing-apps, see-child-screen-time-history, screen-time-wrong, screen-time-privacy-who-can-see
+related: screen-time-by-app, screen-time-not-showing-apps, see-child-screen-time-history, screen-time-not-adding-up, screen-time-privacy-who-can-see
 faq: true
 ---
 **Yes, partly.** Screen Time lists the websites you spent time on and how many minutes each one got, inside the same report as apps. It doesn't show individual pages, page titles or the exact time of each visit, so it isn't a browsing history like Safari's History. And it only goes back about four weeks.
@@ -35,7 +35,7 @@ faq: true
 
 - Page titles, URLs or search terms.
 - Exact visit times. The hourly bar chart shows when you used the device, not when you opened a particular site.
-- Anything older than about four weeks. See [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+- Anything older than about four weeks. See [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 - Private Browsing in a way you can rely on. Behavior varies by browser and version.
 
 ## Why some browsing is missing
@@ -69,7 +69,7 @@ No. Screen Time can't edit individual entries; the only option is to reset the w
 
 ### Why does a website show more time than I spent on it?
 
-A tab that stays in the foreground while you're away can keep counting until the screen locks. [Screen Time wrong?](/screen-time-wrong/) covers other causes.
+A tab that stays in the foreground while you're away can keep counting until the screen locks. [Screen Time wrong?](/screen-time-not-adding-up/) covers other causes.
 
 ## Where Screen Time History helps
 

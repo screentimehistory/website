@@ -3,7 +3,7 @@ title: Het weekrapport van Schermtijd op je iPhone bekijken
 description: Het weekrapport van Schermtijd komt als melding op je iPhone, meestal op zondag. Zet de melding aan of uit via Instellingen > Meldingen > Schermtijd.
 question: Hoe krijg ik het wekelijkse Schermtijdrapport op mijn iPhone?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Je krijgt één keer per week een melding en kunt hetzelfde rapport op elk moment openen.** Als Schermtijd aanstaat, stuurt je iPhone een melding met het weekrapport. De meeste mensen zien die op zondagochtend. Tik erop om het weekoverzicht te openen. Gemist? De volledige weekweergave staat altijd onder **Instellingen > Schermtijd > Gemiddelde per dag** (in iOS 26 en ouder: **Bekijk alle app- en websiteactiviteit**) **> Week**.
@@ -54,7 +54,7 @@ De meeste mensen krijgen het op zondag, vaak 's ochtends. Apple publiceert geen 
 
 ### Kan ik het rapport van vorige week bekijken als de melding weg is?
 
-Ja, een tijdje. Veeg in **Week** één week terug. Apple bewaart ongeveer vier weken; daarna is het rapport weg. Zie [hoever je terug kunt kijken in Schermtijd](/how-far-back-does-screen-time-go/).
+Ja, een tijdje. Veeg in **Week** één week terug. Apple bewaart ongeveer vier weken; daarna is het rapport weg. Zie [hoever je terug kunt kijken in Schermtijd](/see-screen-time-from-months-ago/).
 
 ### Is er een maandrapport?
 

@@ -3,7 +3,7 @@ title: Geçen ayın ekran süresi nasıl görülür? (iPhone ve Mac)
 description: Ekran Süresi'nde ay görünümü yok ama yaklaşık dört hafta saklanıyor. Geçen ayın ekran süresini iPhone veya Mac'te haftalık toplamları toplayarak bulabilirsiniz.
 question: Geçen ayın ekran süresini nasıl görebilirim?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Ay görünümü olmadığı için haftaları toplamanız gerekiyor.** Apple'ın Ekran Süresi yalnızca günleri ve haftaları gösterir ve kabaca son dört haftayı saklar. "Geçen ay" derken son 30 günü kastediyorsanız bunu haftalık toplamlardan yeniden çıkarabilirsiniz. Birkaç haftadan daha önce bitmiş bir takvim ayını kastediyorsanız, o ayın ilk günleri büyük ihtimalle çoktan silinmiştir.

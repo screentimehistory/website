@@ -3,7 +3,7 @@ title: Mac'te Ekran Süresi geçmişi nasıl görülür?
 description: Mac'te Ekran Süresi geçmişi Sistem Ayarları > Ekran Süresi > Uygulama ve Web Sitesi Etkinliği'nde, tarih menüsüyle görülür. Yaklaşık dört hafta geriye gider.
 question: Mac'te Ekran Süresi geçmişimi nasıl görürüm?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **Sistem Ayarları > Ekran Süresi > Uygulama ve Web Sitesi Etkinliği'ni açın, sonra oklarla ya da tarih açılır menüsüyle geriye gidin.** Tek tek günlere veya haftalara, yalnızca Mac için ya da tüm aygıtlarınız için bakabilirsiniz. Geçmiş yalnızca yaklaşık dört hafta geriye gider: daha eski günleri macOS siler ve onları daha uzun tutan bir ayar, dışa aktarma ya da iCloud kopyası yoktur.
@@ -23,7 +23,7 @@ iPhone'unuz **Aygıt** açılır menüsünde görünmüyorsa hem iPhone'da hem M
 
 ## Ne kadar geriye gider ve neden
 
-Apple bir sayı yayımlamıyor, ama Mac raporu da iPhone'daki gibi kabaca dört haftayı saklar. Bir gün bu süreyi aştığında hem Sistem Ayarları'ndan hem de arkadaki veritabanından silinir. Ay veya yıl görünümü yoktur; dolayısıyla "Mart'ta Mac'imi ne kadar kullandım?" gibi bir soruya yalnızca Apple'ın raporuyla cevap veremezsiniz. Ayrıntılar: [Ekran Süresi ne kadar geriye gider](/how-far-back-does-screen-time-go/).
+Apple bir sayı yayımlamıyor, ama Mac raporu da iPhone'daki gibi kabaca dört haftayı saklar. Bir gün bu süreyi aştığında hem Sistem Ayarları'ndan hem de arkadaki veritabanından silinir. Ay veya yıl görünümü yoktur; dolayısıyla "Mart'ta Mac'imi ne kadar kullandım?" gibi bir soruya yalnızca Apple'ın raporuyla cevap veremezsiniz. Ayrıntılar: [Ekran Süresi ne kadar geriye gider](/see-screen-time-from-months-ago/).
 
 ## Geçmiş diskte nerede duruyor
 

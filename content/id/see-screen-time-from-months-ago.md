@@ -3,7 +3,7 @@ title: Bisakah melihat riwayat Screen Time beberapa bulan lalu?
 description: Tidak di Durasi Layar Apple: data dua, tiga, atau enam bulan lalu sudah dihapus setelah sekitar empat minggu. Cari catatan lama dan mulai simpan riwayat.
 question: Bagaimana cara melihat Durasi Layar beberapa bulan lalu?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **Tidak bisa, setidaknya di Durasi Layar Apple.** iPhone, iPad, dan Mac menyimpan kira-kira empat minggu terakhir penggunaan, lalu menghapus hari yang lebih lama secara otomatis. Tidak ada pengaturan, opsi iCloud, atau menu tersembunyi untuk mengembalikan data beberapa bulan lalu. Yang bisa Anda lakukan adalah memeriksa batas data yang masih ada, mencari catatan sendiri, dan mulai menyimpan riwayat dari hari ini.
@@ -41,7 +41,7 @@ Yang tidak berhasil: memulihkan cadangan iPhone lama tidak mengembalikan laporan
 
 ## Mengapa seperti ini?
 
-Durasi Layar dibuat untuk menjawab “bagaimana penggunaan minggu ini dibanding minggu lalu”, bukan “apa yang saya lakukan pada bulan Maret”. Data disimpan lokal di setiap perangkat dan dibersihkan seiring waktu. Apple tidak memublikasikan masa penyimpanan pasti, tetapi dalam praktiknya sekitar empat minggu di setiap perangkat. Bagikan di Semua Perangkat menyinkronkan rentang yang sama antarperangkat, bukan mengarsipkannya. Selengkapnya, lihat [batas riwayat Durasi Layar](/how-far-back-does-screen-time-go/).
+Durasi Layar dibuat untuk menjawab “bagaimana penggunaan minggu ini dibanding minggu lalu”, bukan “apa yang saya lakukan pada bulan Maret”. Data disimpan lokal di setiap perangkat dan dibersihkan seiring waktu. Apple tidak memublikasikan masa penyimpanan pasti, tetapi dalam praktiknya sekitar empat minggu di setiap perangkat. Bagikan di Semua Perangkat menyinkronkan rentang yang sama antarperangkat, bukan mengarsipkannya. Selengkapnya, lihat [batas riwayat Durasi Layar](/see-screen-time-from-months-ago/).
 
 ## Pertanyaan umum
 

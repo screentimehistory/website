@@ -32,7 +32,7 @@ Kahit wala kang sariling tala, puwede mong ikumpara ang mga linggong nasa Apple 
 - Itala ang daily average ng bawat linggo.
 - Ikumpara ang dalawang pinakabagong linggo sa dalawang pinakaluma.
 
-Halos katumbas ito ng “ngayong buwan kumpara sa dulo ng nakaraang buwan,” pero hindi na lalampas doon. Tingnan kung [gaano katagal ang history ng Screen Time](/how-far-back-does-screen-time-go/).
+Halos katumbas ito ng “ngayong buwan kumpara sa dulo ng nakaraang buwan,” pero hindi na lalampas doon. Tingnan kung [gaano katagal ang history ng Screen Time](/see-screen-time-from-months-ago/).
 
 ## Pagkumpara ng oras sa bawat app kada buwan
 

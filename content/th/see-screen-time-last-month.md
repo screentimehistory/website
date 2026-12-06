@@ -3,7 +3,7 @@ title: วิธีดูเวลาหน้าจอเดือนที่�
 description: เวลาหน้าจอไม่มีมุมมองรายเดือน แต่ยังเก็บข้อมูลประมาณสี่สัปดาห์ คุณรวมยอดรายสัปดาห์บน iPhone หรือ Mac เพื่อหาเดือนที่แล้วได้ หากข้อมูลยังไม่เก่าเกินไป
 question: ดูเวลาหน้าจอของเดือนที่แล้วได้อย่างไร
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **รวมยอดแต่ละสัปดาห์ เพราะไม่มีมุมมองรายเดือน** เวลาหน้าจอของ Apple แสดงเฉพาะวันและสัปดาห์ และเก็บไว้ประมาณสี่สัปดาห์ล่าสุด ถ้า “เดือนที่แล้ว” หมายถึง 30 วันที่ผ่านมา คุณรวมจากยอดรายสัปดาห์ได้ แต่ถ้าหมายถึงเดือนตามปฏิทินที่จบไปหลายสัปดาห์แล้ว ข้อมูลช่วงต้นเดือนนั้นอาจถูกลบไปแล้ว

@@ -3,7 +3,7 @@ title: What are Pickups in iPhone Screen Time?
 description: Pickups in Screen Time count how many times you picked up and started using your iPhone. Find them in Settings > Screen Time > See All App & Website Activity.
 question: What does Pickups mean in Screen Time?
 updated: 2026-12-01
-related: first-app-after-pickup, screen-time-by-hour, average-screen-time, screen-time-trends, screen-time-wrong
+related: first-app-after-pickup, screen-time-by-hour, average-screen-time, screen-time-trends, screen-time-not-adding-up
 faq: true
 ---
 **Pickups is the number of times you picked up your device and started using it.** Screen Time counts each time you wake the iPhone and do something with it after a break. The total, the hourly pattern and the apps you opened first are in **Settings > Screen Time > Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**), in the **Pickups** section further down the page.

@@ -3,7 +3,7 @@ title: Screen Time History vs Apple Screen Time
 description: Apple's Screen Time keeps about four weeks and adds limits and parental controls. Screen Time History keeps every day from install but has no controls.
 question: What is the difference between Screen Time History and Apple's Screen Time?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **They do different jobs, and they work together.** Apple's Screen Time measures your usage and lets you control it: Time Allowances and Screen Time Schedule (App Limits and Downtime on iOS 26 and earlier), communication limits and parental controls, but it only shows about the last four weeks. Screen Time History is a Mac app that reads that same Screen Time data and keeps it, so you can look at months and years later; it has no controls of its own. Most people who use it keep Apple's Screen Time on, because Screen Time History depends on it.

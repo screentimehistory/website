@@ -3,7 +3,7 @@ title: Lze zobrazit Čas u obrazovky před několika měsíci?
 description: Ne. Čas u obrazovky uchovává jen asi čtyři týdny, takže data před dvěma, třemi či šesti měsíci jsou pryč. Hledejte vlastní snímky a záznamy.
 question: Jak zobrazím svůj Čas u obrazovky před několika měsíci?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **Nejde to, alespoň ne v Času u obrazovky od Applu.** iPhone, iPad a Mac uchovávají zhruba poslední čtyři týdny používání a starší dny automaticky mažou. Žádné nastavení, volba iCloudu ani skrytá nabídka nevrátí data z doby před několika měsíci. Můžete ale zjistit, jak daleko vaše zařízení ještě dosáhne, najít vlastní záznamy a začít si historii uchovávat ode dneška.
@@ -41,7 +41,7 @@ Co nefunguje: obnovení staré zálohy iPhonu nevrátí staré přehledy Času u
 
 ## Proč to funguje takto
 
-Čas u obrazovky odpovídá na otázku „jak jsem na tom tento týden oproti minulému“, ne „co jsem dělal v březnu“. Data se ukládají místně na každém zařízení a postupně se promazávají. Apple přesnou dobu uchování nezveřejňuje, v praxi jsou to ale asi čtyři týdny na každém zařízení. Sdílet mezi zařízeními synchronizuje stejné období mezi zařízeními; není to archiv. Podrobnosti najdete v článku [jak daleko sahá historie Času u obrazovky](/how-far-back-does-screen-time-go/).
+Čas u obrazovky odpovídá na otázku „jak jsem na tom tento týden oproti minulému“, ne „co jsem dělal v březnu“. Data se ukládají místně na každém zařízení a postupně se promazávají. Apple přesnou dobu uchování nezveřejňuje, v praxi jsou to ale asi čtyři týdny na každém zařízení. Sdílet mezi zařízeními synchronizuje stejné období mezi zařízeními; není to archiv. Podrobnosti najdete v článku [jak daleko sahá historie Času u obrazovky](/see-screen-time-from-months-ago/).
 
 ## Časté otázky
 

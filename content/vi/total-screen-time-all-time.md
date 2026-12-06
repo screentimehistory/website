@@ -3,7 +3,7 @@ title: Cách xem tổng thời gian sử dụng từ trước đến nay
 description: Apple không có tổng Thời gian sử dụng từ trước đến nay, chỉ giữ khoảng bốn tuần. Bạn có thể ước tính từ mức trung bình hoặc bắt đầu cộng dồn từ hôm nay.
 question: Làm sao để xem tổng thời gian sử dụng từ trước đến nay?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **Thời gian sử dụng không có tổng số từ trước đến nay.** Con số lớn nhất Apple hiển thị là tổng của một tuần, và báo cáo chỉ lùi được khoảng bốn tuần. Toàn bộ thời gian bạn từng dùng chưa bao giờ được lưu ở nơi bạn có thể truy cập. Bạn có thể ước tính từ mức trung bình mỗi ngày, hoặc bắt đầu ghi tổng cộng dồn từ hôm nay để dần có con số thực.
@@ -31,7 +31,7 @@ Nếu muốn ước tính theo thiết bị, hãy tính riêng cho iPhone và Ma
 
 ## Vì sao không có bộ đếm trọn đời?
 
-Thời gian sử dụng lưu hoạt động của từng thiết bị trong cơ sở dữ liệu hệ thống cục bộ rồi xóa bản ghi cũ sau khoảng bốn tuần. Tính năng được thiết kế để nhận biết và giới hạn việc dùng trong ngắn hạn, không phải thống kê dài hạn. Apple không cộng dữ liệu cũ hơn, và Chia sẻ trên các thiết bị chỉ đồng bộ cùng khoảng gần đây. Xem chi tiết tại [Thời gian sử dụng xem lại được bao lâu](/how-far-back-does-screen-time-go/).
+Thời gian sử dụng lưu hoạt động của từng thiết bị trong cơ sở dữ liệu hệ thống cục bộ rồi xóa bản ghi cũ sau khoảng bốn tuần. Tính năng được thiết kế để nhận biết và giới hạn việc dùng trong ngắn hạn, không phải thống kê dài hạn. Apple không cộng dữ liệu cũ hơn, và Chia sẻ trên các thiết bị chỉ đồng bộ cùng khoảng gần đây. Xem chi tiết tại [Thời gian sử dụng xem lại được bao lâu](/see-screen-time-from-months-ago/).
 
 ## Bắt đầu tổng cộng dồn thực tế
 

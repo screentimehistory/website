@@ -3,7 +3,7 @@ title: Comment voir son temps d’écran sur une année entière
 description: Temps d’écran n’a pas de vue annuelle et ne garde qu’environ quatre semaines. Estime l’année avec ta moyenne ou commence un relevé pour obtenir un vrai total.
 question: Peut-on voir son temps d’écran sur toute l’année ?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Pas dans Temps d’écran d’Apple.** L’iPhone, l’iPad et le Mac proposent uniquement les vues **Jour** et **Semaine**, et les journées anciennes sont supprimées après environ quatre semaines. Il n’y a ni bilan de l’année, ni total annuel, ni moyen de restaurer les mois précédents. Tu peux estimer un chiffre annuel à partir de ta moyenne actuelle, ou commencer à enregistrer les données maintenant pour avoir un vrai chiffre l’an prochain.

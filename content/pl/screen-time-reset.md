@@ -3,7 +3,7 @@ title: Dlaczego Czas przed ekranem się wyzerował i jak go wyzerować?
 description: Czas przed ekranem zaczyna liczyć od zera o północy i co tydzień. Pełne wyzerowanie historii wynika z wyłączenia funkcji, zmiany konta lub urządzenia.
 question: Dlaczego mój Czas przed ekranem się wyzerował?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **Zwykle to normalny początek nowego dnia lub tygodnia.** Dzisiejszy licznik zaczyna od zera o północy, a widok tygodniowy rozpoczyna nowy tydzień co siedem dni. Spadek do zera jest więc spodziewany. Jeśli zniknęła cała historia, coś ją wyczyściło: wyłączono aktywność w aplikacjach i witrynach, zmieniono konto Apple albo wymazano lub wymieniono urządzenie. Jeśli chcesz wyzerować Czas przed ekranem celowo, wyłącz i ponownie włącz aktywność w aplikacjach i witrynach — pamiętaj jednak, że usunie to również historię na urządzeniu.
@@ -12,7 +12,7 @@ faq: true
 
 - **Codziennie o północy** dzisiejsza suma zaczyna od zera. Wczorajszy wynik nadal jest dostępny w widoku **Dzień**.
 - **Na początku każdego tygodnia** wykres tygodniowy jest pusty, a średnia dzienna liczona od nowa. Poprzedni tydzień jest o jedno stuknięcie wstecz.
-- **Starsze dni** znikają po około czterech tygodniach. To nie reset, lecz limit przechowywania Apple — zobacz [jak daleko sięga historia Czasu przed ekranem](/how-far-back-does-screen-time-go/).
+- **Starsze dni** znikają po około czterech tygodniach. To nie reset, lecz limit przechowywania Apple — zobacz [jak daleko sięga historia Czasu przed ekranem](/see-screen-time-from-months-ago/).
 
 Przy zmianie strefy czasowej „północ” przesuwa się razem z Tobą, więc dzień może wyglądać na krótszy lub dłuższy.
 
@@ -23,7 +23,7 @@ Przy zmianie strefy czasowej „północ” przesuwa się razem z Tobą, więc d
 - **Wymazanie urządzenia albo skonfigurowanie nowego.** Czas przed ekranem zaczyna od początku; starsze dane użycia na ogół nie wracają z kopii zapasowej.
 - **Zmiana ustawień przez rodzica lub organizatora** na koncie dziecka w Chmurze rodzinnej.
 
-Po takim zdarzeniu nie da się przywrócić usuniętych dni. Każdą przyczynę omawiamy na stronie [dlaczego znika historia Czasu przed ekranem](/screen-time-history-disappeared/).
+Po takim zdarzeniu nie da się przywrócić usuniętych dni. Każdą przyczynę omawiamy na stronie [dlaczego znika historia Czasu przed ekranem](/keep-screen-time-history-forever/).
 
 ## Jak celowo wyzerować Czas przed ekranem
 

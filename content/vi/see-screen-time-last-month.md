@@ -3,7 +3,7 @@ title: Cách xem Thời gian sử dụng tháng trước
 description: Thời gian sử dụng không có chế độ tháng và chỉ lưu khoảng bốn tuần. Cộng tổng theo tuần hoặc ngày để tính tháng trước nếu dữ liệu vẫn còn.
 question: Làm sao để xem Thời gian sử dụng tháng trước?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Cộng các tuần lại, vì không có chế độ xem tháng.** Thời gian sử dụng của Apple chỉ hiển thị ngày và tuần, đồng thời giữ khoảng bốn tuần gần nhất. Nếu “tháng trước” nghĩa là 30 ngày vừa qua, bạn có thể tính lại từ tổng thời gian theo tuần. Nếu là một tháng dương lịch đã kết thúc cách đây hơn vài tuần, phần đầu tháng đó có lẽ đã bị xóa.

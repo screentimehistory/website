@@ -3,7 +3,7 @@ title: Por que o Tempo de Uso zerou? (e como zerar de propósito)
 description: O Tempo de Uso zera todo dia à meia-noite e a cada nova semana, e isso é normal. Zerar tudo vem de desativá-lo, trocar de Conta Apple ou de aparelho.
 question: Por que meu Tempo de Uso zerou?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **Quase sempre é só a virada normal do dia ou da semana.** A contagem de "hoje" do Tempo de Uso recomeça à meia-noite, e a visualização semanal começa uma semana nova a cada sete dias, então ver os números voltarem a zero é esperado. Se o histórico inteiro sumiu, alguma coisa apagou: a Atividade em Apps e Sites foi desativada, a Conta Apple mudou ou o aparelho foi apagado ou trocado. Se você quer zerar o Tempo de Uso de propósito, basta desativar e reativar a Atividade em Apps e Sites, mas isso também apaga o histórico daquele aparelho.
@@ -12,7 +12,7 @@ faq: true
 
 - **Todo dia à meia-noite**, o total de hoje começa do zero. O dia anterior continua no relatório, em **Dia**.
 - **A cada nova semana**, o gráfico semanal começa vazio e a média diária é recalculada. A semana passada está a um toque de distância.
-- **Os dias antigos** somem depois de cerca de quatro semanas. Isso não é uma zerada, é o limite de retenção da Apple; veja [até quando o Tempo de Uso guarda os dados](/how-far-back-does-screen-time-go/).
+- **Os dias antigos** somem depois de cerca de quatro semanas. Isso não é uma zerada, é o limite de retenção da Apple; veja [até quando o Tempo de Uso guarda os dados](/see-screen-time-from-months-ago/).
 
 Se você mudou de fuso horário, a "meia-noite" muda junto, e um dia pode parecer curto ou longo demais.
 
@@ -23,7 +23,7 @@ Se você mudou de fuso horário, a "meia-noite" muda junto, e um dia pode parece
 - **Apagar o aparelho ou configurar um novo.** O Tempo de Uso recomeça do zero; o uso antigo geralmente não volta a partir de um backup.
 - **Um responsável ou organizador mudando os ajustes** na conta de uma criança no Compartilhamento Familiar.
 
-Se aconteceu alguma dessas coisas, os dias apagados não podem ser recuperados. [Por que o histórico do Tempo de Uso some](/screen-time-history-disappeared/) explica cada causa.
+Se aconteceu alguma dessas coisas, os dias apagados não podem ser recuperados. [Por que o histórico do Tempo de Uso some](/keep-screen-time-history-forever/) explica cada causa.
 
 ## Como zerar o Tempo de Uso de propósito
 

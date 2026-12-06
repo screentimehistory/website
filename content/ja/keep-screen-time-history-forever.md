@@ -3,7 +3,7 @@ title: スクリーンタイムの履歴をずっと残す方法（消える前�
 description: スクリーンタイムの履歴は約4週間で消えます。ずっと残すには、消える前に毎週保存するしかありません。スクリーンショット、手書きの記録、毎日自動保存するアプリの3つの方法を比較します。
 question: スクリーンタイムの履歴をずっと残すにはどうすればいいですか？
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Appleが消す前に保存しましょう。** Appleのスクリーンタイムに残るのは約4週間分だけで、もっと残す設定はありません。「ずっと」残すとは、少なくとも数週間に一度、データを別の場所にコピーすることです。スクリーンショット、書き留める、自動で保存するアプリ、のいずれかで。すでに消えた日はどうやっても保存できないので、早く始めるほど長い履歴になります。

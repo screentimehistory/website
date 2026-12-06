@@ -3,7 +3,7 @@ title: 지금까지 쓴 전체 스크린타임 총합 보는 법
 description: Apple 스크린 타임에는 전체 기간 누적 합계가 없고 최근 약 4주만 남습니다. 일일 평균으로 대략 추정하거나 오늘부터 매주 합계를 저장해 실제 누적 기록을 만들 수 있습니다. 여러 기기를 더할 때는 모든 기기 합계와 아이폰 수치를 섞지 않아야 중복 계산을 피할 수 있습니다.
 question: 지금까지의 전체 스크린타임 합계를 어떻게 보나요?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **스크린 타임에는 전체 기간 합계가 없습니다.** Apple이 보여 주는 가장 큰 단위는 한 주의 총합이며 리포트는 약 4주까지만 거슬러 올라갑니다. 평생의 사용량이 접근 가능한 곳에 저장되어 있던 것도 아닙니다. 일일 평균으로 추정하거나, 오늘부터 누적 합계를 기록해 시간이 지날수록 실제 수치를 만들어 갈 수 있습니다.
@@ -31,7 +31,7 @@ Mac에서는 **Apple 메뉴 > 시스템 설정 > 스크린 타임 > 앱 및 웹�
 
 ## 평생 누적 시간이 없는 이유
 
-스크린 타임은 각 기기의 로컬 시스템 데이터베이스에 사용량을 저장하고 약 4주 뒤 오래된 기록을 지웁니다. 장기 통계가 아니라 단기적인 사용 파악과 제한을 위해 만들어졌습니다. Apple은 더 오래된 기간을 합산하지 않으며 모든 기기에서 공유도 같은 최근 범위만 동기화합니다. [스크린 타임 기록 보관 기간](/how-far-back-does-screen-time-go/)에서 더 설명합니다.
+스크린 타임은 각 기기의 로컬 시스템 데이터베이스에 사용량을 저장하고 약 4주 뒤 오래된 기록을 지웁니다. 장기 통계가 아니라 단기적인 사용 파악과 제한을 위해 만들어졌습니다. Apple은 더 오래된 기간을 합산하지 않으며 모든 기기에서 공유도 같은 최근 범위만 동기화합니다. [스크린 타임 기록 보관 기간](/see-screen-time-from-months-ago/)에서 더 설명합니다.
 
 ## 실제 누적 합계 만들기
 

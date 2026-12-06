@@ -3,7 +3,7 @@ title: Cómo ver el Tiempo de uso en iPhone (iOS 27 y iOS 26)
 description: Consulta tu Tiempo de uso en Ajustes > Tiempo de uso > Promedio diario. Puedes ver hoy, la semana, el tiempo por app, las consultas y las notificaciones.
 question: ¿Cómo puedo ver mi Tiempo de uso en el iPhone?
 updated: 2026-12-02
-related: see-average-screen-time-iphone, see-screen-time-yesterday, most-used-apps-iphone, screen-time-widget-iphone, what-is-screen-time, screen-time-not-showing
+related: see-average-screen-time-iphone, see-screen-time-yesterday, screen-time-by-app, screen-time-widget-iphone, what-is-screen-time, screen-time-not-showing-apps
 schema: howto
 ---
 **Abre Ajustes, toca Tiempo de uso y después Promedio diario** (en iOS 26 y versiones anteriores: **Ver toda la actividad (apps/sitios web)**). Elige **Día** para hoy o **Semana** para los últimos siete días y baja para ver el tiempo por app, las consultas del dispositivo y las notificaciones. Si no aparece un informe, Actividad de apps y sitios web está desactivada y tienes que activarla primero.
@@ -22,7 +22,7 @@ La cifra de arriba en la vista **Semana** es tu promedio diario de esa semana. E
 
 ## Mira el tiempo de cada app
 
-Debajo de la gráfica, Tiempo de uso enumera tus apps y sitios web más usados. Toca **Mostrar más** (el nombre puede variar según la versión) para ver la lista completa y toca una app para consultar su uso diario, consultas del dispositivo y notificaciones. Toca una categoría como **Redes sociales** encima de la gráfica para filtrar la lista. Más en [apps más usadas en el iPhone](/most-used-apps-iphone/) y [Tiempo de uso por app](/screen-time-by-app/).
+Debajo de la gráfica, Tiempo de uso enumera tus apps y sitios web más usados. Toca **Mostrar más** (el nombre puede variar según la versión) para ver la lista completa y toca una app para consultar su uso diario, consultas del dispositivo y notificaciones. Toca una categoría como **Redes sociales** encima de la gráfica para filtrar la lista. Más en [apps más usadas en el iPhone](/screen-time-by-app/) y [Tiempo de uso por app](/screen-time-by-app/).
 
 ## Consulta un día concreto
 
@@ -43,8 +43,8 @@ Los padres que usan En familia pueden ver el informe del menor en su propio iPho
 
 ## Si no hay informe
 
-- **Aparece «Activar actividad de apps y sitios web»**: el registro está desactivado y no se ha guardado nada. Actívalo; los datos empiezan en ese momento. Consulta [configurar Tiempo de uso en el iPhone](/set-up-screen-time-iphone/).
-- **El informe está vacío o a cero**: consulta [Tiempo de uso no muestra datos](/screen-time-not-showing/).
+- **Aparece «Activar actividad de apps y sitios web»**: el registro está desactivado y no se ha guardado nada. Actívalo; los datos empiezan en ese momento. Consulta [configurar Tiempo de uso en el iPhone](/how-to-check-screen-time-iphone/).
+- **El informe está vacío o a cero**: consulta [Tiempo de uso no muestra datos](/screen-time-not-showing-apps/).
 - **Las cifras han dejado de cambiar**: consulta [Tiempo de uso no se actualiza](/screen-time-not-updating/).
 - **Faltan algunas apps**: consulta [no aparecen las apps en Tiempo de uso](/screen-time-not-showing-apps/).
 

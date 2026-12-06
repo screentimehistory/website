@@ -14,7 +14,7 @@ faq: true
 
 Turn it on in **Settings > Screen Time > App & Website Activity**. The report lives under **Settings > Screen Time > Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**), and on Mac under **System Settings > Screen Time > App & Website Activity**.
 
-What's included: daily and weekly totals, time per app and category, pickups, notifications, websites in Safari, and limits through Screen Time Schedule and Time Allowances (on iOS 26 and earlier: Downtime and App Limits). With Share Across Devices, it combines your Apple devices. The main gap: it keeps about four weeks, then deletes older days. See [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+What's included: daily and weekly totals, time per app and category, pickups, notifications, websites in Safari, and limits through Screen Time Schedule and Time Allowances (on iOS 26 and earlier: Downtime and App Limits). With Share Across Devices, it combines your Apple devices. The main gap: it keeps about four weeks, then deletes older days. See [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ### Google Digital Wellbeing (Android)
 

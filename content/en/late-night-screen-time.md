@@ -49,7 +49,7 @@ If you want less late-night use, **Screen Time Schedule** (on iOS 26 and earlier
 
 ### Why does my Screen Time show usage at 3 a.m. when I was asleep?
 
-Something kept the screen on or ran as the active app: a video that kept playing, a navigation or reading app with the display awake, or another person using the device. On a Mac, an app left in front before the display sleeps also counts. See [why Screen Time can be wrong](/screen-time-wrong/).
+Something kept the screen on or ran as the active app: a video that kept playing, a navigation or reading app with the display awake, or another person using the device. On a Mac, an app left in front before the display sleeps also counts. See [why Screen Time can be wrong](/screen-time-not-adding-up/).
 
 ### Can I see exactly what time I stopped using my phone?
 

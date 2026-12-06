@@ -3,7 +3,7 @@ title: Týdenní přehled Času u obrazovky na iPhonu: kdy přijde a kde ho naj�
 description: iPhone posílá oznámení s týdenním přehledem Času u obrazovky obvykle v neděli. Zapnete ho v Nastavení > Oznámení > Čas u obrazovky.
 question: Jak získám týdenní přehled Času u obrazovky na iPhonu?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Přijde jako oznámení jednou týdně a stejný přehled můžete otevřít kdykoli.** Při zapnutém Času u obrazovky pošle iPhone oznámení s týdenním přehledem; většina lidí ho vídá v neděli ráno. Klepnutím otevřete souhrn týdne. Pokud jste ho přehlédli, celý týdenní přehled je vždy v **Nastavení > Čas u obrazovky > Denní průměr** (v iOS 26 a starších: **Aktivita v aplikacích a na webu**) **> Týden**.
@@ -54,7 +54,7 @@ Většina lidí ho dostává v neděli, často ráno. Apple pevný rozvrh nezve�
 
 ### Mohu zobrazit přehled minulého týdne, když oznámení zmizelo?
 
-Ano, po určitou dobu. V přehledu **Týden** se vraťte o týden zpět. Apple uchovává asi čtyři týdny, potom přehled zmizí. Viz [jak daleko sahá historie Času u obrazovky](/how-far-back-does-screen-time-go/).
+Ano, po určitou dobu. V přehledu **Týden** se vraťte o týden zpět. Apple uchovává asi čtyři týdny, potom přehled zmizí. Viz [jak daleko sahá historie Času u obrazovky](/see-screen-time-from-months-ago/).
 
 ### Existuje měsíční přehled?
 

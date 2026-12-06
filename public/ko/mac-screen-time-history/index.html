@@ -171,7 +171,7 @@ nav.crumbs { font-size: small; }
 <p>화면 깨우기와 알림 기록은 스크린 타임 패널로 돌아가 <b>화면 깨우기</b> 또는 <b>알림</b>을 여세요. 비슷한 날짜 선택 항목이 있습니다.</p>
 <p><b>기기</b> 팝업 메뉴에 아이폰이 없다면 아이폰과 Mac에서 <b>모든 기기에서 공유</b>를 켜세요. 설정 방법은 <a href="/ko/screen-time-on-mac/">Mac 스크린 타임</a>을 참고하세요.</p>
 <h2>얼마나 오래된 기록까지 남나요?</h2>
-<p>Apple은 기간을 공개하지 않지만, Mac 리포트도 아이폰처럼 약 4주를 보관합니다. 날짜가 보관 범위를 벗어나면 시스템 설정과 기반 데이터베이스에서 모두 사라집니다. 월별·연도별 보기는 없으므로 ‘3월에 Mac을 얼마나 썼지?’ 같은 질문은 Apple 리포트만으로 답할 수 없습니다. 자세한 내용은 <a href="/ko/how-far-back-does-screen-time-go/">스크린 타임 기록 보관 기간</a>을 참고하세요.</p>
+<p>Apple은 기간을 공개하지 않지만, Mac 리포트도 아이폰처럼 약 4주를 보관합니다. 날짜가 보관 범위를 벗어나면 시스템 설정과 기반 데이터베이스에서 모두 사라집니다. 월별·연도별 보기는 없으므로 ‘3월에 Mac을 얼마나 썼지?’ 같은 질문은 Apple 리포트만으로 답할 수 없습니다. 자세한 내용은 <a href="/ko/see-screen-time-from-months-ago/">스크린 타임 기록 보관 기간</a>을 참고하세요.</p>
 <h2>기록은 디스크 어디에 있나요?</h2>
 <p>Mac의 스크린 타임은 바로 열어 볼 수 있는 일반 파일이 아니라 시스템 데이터베이스에 저장됩니다. 전통적으로 주요 파일은 <code>~/Library/Application Support/Knowledge/</code>의 <code>knowledgeC.db</code>이며, <code>ZOBJECT</code> 테이블의 <code>/app/usage</code> 같은 스트림에 앱 사용 기록이 들어 있습니다. macOS 13부터 Apple은 많은 데이터를 Biome(<code>~/Library/Biome</code>)에도 기록합니다. 형식은 공개되지 않았고 버전마다 달라집니다.</p>
 <p>이 파일을 읽으려면 터미널이나 다른 도구에 전체 디스크 접근 권한을 부여해야 합니다. 시도한다면 먼저 파일을 복사하고 복사본을 조회하세요. 같은 짧은 기간의 기록만 있으므로 더 오래된 기록이 나오지는 않습니다. <a href="/ko/knowledgec-db-screen-time/">knowledgeC.db와 스크린 타임</a>을 참고하세요.</p>
@@ -194,7 +194,7 @@ nav.crumbs { font-size: small; }
 <h2>관련 질문</h2>
 <ul>
 <li><a href="/ko/screen-time-on-mac/">맥북·Mac 스크린타임 켜고 확인하는 법</a></li>
-<li><a href="/ko/how-far-back-does-screen-time-go/">아이폰·Mac 스크린타임 기록은 언제까지 남나요?</a></li>
+<li><a href="/ko/see-screen-time-from-months-ago/">몇 달 전 스크린타임 기록을 볼 수 있나요?</a></li>
 <li><a href="/ko/knowledgec-db-screen-time/">Mac의 knowledgeC.db와 스크린타임 데이터 읽는 법</a></li>
 <li><a href="/ko/export-screen-time-data-mac/">Mac 스크린타임 데이터 내보내는 법</a></li>
 <li><a href="/ko/keep-screen-time-history-forever/">스크린타임 기록을 계속 보관하는 방법</a></li>

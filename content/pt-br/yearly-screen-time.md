@@ -3,7 +3,7 @@ title: Como ver o Tempo de Uso do ano inteiro no iPhone ou no Mac
 description: A Apple não tem visualização anual do Tempo de Uso e guarda só cerca de quatro semanas, então não há total do ano. Comece um registro ou estime pela média.
 question: Dá para ver meu tempo de tela do ano inteiro?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Não no Tempo de Uso da Apple.** iPhone, iPad e Mac só mostram as visualizações **Dia** e **Semana**, e os dias mais antigos são apagados depois de cerca de quatro semanas. Não existe retrospectiva do ano, nem total anual, nem forma de recuperar meses anteriores. Você pode estimar um número anual a partir da sua média atual, ou começar a registrar agora para ter um número real no ano que vem.

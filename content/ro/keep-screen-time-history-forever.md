@@ -3,7 +3,7 @@ title: Cum păstrezi permanent istoricul Timp de utilizare
 description: Timp de utilizare șterge zilele după circa patru săptămâni. Ca să păstrezi istoricul, salvează săptămânal capturi, notează datele sau folosește o aplicație.
 question: Cum păstrez pentru totdeauna istoricul Timp de utilizare?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Salvează-l înainte ca Apple să-l șteargă.** Funcția Timp de utilizare de la Apple păstrează doar aproximativ patru săptămâni și nu există o configurare care să prelungească perioada. Așadar, „pentru totdeauna” înseamnă să copiezi datele în altă parte cel puțin o dată la câteva săptămâni: prin capturi de ecran, notițe sau o aplicație care le stochează automat. Nimic nu poate salva zilele deja dispărute, deci cu cât începi mai devreme, cu atât vei avea un istoric mai lung.

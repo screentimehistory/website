@@ -3,7 +3,7 @@ title: Peut-on voir son temps d’écran d’il y a plusieurs mois ?
 description: Non : Temps d’écran ne garde qu’environ quatre semaines. Les journées d’il y a deux, trois ou six mois ont disparu, sauf si tu les avais enregistrées.
 question: Comment voir mon temps d’écran d’il y a plusieurs mois ?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **Ce n’est pas possible, du moins pas dans Temps d’écran d’Apple.** L’iPhone, l’iPad et le Mac conservent à peu près les quatre dernières semaines d’utilisation, puis suppriment automatiquement les journées plus anciennes. Aucun réglage, option iCloud ou menu caché ne permet de récupérer les données d’il y a plusieurs mois. Tu peux en revanche vérifier jusqu’où ton appareil remonte encore, chercher les relevés que tu avais faits toi-même et commencer à conserver un historique dès aujourd’hui.
@@ -41,7 +41,7 @@ Ce qui ne fonctionne pas : restaurer une ancienne sauvegarde d’iPhone ne resta
 
 ## Pourquoi cette limite ?
 
-Temps d’écran est conçu pour répondre à « où j’en suis cette semaine par rapport à la précédente », pas à « qu’est-ce que je faisais en mars ». Les données sont stockées localement sur chaque appareil, puis supprimées en vieillissant. Apple ne publie pas de durée de conservation précise, mais en pratique, elle est d’environ quatre semaines sur chaque appareil. Partager entre les appareils synchronise cette même période entre tes appareils ; ce n’est pas une archive. Pour les détails, consulte [jusqu’où remonte Temps d’écran](/how-far-back-does-screen-time-go/).
+Temps d’écran est conçu pour répondre à « où j’en suis cette semaine par rapport à la précédente », pas à « qu’est-ce que je faisais en mars ». Les données sont stockées localement sur chaque appareil, puis supprimées en vieillissant. Apple ne publie pas de durée de conservation précise, mais en pratique, elle est d’environ quatre semaines sur chaque appareil. Partager entre les appareils synchronise cette même période entre tes appareils ; ce n’est pas une archive. Pour les détails, consulte [jusqu’où remonte Temps d’écran](/see-screen-time-from-months-ago/).
 
 ## Questions fréquentes
 

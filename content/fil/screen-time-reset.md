@@ -3,7 +3,7 @@ title: Bakit nag-reset ang Screen Time? At paano ito i-reset
 description: Normal ang reset ng Screen Time tuwing hatinggabi at bagong linggo. Kung buong history ang nawala, maaaring na-off ito, nagpalit ng account o bagong device.
 question: Bakit nag-reset ang Screen Time ko?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **Karaniwan, normal na paglipat lang ito sa bagong araw o linggo.** Nagsisimulang muli sa hatinggabi ang bilang para sa “ngayon” sa **Screen Time**, at bagong linggo ang sinisimulan ng **Week** view kada pitong araw, kaya normal na bumalik sa zero ang mga numero. Kung buong history ang wala na, may nagbura nito: na-off ang **App & Website Activity**, nagbago ang Apple Account, o binura o pinalitan ang device. Kung sadya mong gustong i-reset ang **Screen Time**, magagawa iyon sa pag-off at pag-on ulit ng **App & Website Activity**, pero mabubura rin ang history sa device na iyon.
@@ -12,7 +12,7 @@ faq: true
 
 - **Araw-araw sa hatinggabi**, nagsisimula sa zero ang total ng bagong araw. Naroon pa ang kahapon sa **Day** view ng report.
 - **Tuwing bagong linggo**, nagsisimula nang walang laman ang weekly chart at kinukuwenta ulit ang daily average. Isang tap pabalik lang ang nakaraang linggo.
-- **Mga lumang araw** ang nawawala pagkatapos ng mga apat na linggo. Hindi reset iyon, kundi limit ng Apple sa pagtatago ng data; tingnan kung [gaano katagal ang history ng Screen Time](/how-far-back-does-screen-time-go/).
+- **Mga lumang araw** ang nawawala pagkatapos ng mga apat na linggo. Hindi reset iyon, kundi limit ng Apple sa pagtatago ng data; tingnan kung [gaano katagal ang history ng Screen Time](/see-screen-time-from-months-ago/).
 
 Kung lumipat ka ng time zone, nagbabago rin ang “hatinggabi,” kaya maaaring mukhang maikli o mahaba ang isang araw.
 
@@ -23,7 +23,7 @@ Kung lumipat ka ng time zone, nagbabago rin ang “hatinggabi,” kaya maaaring 
 - **Pagbura ng device, o pag-set up ng bago.** Nagsisimula ulit ang **Screen Time**; karaniwang hindi naibabalik mula sa backup ang lumang usage.
 - **Pagbabago ng settings ng magulang o organizer** sa account ng bata sa **Family Sharing**.
 
-Kung nangyari ang isa sa mga ito, hindi maibabalik ang naburang mga araw. Tinalakay ang bawat dahilan sa [bakit nawawala ang Screen Time history](/screen-time-history-disappeared/).
+Kung nangyari ang isa sa mga ito, hindi maibabalik ang naburang mga araw. Tinalakay ang bawat dahilan sa [bakit nawawala ang Screen Time history](/keep-screen-time-history-forever/).
 
 ## Paano sadyang i-reset ang Screen Time
 

@@ -3,7 +3,7 @@ title: Paano makita ang taunang Screen Time sa iPhone o Mac
 description: Walang yearly Screen Time view ang Apple at mga apat na linggo lang ang data. Magsimulang magtala ngayon o tantiyahin ang taunang oras mula sa average.
 question: Makikita ko ba ang Screen Time ko para sa buong taon?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Hindi sa Screen Time ng Apple.** **Day** at **Week** view lang ang ipinapakita ng iPhone, iPad at Mac, at binubura ang mas lumang mga araw pagkatapos ng mga apat na linggo. Walang year-in-review, annual total o paraan para ibalik ang mga naunang buwan. Puwede mong tantiyahin ang taunang numero mula sa kasalukuyang average, o magsimulang magtala ngayon para may tunay na numero ka sa susunod na taon.

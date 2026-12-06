@@ -3,7 +3,7 @@ title: Tüm zamanların toplam ekran süresi nasıl görülür?
 description: Ekran Süresi'nde tüm zamanların toplamı yok; yalnızca yaklaşık dört haftayı kapsıyor. Günlük ortalamanızdan tahmin edin ya da bugün toplam tutmaya başlayın.
 question: Tüm zamanların toplam ekran süremi nasıl görebilirim?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **Ekran Süresi'nde tüm zamanların toplamı yok.** Apple'ın gösterdiği en büyük rakam bir haftanın toplamıdır ve rapor yalnızca yaklaşık dört hafta geriye gider. Ömür boyu kullanımınız hiçbir zaman erişebileceğiniz bir yerde saklanmadı. Bunu günlük ortalamanızdan tahmin edebilir ya da bugünden itibaren biriken bir toplam tutmaya başlayarak zamanla gerçek bir rakama dönüştürebilirsiniz.
@@ -31,7 +31,7 @@ Tahmini aygıt başına yapmak istiyorsanız iPhone ve Mac için ayrı ayrı hes
 
 ## Neden ömür boyu sayaç yok?
 
-Ekran Süresi kullanımı her aygıtta yerel sistem veritabanlarında saklar ve eski kayıtları yaklaşık dört hafta sonra siler. Uzun vadeli istatistik için değil, kısa vadeli farkındalık ve sınırlar için tasarlandı. Apple daha eski verileri toplamaz; Tüm Aygıtlarla Paylaş da yalnızca aynı yakın dönemi eşzamanlar. Ayrıntılar [ekran süresi ne kadar geriye gider](/how-far-back-does-screen-time-go/) sayfasında.
+Ekran Süresi kullanımı her aygıtta yerel sistem veritabanlarında saklar ve eski kayıtları yaklaşık dört hafta sonra siler. Uzun vadeli istatistik için değil, kısa vadeli farkındalık ve sınırlar için tasarlandı. Apple daha eski verileri toplamaz; Tüm Aygıtlarla Paylaş da yalnızca aynı yakın dönemi eşzamanlar. Ayrıntılar [ekran süresi ne kadar geriye gider](/see-screen-time-from-months-ago/) sayfasında.
 
 ## Gerçek bir birikimli toplam tutmaya başlayın
 

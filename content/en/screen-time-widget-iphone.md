@@ -3,7 +3,7 @@ title: How to add the Screen Time widget on iPhone
 description: Touch and hold the Home Screen, tap Edit > Add Widget, search for Screen Time and pick a size. The widget shows today's total and top apps; tap it for the full report.
 question: How do I add a Screen Time widget to my iPhone?
 updated: 2026-12-02
-related: average-screen-time, screen-time-by-app, screen-time-not-updating, screen-time-not-showing, see-screen-time-yesterday
+related: average-screen-time, screen-time-by-app, screen-time-not-updating, screen-time-not-showing-apps, see-screen-time-yesterday
 schema: howto
 ---
 **Screen Time has its own Home Screen widget, and you add it like any other widget.** Touch and hold an empty spot on the Home Screen, tap **Edit** > **Add Widget**, search for **Screen Time**, choose a size and tap **Add Widget**. It shows how much you've used your iPhone today and which apps or categories took the most time, and tapping it opens the full Screen Time report in Settings.

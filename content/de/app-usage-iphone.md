@@ -3,7 +3,7 @@ title: "App-Nutzung am iPhone ansehen: 4 Übersichten in iOS"
 description: Das iPhone erfasst App-Nutzung an vier Stellen: Bildschirmzeit für die Dauer, Batterie für Energie, iPhone-Speicher für letzte Nutzung und Datenschutzbericht.
 question: Wie kann ich meine App-Nutzung auf dem iPhone sehen?
 updated: 2026-12-02
-related: screen-time-by-app, most-used-apps-iphone, battery-usage-vs-screen-time, screen-time-categories, how-much-time-on-my-phone
+related: screen-time-by-app, battery-usage-vs-screen-time, screen-time-categories, how-much-time-on-my-phone
 schema: howto
 ---
 **Wie lange du jede App nutzt, siehst du unter Einstellungen > Bildschirmzeit > Durchschnitt/Tag (unter iOS 26 und älter: Alle App- & Website-Aktivitäten anzeigen). Scrolle zu „Am häufigsten verwendet“.** Das ist die wichtigste Übersicht zur App-Nutzung auf dem iPhone. iOS führt außerdem drei weitere Übersichten für andere Fragen: **Batterie** zeigt den Stromverbrauch von Apps, auch im Hintergrund. **iPhone-Speicher** zeigt, wann du eine App zuletzt geöffnet hast. Im **App-Datenschutzbericht** siehst du, welche Apps auf Standort, Kamera, Kontakte oder das Netzwerk zugegriffen haben. Hier erfährst du, welche Übersicht wann hilft.
@@ -16,7 +16,7 @@ schema: howto
 4. Scrolle zu **Am häufigsten verwendet** und tippe auf **Mehr anzeigen**, um die vollständige Liste zu sehen. Du kannst die Liste auch auf Kategorien umstellen.
 5. Tippe auf eine App, um ihre tägliche Nutzungsdauer, Aktivierungen und Mitteilungen zu sehen.
 
-Bildschirmzeit speichert ungefähr vier Wochen. Von den vier Übersichten misst nur sie die Nutzungsdauer. Eine ausführlichere Anleitung zur Einzelansicht findest du unter [Bildschirmzeit pro App](/screen-time-by-app/), eine Rangliste unter [Meistgenutzte Apps auf dem iPhone](/most-used-apps-iphone/).
+Bildschirmzeit speichert ungefähr vier Wochen. Von den vier Übersichten misst nur sie die Nutzungsdauer. Eine ausführlichere Anleitung zur Einzelansicht findest du unter [Bildschirmzeit pro App](/screen-time-by-app/), eine Rangliste unter [Meistgenutzte Apps auf dem iPhone](/screen-time-by-app/).
 
 ## 2. Batterie: Welche Apps Strom verbrauchen
 

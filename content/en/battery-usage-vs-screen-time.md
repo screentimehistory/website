@@ -3,7 +3,7 @@ title: Battery usage vs Screen Time: why the numbers don't match
 description: Settings > Battery measures energy; Screen Time measures time in apps, by day and across devices. Why the numbers differ and which one to trust.
 question: Why is my battery screen time different from Screen Time?
 updated: 2026-12-02
-related: screen-time-not-adding-up, screen-time-wrong, total-screen-time-all-devices, daily-average-screen-time-explained, how-much-time-on-my-phone
+related: screen-time-not-adding-up, total-screen-time-all-devices, daily-average-screen-time-explained, how-much-time-on-my-phone
 faq: true
 ---
 **They measure different things.** **Settings > Battery** is about energy: how much charge each app used, including time running in the background and with the screen idle. **Screen Time** is about you: how long each app was on screen and in use, grouped into days and weeks, and possibly combined across your devices. So an app can rank high in Battery and barely appear in Screen Time (a navigation or music app), and the totals rarely line up. For "how long am I on my phone", use Screen Time.
@@ -47,7 +47,7 @@ On iOS 26 Apple redesigned this screen. Older versions show **Last 24 Hours** an
 
 - **For how much you use your phone:** Screen Time. It's designed for exactly that, keeps about four weeks, and breaks it down by app, category, pickups and notifications.
 - **For what's draining your battery:** Battery. If an app you rarely open sits near the top, check its background activity and location settings. Apple's guide for this is [If your battery drains too quickly](https://support.apple.com/120745).
-- **For a sanity check:** If the two are wildly different for an app you only use in the foreground (say, a social app showing 3 hours in Screen Time but 1% battery), Screen Time may be miscounting. See [Screen Time wrong](/screen-time-wrong/) and [Screen Time not adding up](/screen-time-not-adding-up/).
+- **For a sanity check:** If the two are wildly different for an app you only use in the foreground (say, a social app showing 3 hours in Screen Time but 1% battery), Screen Time may be miscounting. See [Screen Time wrong](/screen-time-not-adding-up/) and [Screen Time not adding up](/screen-time-not-adding-up/).
 
 ## Where Screen Time History helps
 

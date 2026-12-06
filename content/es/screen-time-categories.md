@@ -3,7 +3,7 @@ title: Categorías de Tiempo de uso: cuáles son y cómo se deciden
 description: Tiempo de uso agrupa apps y webs por categorías según su clasificación, sobre todo en el App Store. Puedes consultar sus totales, pero no cambiar el informe.
 question: ¿Cuáles son las categorías de Tiempo de uso y cómo se deciden?
 updated: 2026-12-02
-related: screen-time-by-app, most-used-apps-iphone, average-screen-time, screen-time-not-showing-apps, change-screen-time-settings-mac
+related: screen-time-by-app, average-screen-time, screen-time-not-showing-apps, change-screen-time-settings-mac
 faq: true
 ---
 **Tiempo de uso asigna cada app y sitio web a una categoría, como Redes sociales, Juegos, Entretenimiento, Productividad y finanzas o Educación, y muestra el tiempo por categoría encima de la lista Más usadas.** La categoría depende de cómo se clasifica la app, sobre todo de su categoría en el App Store, no de para qué la usas. Puedes alternar el informe entre apps y categorías, pero no mover una app a otra categoría dentro del informe de uso.
@@ -67,7 +67,7 @@ Porque su desarrollador o el App Store lo clasificó así. Tiempo de uso utiliza
 
 ### ¿Puedo ver los totales por categoría del mes pasado?
 
-Solo semana a semana, durante unas cuatro semanas. Consulta [cuánto historial guarda Tiempo de uso](/how-far-back-does-screen-time-go/).
+Solo semana a semana, durante unas cuatro semanas. Consulta [cuánto historial guarda Tiempo de uso](/see-screen-time-from-months-ago/).
 
 ## Dónde ayuda Screen Time History
 

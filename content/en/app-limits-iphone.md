@@ -3,7 +3,7 @@ title: "How to set App Limits on iPhone (Time Allowances in iOS 27)"
 description: Set daily app limits on iPhone with Time Allowances (iOS 27) or App Limits (iOS 26 and earlier), make them stick with a passcode, and check they worked.
 question: How do I set app limits on my iPhone?
 updated: 2026-12-02
-related: screen-time-limits-vs-tracking, how-to-reduce-screen-time, forgot-screen-time-passcode, screen-time-ipad, change-screen-time-settings-mac, most-used-apps-iphone
+related: screen-time-limits-vs-tracking, how-to-reduce-screen-time, forgot-screen-time-passcode, screen-time-ipad, change-screen-time-settings-mac, screen-time-by-app
 schema: howto
 ---
 **On iOS 27, go to Settings > Screen Time > Time Allowances and set a daily allowance for app categories such as Entertainment, Games and Social Media. On iOS 26 and earlier, go to Settings > Screen Time > App Limits > Add Limit, pick apps or categories, and set a time.** In iOS 27 Apple renamed App Limits to Time Allowances and organised them by category with a shared daily total. Either way, limits can be ignored once reached unless a Screen Time passcode is set.
@@ -11,7 +11,7 @@ schema: howto
 ## Before you start
 
 - **App & Website Activity must be on.** In **Settings** > **Screen Time**, turn it on if you see the option.
-- **Know what to limit.** Check **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) > **Week** and scroll to the app list. Limit the one or two apps that actually take your time; see [most used apps on iPhone](/most-used-apps-iphone/).
+- **Know what to limit.** Check **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) > **Week** and scroll to the app list. Limit the one or two apps that actually take your time; see [most used apps on iPhone](/screen-time-by-app/).
 - **Share Across Devices** (in **Screen Time** > **Manage Screen Time** on iOS 27) applies the same limits to your iPad and Mac signed in to the same Apple Account.
 
 ## Set Time Allowances on iOS 27

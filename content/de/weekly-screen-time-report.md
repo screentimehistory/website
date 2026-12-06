@@ -3,7 +3,7 @@ title: Bildschirmzeit-Wochenbericht auf dem iPhone öffnen und aktivieren
 description: Der Bildschirmzeit-Wochenbericht kommt als Mitteilung, meist sonntags. Unter Einstellungen > Mitteilungen > Bildschirmzeit kannst du ihn ein- oder ausschalten.
 question: Wie bekomme ich meinen Bildschirmzeit-Wochenbericht auf dem iPhone?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Er kommt einmal pro Woche als Mitteilung. Denselben Bericht kannst du jederzeit selbst öffnen.** Ist die Bildschirmzeit eingeschaltet, sendet dein iPhone eine Mitteilung mit dem Wochenbericht. Die meisten sehen sie am Sonntagmorgen. Antippen öffnet die Wochenzusammenfassung. Hast du sie verpasst, findest du die vollständige Wochenansicht immer unter **Einstellungen > Bildschirmzeit > Durchschnitt/Tag** (bis iOS 26: **Alle App- & Website-Aktivitäten anzeigen**) **> Woche**.
@@ -54,7 +54,7 @@ Die meisten bekommen ihn sonntags, oft morgens. Apple veröffentlicht keinen fes
 
 ### Kann ich den Bericht der letzten Woche sehen, wenn die Mitteilung weg ist?
 
-Ja, für eine Weile. Gehe in der Ansicht **Woche** eine Woche zurück. Apple bewahrt etwa vier Wochen auf, danach ist der Bericht weg. Siehe [Wie weit reicht die Bildschirmzeit zurück?](/how-far-back-does-screen-time-go/)
+Ja, für eine Weile. Gehe in der Ansicht **Woche** eine Woche zurück. Apple bewahrt etwa vier Wochen auf, danach ist der Bericht weg. Siehe [Wie weit reicht die Bildschirmzeit zurück?](/see-screen-time-from-months-ago/)
 
 ### Gibt es einen Monatsbericht?
 

@@ -3,7 +3,7 @@ title: Cách xem lịch sử Thời gian sử dụng trên Mac
 description: Xem lịch sử tại Cài đặt hệ thống > Thời gian sử dụng > Hoạt động ứng dụng & web, rồi chọn ngày hoặc tuần. Mac chỉ lưu khoảng bốn tuần gần nhất.
 question: Làm sao để xem lịch sử Thời gian sử dụng trên Mac?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **Mở Cài đặt hệ thống > Thời gian sử dụng > Hoạt động ứng dụng & web, rồi lùi về trước bằng mũi tên hoặc menu bật lên Ngày.** Bạn có thể xem từng ngày hoặc cả tuần, riêng Mac hoặc tất cả thiết bị. Lịch sử chỉ có khoảng bốn tuần: macOS xóa những ngày cũ hơn và không có cài đặt, tệp xuất hay bản sao iCloud nào giữ chúng lâu hơn.
@@ -23,7 +23,7 @@ Nếu iPhone không có trong menu bật lên **Thiết bị**, hãy bật **Chi
 
 ## Xem lại được bao lâu, và vì sao?
 
-Apple không công bố con số, nhưng báo cáo trên Mac giữ khoảng bốn tuần tương tự iPhone. Khi một ngày hết thời hạn lưu, dữ liệu biến mất khỏi cả Cài đặt hệ thống lẫn cơ sở dữ liệu bên dưới. Không có chế độ xem tháng hay năm, nên chỉ riêng báo cáo của Apple không thể trả lời câu hỏi như “tháng Ba tôi dùng Mac bao lâu?”. Xem chi tiết tại [Thời gian sử dụng xem lại được bao lâu](/how-far-back-does-screen-time-go/).
+Apple không công bố con số, nhưng báo cáo trên Mac giữ khoảng bốn tuần tương tự iPhone. Khi một ngày hết thời hạn lưu, dữ liệu biến mất khỏi cả Cài đặt hệ thống lẫn cơ sở dữ liệu bên dưới. Không có chế độ xem tháng hay năm, nên chỉ riêng báo cáo của Apple không thể trả lời câu hỏi như “tháng Ba tôi dùng Mac bao lâu?”. Xem chi tiết tại [Thời gian sử dụng xem lại được bao lâu](/see-screen-time-from-months-ago/).
 
 ## Lịch sử nằm ở đâu trên ổ đĩa?
 

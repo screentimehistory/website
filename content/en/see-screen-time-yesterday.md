@@ -30,7 +30,7 @@ The chart shows yesterday hour by hour, so you can see when the time was spent, 
 ## Why yesterday might look odd
 
 - **Yesterday is lower than you expected.** If you were up past midnight, that time counts toward today, not yesterday.
-- **Yesterday shows nothing on the Mac for your iPhone.** iPhone data syncs through iCloud and can arrive hours later. Check again later, or see [Share Across Devices not working](/share-across-devices-not-working/).
+- **Yesterday shows nothing on the Mac for your iPhone.** iPhone data syncs through iCloud and can arrive hours later. Check again later, or see [Share Across Devices not working](/screen-time-not-syncing/).
 - **You crossed time zones.** "Midnight" moves with the device's time zone, so a travel day can look unusually long or short.
 - **Today's count didn't start from zero.** See [Screen Time not resetting at midnight](/screen-time-not-resetting-at-midnight/).
 

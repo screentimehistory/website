@@ -3,7 +3,7 @@ title: Como ativar e ver o Tempo de Uso no Mac
 description: No Mac, abra Ajustes do Sistema > Tempo de Uso > Atividade em Apps e Sites e ative. Com Sincronizar Entre Dispositivos, o uso do iPhone aparece no Mac.
 question: Como ver o Tempo de Uso no Mac?
 updated: 2026-12-01
-related: mac-screen-time-history, share-across-devices-not-working, screen-time-by-app, screen-time-not-showing, screen-time-history-app-mac
+related: mac-screen-time-history, share-across-devices-not-working, screen-time-by-app, screen-time-not-showing-apps, screen-time-history-app-mac
 schema: howto
 ---
 **Abra o menu Apple > Ajustes do Sistema > Tempo de Uso e clique em Atividade em Apps e Sites.** Se ainda não estiver ativado, clique em **Ativar Atividade em Apps e Sites** e o Mac começa a registrar quais apps e sites você usa. Para ver também o seu iPhone ou iPad no Mac, ative **Sincronizar Entre Dispositivos** em todos os aparelhos, todos com a mesma Conta Apple. Assim como no iPhone, o Mac mostra só mais ou menos as últimas quatro semanas.

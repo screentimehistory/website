@@ -3,7 +3,7 @@ title: Laporan Screen Time mingguan iPhone dan cara melihatnya
 description: Laporan mingguan Durasi Layar dikirim lewat notifikasi, biasanya hari Minggu. Atur notifikasinya di Pengaturan > Notifikasi > Durasi Layar pada iPhone.
 question: Bagaimana cara mendapatkan laporan Durasi Layar mingguan di iPhone?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Laporan datang sebagai notifikasi seminggu sekali, dan bisa dibuka kapan saja.** Saat Durasi Layar aktif, iPhone mengirim notifikasi laporan mingguan; kebanyakan orang melihatnya pada Minggu pagi. Mengetuknya membuka ringkasan minggu tersebut. Jika terlewat, tampilan mingguan lengkap selalu tersedia di **Pengaturan > Durasi Layar > Rerata Harian** (di iOS 26 dan versi sebelumnya: **Lihat Semua Aktivitas App & Situs Web**) > **Minggu**.
@@ -54,7 +54,7 @@ Kebanyakan orang menerimanya pada hari Minggu, sering kali pagi hari. Apple tida
 
 ### Bisakah saya melihat laporan minggu lalu setelah notifikasinya hilang?
 
-Bisa, untuk sementara. Mundur satu minggu di tampilan **Minggu**. Apple menyimpan sekitar empat minggu, lalu laporan hilang. Lihat [batas riwayat Durasi Layar](/how-far-back-does-screen-time-go/).
+Bisa, untuk sementara. Mundur satu minggu di tampilan **Minggu**. Apple menyimpan sekitar empat minggu, lalu laporan hilang. Lihat [batas riwayat Durasi Layar](/see-screen-time-from-months-ago/).
 
 ### Apakah ada laporan bulanan?
 

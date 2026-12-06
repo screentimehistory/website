@@ -3,7 +3,7 @@ title: Comprendre les catégories de Temps d’écran sur iPhone et Mac
 description: Temps d’écran classe les apps selon leur catégorie, surtout celle de l’App Store. Consultez vos durées par catégorie et comprenez les classements inattendus.
 question: Quelles sont les catégories de Temps d’écran et comment sont-elles choisies ?
 updated: 2026-12-02
-related: screen-time-by-app, most-used-apps-iphone, average-screen-time, screen-time-not-showing-apps, change-screen-time-settings-mac
+related: screen-time-by-app, average-screen-time, screen-time-not-showing-apps, change-screen-time-settings-mac
 faq: true
 ---
 **Temps d’écran classe chaque app et chaque site dans une catégorie, comme Réseaux sociaux, Jeux, Divertissement, Productivité et finances ou Éducation. Il affiche la durée par catégorie au-dessus de la liste Les plus utilisées.** Ce classement dépend de la façon dont l’app est répertoriée, en grande partie de sa catégorie dans l’App Store, et non de l’usage que vous en faites. Vous pouvez afficher le rapport par app ou par catégorie, mais pas déplacer une app vers une autre catégorie dans le rapport d’utilisation.
@@ -67,7 +67,7 @@ Son développeur ou l’App Store l’a classé ainsi. Temps d’écran reprend 
 
 ### Peut-on voir les totaux par catégorie du mois dernier ?
 
-Seulement semaine par semaine, sur environ quatre semaines. Consultez [jusqu’où remonte Temps d’écran](/how-far-back-does-screen-time-go/).
+Seulement semaine par semaine, sur environ quatre semaines. Consultez [jusqu’où remonte Temps d’écran](/see-screen-time-from-months-ago/).
 
 ## Ce qu’apporte Screen Time History
 

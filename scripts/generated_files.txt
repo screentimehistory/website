@@ -13,7 +13,6 @@ ar/export-screen-time-data-iphone/index.html
 ar/export-screen-time-data-mac/index.html
 ar/faq/index.html
 ar/first-app-after-pickup/index.html
-ar/how-far-back-does-screen-time-go/index.html
 ar/iphone-pickups/index.html
 ar/keep-screen-time-history-forever/index.html
 ar/knowledgec-db-screen-time/index.html
@@ -23,7 +22,6 @@ ar/screen-time-by-app/index.html
 ar/screen-time-by-hour/index.html
 ar/screen-time-csv-export/index.html
 ar/screen-time-history-app-mac/index.html
-ar/screen-time-history-disappeared/index.html
 ar/screen-time-history-vs-apple-screen-time/index.html
 ar/screen-time-not-showing/index.html
 ar/screen-time-not-updating/index.html
@@ -33,7 +31,6 @@ ar/screen-time-trends/index.html
 ar/screen-time-wrong/index.html
 ar/see-screen-time-from-months-ago/index.html
 ar/see-screen-time-last-month/index.html
-ar/see-screen-time-last-year/index.html
 ar/share-across-devices-not-working/index.html
 ar/total-screen-time-all-time/index.html
 ar/weekly-screen-time-report/index.html
@@ -68,7 +65,6 @@ cs/export-screen-time-data-iphone/index.html
 cs/export-screen-time-data-mac/index.html
 cs/faq/index.html
 cs/first-app-after-pickup/index.html
-cs/how-far-back-does-screen-time-go/index.html
 cs/iphone-pickups/index.html
 cs/keep-screen-time-history-forever/index.html
 cs/knowledgec-db-screen-time/index.html
@@ -78,7 +74,6 @@ cs/screen-time-by-app/index.html
 cs/screen-time-by-hour/index.html
 cs/screen-time-csv-export/index.html
 cs/screen-time-history-app-mac/index.html
-cs/screen-time-history-disappeared/index.html
 cs/screen-time-history-vs-apple-screen-time/index.html
 cs/screen-time-not-showing/index.html
 cs/screen-time-not-updating/index.html
@@ -88,7 +83,6 @@ cs/screen-time-trends/index.html
 cs/screen-time-wrong/index.html
 cs/see-screen-time-from-months-ago/index.html
 cs/see-screen-time-last-month/index.html
-cs/see-screen-time-last-year/index.html
 cs/share-across-devices-not-working/index.html
 cs/total-screen-time-all-time/index.html
 cs/weekly-screen-time-report/index.html
@@ -100,7 +94,6 @@ de-ch/export-screen-time-data-iphone/index.html
 de-ch/export-screen-time-data-mac/index.html
 de-ch/faq/index.html
 de-ch/first-app-after-pickup/index.html
-de-ch/how-far-back-does-screen-time-go/index.html
 de-ch/iphone-pickups/index.html
 de-ch/keep-screen-time-history-forever/index.html
 de-ch/knowledgec-db-screen-time/index.html
@@ -110,7 +103,6 @@ de-ch/screen-time-by-app/index.html
 de-ch/screen-time-by-hour/index.html
 de-ch/screen-time-csv-export/index.html
 de-ch/screen-time-history-app-mac/index.html
-de-ch/screen-time-history-disappeared/index.html
 de-ch/screen-time-history-vs-apple-screen-time/index.html
 de-ch/screen-time-not-showing/index.html
 de-ch/screen-time-not-updating/index.html
@@ -120,7 +112,6 @@ de-ch/screen-time-trends/index.html
 de-ch/screen-time-wrong/index.html
 de-ch/see-screen-time-from-months-ago/index.html
 de-ch/see-screen-time-last-month/index.html
-de-ch/see-screen-time-last-year/index.html
 de-ch/share-across-devices-not-working/index.html
 de-ch/total-screen-time-all-time/index.html
 de-ch/weekly-screen-time-report/index.html
@@ -138,7 +129,6 @@ de/export-screen-time-data-iphone/index.html
 de/export-screen-time-data-mac/index.html
 de/faq/index.html
 de/first-app-after-pickup/index.html
-de/how-far-back-does-screen-time-go/index.html
 de/how-to-check-screen-time-iphone/index.html
 de/iphone-pickups/index.html
 de/keep-screen-time-history-forever/index.html
@@ -152,11 +142,9 @@ de/screen-time-by-hour/index.html
 de/screen-time-categories/index.html
 de/screen-time-csv-export/index.html
 de/screen-time-history-app-mac/index.html
-de/screen-time-history-disappeared/index.html
 de/screen-time-history-vs-apple-screen-time/index.html
 de/screen-time-ios-27-changes/index.html
 de/screen-time-not-showing-apps/index.html
-de/screen-time-not-showing/index.html
 de/screen-time-not-updating/index.html
 de/screen-time-on-mac/index.html
 de/screen-time-reset/index.html
@@ -164,7 +152,6 @@ de/screen-time-trends/index.html
 de/screen-time-wrong/index.html
 de/see-screen-time-from-months-ago/index.html
 de/see-screen-time-last-month/index.html
-de/see-screen-time-last-year/index.html
 de/share-across-devices-not-working/index.html
 de/total-screen-time-all-time/index.html
 de/weekly-screen-time-report/index.html
@@ -202,7 +189,6 @@ es/export-screen-time-data-iphone/index.html
 es/export-screen-time-data-mac/index.html
 es/faq/index.html
 es/first-app-after-pickup/index.html
-es/how-far-back-does-screen-time-go/index.html
 es/how-to-check-screen-time-iphone/index.html
 es/iphone-pickups/index.html
 es/keep-screen-time-history-forever/index.html
@@ -216,11 +202,9 @@ es/screen-time-by-hour/index.html
 es/screen-time-categories/index.html
 es/screen-time-csv-export/index.html
 es/screen-time-history-app-mac/index.html
-es/screen-time-history-disappeared/index.html
 es/screen-time-history-vs-apple-screen-time/index.html
 es/screen-time-ios-27-changes/index.html
 es/screen-time-not-showing-apps/index.html
-es/screen-time-not-showing/index.html
 es/screen-time-not-updating/index.html
 es/screen-time-on-mac/index.html
 es/screen-time-reset/index.html
@@ -228,7 +212,6 @@ es/screen-time-trends/index.html
 es/screen-time-wrong/index.html
 es/see-screen-time-from-months-ago/index.html
 es/see-screen-time-last-month/index.html
-es/see-screen-time-last-year/index.html
 es/share-across-devices-not-working/index.html
 es/total-screen-time-all-time/index.html
 es/weekly-screen-time-report/index.html
@@ -244,7 +227,6 @@ fil/export-screen-time-data-iphone/index.html
 fil/export-screen-time-data-mac/index.html
 fil/faq/index.html
 fil/first-app-after-pickup/index.html
-fil/how-far-back-does-screen-time-go/index.html
 fil/iphone-pickups/index.html
 fil/keep-screen-time-history-forever/index.html
 fil/knowledgec-db-screen-time/index.html
@@ -254,7 +236,6 @@ fil/screen-time-by-app/index.html
 fil/screen-time-by-hour/index.html
 fil/screen-time-csv-export/index.html
 fil/screen-time-history-app-mac/index.html
-fil/screen-time-history-disappeared/index.html
 fil/screen-time-history-vs-apple-screen-time/index.html
 fil/screen-time-not-showing/index.html
 fil/screen-time-not-updating/index.html
@@ -264,7 +245,6 @@ fil/screen-time-trends/index.html
 fil/screen-time-wrong/index.html
 fil/see-screen-time-from-months-ago/index.html
 fil/see-screen-time-last-month/index.html
-fil/see-screen-time-last-year/index.html
 fil/share-across-devices-not-working/index.html
 fil/total-screen-time-all-time/index.html
 fil/weekly-screen-time-report/index.html
@@ -289,7 +269,6 @@ fr/export-screen-time-data-iphone/index.html
 fr/export-screen-time-data-mac/index.html
 fr/faq/index.html
 fr/first-app-after-pickup/index.html
-fr/how-far-back-does-screen-time-go/index.html
 fr/how-to-check-screen-time-iphone/index.html
 fr/iphone-pickups/index.html
 fr/keep-screen-time-history-forever/index.html
@@ -303,11 +282,9 @@ fr/screen-time-by-hour/index.html
 fr/screen-time-categories/index.html
 fr/screen-time-csv-export/index.html
 fr/screen-time-history-app-mac/index.html
-fr/screen-time-history-disappeared/index.html
 fr/screen-time-history-vs-apple-screen-time/index.html
 fr/screen-time-ios-27-changes/index.html
 fr/screen-time-not-showing-apps/index.html
-fr/screen-time-not-showing/index.html
 fr/screen-time-not-updating/index.html
 fr/screen-time-on-mac/index.html
 fr/screen-time-reset/index.html
@@ -315,7 +292,6 @@ fr/screen-time-trends/index.html
 fr/screen-time-wrong/index.html
 fr/see-screen-time-from-months-ago/index.html
 fr/see-screen-time-last-month/index.html
-fr/see-screen-time-last-year/index.html
 fr/share-across-devices-not-working/index.html
 fr/total-screen-time-all-time/index.html
 fr/weekly-screen-time-report/index.html
@@ -330,7 +306,6 @@ hi/export-screen-time-data-iphone/index.html
 hi/export-screen-time-data-mac/index.html
 hi/faq/index.html
 hi/first-app-after-pickup/index.html
-hi/how-far-back-does-screen-time-go/index.html
 hi/iphone-pickups/index.html
 hi/keep-screen-time-history-forever/index.html
 hi/knowledgec-db-screen-time/index.html
@@ -340,7 +315,6 @@ hi/screen-time-by-app/index.html
 hi/screen-time-by-hour/index.html
 hi/screen-time-csv-export/index.html
 hi/screen-time-history-app-mac/index.html
-hi/screen-time-history-disappeared/index.html
 hi/screen-time-history-vs-apple-screen-time/index.html
 hi/screen-time-not-showing/index.html
 hi/screen-time-not-updating/index.html
@@ -350,12 +324,10 @@ hi/screen-time-trends/index.html
 hi/screen-time-wrong/index.html
 hi/see-screen-time-from-months-ago/index.html
 hi/see-screen-time-last-month/index.html
-hi/see-screen-time-last-year/index.html
 hi/share-across-devices-not-working/index.html
 hi/total-screen-time-all-time/index.html
 hi/weekly-screen-time-report/index.html
 hi/yearly-screen-time/index.html
-how-far-back-does-screen-time-go/index.html
 how-much-screen-time-is-too-much/index.html
 how-much-time-on-my-phone/index.html
 how-to-break-phone-addiction/index.html
@@ -371,7 +343,6 @@ id/export-screen-time-data-iphone/index.html
 id/export-screen-time-data-mac/index.html
 id/faq/index.html
 id/first-app-after-pickup/index.html
-id/how-far-back-does-screen-time-go/index.html
 id/iphone-pickups/index.html
 id/keep-screen-time-history-forever/index.html
 id/knowledgec-db-screen-time/index.html
@@ -381,7 +352,6 @@ id/screen-time-by-app/index.html
 id/screen-time-by-hour/index.html
 id/screen-time-csv-export/index.html
 id/screen-time-history-app-mac/index.html
-id/screen-time-history-disappeared/index.html
 id/screen-time-history-vs-apple-screen-time/index.html
 id/screen-time-not-showing/index.html
 id/screen-time-not-updating/index.html
@@ -391,7 +361,6 @@ id/screen-time-trends/index.html
 id/screen-time-wrong/index.html
 id/see-screen-time-from-months-ago/index.html
 id/see-screen-time-last-month/index.html
-id/see-screen-time-last-year/index.html
 id/share-across-devices-not-working/index.html
 id/total-screen-time-all-time/index.html
 id/weekly-screen-time-report/index.html
@@ -411,7 +380,6 @@ it/export-screen-time-data-iphone/index.html
 it/export-screen-time-data-mac/index.html
 it/faq/index.html
 it/first-app-after-pickup/index.html
-it/how-far-back-does-screen-time-go/index.html
 it/iphone-pickups/index.html
 it/keep-screen-time-history-forever/index.html
 it/knowledgec-db-screen-time/index.html
@@ -421,7 +389,6 @@ it/screen-time-by-app/index.html
 it/screen-time-by-hour/index.html
 it/screen-time-csv-export/index.html
 it/screen-time-history-app-mac/index.html
-it/screen-time-history-disappeared/index.html
 it/screen-time-history-vs-apple-screen-time/index.html
 it/screen-time-not-showing/index.html
 it/screen-time-not-updating/index.html
@@ -431,7 +398,6 @@ it/screen-time-trends/index.html
 it/screen-time-wrong/index.html
 it/see-screen-time-from-months-ago/index.html
 it/see-screen-time-last-month/index.html
-it/see-screen-time-last-year/index.html
 it/share-across-devices-not-working/index.html
 it/total-screen-time-all-time/index.html
 it/weekly-screen-time-report/index.html
@@ -449,7 +415,6 @@ ja/export-screen-time-data-iphone/index.html
 ja/export-screen-time-data-mac/index.html
 ja/faq/index.html
 ja/first-app-after-pickup/index.html
-ja/how-far-back-does-screen-time-go/index.html
 ja/how-to-check-screen-time-iphone/index.html
 ja/iphone-pickups/index.html
 ja/keep-screen-time-history-forever/index.html
@@ -463,11 +428,9 @@ ja/screen-time-by-hour/index.html
 ja/screen-time-categories/index.html
 ja/screen-time-csv-export/index.html
 ja/screen-time-history-app-mac/index.html
-ja/screen-time-history-disappeared/index.html
 ja/screen-time-history-vs-apple-screen-time/index.html
 ja/screen-time-ios-27-changes/index.html
 ja/screen-time-not-showing-apps/index.html
-ja/screen-time-not-showing/index.html
 ja/screen-time-not-updating/index.html
 ja/screen-time-on-mac/index.html
 ja/screen-time-reset/index.html
@@ -475,7 +438,6 @@ ja/screen-time-trends/index.html
 ja/screen-time-wrong/index.html
 ja/see-screen-time-from-months-ago/index.html
 ja/see-screen-time-last-month/index.html
-ja/see-screen-time-last-year/index.html
 ja/share-across-devices-not-working/index.html
 ja/total-screen-time-all-time/index.html
 ja/weekly-screen-time-report/index.html
@@ -489,7 +451,6 @@ ko/export-screen-time-data-iphone/index.html
 ko/export-screen-time-data-mac/index.html
 ko/faq/index.html
 ko/first-app-after-pickup/index.html
-ko/how-far-back-does-screen-time-go/index.html
 ko/iphone-pickups/index.html
 ko/keep-screen-time-history-forever/index.html
 ko/knowledgec-db-screen-time/index.html
@@ -499,7 +460,6 @@ ko/screen-time-by-app/index.html
 ko/screen-time-by-hour/index.html
 ko/screen-time-csv-export/index.html
 ko/screen-time-history-app-mac/index.html
-ko/screen-time-history-disappeared/index.html
 ko/screen-time-history-vs-apple-screen-time/index.html
 ko/screen-time-not-showing/index.html
 ko/screen-time-not-updating/index.html
@@ -509,7 +469,6 @@ ko/screen-time-trends/index.html
 ko/screen-time-wrong/index.html
 ko/see-screen-time-from-months-ago/index.html
 ko/see-screen-time-last-month/index.html
-ko/see-screen-time-last-year/index.html
 ko/share-across-devices-not-working/index.html
 ko/total-screen-time-all-time/index.html
 ko/weekly-screen-time-report/index.html
@@ -525,14 +484,12 @@ mac-screen-time-history/index.html
 mac-screen-timeout/index.html
 minimalist-phone/index.html
 monthly-screen-time-report/index.html
-most-used-apps-iphone/index.html
 ms/average-screen-time/index.html
 ms/compare-screen-time-months/index.html
 ms/export-screen-time-data-iphone/index.html
 ms/export-screen-time-data-mac/index.html
 ms/faq/index.html
 ms/first-app-after-pickup/index.html
-ms/how-far-back-does-screen-time-go/index.html
 ms/iphone-pickups/index.html
 ms/keep-screen-time-history-forever/index.html
 ms/knowledgec-db-screen-time/index.html
@@ -542,7 +499,6 @@ ms/screen-time-by-app/index.html
 ms/screen-time-by-hour/index.html
 ms/screen-time-csv-export/index.html
 ms/screen-time-history-app-mac/index.html
-ms/screen-time-history-disappeared/index.html
 ms/screen-time-history-vs-apple-screen-time/index.html
 ms/screen-time-not-showing/index.html
 ms/screen-time-not-updating/index.html
@@ -552,7 +508,6 @@ ms/screen-time-trends/index.html
 ms/screen-time-wrong/index.html
 ms/see-screen-time-from-months-ago/index.html
 ms/see-screen-time-last-month/index.html
-ms/see-screen-time-last-year/index.html
 ms/share-across-devices-not-working/index.html
 ms/total-screen-time-all-time/index.html
 ms/weekly-screen-time-report/index.html
@@ -565,7 +520,6 @@ nl/export-screen-time-data-iphone/index.html
 nl/export-screen-time-data-mac/index.html
 nl/faq/index.html
 nl/first-app-after-pickup/index.html
-nl/how-far-back-does-screen-time-go/index.html
 nl/iphone-pickups/index.html
 nl/keep-screen-time-history-forever/index.html
 nl/knowledgec-db-screen-time/index.html
@@ -575,7 +529,6 @@ nl/screen-time-by-app/index.html
 nl/screen-time-by-hour/index.html
 nl/screen-time-csv-export/index.html
 nl/screen-time-history-app-mac/index.html
-nl/screen-time-history-disappeared/index.html
 nl/screen-time-history-vs-apple-screen-time/index.html
 nl/screen-time-not-showing/index.html
 nl/screen-time-not-updating/index.html
@@ -585,7 +538,6 @@ nl/screen-time-trends/index.html
 nl/screen-time-wrong/index.html
 nl/see-screen-time-from-months-ago/index.html
 nl/see-screen-time-last-month/index.html
-nl/see-screen-time-last-year/index.html
 nl/share-across-devices-not-working/index.html
 nl/total-screen-time-all-time/index.html
 nl/weekly-screen-time-report/index.html
@@ -607,7 +559,6 @@ pl/export-screen-time-data-iphone/index.html
 pl/export-screen-time-data-mac/index.html
 pl/faq/index.html
 pl/first-app-after-pickup/index.html
-pl/how-far-back-does-screen-time-go/index.html
 pl/iphone-pickups/index.html
 pl/keep-screen-time-history-forever/index.html
 pl/knowledgec-db-screen-time/index.html
@@ -617,7 +568,6 @@ pl/screen-time-by-app/index.html
 pl/screen-time-by-hour/index.html
 pl/screen-time-csv-export/index.html
 pl/screen-time-history-app-mac/index.html
-pl/screen-time-history-disappeared/index.html
 pl/screen-time-history-vs-apple-screen-time/index.html
 pl/screen-time-not-showing/index.html
 pl/screen-time-not-updating/index.html
@@ -627,7 +577,6 @@ pl/screen-time-trends/index.html
 pl/screen-time-wrong/index.html
 pl/see-screen-time-from-months-ago/index.html
 pl/see-screen-time-last-month/index.html
-pl/see-screen-time-last-year/index.html
 pl/share-across-devices-not-working/index.html
 pl/total-screen-time-all-time/index.html
 pl/weekly-screen-time-report/index.html
@@ -646,7 +595,6 @@ pt-br/export-screen-time-data-iphone/index.html
 pt-br/export-screen-time-data-mac/index.html
 pt-br/faq/index.html
 pt-br/first-app-after-pickup/index.html
-pt-br/how-far-back-does-screen-time-go/index.html
 pt-br/how-to-check-screen-time-iphone/index.html
 pt-br/iphone-pickups/index.html
 pt-br/keep-screen-time-history-forever/index.html
@@ -660,11 +608,9 @@ pt-br/screen-time-by-hour/index.html
 pt-br/screen-time-categories/index.html
 pt-br/screen-time-csv-export/index.html
 pt-br/screen-time-history-app-mac/index.html
-pt-br/screen-time-history-disappeared/index.html
 pt-br/screen-time-history-vs-apple-screen-time/index.html
 pt-br/screen-time-ios-27-changes/index.html
 pt-br/screen-time-not-showing-apps/index.html
-pt-br/screen-time-not-showing/index.html
 pt-br/screen-time-not-updating/index.html
 pt-br/screen-time-on-mac/index.html
 pt-br/screen-time-reset/index.html
@@ -672,7 +618,6 @@ pt-br/screen-time-trends/index.html
 pt-br/screen-time-wrong/index.html
 pt-br/see-screen-time-from-months-ago/index.html
 pt-br/see-screen-time-last-month/index.html
-pt-br/see-screen-time-last-year/index.html
 pt-br/share-across-devices-not-working/index.html
 pt-br/total-screen-time-all-time/index.html
 pt-br/weekly-screen-time-report/index.html
@@ -688,7 +633,6 @@ ro/export-screen-time-data-iphone/index.html
 ro/export-screen-time-data-mac/index.html
 ro/faq/index.html
 ro/first-app-after-pickup/index.html
-ro/how-far-back-does-screen-time-go/index.html
 ro/iphone-pickups/index.html
 ro/keep-screen-time-history-forever/index.html
 ro/knowledgec-db-screen-time/index.html
@@ -698,7 +642,6 @@ ro/screen-time-by-app/index.html
 ro/screen-time-by-hour/index.html
 ro/screen-time-csv-export/index.html
 ro/screen-time-history-app-mac/index.html
-ro/screen-time-history-disappeared/index.html
 ro/screen-time-history-vs-apple-screen-time/index.html
 ro/screen-time-not-showing/index.html
 ro/screen-time-not-updating/index.html
@@ -708,7 +651,6 @@ ro/screen-time-trends/index.html
 ro/screen-time-wrong/index.html
 ro/see-screen-time-from-months-ago/index.html
 ro/see-screen-time-last-month/index.html
-ro/see-screen-time-last-year/index.html
 ro/share-across-devices-not-working/index.html
 ro/total-screen-time-all-time/index.html
 ro/weekly-screen-time-report/index.html
@@ -720,7 +662,6 @@ ru/export-screen-time-data-iphone/index.html
 ru/export-screen-time-data-mac/index.html
 ru/faq/index.html
 ru/first-app-after-pickup/index.html
-ru/how-far-back-does-screen-time-go/index.html
 ru/iphone-pickups/index.html
 ru/keep-screen-time-history-forever/index.html
 ru/knowledgec-db-screen-time/index.html
@@ -730,7 +671,6 @@ ru/screen-time-by-app/index.html
 ru/screen-time-by-hour/index.html
 ru/screen-time-csv-export/index.html
 ru/screen-time-history-app-mac/index.html
-ru/screen-time-history-disappeared/index.html
 ru/screen-time-history-vs-apple-screen-time/index.html
 ru/screen-time-not-showing/index.html
 ru/screen-time-not-updating/index.html
@@ -740,7 +680,6 @@ ru/screen-time-trends/index.html
 ru/screen-time-wrong/index.html
 ru/see-screen-time-from-months-ago/index.html
 ru/see-screen-time-last-month/index.html
-ru/see-screen-time-last-year/index.html
 ru/share-across-devices-not-working/index.html
 ru/total-screen-time-all-time/index.html
 ru/weekly-screen-time-report/index.html
@@ -774,7 +713,6 @@ screen-time-goals-tracking/index.html
 screen-time-graph-explained/index.html
 screen-time-has-been-restricted/index.html
 screen-time-history-app-mac/index.html
-screen-time-history-disappeared/index.html
 screen-time-history-privacy-local/index.html
 screen-time-history-vs-apple-screen-time/index.html
 screen-time-ios-27-changes/index.html
@@ -787,7 +725,6 @@ screen-time-not-available-7-days/index.html
 screen-time-not-blocking-apps/index.html
 screen-time-not-resetting-at-midnight/index.html
 screen-time-not-showing-apps/index.html
-screen-time-not-showing/index.html
 screen-time-not-syncing/index.html
 screen-time-not-updating/index.html
 screen-time-not-working-mac/index.html
@@ -817,7 +754,6 @@ screen-time-weekly-report-notification/index.html
 screen-time-widget-iphone/index.html
 screen-time-widget-mac/index.html
 screen-time-wrapped/index.html
-screen-time-wrong/index.html
 screen-time-year-in-review/index.html
 screenzen/index.html
 see-average-screen-time-iphone/index.html
@@ -825,11 +761,8 @@ see-child-screen-time-history/index.html
 see-last-week-screen-time/index.html
 see-screen-time-from-months-ago/index.html
 see-screen-time-last-month/index.html
-see-screen-time-last-year/index.html
 see-screen-time-specific-day/index.html
 see-screen-time-yesterday/index.html
-set-up-screen-time-iphone/index.html
-share-across-devices-not-working/index.html
 signs-of-phone-addiction/index.html
 sitemap-ar.xml
 sitemap-cs.xml
@@ -876,7 +809,6 @@ sv/export-screen-time-data-iphone/index.html
 sv/export-screen-time-data-mac/index.html
 sv/faq/index.html
 sv/first-app-after-pickup/index.html
-sv/how-far-back-does-screen-time-go/index.html
 sv/iphone-pickups/index.html
 sv/keep-screen-time-history-forever/index.html
 sv/knowledgec-db-screen-time/index.html
@@ -886,7 +818,6 @@ sv/screen-time-by-app/index.html
 sv/screen-time-by-hour/index.html
 sv/screen-time-csv-export/index.html
 sv/screen-time-history-app-mac/index.html
-sv/screen-time-history-disappeared/index.html
 sv/screen-time-history-vs-apple-screen-time/index.html
 sv/screen-time-not-showing/index.html
 sv/screen-time-not-updating/index.html
@@ -896,7 +827,6 @@ sv/screen-time-trends/index.html
 sv/screen-time-wrong/index.html
 sv/see-screen-time-from-months-ago/index.html
 sv/see-screen-time-last-month/index.html
-sv/see-screen-time-last-year/index.html
 sv/share-across-devices-not-working/index.html
 sv/total-screen-time-all-time/index.html
 sv/weekly-screen-time-report/index.html
@@ -908,7 +838,6 @@ th/export-screen-time-data-iphone/index.html
 th/export-screen-time-data-mac/index.html
 th/faq/index.html
 th/first-app-after-pickup/index.html
-th/how-far-back-does-screen-time-go/index.html
 th/iphone-pickups/index.html
 th/keep-screen-time-history-forever/index.html
 th/knowledgec-db-screen-time/index.html
@@ -918,7 +847,6 @@ th/screen-time-by-app/index.html
 th/screen-time-by-hour/index.html
 th/screen-time-csv-export/index.html
 th/screen-time-history-app-mac/index.html
-th/screen-time-history-disappeared/index.html
 th/screen-time-history-vs-apple-screen-time/index.html
 th/screen-time-not-showing/index.html
 th/screen-time-not-updating/index.html
@@ -928,7 +856,6 @@ th/screen-time-trends/index.html
 th/screen-time-wrong/index.html
 th/see-screen-time-from-months-ago/index.html
 th/see-screen-time-last-month/index.html
-th/see-screen-time-last-year/index.html
 th/share-across-devices-not-working/index.html
 th/total-screen-time-all-time/index.html
 th/weekly-screen-time-report/index.html
@@ -950,7 +877,6 @@ tr/export-screen-time-data-iphone/index.html
 tr/export-screen-time-data-mac/index.html
 tr/faq/index.html
 tr/first-app-after-pickup/index.html
-tr/how-far-back-does-screen-time-go/index.html
 tr/how-to-check-screen-time-iphone/index.html
 tr/iphone-pickups/index.html
 tr/keep-screen-time-history-forever/index.html
@@ -964,11 +890,9 @@ tr/screen-time-by-hour/index.html
 tr/screen-time-categories/index.html
 tr/screen-time-csv-export/index.html
 tr/screen-time-history-app-mac/index.html
-tr/screen-time-history-disappeared/index.html
 tr/screen-time-history-vs-apple-screen-time/index.html
 tr/screen-time-ios-27-changes/index.html
 tr/screen-time-not-showing-apps/index.html
-tr/screen-time-not-showing/index.html
 tr/screen-time-not-updating/index.html
 tr/screen-time-on-mac/index.html
 tr/screen-time-reset/index.html
@@ -976,7 +900,6 @@ tr/screen-time-trends/index.html
 tr/screen-time-wrong/index.html
 tr/see-screen-time-from-months-ago/index.html
 tr/see-screen-time-last-month/index.html
-tr/see-screen-time-last-year/index.html
 tr/share-across-devices-not-working/index.html
 tr/total-screen-time-all-time/index.html
 tr/weekly-screen-time-report/index.html
@@ -994,7 +917,6 @@ uk/export-screen-time-data-iphone/index.html
 uk/export-screen-time-data-mac/index.html
 uk/faq/index.html
 uk/first-app-after-pickup/index.html
-uk/how-far-back-does-screen-time-go/index.html
 uk/iphone-pickups/index.html
 uk/keep-screen-time-history-forever/index.html
 uk/knowledgec-db-screen-time/index.html
@@ -1004,7 +926,6 @@ uk/screen-time-by-app/index.html
 uk/screen-time-by-hour/index.html
 uk/screen-time-csv-export/index.html
 uk/screen-time-history-app-mac/index.html
-uk/screen-time-history-disappeared/index.html
 uk/screen-time-history-vs-apple-screen-time/index.html
 uk/screen-time-not-showing/index.html
 uk/screen-time-not-updating/index.html
@@ -1014,7 +935,6 @@ uk/screen-time-trends/index.html
 uk/screen-time-wrong/index.html
 uk/see-screen-time-from-months-ago/index.html
 uk/see-screen-time-last-month/index.html
-uk/see-screen-time-last-year/index.html
 uk/share-across-devices-not-working/index.html
 uk/total-screen-time-all-time/index.html
 uk/weekly-screen-time-report/index.html
@@ -1025,7 +945,6 @@ vi/export-screen-time-data-iphone/index.html
 vi/export-screen-time-data-mac/index.html
 vi/faq/index.html
 vi/first-app-after-pickup/index.html
-vi/how-far-back-does-screen-time-go/index.html
 vi/iphone-pickups/index.html
 vi/keep-screen-time-history-forever/index.html
 vi/knowledgec-db-screen-time/index.html
@@ -1035,7 +954,6 @@ vi/screen-time-by-app/index.html
 vi/screen-time-by-hour/index.html
 vi/screen-time-csv-export/index.html
 vi/screen-time-history-app-mac/index.html
-vi/screen-time-history-disappeared/index.html
 vi/screen-time-history-vs-apple-screen-time/index.html
 vi/screen-time-not-showing/index.html
 vi/screen-time-not-updating/index.html
@@ -1045,13 +963,11 @@ vi/screen-time-trends/index.html
 vi/screen-time-wrong/index.html
 vi/see-screen-time-from-months-ago/index.html
 vi/see-screen-time-last-month/index.html
-vi/see-screen-time-last-year/index.html
 vi/share-across-devices-not-working/index.html
 vi/total-screen-time-all-time/index.html
 vi/weekly-screen-time-report/index.html
 vi/yearly-screen-time/index.html
 weekend-vs-weekday-screen-time/index.html
-weekly-screen-time-report/index.html
 what-is-focus-mode/index.html
 what-is-screen-time/index.html
 what-to-do-instead-of-doomscrolling/index.html
@@ -1066,7 +982,6 @@ zh-hans/export-screen-time-data-iphone/index.html
 zh-hans/export-screen-time-data-mac/index.html
 zh-hans/faq/index.html
 zh-hans/first-app-after-pickup/index.html
-zh-hans/how-far-back-does-screen-time-go/index.html
 zh-hans/iphone-pickups/index.html
 zh-hans/keep-screen-time-history-forever/index.html
 zh-hans/knowledgec-db-screen-time/index.html
@@ -1076,7 +991,6 @@ zh-hans/screen-time-by-app/index.html
 zh-hans/screen-time-by-hour/index.html
 zh-hans/screen-time-csv-export/index.html
 zh-hans/screen-time-history-app-mac/index.html
-zh-hans/screen-time-history-disappeared/index.html
 zh-hans/screen-time-history-vs-apple-screen-time/index.html
 zh-hans/screen-time-not-showing/index.html
 zh-hans/screen-time-not-updating/index.html
@@ -1086,7 +1000,6 @@ zh-hans/screen-time-trends/index.html
 zh-hans/screen-time-wrong/index.html
 zh-hans/see-screen-time-from-months-ago/index.html
 zh-hans/see-screen-time-last-month/index.html
-zh-hans/see-screen-time-last-year/index.html
 zh-hans/share-across-devices-not-working/index.html
 zh-hans/total-screen-time-all-time/index.html
 zh-hans/weekly-screen-time-report/index.html
@@ -1097,7 +1010,6 @@ zh-hant/export-screen-time-data-iphone/index.html
 zh-hant/export-screen-time-data-mac/index.html
 zh-hant/faq/index.html
 zh-hant/first-app-after-pickup/index.html
-zh-hant/how-far-back-does-screen-time-go/index.html
 zh-hant/iphone-pickups/index.html
 zh-hant/keep-screen-time-history-forever/index.html
 zh-hant/knowledgec-db-screen-time/index.html
@@ -1107,7 +1019,6 @@ zh-hant/screen-time-by-app/index.html
 zh-hant/screen-time-by-hour/index.html
 zh-hant/screen-time-csv-export/index.html
 zh-hant/screen-time-history-app-mac/index.html
-zh-hant/screen-time-history-disappeared/index.html
 zh-hant/screen-time-history-vs-apple-screen-time/index.html
 zh-hant/screen-time-not-showing/index.html
 zh-hant/screen-time-not-updating/index.html
@@ -1117,7 +1028,6 @@ zh-hant/screen-time-trends/index.html
 zh-hant/screen-time-wrong/index.html
 zh-hant/see-screen-time-from-months-ago/index.html
 zh-hant/see-screen-time-last-month/index.html
-zh-hant/see-screen-time-last-year/index.html
 zh-hant/share-across-devices-not-working/index.html
 zh-hant/total-screen-time-all-time/index.html
 zh-hant/weekly-screen-time-report/index.html

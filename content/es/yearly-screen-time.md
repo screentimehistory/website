@@ -3,7 +3,7 @@ title: Cómo ver tu Tiempo de uso anual en el iPhone o el Mac
 description: Apple no tiene vista anual de Tiempo de uso y solo guarda unas cuatro semanas, así que no hay total del año. Puedes empezar un registro ya o estimarlo con tu promedio.
 question: ¿Puedo ver mi Tiempo de uso de todo el año?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **En Tiempo de uso de Apple, no.** El iPhone, el iPad y el Mac solo muestran las vistas **Día** y **Semana**, y los días más antiguos se borran al cabo de unas cuatro semanas. No hay resumen del año, ni total anual, ni forma de recuperar meses anteriores. Puedes estimar una cifra anual a partir de tu promedio actual, o empezar a registrar ahora para tener una cifra real el año que viene.

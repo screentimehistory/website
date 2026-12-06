@@ -3,7 +3,7 @@ title: "Utilisation des apps sur iPhone : les 4 rapports à connaître"
 description: Consultez Temps d’écran pour la durée par app, Batterie pour l’énergie, Stockage iPhone pour la dernière ouverture et le rapport de confidentialité.
 question: Comment consulter l’utilisation de mes applications sur iPhone ?
 updated: 2026-12-02
-related: screen-time-by-app, most-used-apps-iphone, battery-usage-vs-screen-time, screen-time-categories, how-much-time-on-my-phone
+related: screen-time-by-app, battery-usage-vs-screen-time, screen-time-categories, how-much-time-on-my-phone
 schema: howto
 ---
 **Pour savoir combien de temps vous passez dans chaque app, ouvrez Réglages > Temps d’écran > Moyenne quotidienne (sous iOS 26 et les versions antérieures : Voir toute l’activité (apps et sites web)) et descendez jusqu’à Les plus utilisées.** C’est le principal rapport d’utilisation des apps sur iPhone. iOS conserve aussi trois autres relevés, qui répondent à d’autres questions : **Batterie** (les apps qui consomment de l’énergie, y compris en arrière-plan), **Stockage iPhone** (la dernière ouverture de chaque app) et **Rapport de confidentialité des apps** (les apps ayant accédé à votre position, à la caméra, aux contacts ou au réseau). Voici ce que chacun indique et quand l’utiliser.
@@ -16,7 +16,7 @@ schema: howto
 4. Descendez jusqu’à **Les plus utilisées** et touchez **Afficher plus** pour voir la liste complète. Vous pouvez aussi afficher la liste par catégorie.
 5. Touchez une app pour voir sa durée quotidienne, ses activations et ses notifications.
 
-Temps d’écran conserve environ quatre semaines. C’est le seul de ces quatre outils qui mesure le temps d’utilisation. Pour approfondir la vue par app, consultez [Temps d’écran par application](/screen-time-by-app/) ; pour classer vos premières apps, [les applications les plus utilisées sur iPhone](/most-used-apps-iphone/).
+Temps d’écran conserve environ quatre semaines. C’est le seul de ces quatre outils qui mesure le temps d’utilisation. Pour approfondir la vue par app, consultez [Temps d’écran par application](/screen-time-by-app/) ; pour classer vos premières apps, [les applications les plus utilisées sur iPhone](/screen-time-by-app/).
 
 ## 2. Batterie : les apps qui consomment de l’énergie
 

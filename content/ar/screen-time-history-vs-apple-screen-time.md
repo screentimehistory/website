@@ -3,7 +3,7 @@ title: الفرق بين Screen Time History ومدة استخدام الجها�
 description: تحتفظ مدة استخدام الجهاز من Apple بنحو أربعة أسابيع وتوفر حدودًا ورقابة أبوية. يحفظ Screen Time History كل يوم منذ تثبيته، لكنه لا يتحكم في الاستخدام.
 question: ما الفرق بين Screen Time History ومدة استخدام الجهاز من Apple؟
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **لكل منهما وظيفة مختلفة، ويعملان معًا.** تقيس مدة استخدام الجهاز من Apple استخدامك وتتيح التحكم فيه: مدد السماح وجدول مدة استخدام الجهاز (حدود التطبيقات ووقت التوقف في iOS 26 والإصدارات الأقدم)، وحدود التواصل والرقابة الأبوية. لكنها لا تعرض إلا نحو أربعة أسابيع. أما Screen Time History فهو تطبيق لـ Mac يقرأ البيانات نفسها ويحفظها لتراجع الأشهر والسنوات لاحقًا، وليس له أدوات تحكم خاصة. يُبقي معظم مستخدميه ميزة Apple مشغّلة لأنه يعتمد عليها.

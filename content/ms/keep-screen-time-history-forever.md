@@ -3,7 +3,7 @@ title: Cara menyimpan sejarah Masa Skrin selama-lamanya
 description: Masa Skrin memadamkan hari selepas kira-kira empat minggu. Simpan setiap minggu lebih awal melalui tangkap layar, catatan atau app yang menyimpan data.
 question: Bagaimanakah saya menyimpan sejarah Masa Skrin selama-lamanya?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Simpan sebelum Apple memadamkannya.** Masa Skrin Apple hanya menyimpan kira-kira empat minggu, dan tiada seting untuk menambah tempoh itu. Jadi, “selama-lamanya” bermaksud menyalin data ke tempat lain sekurang-kurangnya sekali setiap beberapa minggu: melalui tangkap layar, catatan atau app yang menyimpannya secara automatik. Tiada apa-apa boleh menyelamatkan hari yang sudah hilang, jadi lebih awal anda bermula, lebih panjang sejarah anda.

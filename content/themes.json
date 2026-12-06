@@ -4,10 +4,8 @@
     {
       "id": "history",
       "slugs": [
-        "how-far-back-does-screen-time-go",
         "see-screen-time-from-months-ago",
         "see-screen-time-last-month",
-        "see-screen-time-last-year",
         "total-screen-time-all-time",
         "keep-screen-time-history-forever",
         "see-last-week-screen-time",
@@ -43,7 +41,6 @@
         "see-average-screen-time-iphone",
         "daily-average-screen-time-explained",
         "reduce-pickups",
-        "most-used-apps-iphone",
         "screen-time-categories",
         "screen-time-notifications-count",
         "screen-time-website-history",
@@ -107,7 +104,6 @@
     {
       "id": "problems",
       "slugs": [
-        "screen-time-history-disappeared",
         "screen-time-reset",
         "screen-time-not-showing",
         "screen-time-not-updating",
@@ -230,7 +226,6 @@
         "screen-time-and-adhd",
         "screen-time-and-productivity",
         "digital-minimalism",
-        "set-up-screen-time-iphone",
         "screen-time-schedule-ios-27",
         "content-privacy-restrictions-iphone",
         "ask-to-buy",

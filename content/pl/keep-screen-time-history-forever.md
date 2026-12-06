@@ -3,7 +3,7 @@ title: Jak zachować historię Czasu przed ekranem na zawsze?
 description: Czas przed ekranem usuwa dane po około czterech tygodniach. Zachowuj je wcześniej: rób zrzuty, prowadź notatki lub użyj aplikacji zapisującej każdy dzień.
 question: Jak zachować historię Czasu przed ekranem bez ograniczeń czasowych?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Zapisuj dane, zanim Apple je usunie.** Czas przed ekranem zachowuje tylko około czterech tygodni i nie ma ustawienia, które wydłużałoby ten okres. „Na zawsze” oznacza więc kopiowanie danych w inne miejsce przynajmniej raz na kilka tygodni: jako zrzuty ekranu, ręczne zapiski lub za pomocą aplikacji, która przechowuje je automatycznie. Nie da się zachować dni, które już zniknęły. Im wcześniej zaczniesz, tym dłuższa będzie historia.

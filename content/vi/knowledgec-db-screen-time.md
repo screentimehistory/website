@@ -3,7 +3,7 @@ title: knowledgeC.db và dữ liệu Thời gian sử dụng trên Mac
 description: knowledgeC.db là cơ sở dữ liệu SQLite ghi hoạt động ứng dụng trên macOS. Bạn có thể đọc bản sao bằng sqlite3, nhưng dữ liệu chỉ có khoảng vài tuần.
 question: knowledgeC.db là gì và làm sao đọc dữ liệu Thời gian sử dụng từ đó?
 updated: 2026-12-01
-related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, how-far-back-does-screen-time-go, keep-screen-time-history-forever
+related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, see-screen-time-from-months-ago, keep-screen-time-history-forever
 faq: true
 ---
 **knowledgeC.db là cơ sở dữ liệu SQLite nơi macOS ghi lại hoạt động, chẳng hạn ứng dụng nào được dùng vào lúc nào.** Bản dành riêng cho mỗi người dùng nằm tại `~/Library/Application Support/Knowledge/knowledgeC.db` và là một trong các nguồn dữ liệu của Thời gian sử dụng. Khi Terminal có quyền truy cập đầy đủ vào ổ đĩa, bạn có thể đọc bằng công cụ `sqlite3` có sẵn, tốt nhất là đọc bản sao. Cơ sở dữ liệu này không có tài liệu chính thức, chỉ bao phủ khoảng bốn tuần tương tự báo cáo Thời gian sử dụng; trên các phiên bản macOS gần đây, nhiều dữ liệu sử dụng đã chuyển sang kho mới tên Biome.

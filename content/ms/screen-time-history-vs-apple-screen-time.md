@@ -3,7 +3,7 @@ title: Screen Time History berbanding Masa Skrin Apple
 description: Masa Skrin Apple menyimpan kira-kira empat minggu serta menyediakan had dan kawalan ibu bapa. Screen Time History menyimpan sejak dipasang tanpa kawalan.
 question: Apakah perbezaan antara Screen Time History dengan Masa Skrin Apple?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **Fungsinya berbeza, dan kedua-duanya berfungsi bersama.** Masa Skrin Apple mengukur penggunaan dan membolehkan anda mengawalnya melalui Elaun Masa dan Jadual Masa Skrin (Had App dan Masa Henti pada iOS 26 dan lebih lama), had komunikasi serta kawalan ibu bapa, tetapi ia hanya menunjukkan kira-kira empat minggu terakhir. Screen Time History ialah app Mac yang membaca dan menyimpan data Masa Skrin yang sama supaya anda boleh melihat bulan dan tahun terdahulu kemudian; ia tiada kawalan sendiri. Kebanyakan penggunanya mengekalkan Masa Skrin Apple kerana Screen Time History bergantung padanya.

@@ -3,7 +3,7 @@ title: Screen Time हिस्ट्री हमेशा के लिए क
 description: स्क्रीन टाइम लगभग चार हफ़्तों बाद पुराने दिन मिटा देता है। हर हफ़्ते स्क्रीनशॉट लें, आँकड़े लिखें या रोज़ डेटा सहेजने वाला ऐप इस्तेमाल करें।
 question: अपनी Screen Time हिस्ट्री हमेशा के लिए कैसे रखें?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Apple के मिटाने से पहले डेटा सहेज लें।** Apple का स्क्रीन टाइम लगभग चार हफ़्ते ही रखता है और इसे बढ़ाने की कोई सेटिंग नहीं है। इसलिए “हमेशा के लिए” रखने का मतलब है कम से कम हर कुछ हफ़्तों में डेटा कहीं और कॉपी करना: स्क्रीनशॉट लेकर, लिखकर या अपने-आप सहेजने वाले ऐप से। मिट चुके दिन कोई भी चीज़ नहीं बचा सकती। जितनी जल्दी शुरू करेंगे, उतनी लंबी हिस्ट्री होगी।

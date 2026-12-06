@@ -3,7 +3,7 @@ title: Bildschirmzeit wieder auf null: normaler Wechsel oder Zurücksetzen?
 description: Tages- und Wochenwerte der Bildschirmzeit beginnen regelmässig neu. Fehlt der ganze Verlauf, sind oft ausgeschaltete Aufzeichnung oder Gerätewechsel der Grund.
 question: Wieso steht meine Bildschirmzeit plötzlich wieder auf null?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **Oft hat nur ein neuer Tag oder eine neue Woche begonnen.** Die Tagessumme startet um Mitternacht bei null, die Wochenansicht alle sieben Tage. Das ist normal und löscht frühere Tage nicht. Fehlt dagegen der gesamte Verlauf, wurde die App- & Websiteaktivität ausgeschaltet, der Apple Account gewechselt oder das Gerät gelöscht oder ersetzt. Absichtlich zurücksetzen lässt sich die Bildschirmzeit durch Aus- und Einschalten der App- & Websiteaktivität. Dabei wird allerdings auch der Verlauf auf diesem Gerät gelöscht.
@@ -12,7 +12,7 @@ faq: true
 
 - **Jeden Tag um Mitternacht** beginnt die heutige Summe bei null. Gestern findest du weiterhin unter **Tag** im Bericht.
 - **Mit jeder neuen Woche** beginnt das Wochendiagramm leer und der Tagesdurchschnitt wird neu berechnet. Die letzte Woche ist einen Schritt zurück erreichbar.
-- **Alte Tage** verschwinden nach etwa vier Wochen. Das ist kein Zurücksetzen, sondern Apples Speichergrenze. Siehe [Wie weit reicht die Bildschirmzeit zurück?](/how-far-back-does-screen-time-go/)
+- **Alte Tage** verschwinden nach etwa vier Wochen. Das ist kein Zurücksetzen, sondern Apples Speichergrenze. Siehe [Wie weit reicht die Bildschirmzeit zurück?](/see-screen-time-from-months-ago/)
 
 Wenn du die Zeitzone wechselst, verschiebt sich «Mitternacht» mit dir. Ein Tag kann dadurch kurz oder lang aussehen.
 
@@ -23,7 +23,7 @@ Wenn du die Zeitzone wechselst, verschiebt sich «Mitternacht» mit dir. Ein Tag
 - **Das Löschen des Geräts oder die Einrichtung eines neuen.** Die Bildschirmzeit beginnt neu; alte Nutzungsdaten kommen normalerweise nicht aus einem Backup zurück.
 - **Änderungen durch einen Elternteil oder die organisierende Person** an einem Kinderaccount in der Familienfreigabe.
 
-Ist etwas davon passiert, lassen sich die gelöschten Tage nicht wiederherstellen. [Warum der Bildschirmzeit-Verlauf verschwindet](/screen-time-history-disappeared/) geht die Ursachen einzeln durch.
+Ist etwas davon passiert, lassen sich die gelöschten Tage nicht wiederherstellen. [Warum der Bildschirmzeit-Verlauf verschwindet](/keep-screen-time-history-forever/) geht die Ursachen einzeln durch.
 
 ## So setzt du die Bildschirmzeit bewusst zurück
 

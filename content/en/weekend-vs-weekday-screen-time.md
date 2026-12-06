@@ -3,7 +3,7 @@ title: Weekend vs weekday Screen Time: how to compare them
 description: Screen Time has no weekend filter, but the Week view shows one bar per day. How to work out your weekday and weekend averages on iPhone and Mac, and what the difference tells you.
 question: How do I compare my weekend and weekday screen time?
 updated: 2026-12-02
-related: weekly-screen-time-report, daily-average-screen-time-explained, screen-time-calculator, average-screen-time-per-week, iphone-vs-mac-screen-time, late-night-screen-time
+related: screen-time-weekly-report-notification, daily-average-screen-time-explained, screen-time-calculator, average-screen-time-per-week, iphone-vs-mac-screen-time, late-night-screen-time
 faq: true
 ---
 **Use the Week view and read the daily bars.** Screen Time doesn't split weekdays and weekends for you, but the Week view has one bar per day, and tapping a bar shows that day's total. Add up Saturday and Sunday and divide by two, do the same for the five weekdays, and you have the two averages. Look at two or three weeks, because one week can be unusual.

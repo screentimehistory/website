@@ -3,7 +3,7 @@ title: Can you delete Screen Time for one app?
 description: No. Screen Time can't remove a single app or website from its history. Your options are a full reset, waiting about four weeks, or changing what gets tracked.
 question: How do I delete Screen Time history for one app?
 updated: 2026-12-02
-related: delete-screen-time-history, screen-time-by-app, screen-time-not-showing-apps, screen-time-reset, most-used-apps-iphone
+related: delete-screen-time-history, screen-time-by-app, screen-time-not-showing-apps, screen-time-reset
 faq: true
 ---
 **You can't remove one app from Screen Time.** Apple's report has no edit or delete option for individual apps, websites or days. The only delete is turning App & Website Activity off, which wipes the whole history on that device. If you only want one app gone, the realistic choices are a full reset, waiting for the days to age out after about four weeks, or accepting that the app stays listed.
@@ -12,7 +12,7 @@ faq: true
 
 ### 1. Wait it out
 
-Screen Time keeps roughly the last four weeks. An app you stop using drops out of **Most Used** as soon as other apps pass it, and its old days disappear on their own as they age out. See [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+Screen Time keeps roughly the last four weeks. An app you stop using drops out of **Most Used** as soon as other apps pass it, and its old days disappear on their own as they age out. See [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ### 2. Delete the app
 
@@ -38,7 +38,7 @@ On Mac, it's **System Settings > Screen Time > App & Website Activity**. Turning
 
 ## Why a website or app keeps showing up
 
-Sometimes the app you want gone isn't one you opened on purpose: a website you visited inside another app, or an app running on another device. Check the **Device** filter (on Mac) or whether **Share Across Devices** is on. If an app looks wrong or unfamiliar, [Screen Time not showing apps](/screen-time-not-showing-apps/) and [Screen Time wrong](/screen-time-wrong/) cover how apps and websites are attributed.
+Sometimes the app you want gone isn't one you opened on purpose: a website you visited inside another app, or an app running on another device. Check the **Device** filter (on Mac) or whether **Share Across Devices** is on. If an app looks wrong or unfamiliar, [Screen Time not showing apps](/screen-time-not-showing-apps/) and [Screen Time wrong](/screen-time-not-adding-up/) cover how apps and websites are attributed.
 
 ## On a child's device
 

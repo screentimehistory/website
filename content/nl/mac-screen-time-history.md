@@ -3,7 +3,7 @@ title: Schermtijdgeschiedenis bekijken op de Mac
 description: Je Schermtijdgeschiedenis staat op de Mac onder Systeeminstellingen > Schermtijd > App- en websiteactiviteit. Je kunt ongeveer vier weken terugkijken.
 question: Hoe bekijk ik mijn Schermtijdgeschiedenis op de Mac?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **Open Systeeminstellingen > Schermtijd > App- en websiteactiviteit en ga terug met de pijlen of het venstermenu Datum.** Je kunt afzonderlijke dagen of hele weken bekijken, alleen voor de Mac of voor al je apparaten. De geschiedenis gaat maar ongeveer vier weken terug. Oudere dagen worden door macOS verwijderd. Geen instelling, export of iCloud-kopie bewaart ze automatisch langer.
@@ -23,7 +23,7 @@ Staat je iPhone niet in het venstermenu **Apparaat**? Zet dan **Deel op alle app
 
 ## Hoever kun je terug, en waarom?
 
-Apple noemt geen exacte termijn, maar het Mac-rapport bewaart grofweg dezelfde vier weken als de iPhone. Zodra een dag te oud wordt, verdwijnt die uit Systeeminstellingen én uit de onderliggende database. Er is geen maand- of jaarweergave. Vragen als 'hoeveel gebruikte ik mijn Mac in maart?' kun je dus niet beantwoorden met alleen het Apple-rapport. Meer uitleg: [hoever je terug kunt kijken in Schermtijd](/how-far-back-does-screen-time-go/).
+Apple noemt geen exacte termijn, maar het Mac-rapport bewaart grofweg dezelfde vier weken als de iPhone. Zodra een dag te oud wordt, verdwijnt die uit Systeeminstellingen én uit de onderliggende database. Er is geen maand- of jaarweergave. Vragen als 'hoeveel gebruikte ik mijn Mac in maart?' kun je dus niet beantwoorden met alleen het Apple-rapport. Meer uitleg: [hoever je terug kunt kijken in Schermtijd](/see-screen-time-from-months-ago/).
 
 ## Waar staat de geschiedenis op de schijf?
 

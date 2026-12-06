@@ -3,7 +3,7 @@ title: 怎么查看从买手机至今的屏幕使用总时长？
 description: Apple 的屏幕使用时间没有累计至今或一生总时长，最大只显示单周总数，历史约保留四周。可以把近期几周的日均值取平均，再乘以想覆盖的天数，得到粗略估算，但它不代表真实历史。要有准确累计值，需要从现在起每周保存并持续相加；多设备估算应避免把“所有设备”与 iPhone 单机时长重复计算。
 question: 怎么查看一直以来的屏幕使用总时长？
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **屏幕使用时间没有“累计至今”的总数。** Apple 显示的最大总数是单周时长，报告也只能追溯约四周。全部历史用量从未存放在你能访问的地方。可以根据日均时长估算，或从今天开始持续累计，让这个数字随时间变成真实记录。
@@ -31,7 +31,7 @@ Mac 上打开**苹果菜单 > 系统设置 > 屏幕使用时间 > App 与网站�
 
 ## 为什么没有终身累计计时
 
-屏幕使用时间按设备把用量保存在本地系统数据库中，约四周后清理旧记录。它用于短期了解习惯和设置限额，不是长期统计。Apple 不会继续汇总更早内容，“在设备之间共享”也只同步相同的近期范围。详见[屏幕使用时间能查到多久以前](/how-far-back-does-screen-time-go/)。
+屏幕使用时间按设备把用量保存在本地系统数据库中，约四周后清理旧记录。它用于短期了解习惯和设置限额，不是长期统计。Apple 不会继续汇总更早内容，“在设备之间共享”也只同步相同的近期范围。详见[屏幕使用时间能查到多久以前](/see-screen-time-from-months-ago/)。
 
 ## 从现在开始真实累计
 

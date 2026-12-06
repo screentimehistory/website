@@ -54,7 +54,7 @@ Temps d’écran s’ouvre sur une synthèse de votre moyenne quotidienne et de 
 
 ## Ce qui ne change pas
 
-- **La durée de l’historique.** Il n’y a toujours pas de vue mensuelle ou annuelle ; consultez [jusqu’où remonte Temps d’écran](/how-far-back-does-screen-time-go/).
+- **La durée de l’historique.** Il n’y a toujours pas de vue mensuelle ou annuelle ; consultez [jusqu’où remonte Temps d’écran](/see-screen-time-from-months-ago/).
 - **Les limites que les adultes s’imposent.** TechRadar et d’autres médias soulignent qu’un adulte connaissant son propre code peut toujours contourner facilement les limites ([TechRadar](https://techradar.com/phones/ios/ios-27s-screen-time-update-looks-impressive-but-it-didnt-wow-me-like-android-17s-pause-point)).
 - **Apple TV.** tvOS ne propose toujours que des restrictions ; consultez [Temps d’écran sur Apple TV](/screen-time-apple-tv/).
 

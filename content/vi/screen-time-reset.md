@@ -3,7 +3,7 @@ title: Vì sao Thời gian sử dụng bị đặt lại? Cách tự đặt lạ
 description: Thời gian sử dụng về số không mỗi nửa đêm và đầu tuần là bình thường. Mất toàn bộ lịch sử thường do tắt tính năng, đổi tài khoản hoặc thiết bị.
 question: Vì sao Thời gian sử dụng của tôi bị đặt lại?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **Thường chỉ là chuyển sang ngày hoặc tuần mới như bình thường.** Bộ đếm “hôm nay” của Thời gian sử dụng bắt đầu lại lúc nửa đêm, và chế độ tuần chuyển sang tuần mới sau mỗi bảy ngày, nên số liệu về không là điều dự kiến. Nếu toàn bộ lịch sử biến mất, đã có việc xóa dữ liệu: Hoạt động ứng dụng & web bị tắt, Tài khoản Apple thay đổi hoặc thiết bị bị xóa hay thay thế. Nếu muốn chủ động đặt lại Thời gian sử dụng, tắt rồi bật Hoạt động ứng dụng & web sẽ làm được, nhưng cũng xóa lịch sử trên thiết bị đó.
@@ -12,7 +12,7 @@ faq: true
 
 - **Mỗi ngày vào nửa đêm**, tổng thời gian hôm nay bắt đầu từ số không. Hôm qua vẫn còn trong chế độ **Ngày** của báo cáo.
 - **Mỗi đầu tuần mới**, biểu đồ tuần bắt đầu trống và mức trung bình mỗi ngày được tính lại. Chỉ cần lùi một lần là thấy tuần trước.
-- **Các ngày cũ** biến mất sau khoảng bốn tuần. Đây không phải đặt lại mà là giới hạn lưu dữ liệu của Apple; xem [Thời gian sử dụng xem lại được bao lâu](/how-far-back-does-screen-time-go/).
+- **Các ngày cũ** biến mất sau khoảng bốn tuần. Đây không phải đặt lại mà là giới hạn lưu dữ liệu của Apple; xem [Thời gian sử dụng xem lại được bao lâu](/see-screen-time-from-months-ago/).
 
 Nếu bạn đi qua múi giờ khác, “nửa đêm” cũng thay đổi theo, nên một ngày có thể trông ngắn hoặc dài hơn.
 
@@ -23,7 +23,7 @@ Nếu bạn đi qua múi giờ khác, “nửa đêm” cũng thay đổi theo, 
 - **Xóa thiết bị hoặc thiết lập máy mới.** Thời gian sử dụng bắt đầu lại; dữ liệu sử dụng cũ thường không trở lại từ bản sao lưu.
 - **Phụ huynh hoặc người tổ chức thay đổi cài đặt** trên tài khoản trẻ em trong Chia sẻ trong gia đình.
 
-Nếu một trong những việc này đã xảy ra, không thể khôi phục các ngày bị xóa. [Vì sao lịch sử Thời gian sử dụng biến mất](/screen-time-history-disappeared/) giải thích từng nguyên nhân.
+Nếu một trong những việc này đã xảy ra, không thể khôi phục các ngày bị xóa. [Vì sao lịch sử Thời gian sử dụng biến mất](/keep-screen-time-history-forever/) giải thích từng nguyên nhân.
 
 ## Cách chủ động đặt lại Thời gian sử dụng
 

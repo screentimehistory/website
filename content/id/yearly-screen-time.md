@@ -3,7 +3,7 @@ title: Cara melihat Screen Time tahunan di iPhone atau Mac
 description: Apple tidak punya tampilan Durasi Layar tahunan dan hanya menyimpan sekitar empat minggu. Mulai catat sekarang atau perkirakan dari rata-rata harian.
 question: Bisakah saya melihat Durasi Layar selama setahun penuh?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Tidak di Durasi Layar Apple.** iPhone, iPad, dan Mac hanya memiliki tampilan **Hari** dan **Minggu**, sementara hari lama dihapus setelah sekitar empat minggu. Tidak ada kilas balik tahunan, total tahunan, atau cara memulihkan bulan-bulan sebelumnya. Anda bisa memperkirakan angka tahunan dari rata-rata saat ini, atau mulai mencatat sekarang agar tahun depan punya angka sebenarnya.

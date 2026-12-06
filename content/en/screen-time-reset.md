@@ -3,7 +3,7 @@ title: Why did my Screen Time reset? (and how to reset it)
 description: Screen Time resets every midnight and each new week by design. A full reset to zero comes from turning it off, an Apple Account change or a new device.
 question: Why did my Screen Time reset?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, screen-time-not-syncing
 faq: true
 ---
 **Usually it's the normal daily or weekly rollover.** Screen Time's "today" count starts again at midnight, and the week view starts a new week every seven days, so numbers dropping to zero is expected. If your whole history is gone, something wiped it: App & Website Activity was turned off, the Apple Account changed, or the device was erased or replaced. If you want to reset Screen Time on purpose, turning App & Website Activity off and on again does that, but it also deletes the history on that device.
@@ -12,7 +12,7 @@ faq: true
 
 - **Every day at midnight**, today's total starts from zero. Yesterday is still there under **Day** in the report.
 - **Every new week**, the week chart starts empty and the daily average is recalculated. Last week is one tap back.
-- **Old days** fall off after about four weeks. That isn't a reset, it's Apple's retention limit; see [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+- **Old days** fall off after about four weeks. That isn't a reset, it's Apple's retention limit; see [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 If you crossed time zones, "midnight" moves with you, so a day can look short or long.
 
@@ -23,7 +23,7 @@ If you crossed time zones, "midnight" moves with you, so a day can look short or
 - **Erasing the device, or setting up a new one.** Screen Time starts over; old usage generally doesn't come back from a backup.
 - **A parent or organizer changing settings** on a child's account in Family Sharing.
 
-If one of these happened, the deleted days can't be restored. [Why Screen Time history disappears](/screen-time-history-disappeared/) goes through each cause.
+If one of these happened, the deleted days can't be restored. [Why Screen Time history disappears](/keep-screen-time-history-forever/) goes through each cause.
 
 ## How to reset Screen Time on purpose
 

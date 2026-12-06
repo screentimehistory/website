@@ -3,7 +3,7 @@ title: Cara melihat riwayat Screen Time di Mac
 description: Riwayat Durasi Layar Mac ada di Pengaturan Sistem > Durasi Layar > Aktivitas App & Situs Web. Gunakan menu tanggal untuk melihat sekitar empat minggu.
 question: Bagaimana cara melihat riwayat Durasi Layar di Mac?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **Buka Pengaturan Sistem > Durasi Layar > Aktivitas App & Situs Web, lalu mundur dengan panah atau menu pop-up tanggal.** Anda bisa melihat hari tertentu atau satu minggu penuh, untuk Mac saja atau semua perangkat. Riwayat hanya mencakup sekitar empat minggu: hari yang lebih lama dihapus macOS, dan tidak ada pengaturan, ekspor, atau salinan iCloud yang menyimpannya lebih lama.
@@ -23,7 +23,7 @@ Jika iPhone tidak ada di menu pop-up **Perangkat**, aktifkan **Bagikan di Semua 
 
 ## Batas riwayat dan alasannya
 
-Apple tidak memublikasikan angka pasti, tetapi laporan Mac menyimpan kira-kira empat minggu, sama seperti iPhone. Saat suatu hari melewati batas, datanya hilang dari Pengaturan Sistem dan database sumber. Tidak ada tampilan bulan atau tahun, sehingga pertanyaan seperti “berapa lama saya memakai Mac pada bulan Maret?” tidak bisa dijawab dari laporan Apple saja. Selengkapnya: [batas riwayat Durasi Layar](/how-far-back-does-screen-time-go/).
+Apple tidak memublikasikan angka pasti, tetapi laporan Mac menyimpan kira-kira empat minggu, sama seperti iPhone. Saat suatu hari melewati batas, datanya hilang dari Pengaturan Sistem dan database sumber. Tidak ada tampilan bulan atau tahun, sehingga pertanyaan seperti “berapa lama saya memakai Mac pada bulan Maret?” tidak bisa dijawab dari laporan Apple saja. Selengkapnya: [batas riwayat Durasi Layar](/see-screen-time-from-months-ago/).
 
 ## Lokasi penyimpanan riwayat di disk
 

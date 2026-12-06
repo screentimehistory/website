@@ -73,7 +73,7 @@ Yes: Apple's Screen Time is built in, ActivityWatch is free and open source, and
 
 ### Which Mac apps can show iPhone screen time?
 
-Apple's Screen Time (with Share Across Devices on), Screen Time History, and Timing's Screen Time import. They all depend on Apple syncing iPhone data to the Mac; if it doesn't arrive, see [Share Across Devices not working](/share-across-devices-not-working/).
+Apple's Screen Time (with Share Across Devices on), Screen Time History, and Timing's Screen Time import. They all depend on Apple syncing iPhone data to the Mac; if it doesn't arrive, see [Share Across Devices not working](/screen-time-not-syncing/).
 
 ### Why do some apps need Full Disk Access?
 

@@ -3,7 +3,7 @@ title: Як переглянути екранний час за рік на iPho
 description: Apple не має річного перегляду Екранного часу й зберігає лише близько чотирьох тижнів. Почніть журнал зараз або оцініть річний час із денного середнього.
 question: Чи можна переглянути мій Екранний час за весь рік?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Не в Екранному часі Apple.** iPhone, iPad і Mac показують лише **День** і **Тиждень**, а старі дні видаляються приблизно через чотири тижні. Немає підсумків року, річного загального часу чи способу відновити попередні місяці. Можна оцінити річний показник із поточного середнього або почати записи зараз, щоб наступного року мати справжнє число.

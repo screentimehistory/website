@@ -3,7 +3,7 @@ title: Jak sprawdzić historię Czasu przed ekranem na Macu?
 description: Historię znajdziesz w Ustawienia systemowe > Czas przed ekranem > Aktywność w aplikacjach i witrynach. Obejmuje około czterech tygodni.
 question: Jak sprawdzić historię Czasu przed ekranem na Macu?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **Otwórz Ustawienia systemowe > Czas przed ekranem > Aktywność w aplikacjach i witrynach i cofaj się strzałkami lub za pomocą menu daty.** Możesz przeglądać pojedyncze dni lub całe tygodnie, dla samego Maca albo wszystkich urządzeń. Historia sięga tylko około czterech tygodni: macOS usuwa starsze dni i nie ma ustawienia, eksportu ani kopii iCloud, które zachowywałyby je dłużej.
@@ -23,7 +23,7 @@ Jeśli iPhone nie pojawia się w menu **Urządzenie**, włącz **Na wszystkich u
 
 ## Jak daleko sięga historia i dlaczego
 
-Apple nie podaje konkretnej liczby, ale raport na Macu zachowuje mniej więcej te same cztery tygodnie co iPhone. Gdy dzień stanie się zbyt stary, znika zarówno z Ustawień systemowych, jak i z bazy danych. Nie ma widoku miesiąca ani roku, więc sam raport Apple nie odpowie na pytanie „ile czasu spędzam na Macu w marcu?”. Więcej informacji: [jak daleko sięga historia Czasu przed ekranem](/how-far-back-does-screen-time-go/).
+Apple nie podaje konkretnej liczby, ale raport na Macu zachowuje mniej więcej te same cztery tygodnie co iPhone. Gdy dzień stanie się zbyt stary, znika zarówno z Ustawień systemowych, jak i z bazy danych. Nie ma widoku miesiąca ani roku, więc sam raport Apple nie odpowie na pytanie „ile czasu spędzam na Macu w marcu?”. Więcej informacji: [jak daleko sięga historia Czasu przed ekranem](/see-screen-time-from-months-ago/).
 
 ## Gdzie na dysku znajduje się historia
 

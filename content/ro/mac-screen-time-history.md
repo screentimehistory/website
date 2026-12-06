@@ -3,7 +3,7 @@ title: Cum vezi istoricul Timp de utilizare pe Mac
 description: Pe Mac, istoricul este în Configurări sistem > Timp de utilizare > Activitate aplicații și site‑uri web și acoperă circa patru săptămâni.
 question: Cum văd istoricul Timp de utilizare pe Mac?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **Deschide Configurări sistem > Timp de utilizare > Activitate aplicații și site‑uri web, apoi mergi înapoi cu săgețile sau meniul pop-up Dată.** Poți vedea zile individuale sau săptămâni întregi, doar pentru Mac sau pentru toate dispozitivele. Istoricul ajunge doar cu aproximativ patru săptămâni în urmă: macOS șterge zilele mai vechi și nu există o configurare, un export sau o copie iCloud care să le păstreze mai mult.
@@ -23,7 +23,7 @@ Dacă iPhone-ul nu apare în meniul pop-up **Dispozitiv**, activează **Partajar
 
 ## Cât de departe ajunge istoricul și de ce
 
-Apple nu publică un număr exact, dar raportul de pe Mac păstrează aproximativ aceleași patru săptămâni ca pe iPhone. Când o zi devine prea veche, dispare atât din Configurări sistem, cât și din baza de date din spate. Nu există vizualizare lunară sau anuală, deci raportul Apple singur nu poate răspunde la întrebări precum „cât am folosit Mac-ul în martie?”. Mai multe detalii în [cât istoric păstrează Timp de utilizare](/how-far-back-does-screen-time-go/).
+Apple nu publică un număr exact, dar raportul de pe Mac păstrează aproximativ aceleași patru săptămâni ca pe iPhone. Când o zi devine prea veche, dispare atât din Configurări sistem, cât și din baza de date din spate. Nu există vizualizare lunară sau anuală, deci raportul Apple singur nu poate răspunde la întrebări precum „cât am folosit Mac-ul în martie?”. Mai multe detalii în [cât istoric păstrează Timp de utilizare](/see-screen-time-from-months-ago/).
 
 ## Unde este stocat istoricul pe disc
 

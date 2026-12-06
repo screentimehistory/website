@@ -3,7 +3,7 @@ title: Laporan Masa Skrin mingguan iPhone — bila tiba dan cara melihatnya
 description: Laporan Masa Skrin mingguan tiba sebagai pemberitahuan, biasanya pada Ahad. Aktifkan atau matikannya dalam Seting > Pemberitahuan > Masa Skrin.
 question: Bagaimanakah saya mendapatkan laporan Masa Skrin mingguan pada iPhone?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Ia tiba sebagai pemberitahuan sekali seminggu, dan anda boleh membuka laporan yang sama pada bila-bila masa.** Apabila Masa Skrin aktif, iPhone memaparkan pemberitahuan laporan Masa Skrin mingguan; kebanyakan orang melihatnya pada pagi Ahad. Mengetiknya membuka ringkasan minggu itu. Jika terlepas, paparan mingguan penuh sentiasa ada dalam **Seting > Masa Skrin > Purata Harian** (pada iOS 26 dan lebih lama: **Lihat Aktiviti App & Tapak Web**) **> Minggu**.
@@ -54,7 +54,7 @@ Kebanyakan orang menerimanya pada Ahad, selalunya waktu pagi. Apple tidak menerb
 
 ### Bolehkah saya melihat laporan minggu lalu selepas pemberitahuan hilang?
 
-Ya, untuk seketika. Berundur seminggu dalam paparan **Minggu**. Apple menyimpan kira-kira empat minggu, jadi selepas itu laporan sudah tiada. Lihat [sejauh mana sejarah Masa Skrin boleh dilihat](/how-far-back-does-screen-time-go/).
+Ya, untuk seketika. Berundur seminggu dalam paparan **Minggu**. Apple menyimpan kira-kira empat minggu, jadi selepas itu laporan sudah tiada. Lihat [sejauh mana sejarah Masa Skrin boleh dilihat](/see-screen-time-from-months-ago/).
 
 ### Adakah laporan bulanan disediakan?
 

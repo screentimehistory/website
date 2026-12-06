@@ -3,7 +3,7 @@ title: Cara melihat jumlah Masa Skrin sepanjang masa
 description: Masa Skrin Apple tiada jumlah sepanjang masa; datanya hanya kira-kira empat minggu. Anggarkan daripada purata harian atau mula menyimpan jumlah terkumpul.
 question: Bagaimanakah saya melihat jumlah masa skrin sepanjang masa?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **Tiada jumlah sepanjang masa dalam Masa Skrin.** Angka terbesar yang dipaparkan Apple ialah jumlah seminggu, dan laporan hanya boleh dilihat sehingga kira-kira empat minggu lepas. Penggunaan sepanjang hayat anda tidak pernah disimpan di mana-mana tempat yang boleh dicapai. Anda boleh menganggarkannya daripada purata harian, atau mula menyimpan jumlah terkumpul dari hari ini supaya angka itu menjadi rekod sebenar dari semasa ke semasa.
@@ -31,7 +31,7 @@ Jika mahu anggaran setiap peranti, buat secara berasingan untuk iPhone dan Mac, 
 
 ## Mengapa tiada kiraan sepanjang hayat
 
-Masa Skrin menyimpan penggunaan setiap peranti dalam pangkalan data sistem setempat dan membuang rekod lama selepas kira-kira empat minggu. Ia direka untuk kesedaran jangka pendek dan had penggunaan, bukan statistik jangka panjang. Apple tidak menjumlahkan data yang lebih lama, dan Kongsi Merentas Peranti hanya menyegerakkan tempoh terkini yang sama. Butiran lanjut ada dalam [sejauh mana sejarah Masa Skrin boleh dilihat](/how-far-back-does-screen-time-go/).
+Masa Skrin menyimpan penggunaan setiap peranti dalam pangkalan data sistem setempat dan membuang rekod lama selepas kira-kira empat minggu. Ia direka untuk kesedaran jangka pendek dan had penggunaan, bukan statistik jangka panjang. Apple tidak menjumlahkan data yang lebih lama, dan Kongsi Merentas Peranti hanya menyegerakkan tempoh terkini yang sama. Butiran lanjut ada dalam [sejauh mana sejarah Masa Skrin boleh dilihat](/see-screen-time-from-months-ago/).
 
 ## Mulakan jumlah terkumpul yang sebenar
 

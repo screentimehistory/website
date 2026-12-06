@@ -3,7 +3,7 @@ title: Kan man se skärmtid från flera månader tillbaka?
 description: Nej. Apples Skärmtid sparar bara ungefär fyra veckor, så dagar från två, tre eller sex månader tillbaka är borta. Det här kan finnas kvar på andra håll.
 question: Hur ser jag min skärmtid från flera månader tillbaka?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **Det går inte, åtminstone inte i Apples Skärmtid.** iPhone, iPad och Mac sparar ungefär de senaste fyra veckornas användning och äldre dagar raderas automatiskt. Ingen inställning, iCloud-funktion eller dold meny kan ta tillbaka data från flera månader tillbaka. Det du kan göra är att kontrollera hur långt bakåt din enhet fortfarande går, leta efter uppgifter du själv sparat och börja behålla historiken från i dag.
@@ -41,7 +41,7 @@ Det här fungerar inte: att återställa en gammal iPhone-säkerhetskopia åters
 
 ## Varför det fungerar så här
 
-Skärmtid är byggt för att svara på ”hur går det den här veckan jämfört med förra?” och inte ”vad gjorde jag i mars?”. Uppgifterna lagras lokalt på varje enhet och rensas när de blir äldre. Apple anger ingen exakt lagringstid, men i praktiken är den ungefär fyra veckor på varje enhet. Dela mellan enheter synkar samma period mellan dina enheter. Det är inget arkiv. Se [hur långt bakåt Skärmtid går](/how-far-back-does-screen-time-go/) för detaljer.
+Skärmtid är byggt för att svara på ”hur går det den här veckan jämfört med förra?” och inte ”vad gjorde jag i mars?”. Uppgifterna lagras lokalt på varje enhet och rensas när de blir äldre. Apple anger ingen exakt lagringstid, men i praktiken är den ungefär fyra veckor på varje enhet. Dela mellan enheter synkar samma period mellan dina enheter. Det är inget arkiv. Se [hur långt bakåt Skärmtid går](/see-screen-time-from-months-ago/) för detaljer.
 
 ## Vanliga frågor
 

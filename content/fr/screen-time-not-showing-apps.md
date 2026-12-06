@@ -3,10 +3,10 @@ title: "Temps d’écran n’affiche pas les apps : causes et solutions"
 description: Des apps manquent dans Temps d’écran ? Vérifiez la liste complète, l’appareil sélectionné et la synchronisation avant de réinitialiser le suivi.
 question: Pourquoi Temps d’écran n’affiche-t-il pas mes applications ?
 updated: 2026-12-02
-related: screen-time-not-showing, screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
+related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
 schema: howto
 ---
-**Le plus souvent, les apps sont bien présentes, mais masquées par l’affichage de la liste.** Temps d’écran n’affiche que les premières apps tant que vous ne touchez pas **Afficher plus**. Le rapport peut aussi être limité à un seul appareil, et certaines durées sont attribuées à des sites web ou à des éléments du système plutôt qu’à une app. Si un total apparaît mais que la liste des apps est entièrement vide, le suivi est généralement bloqué : un redémarrage et une mise à jour suffisent souvent. Si tout le rapport est vide, commencez plutôt par [Temps d’écran ne s’affiche pas](/screen-time-not-showing/).
+**Le plus souvent, les apps sont bien présentes, mais masquées par l’affichage de la liste.** Temps d’écran n’affiche que les premières apps tant que vous ne touchez pas **Afficher plus**. Le rapport peut aussi être limité à un seul appareil, et certaines durées sont attribuées à des sites web ou à des éléments du système plutôt qu’à une app. Si un total apparaît mais que la liste des apps est entièrement vide, le suivi est généralement bloqué : un redémarrage et une mise à jour suffisent souvent. Si tout le rapport est vide, commencez plutôt par [Temps d’écran ne s’affiche pas](/screen-time-not-showing-apps/).
 
 ## Retrouver les apps qui semblent manquer
 

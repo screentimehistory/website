@@ -3,7 +3,7 @@ title: knowledgeC.db am Mac: Bildschirmzeit-Daten sicher auslesen
 description: In knowledgeC.db speichert macOS App-Nutzung. Mit Festplattenvollzugriff kannst du eine Kopie auslesen; ältere Monate findest du darin jedoch nicht.
 question: Wie lese ich Bildschirmzeit-Daten aus knowledgeC.db auf dem Mac aus?
 updated: 2026-12-01
-related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, how-far-back-does-screen-time-go, keep-screen-time-history-forever
+related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, see-screen-time-from-months-ago, keep-screen-time-history-forever
 faq: true
 ---
 **In der SQLite-Datenbank knowledgeC.db hält macOS fest, welche Apps wann genutzt wurden.** Die Datei für dein Benutzerkonto liegt unter `~/Library/Application Support/Knowledge/knowledgeC.db` und gehört zu den Datenquellen der Bildschirmzeit. Zum Auslesen kannst du das mitgelieferte Werkzeug `sqlite3` verwenden. Dafür benötigt Terminal Festplattenvollzugriff; arbeite am besten nur mit einer Kopie. Die undokumentierte Datenbank enthält ungefähr dieselben vier Wochen wie der Bericht. Auf neueren macOS-Versionen liegen viele Nutzungsdaten stattdessen im neueren Speicher Biome.

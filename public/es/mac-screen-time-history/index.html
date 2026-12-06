@@ -172,7 +172,7 @@ nav.crumbs { font-size: small; }
 <p>Para ver el historial de consultas y notificaciones, vuelve al panel Tiempo de uso y abre <b>Consultas del dispositivo</b> o <b>Notificaciones</b>; tienen controles de fecha parecidos.</p>
 <p>Si tu iPhone no aparece en el menú desplegable <b>Dispositivo</b>, activa <b>Compartir entre dispositivos</b> tanto en el iPhone como en el Mac. Consulta <a href="/es/screen-time-on-mac/">Tiempo de uso en el Mac</a> para configurarlo.</p>
 <h2>Hasta dónde llega y por qué</h2>
-<p>Apple no publica una cifra, pero el informe del Mac guarda más o menos las mismas cuatro semanas que el del iPhone. Cuando un día se queda fuera, desaparece de Ajustes del Sistema y de la base de datos que hay debajo. No hay vista de mes ni de año, así que preguntas como "¿cuánto usé el Mac en marzo?" no se pueden responder solo con el informe de Apple. Más detalles: <a href="/es/how-far-back-does-screen-time-go/">cuánto tiempo guarda Tiempo de uso</a>.</p>
+<p>Apple no publica una cifra, pero el informe del Mac guarda más o menos las mismas cuatro semanas que el del iPhone. Cuando un día se queda fuera, desaparece de Ajustes del Sistema y de la base de datos que hay debajo. No hay vista de mes ni de año, así que preguntas como "¿cuánto usé el Mac en marzo?" no se pueden responder solo con el informe de Apple. Más detalles: <a href="/es/see-screen-time-from-months-ago/">cuánto tiempo guarda Tiempo de uso</a>.</p>
 <h2>Dónde se guarda el historial en el disco</h2>
 <p>Los datos de Tiempo de uso de un Mac se guardan en bases de datos del sistema, no en un archivo que puedas abrir sin más. Tradicionalmente la principal es <code>knowledgeC.db</code>, en <code>~/Library/Application Support/Knowledge/</code>, con el uso de apps en la tabla <code>ZOBJECT</code> bajo nombres de stream como <code>/app/usage</code>. Desde macOS 13, Apple también registra gran parte de esto en Biome (<code>~/Library/Biome</code>), cuyos formatos no están documentados y cambian entre versiones.</p>
 <p>Para leer estos archivos hay que dar acceso total al disco a Terminal o a otra herramienta. Si lo intentas, copia primero el archivo y consulta la copia. Los registros cubren la misma ventana corta, así que no vas a descubrir historial más antiguo. Consulta <a href="/es/knowledgec-db-screen-time/">knowledgeC.db y Tiempo de uso</a>.</p>
@@ -195,7 +195,7 @@ nav.crumbs { font-size: small; }
 <h2>Preguntas relacionadas</h2>
 <ul>
 <li><a href="/es/screen-time-on-mac/">Cómo activar y ver Tiempo de uso en el Mac</a></li>
-<li><a href="/es/how-far-back-does-screen-time-go/">¿Cuánto tiempo guarda Tiempo de uso en iPhone y Mac?</a></li>
+<li><a href="/es/see-screen-time-from-months-ago/">¿Se puede ver el Tiempo de uso de hace meses?</a></li>
 <li><a href="/es/knowledgec-db-screen-time/">knowledgeC.db y Tiempo de uso en el Mac, explicado</a></li>
 <li><a href="/es/export-screen-time-data-mac/">Cómo exportar los datos de Tiempo de uso en el Mac</a></li>
 <li><a href="/es/keep-screen-time-history-forever/">Cómo guardar tu historial de Tiempo de uso para siempre</a></li>

@@ -3,7 +3,7 @@ title: Kun je schermtijd van maanden geleden bekijken?
 description: Nee. Schermtijd bewaart ongeveer vier weken. Dagen van twee, drie of zes maanden geleden zijn weg. Lees wat je nog kunt vinden en hoe je gegevens bewaart.
 question: Hoe bekijk ik mijn schermtijd van maanden geleden?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, keep-screen-time-history-forever, see-screen-time-last-year, compare-screen-time-months, screen-time-history-disappeared
+related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
 faq: true
 ---
 **Dat kan niet, in elk geval niet in Schermtijd van Apple.** iPhone, iPad en Mac bewaren grofweg de laatste vier weken aan gebruik. Oudere dagen worden automatisch verwijderd. Er is geen instelling, iCloud-optie of verborgen menu dat gegevens van maanden geleden terugbrengt. Wat je wel kunt doen: kijken hoever je apparaat nog teruggaat, zoeken naar gegevens die je zelf hebt vastgelegd en vanaf vandaag een geschiedenis gaan bijhouden.
@@ -41,7 +41,7 @@ Wat niet werkt: een oude iPhone-reservekopie terugzetten herstelt geen oude Sche
 
 ## Waarom werkt het zo?
 
-Schermtijd is gemaakt om antwoord te geven op 'hoe gaat het deze week vergeleken met vorige week?', niet op 'wat deed ik in maart?'. De gegevens staan lokaal op elk apparaat en worden verwijderd naarmate ze ouder worden. Apple publiceert geen exacte bewaartermijn, maar in de praktijk is het op elk apparaat ongeveer vier weken. Deel op alle apparaten synchroniseert diezelfde periode tussen je apparaten; het is geen archief. Voor details zie [hoever je terug kunt kijken in Schermtijd](/how-far-back-does-screen-time-go/).
+Schermtijd is gemaakt om antwoord te geven op 'hoe gaat het deze week vergeleken met vorige week?', niet op 'wat deed ik in maart?'. De gegevens staan lokaal op elk apparaat en worden verwijderd naarmate ze ouder worden. Apple publiceert geen exacte bewaartermijn, maar in de praktijk is het op elk apparaat ongeveer vier weken. Deel op alle apparaten synchroniseert diezelfde periode tussen je apparaten; het is geen archief. Voor details zie [hoever je terug kunt kijken in Schermtijd](/see-screen-time-from-months-ago/).
 
 ## Veelgestelde vragen
 

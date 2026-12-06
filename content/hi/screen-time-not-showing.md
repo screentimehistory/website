@@ -3,7 +3,7 @@ title: iPhone या Mac पर Screen Time डेटा नहीं दिख 
 description: स्क्रीन टाइम ख़ाली हो तो ऐक्टिविटी बंद, ग़लत डिवाइस चुना या रिपोर्ट अटकी हो सकती है। पहले ये जाँचें, फिर डिवाइस रीस्टार्ट और सॉफ़्टवेयर अपडेट करें।
 question: Screen Time में कुछ भी क्यों नहीं दिख रहा?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **पहले जाँचें कि ऐप और वेबसाइट ऐक्टिविटी चालू है।** बंद हो तो स्क्रीन टाइम कुछ रिकॉर्ड नहीं करता और रिपोर्ट ख़ाली रहती है। चालू होने पर भी रिपोर्ट ख़ाली हो, तो आम वजहें हैं ग़लत डिवाइस चुना होना (Mac पर), हाल में रीसेट होने के कारण अभी कम डेटा होना या रिपोर्टिंग की गड़बड़ी जो रीस्टार्ट या सॉफ़्टवेयर अपडेट से ठीक हो जाए। लगभग चार हफ़्तों से पुराने दिन गायब होना सामान्य है: Apple उन्हें मिटा देता है।

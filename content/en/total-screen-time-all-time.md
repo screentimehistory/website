@@ -3,7 +3,7 @@ title: How to see your total Screen Time of all time
 description: Apple's Screen Time has no all-time total; it covers about four weeks. Estimate a lifetime figure from your daily average, or start a running total today.
 question: How do I see my total screen time of all time?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **There is no all-time total in Screen Time.** The biggest number Apple shows is one week's total, and the report only goes back about four weeks. Your lifetime usage was never stored anywhere you can reach. You can estimate it from your daily average, or start keeping a running total from today so the number becomes real over time.
@@ -31,7 +31,7 @@ If you want the estimate per device, do it separately for iPhone and Mac and add
 
 ## Why there is no lifetime counter
 
-Screen Time stores usage per device in local system databases and removes old records after roughly four weeks. It was designed for short-term awareness and limits, not for long-term statistics. Apple doesn't sum anything older, and Share Across Devices syncs only the same recent window. More detail is in [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+Screen Time stores usage per device in local system databases and removes old records after roughly four weeks. It was designed for short-term awareness and limits, not for long-term statistics. Apple doesn't sum anything older, and Share Across Devices syncs only the same recent window. More detail is in [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## Start a real running total
 

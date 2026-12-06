@@ -3,7 +3,7 @@ title: Cómo ver el historial de Tiempo de uso en el Mac
 description: En el Mac, el historial de Tiempo de uso está en Ajustes del Sistema > Tiempo de uso > Actividad de apps y sitios web, con el menú de fecha. Llega a unas cuatro semanas.
 question: ¿Cómo veo mi historial de Tiempo de uso en el Mac?
 updated: 2026-12-01
-related: screen-time-on-mac, how-far-back-does-screen-time-go, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
 faq: true
 ---
 **Abre Ajustes del Sistema > Tiempo de uso > Actividad de apps y sitios web y retrocede con las flechas o con el menú desplegable de fecha.** Puedes ver días sueltos o semanas completas, solo del Mac o de todos tus dispositivos. El historial solo llega a unas cuatro semanas: macOS borra los días más antiguos y no hay ningún ajuste, exportación ni copia en iCloud que los conserve más tiempo.
@@ -23,7 +23,7 @@ Si tu iPhone no aparece en el menú desplegable **Dispositivo**, activa **Compar
 
 ## Hasta dónde llega y por qué
 
-Apple no publica una cifra, pero el informe del Mac guarda más o menos las mismas cuatro semanas que el del iPhone. Cuando un día se queda fuera, desaparece de Ajustes del Sistema y de la base de datos que hay debajo. No hay vista de mes ni de año, así que preguntas como "¿cuánto usé el Mac en marzo?" no se pueden responder solo con el informe de Apple. Más detalles: [cuánto tiempo guarda Tiempo de uso](/how-far-back-does-screen-time-go/).
+Apple no publica una cifra, pero el informe del Mac guarda más o menos las mismas cuatro semanas que el del iPhone. Cuando un día se queda fuera, desaparece de Ajustes del Sistema y de la base de datos que hay debajo. No hay vista de mes ni de año, así que preguntas como "¿cuánto usé el Mac en marzo?" no se pueden responder solo con el informe de Apple. Más detalles: [cuánto tiempo guarda Tiempo de uso](/see-screen-time-from-months-ago/).
 
 ## Dónde se guarda el historial en el disco
 

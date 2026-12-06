@@ -35,7 +35,7 @@ faq: true
 
 - **Les nuances de gris ne sont pas liées par défaut à l’heure du coucher.** Vous pouvez les automatiser avec l’app Raccourcis si vous souhaitez des horaires.
 - **Les limites sont souples pour les adultes.** Sur Android, à la fin d’un minuteur, l’app se ferme et son icône est grisée jusqu’à minuit. Sur iPhone, vous pouvez toucher une option pour ignorer la limite, sauf si une autre personne définit le code Temps d’écran.
-- **L’historique couvre environ quatre semaines.** Les journées plus anciennes sont supprimées. Consultez [jusqu’où remonte Temps d’écran](/how-far-back-does-screen-time-go/).
+- **L’historique couvre environ quatre semaines.** Les journées plus anciennes sont supprimées. Consultez [jusqu’où remonte Temps d’écran](/see-screen-time-from-months-ago/).
 - **Les outils de suivi tiers fonctionnent différemment.** Sur Android, une app peut obtenir l’accès aux statistiques d’utilisation. Sur iPhone, les apps ne peuvent pas lire l’historique Temps d’écran et ne suivent l’utilisation qu’à partir de leur installation. En détail dans [StayFree sur iPhone](/stayfree-iphone-alternative/).
 - **Le Mac compte aussi.** Avec **Partager entre les appareils**, le rapport combine l’iPhone, l’iPad et le Mac.
 

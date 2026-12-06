@@ -3,7 +3,7 @@ title: RescueTime alternatives for Mac (local data, iPhone included)
 description: RescueTime is an account-based productivity tracker; its iPhone data isn't merged with your Mac. Alternatives for local-only tracking or one view of Mac and iPhone.
 question: What can I use instead of RescueTime on Mac?
 updated: 2026-12-02
-related: timing-app-alternative, activitywatch-alternative-mac, screen-time-tracker-mac-no-subscription, mac-screen-time-history, share-across-devices-not-working
+related: timing-app-alternative, activitywatch-alternative-mac, screen-time-tracker-mac-no-subscription, mac-screen-time-history, screen-time-not-syncing
 faq: true
 ---
 **Pick by the reason you're leaving.** If you want your activity to stay on your own Mac instead of in an online account, ActivityWatch (open source) or macOS Screen Time are the closest swaps. If you want your Mac and iPhone in one view, Apple's Screen Time already combines them through Share Across Devices, which RescueTime's iPhone app can't do. If you rely on RescueTime's focus sessions and work reports, Timing is the nearest Mac-only equivalent.
@@ -33,7 +33,7 @@ Apple's Screen Time does this natively:
 2. On Mac: **System Settings > Screen Time**, turn on **Share Across Devices** with the same Apple Account.
 3. On Mac, open **App & Website Activity** and choose **All Devices**, or a specific device, from the device menu.
 
-If the iPhone doesn't show up, see [Share Across Devices not working](/share-across-devices-not-working/). The trade-off is history: Apple keeps about four weeks.
+If the iPhone doesn't show up, see [Share Across Devices not working](/screen-time-not-syncing/). The trade-off is history: Apple keeps about four weeks.
 
 ### "I need project and client reports"
 

@@ -3,7 +3,7 @@ title: Proč se Čas u obrazovky vynuloval a jak ho resetovat
 description: Čas u obrazovky začíná od nuly každou půlnoc a nový týden. Úplnou ztrátu historie způsobí vypnutí měření, změna účtu Apple nebo nové zařízení.
 question: Proč se mi vynuloval Čas u obrazovky?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **Obvykle jde o běžný přechod na nový den nebo týden.** Dnešní součet Času u obrazovky začíná znovu o půlnoci a týdenní přehled každých sedm dní zahájí nový týden, takže pokles na nulu je očekávaný. Pokud zmizela celá historie, něco ji vymazalo: vypnutí aktivity v aplikacích a na webových stránkách, změna účtu Apple nebo vymazání či výměna zařízení. Chcete-li Čas u obrazovky vynulovat záměrně, vypněte a zapněte aktivitu v aplikacích a na webových stránkách. Smaže se tím ale i historie zařízení.
@@ -12,7 +12,7 @@ faq: true
 
 - **Každý den o půlnoci** začne dnešní součet od nuly. Včerejšek stále najdete v přehledu **Den**.
 - **Každý nový týden** začíná týdenní graf prázdný a denní průměr se přepočítá. Minulý týden najdete o jedno klepnutí zpět.
-- **Staré dny** mizí přibližně po čtyřech týdnech. Nejde o reset, ale o limit uchování Applu; viz [jak daleko sahá historie Času u obrazovky](/how-far-back-does-screen-time-go/).
+- **Staré dny** mizí přibližně po čtyřech týdnech. Nejde o reset, ale o limit uchování Applu; viz [jak daleko sahá historie Času u obrazovky](/see-screen-time-from-months-ago/).
 
 Pokud jste změnili časové pásmo, půlnoc se posune s vámi, takže den může vypadat kratší nebo delší.
 
@@ -23,7 +23,7 @@ Pokud jste změnili časové pásmo, půlnoc se posune s vámi, takže den můž
 - **Vymazání zařízení nebo nastavení nového.** Čas u obrazovky začne znovu; staré využívání se ze zálohy zpravidla nevrátí.
 - **Změna nastavení rodičem nebo organizátorem** u dětského účtu v Rodinném sdílení.
 
-Pokud k něčemu z toho došlo, smazané dny nelze obnovit. Jednotlivé příčiny probírá [proč mizí historie Času u obrazovky](/screen-time-history-disappeared/).
+Pokud k něčemu z toho došlo, smazané dny nelze obnovit. Jednotlivé příčiny probírá [proč mizí historie Času u obrazovky](/keep-screen-time-history-forever/).
 
 ## Jak Čas u obrazovky záměrně vynulovat
 

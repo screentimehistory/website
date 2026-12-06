@@ -32,7 +32,7 @@ Nawet bez własnych zapisów możesz porównać tygodnie, które Apple jeszcze p
 - Zapisz średnią dzienną z każdego tygodnia.
 - Porównaj dwa najnowsze tygodnie z dwoma najstarszymi.
 
-To w przybliżeniu porównanie „bieżący miesiąc a końcówka poprzedniego” — dalej nie sięgniesz. Zobacz, [jak daleko sięga historia Czasu przed ekranem](/how-far-back-does-screen-time-go/).
+To w przybliżeniu porównanie „bieżący miesiąc a końcówka poprzedniego” — dalej nie sięgniesz. Zobacz, [jak daleko sięga historia Czasu przed ekranem](/see-screen-time-from-months-ago/).
 
 ## Porównywanie poszczególnych aplikacji między miesiącami
 

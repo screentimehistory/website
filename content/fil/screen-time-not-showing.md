@@ -3,7 +3,7 @@ title: Walang lumalabas na Screen Time data sa iPhone o Mac?
 description: Kung blanko ang Screen Time, tingnan kung naka-on ang App & Website Activity at tama ang device. I-restart at i-update kung hindi pa rin lumalabas ang data.
 question: Bakit walang ipinapakita ang Screen Time?
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, screen-time-history-disappeared, screen-time-on-mac, screen-time-wrong
+related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
 schema: howto
 ---
 **Unahin ang pag-check kung naka-on ang App & Website Activity.** Kapag naka-off, walang itinatala ang **Screen Time** at mananatiling blanko ang report. Kung naka-on pero blanko pa rin, karaniwang dahilan ang maling device na napili (sa Mac), kamakailang reset kaya kaunti pa lang ang data, o glitch sa report na naaayos ng restart o software update. Normal lang na mawala ang mga araw na mas matanda sa mga apat na linggo: binubura sila ng Apple.

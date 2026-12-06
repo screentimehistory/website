@@ -3,7 +3,7 @@ title: Cum vezi timpul anual de utilizare pe iPhone sau Mac
 description: Apple nu oferă raport anual și păstrează doar circa patru săptămâni. Poți estima din media zilnică sau începe o evidență pentru un total real.
 question: Pot vedea timpul de utilizare pentru întregul an?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Nu în funcția Timp de utilizare de la Apple.** iPhone-ul, iPad-ul și Mac-ul au doar vizualizările **Zi** și **Săptămână**, iar zilele mai vechi sunt șterse după aproximativ patru săptămâni. Nu există rezumat al anului, total anual sau metodă de restaurare a lunilor anterioare. Poți estima o valoare anuală din media actuală sau poți începe să înregistrezi acum, ca anul viitor să ai o valoare reală.

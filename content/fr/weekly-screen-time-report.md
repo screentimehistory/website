@@ -3,7 +3,7 @@ title: Rapport hebdomadaire Temps d’écran : quand et où le voir
 description: Le rapport hebdomadaire de Temps d’écran arrive par notification, souvent le dimanche. Gère l’alerte dans Réglages > Notifications > Temps d’écran.
 question: Comment recevoir mon rapport hebdomadaire de Temps d’écran sur iPhone ?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Il arrive par notification une fois par semaine, et tu peux ouvrir le même rapport à tout moment.** Quand Temps d’écran est activé, ton iPhone envoie une notification de rapport hebdomadaire, que la plupart des gens reçoivent le dimanche matin. La toucher ouvre le résumé de la semaine. Si tu l’as manquée, la vue hebdomadaire complète reste accessible dans **Réglages > Temps d’écran > Moyenne quotidienne** (sous iOS 26 et versions antérieures : **Voir toute l’activité (apps et sites web)**) **> Semaine**.
@@ -54,7 +54,7 @@ La plupart des gens le reçoivent le dimanche, souvent le matin. Apple ne publie
 
 ### Peut-on retrouver le rapport de la semaine dernière après la disparition de la notification ?
 
-Oui, pendant un certain temps. Recule d’une semaine dans la vue **Semaine**. Apple conserve environ quatre semaines ; ensuite, le rapport disparaît. Consulte [jusqu’où remonte Temps d’écran](/how-far-back-does-screen-time-go/).
+Oui, pendant un certain temps. Recule d’une semaine dans la vue **Semaine**. Apple conserve environ quatre semaines ; ensuite, le rapport disparaît. Consulte [jusqu’où remonte Temps d’écran](/see-screen-time-from-months-ago/).
 
 ### Existe-t-il un rapport mensuel ?
 

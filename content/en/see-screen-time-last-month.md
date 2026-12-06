@@ -3,7 +3,7 @@ title: How to see your Screen Time for last month
 description: Screen Time has no month view, but it still holds about four weeks. Add up the weekly totals on iPhone or Mac to get last month, as long as it isn't too old.
 question: How do I see my Screen Time for last month?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, screen-time-weekly-report-notification
 schema: howto
 ---
 **Add up the weeks, because there is no month view.** Apple's Screen Time shows days and weeks only, and it keeps roughly the last four weeks. If "last month" means the past 30 days, you can rebuild it from the weekly totals. If it means a calendar month that ended more than a few weeks ago, the early part of that month has probably already been deleted.

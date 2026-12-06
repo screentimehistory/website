@@ -3,7 +3,7 @@ title: Screen Time not working on iPhone? Find the cause and fix it
 description: Why is Screen Time not working? First work out which part is broken: the usage report, the limits, or sync between devices. Then use the fix for that part.
 question: Why is my Screen Time not working?
 updated: 2026-12-02
-related: screen-time-not-showing, screen-time-not-updating, screen-time-not-syncing, screen-time-wrong, ipad-screen-time-not-working, screen-time-not-working-mac
+related: screen-time-not-showing-apps, screen-time-not-updating, screen-time-not-syncing, screen-time-not-adding-up, ipad-screen-time-not-working, screen-time-not-working-mac
 schema: howto
 ---
 **"Screen Time not working" can mean three different problems, and each has its own fix.** The report may be empty or frozen. The limits may not block anything (Screen Time Schedule and Time Allowances; on iOS 26 and earlier, Downtime and App Limits). Or one device's usage may not reach another. On a single device, restarting it and updating iOS fixes most cases. Usage that doesn't reach another device is nearly always an iCloud sync problem, not a problem with the device itself.
@@ -22,11 +22,11 @@ Try these in order and check Screen Time after each one:
 
 ### The report is blank or frozen
 
-If Screen Time shows no data or shows zero, see [Screen Time not showing](/screen-time-not-showing/). If it shows numbers that stopped changing hours ago, see [Screen Time not updating](/screen-time-not-updating/). If only some apps are missing, see [Screen Time not showing apps](/screen-time-not-showing-apps/).
+If Screen Time shows no data or shows zero, see [Screen Time not showing](/screen-time-not-showing-apps/). If it shows numbers that stopped changing hours ago, see [Screen Time not updating](/screen-time-not-updating/). If only some apps are missing, see [Screen Time not showing apps](/screen-time-not-showing-apps/).
 
 ### The numbers look wrong
 
-A total that seems too high often comes from several devices added together, or from an app that stayed on screen. That's counting, not a bug. [Is Screen Time wrong?](/screen-time-wrong/) explains how to check, and [Screen Time not adding up](/screen-time-not-adding-up/) covers app times that don't add up to the total.
+A total that seems too high often comes from several devices added together, or from an app that stayed on screen. That's counting, not a bug. [Is Screen Time wrong?](/screen-time-not-adding-up/) explains how to check, and [Screen Time not adding up](/screen-time-not-adding-up/) covers app times that don't add up to the total.
 
 ### Limits don't block apps
 

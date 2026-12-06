@@ -3,7 +3,7 @@ title: Cara melihat Masa Skrin tahunan pada iPhone atau Mac
 description: Apple tiada paparan Masa Skrin tahunan dan hanya menyimpan kira-kira empat minggu. Mulakan catatan sekarang atau anggarkan setahun daripada purata harian.
 question: Bolehkah saya melihat Masa Skrin untuk setahun penuh?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Bukan dalam Masa Skrin Apple.** iPhone, iPad dan Mac hanya mempunyai paparan **Hari** dan **Minggu**, dan hari lama dipadamkan selepas kira-kira empat minggu. Tiada imbasan setahun, jumlah tahunan atau cara memulihkan bulan terdahulu. Anda boleh menganggarkan angka tahunan daripada purata semasa, atau mula merekodkan sekarang supaya tahun depan anda mempunyai angka sebenar.

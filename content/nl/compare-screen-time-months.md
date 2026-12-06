@@ -32,7 +32,7 @@ Ook zonder eigen logboek kun je de weken vergelijken die Apple nog heeft:
 - Noteer het daggemiddelde van elke week.
 - Vergelijk de twee recentste weken met de twee oudste.
 
-Dat is grofweg 'deze maand tegenover het einde van vorige maand', maar verder kom je niet. Zie [hoever je terug kunt kijken in Schermtijd](/how-far-back-does-screen-time-go/).
+Dat is grofweg 'deze maand tegenover het einde van vorige maand', maar verder kom je niet. Zie [hoever je terug kunt kijken in Schermtijd](/see-screen-time-from-months-ago/).
 
 ## Afzonderlijke apps tussen maanden vergelijken
 

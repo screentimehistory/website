@@ -3,7 +3,7 @@ title: Screen Time History a Czas przed ekranem Apple — porównanie
 description: Czas przed ekranem Apple ma limity i kontrolę rodzicielską, lecz zachowuje około czterech tygodni. Screen Time History zapisuje dni od instalacji.
 question: Czym Screen Time History różni się od Czasu przed ekranem Apple?
 updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, how-far-back-does-screen-time-go, export-screen-time-data-mac, mac-screen-time-history
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
 **Pełnią różne role i działają razem.** Czas przed ekranem Apple mierzy użycie i pozwala je kontrolować: oferuje Limity czasu i Harmonogram Czasu przed ekranem (w iOS 26 i starszych: Limity aplikacji i Czas bez urządzenia), limity komunikacji i kontrolę rodzicielską. Pokazuje jednak tylko około czterech ostatnich tygodni. Screen Time History to aplikacja na Maca, która odczytuje te same dane i je zachowuje, by można było później przeglądać miesiące i lata. Nie ma własnych funkcji ograniczania użycia. Większość korzystających z niej osób zostawia Czas przed ekranem Apple włączony, ponieważ aplikacja od niego zależy.

@@ -3,7 +3,7 @@ title: Who can see your Screen Time? Privacy explained
 description: Your Screen Time is visible on your own devices, to family organizers and parents for child accounts, and to apps only in limited ways. Apple says the sync is end-to-end encrypted.
 question: Who can see my Screen Time?
 updated: 2026-12-02
-related: see-child-screen-time-history, share-across-devices-not-working, screen-time-website-history, screen-time-database-biome, screen-time-reset
+related: see-child-screen-time-history, screen-time-not-syncing, screen-time-website-history, screen-time-database-biome, screen-time-reset
 faq: true
 ---
 **Mostly just you, on your own devices.** Screen Time data is stored on your devices and, with Share Across Devices on, synced between devices on your Apple Account with end-to-end encryption, so Apple says it can't read it. The main exception is Family Sharing: a parent or guardian can see a child's Screen Time. Other people can see it only if they can unlock one of your devices, and apps get very limited access.

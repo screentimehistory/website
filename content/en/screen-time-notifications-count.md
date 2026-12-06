@@ -3,7 +3,7 @@ title: How to see how many notifications you get on iPhone and Mac
 description: Screen Time counts notifications per app. On iPhone it's under Daily Average > Notifications; on Mac, System Settings > Screen Time > Notifications.
 question: How do I see how many notifications I get a day?
 updated: 2026-12-02
-related: reduce-pickups, iphone-pickups, screen-time-by-app, most-used-apps-iphone, screen-time-by-hour
+related: reduce-pickups, iphone-pickups, screen-time-by-app, screen-time-by-hour
 schema: howto
 ---
 **Screen Time counts every notification you receive, app by app.** On iPhone, open **Settings > Screen Time > Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) and scroll to **Notifications**. On Mac, open **System Settings > Screen Time > Notifications**. You'll see a total for the day or week, a chart, and the apps that sent the most.
@@ -48,7 +48,7 @@ For a fuller plan, see [how to reduce pickups](/reduce-pickups/).
 
 - **Notifications section is missing:** App & Website Activity is off. Turn it on in **Settings > Screen Time**; counting starts from then.
 - **Count is zero for an app that clearly notifies you:** the notification may come from a different app (for example a website through Safari, or a messaging app's separate extension). Check the full list.
-- **Numbers differ between iPhone and Mac:** each device counts its own notifications; the Mac's **All Devices** view combines them. Sync can lag by hours. See [Share Across Devices not working](/share-across-devices-not-working/).
+- **Numbers differ between iPhone and Mac:** each device counts its own notifications; the Mac's **All Devices** view combines them. Sync can lag by hours. See [Share Across Devices not working](/screen-time-not-syncing/).
 
 ## Common questions
 
@@ -58,7 +58,7 @@ Surveys and studies report very different figures depending on who they measured
 
 ### Can I see notifications from more than a few weeks ago?
 
-No. Like the rest of Screen Time, notification counts are kept for about four weeks. See [how far back Screen Time goes](/how-far-back-does-screen-time-go/).
+No. Like the rest of Screen Time, notification counts are kept for about four weeks. See [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## Where Screen Time History helps
 

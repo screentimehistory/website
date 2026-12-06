@@ -3,7 +3,7 @@ title: Jak zjistit celkový čas u obrazovky za celou dobu
 description: Čas u obrazovky nemá součet za celou dobu, uchovává asi čtyři týdny. Celoživotní čas můžete odhadnout z průměru nebo ho odteď průběžně sčítat.
 question: Jak zjistím svůj celkový čas u obrazovky za celou dobu?
 updated: 2026-12-01
-related: average-screen-time, see-screen-time-last-year, yearly-screen-time, keep-screen-time-history-forever, how-far-back-does-screen-time-go
+related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **Čas u obrazovky nemá součet za celou dobu.** Největší číslo, které Apple ukazuje, je týdenní součet a přehled sahá jen asi čtyři týdny zpět. Celoživotní používání se nikdy neukládalo nikam, odkud byste ho mohli získat. Můžete ho odhadnout z denního průměru nebo od dneška začít udržovat průběžný součet, který časem vyroste ve skutečný údaj.
@@ -31,7 +31,7 @@ Chcete-li odhad podle zařízení, spočítejte iPhone a Mac zvlášť a pak je 
 
 ## Proč neexistuje celoživotní počítadlo
 
-Čas u obrazovky ukládá používání jednotlivých zařízení v místních systémových databázích a asi po čtyřech týdnech staré záznamy maže. Je navržený pro krátkodobý přehled a limity, ne dlouhodobé statistiky. Apple nic staršího nesčítá a Sdílet mezi zařízeními synchronizuje jen stejné nedávné období. Podrobněji v článku [jak daleko sahá historie Času u obrazovky](/how-far-back-does-screen-time-go/).
+Čas u obrazovky ukládá používání jednotlivých zařízení v místních systémových databázích a asi po čtyřech týdnech staré záznamy maže. Je navržený pro krátkodobý přehled a limity, ne dlouhodobé statistiky. Apple nic staršího nesčítá a Sdílet mezi zařízeními synchronizuje jen stejné nedávné období. Podrobněji v článku [jak daleko sahá historie Času u obrazovky](/see-screen-time-from-months-ago/).
 
 ## Začněte skutečný průběžný součet
 

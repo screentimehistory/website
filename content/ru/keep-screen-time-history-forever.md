@@ -3,7 +3,7 @@ title: Как сохранить историю Экранного времен�
 description: Экранное время удаляет дни примерно через четыре недели. Чтобы сохранить историю, заранее делайте снимки, ведите записи или используйте приложение.
 question: Как хранить историю Экранного времени без ограничения срока?
 updated: 2026-12-01
-related: how-far-back-does-screen-time-go, screen-time-history-app-mac, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
 schema: howto
 ---
 **Сохраняйте данные до того, как Apple их удалит.** Экранное время Apple хранит лишь около четырех недель, и увеличить этот срок в настройках нельзя. Поэтому «навсегда» означает копировать данные в другое место хотя бы раз в несколько недель: снимками экрана, вручную или с помощью приложения, которое сохраняет их автоматически. Уже удаленные дни спасти нельзя. Чем раньше начнете, тем длиннее будет история.

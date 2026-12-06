@@ -3,7 +3,7 @@ title: knowledgeC.db a Čas u obrazovky na Macu: co obsahuje a jak ji číst
 description: knowledgeC.db je databáze SQLite v macOS s údaji o využívání aplikací. Zjistěte, kde je, jak ji bezpečně číst a proč uchovává jen pár týdnů.
 question: Co je knowledgeC.db a jak z ní přečtu data Času u obrazovky?
 updated: 2026-12-01
-related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, how-far-back-does-screen-time-go, keep-screen-time-history-forever
+related: screen-time-csv-export, export-screen-time-data-mac, mac-screen-time-history, see-screen-time-from-months-ago, keep-screen-time-history-forever
 faq: true
 ---
 **knowledgeC.db je databáze SQLite, do které macOS zaznamenává aktivitu, například kterou aplikaci jste používali a kdy.** Uživatelská kopie je v `~/Library/Application Support/Knowledge/knowledgeC.db` a patří ke zdrojům Času u obrazovky. Jakmile má Terminál úplný přístup k disku, můžete ji číst vestavěným nástrojem `sqlite3`, ideálně z kopie. Databáze není zdokumentovaná, pokrývá přibližně stejné čtyři týdny jako přehled a v novějších verzích macOS se velká část dat přesunula do úložiště Biome.

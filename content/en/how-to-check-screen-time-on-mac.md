@@ -43,7 +43,7 @@ If **Share Across Devices** is on, on the Mac and the iPhone, with the same Appl
 - your **iPhone** or **iPad**,
 - or **All Devices** combined.
 
-The menu only appears when more than one device shares data. If your iPhone is missing, see [Share Across Devices not working](/share-across-devices-not-working/).
+The menu only appears when more than one device shares data. If your iPhone is missing, see [Share Across Devices not working](/screen-time-not-syncing/).
 
 ## Notifications and pickups
 
@@ -56,7 +56,7 @@ Add the Screen Time widget to Notification Center or the desktop to see today's 
 ## If what you see looks off
 
 - **Only zeros or "no data":** App & Website Activity may have been turned off, or you're logged in to a different user account. Screen Time is per user on a Mac.
-- **Too much time:** an app left in front while you were away still counts. See [why Screen Time can be wrong](/screen-time-wrong/).
+- **Too much time:** an app left in front while you were away still counts. See [why Screen Time can be wrong](/screen-time-not-adding-up/).
 - **Report not changing:** [Screen Time not updating](/screen-time-not-updating/).
 
 ## Where Screen Time History helps

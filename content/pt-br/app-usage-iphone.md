@@ -3,7 +3,7 @@ title: "Como ver o uso de apps no iPhone: 4 registros do iOS"
 description: O iPhone registra o uso de apps em quatro lugares. Veja o tempo em cada app, o consumo de bateria, o último uso e o acesso a dados pessoais nos Ajustes.
 question: Como ver o uso dos aplicativos no iPhone?
 updated: 2026-12-02
-related: screen-time-by-app, most-used-apps-iphone, battery-usage-vs-screen-time, screen-time-categories, how-much-time-on-my-phone
+related: screen-time-by-app, battery-usage-vs-screen-time, screen-time-categories, how-much-time-on-my-phone
 schema: howto
 ---
 **Para saber quanto tempo você passa em cada app, abra Ajustes > Tempo de Uso > Média Diária (no iOS 26 e anteriores: Ver Todas as Atividades em Apps e Sites) e role até Mais Usados.** Esse é o principal relatório de uso de apps do iPhone. O iOS também mantém outros três registros, que respondem a perguntas diferentes: **Bateria** (quais apps consomem energia, inclusive em segundo plano), **Armazenamento do iPhone** (quando você abriu cada app pela última vez) e **Relatório de Privacidade dos Apps** (quais apps acessaram sua localização, câmera, contatos ou a rede). Veja o que cada um mostra e quando usar.
@@ -16,7 +16,7 @@ schema: howto
 4. Role até **Mais Usados** e toque em **Mostrar Mais** para ver a lista completa. Você também pode mudar a lista para categorias.
 5. Toque em um app para ver o tempo diário, as ativações e as notificações dele.
 
-O Tempo de Uso guarda cerca de quatro semanas. É o único dos quatro registros que mede tempo de uso. Para um passo a passo mais detalhado da visualização por app, veja [Tempo de Uso por app](/screen-time-by-app/); para ordenar seus principais apps, [apps mais usados no iPhone](/most-used-apps-iphone/).
+O Tempo de Uso guarda cerca de quatro semanas. É o único dos quatro registros que mede tempo de uso. Para um passo a passo mais detalhado da visualização por app, veja [Tempo de Uso por app](/screen-time-by-app/); para ordenar seus principais apps, [apps mais usados no iPhone](/screen-time-by-app/).
 
 ## 2. Bateria: quais apps consomem energia
 

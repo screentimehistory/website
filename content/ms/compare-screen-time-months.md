@@ -32,7 +32,7 @@ Walaupun tanpa rekod, anda masih boleh membandingkan minggu yang Apple simpan:
 - Catat purata harian setiap minggu.
 - Bandingkan dua minggu terkini dengan dua minggu paling lama.
 
-Ini lebih kurang perbandingan “bulan ini dengan penghujung bulan lalu”, tetapi tidak lebih jauh. Lihat [sejauh mana sejarah Masa Skrin boleh dilihat](/how-far-back-does-screen-time-go/).
+Ini lebih kurang perbandingan “bulan ini dengan penghujung bulan lalu”, tetapi tidak lebih jauh. Lihat [sejauh mana sejarah Masa Skrin boleh dilihat](/see-screen-time-from-months-ago/).
 
 ## Membandingkan app tertentu antara bulan
 

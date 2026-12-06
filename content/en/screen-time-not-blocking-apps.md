@@ -18,7 +18,7 @@ schema: howto
 
 ## The limit is on a different device
 
-- **Your own devices:** limits set on your iPhone apply to your iPad and Mac only when **Share Across Devices** is on on each of them (iOS 27: **Settings > Screen Time > Manage Screen Time**). Otherwise each device keeps its own settings. See [Share Across Devices not working](/share-across-devices-not-working/).
+- **Your own devices:** limits set on your iPhone apply to your iPad and Mac only when **Share Across Devices** is on on each of them (iOS 27: **Settings > Screen Time > Manage Screen Time**). Otherwise each device keeps its own settings. See [Share Across Devices not working](/screen-time-not-syncing/).
 - **A child's devices:** set limits from **your** device under **Settings > Family**, the child's name, **Screen Time**. Settings made on the child's own device without the parent passcode are easy for them to change.
 
 ## Mixed iOS 26 and iOS 27 devices in a family

@@ -3,7 +3,7 @@ title: iPhone haftalık ekran süresi raporu ne zaman gelir, nasıl görülür?
 description: Ekran Süresi Haftalık Raporu, iPhone'un haftada bir, genelde pazar günü gönderdiği bildirimdir. Ayarlar > Bildirimler > Ekran Süresi'nden açıp kapatılır.
 question: iPhone'da haftalık ekran süresi raporunu nasıl alırım?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Haftada bir bildirim olarak gelir ve aynı raporu istediğiniz zaman açabilirsiniz.** Ekran Süresi açıksa iPhone'unuz bir "Ekran Süresi Haftalık Raporu" bildirimi gönderir; çoğu kişi bunu pazar sabahı görür. Bildirime dokunduğunuzda haftanın özeti açılır. Kaçırdıysanız tam haftalık görünüm her zaman **Ayarlar > Ekran Süresi > Günlük Ortalama (iOS 26 ve öncesinde: **Tüm Etkinlikleri Gör**) > Hafta** altında durur.
@@ -54,7 +54,7 @@ Apple tam günü ya da saati belgelemiyor ve kullanıcılar bildirimin hiç gelm
 
 ### Bildirim gittikten sonra geçen haftanın raporunu görebilir miyim?
 
-Evet, bir süre için. **Hafta** görünümünde bir hafta geri kaydırın. Apple yaklaşık dört haftayı saklar; sonrasında rapor gider. [Ekran süresi ne kadar geriye gider](/how-far-back-does-screen-time-go/) sayfasına bakın.
+Evet, bir süre için. **Hafta** görünümünde bir hafta geri kaydırın. Apple yaklaşık dört haftayı saklar; sonrasında rapor gider. [Ekran süresi ne kadar geriye gider](/see-screen-time-from-months-ago/) sayfasına bakın.
 
 ### Aylık rapor var mı?
 

@@ -3,7 +3,7 @@ title: Bildschirmzeit letzter Monat: So siehst du sie auf iPhone und Mac
 description: Die Bildschirmzeit hat keine Monatsansicht, speichert aber etwa vier Wochen. Zähl die Wochensummen auf iPhone oder Mac zusammen, solange der Monat nicht zu alt ist.
 question: Wie sehe ich meine Bildschirmzeit vom letzten Monat?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Zähl die Wochen zusammen, denn eine Monatsansicht gibt es nicht.** Die Bildschirmzeit von Apple zeigt nur Tage und Wochen und speichert ungefähr die letzten vier Wochen. Meinst du mit „letzter Monat“ die vergangenen 30 Tage, kannst du ihn aus den Wochensummen zusammenbauen. Meinst du einen Kalendermonat, der vor mehr als ein paar Wochen geendet hat, ist sein Anfang wahrscheinlich schon gelöscht.

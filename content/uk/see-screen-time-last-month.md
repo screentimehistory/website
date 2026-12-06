@@ -3,7 +3,7 @@ title: Як переглянути Екранний час за минулий �
 description: Місячного перегляду немає, але Екранний час зберігає близько чотирьох тижнів. Складіть тижневі підсумки на iPhone чи Mac, доки потрібні дні не видалені.
 question: Як переглянути мій Екранний час за минулий місяць?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Складіть тижні, бо місячного перегляду немає.** Екранний час Apple показує лише дні й тижні та зберігає приблизно останні чотири тижні. Якщо під «минулим місяцем» маються на увазі останні 30 днів, його можна відтворити з тижневих підсумків. Якщо це календарний місяць, що закінчився кілька тижнів тому чи раніше, його початок, імовірно, уже видалено.

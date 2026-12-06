@@ -3,7 +3,7 @@ title: How to export Screen Time data from your iPhone
 description: iPhone has no Screen Time export. You can screenshot or log the report by hand, or sync it to a Mac with Share Across Devices and save the data from there.
 question: How do I export Screen Time data from my iPhone?
 updated: 2026-12-01
-related: export-screen-time-data-mac, screen-time-csv-export, share-across-devices-not-working, keep-screen-time-history-forever, knowledgec-db-screen-time
+related: export-screen-time-data-mac, screen-time-csv-export, screen-time-not-syncing, keep-screen-time-history-forever, knowledgec-db-screen-time
 faq: true
 ---
 **There is no export option on iPhone.** Apple's Screen Time on iOS has no export, share or download button, and apps can't read its raw data on the phone. You have two practical routes: copy the report by hand (screenshots or a log), or turn on **Share Across Devices** so the iPhone's usage syncs to a Mac, and get the data out on the Mac. Either way you only get the last four weeks or so, because that's all Apple keeps.
@@ -29,7 +29,7 @@ If you have a Mac signed in to the same Apple Account, your iPhone's Screen Time
 
 Once the iPhone's data is on the Mac, you have more options: read it from the system database with `sqlite3`, or use a Mac app that reads Screen Time data. See [export Screen Time data on Mac](/export-screen-time-data-mac/) and the step-by-step [Screen Time CSV export](/screen-time-csv-export/).
 
-If the iPhone never shows up in the Devices menu, see [Share Across Devices not working](/share-across-devices-not-working/).
+If the iPhone never shows up in the Devices menu, see [Share Across Devices not working](/screen-time-not-syncing/).
 
 ## What doesn't work
 

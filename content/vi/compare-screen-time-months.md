@@ -32,7 +32,7 @@ Dù chưa có bản ghi, bạn vẫn có thể so sánh các tuần Apple còn l
 - Ghi lại mức trung bình mỗi ngày của từng tuần.
 - So sánh hai tuần mới nhất với hai tuần cũ nhất.
 
-Cách này gần tương đương với so sánh “tháng này với cuối tháng trước”, nhưng không xa hơn được. Xem [Thời gian sử dụng xem lại được bao lâu](/how-far-back-does-screen-time-go/).
+Cách này gần tương đương với so sánh “tháng này với cuối tháng trước”, nhưng không xa hơn được. Xem [Thời gian sử dụng xem lại được bao lâu](/see-screen-time-from-months-ago/).
 
 ## So sánh từng ứng dụng giữa các tháng
 

@@ -54,7 +54,7 @@ Die Bildschirmzeit öffnet sich mit einer Übersicht über deinen Tagesdurchschn
 
 ## Was unverändert bleibt
 
-- **Länge des Verlaufs.** Es gibt weiterhin keine Monats- oder Jahresansicht. Siehe [Wie weit reicht die Bildschirmzeit zurück?](/how-far-back-does-screen-time-go/).
+- **Länge des Verlaufs.** Es gibt weiterhin keine Monats- oder Jahresansicht. Siehe [Wie weit reicht die Bildschirmzeit zurück?](/see-screen-time-from-months-ago/).
 - **Eigene Limits für Erwachsene.** TechRadar und andere weisen darauf hin, dass Erwachsene, die ihren eigenen Code kennen, Limits weiterhin leicht ignorieren können ([TechRadar](https://techradar.com/phones/ios/ios-27s-screen-time-update-looks-impressive-but-it-didnt-wow-me-like-android-17s-pause-point)).
 - **Apple TV.** tvOS bietet weiterhin nur Beschränkungen. Siehe [Bildschirmzeit auf dem Apple TV](/screen-time-apple-tv/).
 

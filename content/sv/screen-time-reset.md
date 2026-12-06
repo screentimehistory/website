@@ -3,7 +3,7 @@ title: Varför nollställdes Skärmtid? Så nollställer du själv
 description: Skärmtid börjar om vid midnatt och varje ny vecka. Om hela historiken nollställs beror det ofta på avstängning, ett annat Apple-konto eller en ny enhet.
 question: Varför nollställdes min skärmtid?
 updated: 2026-12-01
-related: screen-time-history-disappeared, screen-time-not-updating, how-far-back-does-screen-time-go, keep-screen-time-history-forever, share-across-devices-not-working
+related: keep-screen-time-history-forever, screen-time-not-updating, see-screen-time-from-months-ago, share-across-devices-not-working
 faq: true
 ---
 **Vanligtvis är det bara det normala bytet av dag eller vecka.** Skärmtids räknare för i dag börjar om vid midnatt, och veckovyn börjar en ny vecka var sjunde dag. Att siffrorna går ned till noll är alltså väntat. Om hela historiken är borta har något raderat den: App- och webbplatsaktivitet stängdes av, Apple-kontot ändrades eller enheten raderades eller byttes ut. Vill du nollställa Skärmtid själv kan du slå av och på App- och webbplatsaktivitet, men då raderas också historiken på enheten.
@@ -12,7 +12,7 @@ faq: true
 
 - **Varje dag vid midnatt** börjar dagens totalsumma om från noll. Gårdagen finns kvar under **Dag** i rapporten.
 - **Varje ny vecka** börjar veckodiagrammet tomt och det dagliga genomsnittet beräknas på nytt. Förra veckan finns ett tryck bakåt.
-- **Gamla dagar** försvinner efter ungefär fyra veckor. Det är ingen nollställning utan Apples lagringsgräns. Se [hur långt bakåt Skärmtid går](/how-far-back-does-screen-time-go/).
+- **Gamla dagar** försvinner efter ungefär fyra veckor. Det är ingen nollställning utan Apples lagringsgräns. Se [hur långt bakåt Skärmtid går](/see-screen-time-from-months-ago/).
 
 Om du har bytt tidszon flyttar midnatt med dig, så en dag kan se kort eller lång ut.
 
@@ -23,7 +23,7 @@ Om du har bytt tidszon flyttar midnatt med dig, så en dag kan se kort eller lå
 - **Att radera enheten eller ställa in en ny.** Skärmtid börjar om. Gammal användning kommer i regel inte tillbaka från en säkerhetskopia.
 - **Att en förälder eller familjesamordnare ändrar inställningar** för ett barnkonto i Familjedelning.
 
-Om något av detta har hänt går de raderade dagarna inte att återställa. [Varför skärmtidshistorik försvinner](/screen-time-history-disappeared/) går igenom varje orsak.
+Om något av detta har hänt går de raderade dagarna inte att återställa. [Varför skärmtidshistorik försvinner](/keep-screen-time-history-forever/) går igenom varje orsak.
 
 ## Så nollställer du Skärmtid själv
 

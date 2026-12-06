@@ -3,7 +3,7 @@ title: Screen Time after travel and time zone changes
 description: Screen Time uses your device's local clock, so crossing time zones can make a day look too short or too long and shift limits. What to expect and how to fix it.
 question: Why is my Screen Time wrong after changing time zones?
 updated: 2026-12-02
-related: screen-time-not-resetting-at-midnight, screen-time-wrong, screen-time-not-adding-up, screen-time-by-hour, screen-time-reset
+related: screen-time-not-resetting-at-midnight, screen-time-not-adding-up, screen-time-by-hour, screen-time-reset
 faq: true
 ---
 **Screen Time records usage against your device's local date and time, so when you change time zones the day boundaries move with you.** Flying east shortens a day, flying west lengthens it, and usage near midnight can land on a different date than you expect. Odd totals for a travel day are normal. If they stay wrong after you've arrived, the usual cause is a clock that isn't set to update automatically.

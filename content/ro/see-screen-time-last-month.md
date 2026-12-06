@@ -3,7 +3,7 @@ title: Cum vezi timpul de utilizare de luna trecută
 description: Nu există vizualizare lunară, dar Timp de utilizare păstrează circa patru săptămâni. Adună totalurile zilnice sau săptămânale cât încă sunt disponibile.
 question: Cum văd timpul de utilizare de luna trecută?
 updated: 2026-12-01
-related: monthly-screen-time-report, how-far-back-does-screen-time-go, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
+related: monthly-screen-time-report, see-screen-time-from-months-ago, compare-screen-time-months, weekly-screen-time-report
 schema: howto
 ---
 **Adună săptămânile, fiindcă nu există vizualizare lunară.** Timp de utilizare de la Apple arată doar zile și săptămâni și păstrează aproximativ ultimele patru săptămâni. Dacă prin „luna trecută” te referi la ultimele 30 de zile, o poți reconstitui din totalurile săptămânale. Dacă te referi la o lună calendaristică încheiată acum mai mult de câteva săptămâni, începutul ei a fost probabil deja șters.

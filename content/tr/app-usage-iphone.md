@@ -3,7 +3,7 @@ title: "iPhone uygulama kullanımına nasıl bakılır? iOS'te 4 farklı kayıt"
 description: iPhone'da süre için Ekran Süresi'ne, enerji için Pil'e, son kullanım için iPhone Saklama Alanı'na, veri erişimi için Uygulama Gizlilik Raporu'na bakın.
 question: iPhone'da uygulama kullanımını nasıl kontrol edebilirim?
 updated: 2026-12-02
-related: screen-time-by-app, most-used-apps-iphone, battery-usage-vs-screen-time, screen-time-categories, how-much-time-on-my-phone
+related: screen-time-by-app, battery-usage-vs-screen-time, screen-time-categories, how-much-time-on-my-phone
 schema: howto
 ---
 **Her uygulamayı ne kadar kullandığınızı görmek için Ayarlar > Ekran Süresi > Günlük Ortalama'yı açın (iOS 26 ve öncesinde: Tüm Etkinlikleri Gör) ve En Çok Kullanılan bölümüne kaydırın.** iPhone'daki temel uygulama kullanım raporu budur. iOS ayrıca farklı soruları yanıtlayan üç kayıt daha tutar: **Pil** (arka plan dahil hangi uygulamaların enerji harcadığı), **iPhone Saklama Alanı** (her uygulamayı en son ne zaman açtığınız) ve **Uygulama Gizlilik Raporu** (hangi uygulamaların konumunuza, kameranıza, kişilerinize veya ağa eriştiği). İşte her birinin gösterdikleri ve ne zaman işe yaradıkları.
@@ -16,7 +16,7 @@ schema: howto
 4. **En Çok Kullanılan** bölümüne kaydırın ve tam liste için **Daha Fazla Göster**'e dokunun. Listeyi kategorilere göre de görüntüleyebilirsiniz.
 5. Günlük süresini, uyandırmalarını ve bildirimlerini görmek için bir uygulamaya dokunun.
 
-Ekran Süresi yaklaşık dört haftalık kayıt tutar. Bu dört kayıt arasında kullanım süresini ölçen tek rapor budur. Uygulama bazındaki görünümün ayrıntıları için [uygulamaya göre Ekran Süresi](/screen-time-by-app/), en çok kullandıklarınızı sıralamak için [iPhone'da en çok kullanılan uygulamalar](/most-used-apps-iphone/) sayfasına bakın.
+Ekran Süresi yaklaşık dört haftalık kayıt tutar. Bu dört kayıt arasında kullanım süresini ölçen tek rapor budur. Uygulama bazındaki görünümün ayrıntıları için [uygulamaya göre Ekran Süresi](/screen-time-by-app/), en çok kullandıklarınızı sıralamak için [iPhone'da en çok kullanılan uygulamalar](/screen-time-by-app/) sayfasına bakın.
 
 ## 2. Pil: hangi uygulamalar enerji harcıyor?
 

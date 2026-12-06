@@ -3,7 +3,7 @@ title: "Informe semanal de Tiempo de uso en el iPhone: cuándo llega y cómo ver
 description: El informe semanal de Tiempo de uso es una notificación que el iPhone envía una vez por semana, normalmente el domingo. Actívalo o desactívalo en Ajustes > Notificaciones.
 question: ¿Cómo recibo el informe semanal de Tiempo de uso en el iPhone?
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, how-far-back-does-screen-time-go
+related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **Llega como una notificación una vez por semana, y puedes abrir el mismo informe cuando quieras.** Con Tiempo de uso activado, el iPhone muestra una notificación con el informe semanal de Tiempo de uso; la mayoría de la gente la ve el domingo por la mañana. Al tocarla se abre el resumen de la semana. Si se te pasó, la vista semanal completa está siempre en **Ajustes > Tiempo de uso > Promedio diario** (en iOS 26 y versiones anteriores: **Ver toda la actividad (apps/sitios web)**) **> Semana**.
@@ -54,7 +54,7 @@ A la mayoría le llega el domingo, a menudo por la mañana. Apple no publica un 
 
 ### ¿Puedo ver el informe de la semana pasada cuando ya no está la notificación?
 
-Sí, durante un tiempo. Retrocede una semana en la vista **Semana**. Apple guarda unas cuatro semanas, así que después el informe desaparece. Consulta [hasta cuándo llega Tiempo de uso](/how-far-back-does-screen-time-go/).
+Sí, durante un tiempo. Retrocede una semana en la vista **Semana**. Apple guarda unas cuatro semanas, así que después el informe desaparece. Consulta [hasta cuándo llega Tiempo de uso](/see-screen-time-from-months-ago/).
 
 ### ¿Hay un informe mensual?
 

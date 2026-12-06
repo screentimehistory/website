@@ -3,7 +3,7 @@ title: Yıllık ekran süresi iPhone veya Mac'te nasıl görülür?
 description: Apple'da yıllık ekran süresi görünümü yok ve yalnızca yaklaşık dört hafta saklanıyor. Şimdi kayıt tutmaya başlayın ya da ortalamanızdan tahmin edin.
 question: Bütün yılın ekran süresini görebilir miyim?
 updated: 2026-12-01
-related: see-screen-time-last-year, total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
+related: total-screen-time-all-time, monthly-screen-time-report, screen-time-trends, keep-screen-time-history-forever
 faq: true
 ---
 **Apple'ın Ekran Süresi'nde göremezsiniz.** iPhone, iPad ve Mac yalnızca **Gün** ve **Hafta** görünümlerini gösterir ve eski günler yaklaşık dört hafta sonra silinir. Yılın özeti, yıllık toplam ya da önceki ayları geri getirmenin bir yolu yok. Mevcut ortalamanızdan yıllık bir rakam tahmin edebilir ya da şimdi kaydetmeye başlayarak gelecek yıl gerçek bir rakama sahip olabilirsiniz.

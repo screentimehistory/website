@@ -3,7 +3,7 @@ title: Where is Screen Time on Mac? How to find it
 description: Screen Time on a Mac is in System Settings, not in an app or the menu bar. Open Apple menu > System Settings and scroll the sidebar to Screen Time. Here is how to find it, and why it can be missing.
 question: Where is Screen Time on my Mac?
 updated: 2026-12-02
-related: how-to-check-screen-time-on-mac, screen-time-on-mac, change-screen-time-settings-mac, screen-time-widget-mac, screen-time-not-showing
+related: how-to-check-screen-time-on-mac, screen-time-on-mac, change-screen-time-settings-mac, screen-time-widget-mac, screen-time-not-showing-apps
 schema: howto
 ---
 **Screen Time is a section of System Settings, not a separate app.** Click the **Apple menu** in the top-left corner, choose **System Settings**, then scroll down the sidebar and click **Screen Time** (it sits in the group with Focus and General settings). There's no Screen Time icon in the Dock, Launchpad or menu bar, which is why it's easy to miss. On older Macs it's in **System Preferences** instead.
@@ -52,7 +52,7 @@ How to read the report is covered in [how to check Screen Time on a Mac](/how-to
 - **You're a child in Family Sharing.** You can see your own report, but limits are set by the parent, and some options may be greyed out.
 - **The search finds nothing.** Restart the Mac, then try **System Settings** again; occasionally the sidebar doesn't load all panes until a restart.
 
-If the pane is there but empty, Screen Time isn't recording yet. Click **App & Website Activity** and turn it on, or follow [how to turn on Screen Time on Mac](/screen-time-on-mac/). If it's on but shows nothing, see [Screen Time not showing](/screen-time-not-showing/).
+If the pane is there but empty, Screen Time isn't recording yet. Click **App & Website Activity** and turn it on, or follow [how to turn on Screen Time on Mac](/screen-time-on-mac/). If it's on but shows nothing, see [Screen Time not showing](/screen-time-not-showing-apps/).
 
 ## Common questions
 
@@ -66,7 +66,7 @@ No. Apple doesn't offer a menu bar item for Screen Time. The closest built-in op
 
 ### Where is my iPhone's Screen Time on the Mac?
 
-In the same report. Turn on **Share Across Devices** on both the iPhone and the Mac, signed in to the same Apple Account, then pick the iPhone from the **Device** pop-up menu in **App & Website Activity**. If it doesn't appear, see [Share Across Devices not working](/share-across-devices-not-working/).
+In the same report. Turn on **Share Across Devices** on both the iPhone and the Mac, signed in to the same Apple Account, then pick the iPhone from the **Device** pop-up menu in **App & Website Activity**. If it doesn't appear, see [Share Across Devices not working](/screen-time-not-syncing/).
 
 ## Where Screen Time History helps
 
