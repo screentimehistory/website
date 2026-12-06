@@ -121,8 +121,8 @@ def main():
             if not u.path.startswith("/"):
                 warnings.append("%s: relative link %s" % (os.path.relpath(fp, PUBLIC), raw))
                 continue
-            if u.path.startswith("/api/"):
-                continue
+            if u.path.startswith("/api/") or u.path == "/download/latest":
+                continue  # worker routes (download redirects to the latest GitHub release)
             link_count += 1
             if not url_to_file(u.path):
                 err(fp, "broken internal link %s" % raw)
