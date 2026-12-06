@@ -86,7 +86,10 @@
         "screen-time-android",
         "digital-wellbeing-android",
         "apps-to-manage-screen-time",
-        "change-app-time-limit-iphone"
+        "change-app-time-limit-iphone",
+        "screen-time-app-android",
+        "limit-total-screen-time-iphone",
+        "always-allowed-apps-screen-time"
       ]
     },
     {
@@ -179,7 +182,8 @@
         "limit-social-media-time",
         "lock-apps-iphone",
         "focus-mode-android",
-        "app-usage-android"
+        "app-usage-android",
+        "whatsapp-focus-mode"
       ]
     },
     {
@@ -254,7 +258,13 @@
         "digital-detox-plan",
         "teen-phone-addiction",
         "digital-detox-for-mental-health",
-        "doomscrolling-statistics"
+        "doomscrolling-statistics",
+        "digital-detox-benefits",
+        "focus-status-iphone",
+        "books-about-phone-addiction",
+        "focus-vs-do-not-disturb",
+        "is-gaming-better-than-doomscrolling",
+        "psychological-effects-of-phone-addiction"
       ]
     }
   ]

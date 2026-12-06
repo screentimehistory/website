@@ -1,5 +1,6 @@
 20-20-20-rule/index.html
 activitywatch-alternative-mac/index.html
+always-allowed-apps-screen-time/index.html
 app-limits-iphone/index.html
 app-usage-android/index.html
 app-usage-iphone/index.html
@@ -51,6 +52,7 @@ battery-usage-vs-screen-time/index.html
 best-screen-time-app-iphone/index.html
 best-screen-time-app-mac/index.html
 bloomscrolling/index.html
+books-about-phone-addiction/index.html
 brick-app/index.html
 change-app-time-limit-iphone/index.html
 change-screen-time-passcode/index.html
@@ -171,6 +173,7 @@ de/youtube-screen-time/index.html
 delete-screen-time-history/index.html
 delete-screen-time-one-app/index.html
 digital-detox-apps/index.html
+digital-detox-benefits/index.html
 digital-detox-for-mental-health/index.html
 digital-detox-plan/index.html
 digital-detox-retreat/index.html
@@ -270,6 +273,8 @@ first-app-after-pickup/index.html
 focus-mode-android/index.html
 focus-mode-iphone/index.html
 focus-mode-mac/index.html
+focus-status-iphone/index.html
+focus-vs-do-not-disturb/index.html
 forgot-screen-time-passcode/index.html
 fr/app-usage-iphone/index.html
 fr/apple-watch-screen-time/index.html
@@ -398,6 +403,7 @@ iphone-auto-lock-time/index.html
 iphone-pickups/index.html
 iphone-vs-mac-screen-time/index.html
 is-full-disk-access-safe-mac/index.html
+is-gaming-better-than-doomscrolling/index.html
 is-screen-time-bad/index.html
 it/average-screen-time/index.html
 it/compare-screen-time-months/index.html
@@ -512,6 +518,7 @@ late-night-screen-time/index.html
 light-phone/index.html
 limit-screen-time-for-adults/index.html
 limit-social-media-time/index.html
+limit-total-screen-time-iphone/index.html
 lock-apps-iphone/index.html
 mac-screen-time-by-app/index.html
 mac-screen-time-history/index.html
@@ -625,6 +632,7 @@ pl/share-across-devices-not-working/index.html
 pl/total-screen-time-all-time/index.html
 pl/weekly-screen-time-report/index.html
 pl/yearly-screen-time/index.html
+psychological-effects-of-phone-addiction/index.html
 pt-br/app-usage-iphone/index.html
 pt-br/apple-watch-screen-time/index.html
 pt-br/ask-to-buy/index.html
@@ -747,6 +755,7 @@ screen-time-and-myopia/index.html
 screen-time-and-productivity/index.html
 screen-time-and-sleep/index.html
 screen-time-android/index.html
+screen-time-app-android/index.html
 screen-time-apple-tv/index.html
 screen-time-backup/index.html
 screen-time-before-bed/index.html
@@ -1046,6 +1055,7 @@ weekly-screen-time-report/index.html
 what-is-focus-mode/index.html
 what-is-screen-time/index.html
 what-to-do-instead-of-doomscrolling/index.html
+whatsapp-focus-mode/index.html
 where-is-screen-time-on-mac/index.html
 work-focus-iphone/index.html
 yearly-screen-time/index.html

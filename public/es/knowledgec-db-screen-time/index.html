@@ -167,7 +167,7 @@ nav.crumbs { font-size: small; }
 <h1>knowledgeC.db y Tiempo de uso en el Mac, explicado</h1>
 <p><small>Actualizado <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>knowledgeC.db es una base de datos SQLite en la que macOS registra actividad, por ejemplo qué app estaba en uso y cuándo.</b> La copia de cada usuario está en <code>~/Library/Application Support/Knowledge/knowledgeC.db</code> y es una de las fuentes de Tiempo de uso. Puedes leerla con la herramienta integrada <code>sqlite3</code> cuando Terminal tenga acceso total al disco, a ser posible sobre una copia. No está documentada, solo cubre más o menos las mismas cuatro semanas que el informe de Tiempo de uso y, en versiones recientes de macOS, buena parte de los datos de uso se ha trasladado a un almacén más nuevo llamado Biome.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda tu Tiempo de uso más allá de las 4 semanas de Apple &middot; <a href="/download/ScreenTimeHistory-1.0.27.dmg"><b>Descargar para Mac</b></a> <small>(macOS 14 o posterior)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda tu Tiempo de uso más allá de las 4 semanas de Apple &middot; <a href="/download/latest"><b>Descargar para Mac</b></a> <small>(macOS 14 o posterior)</small></p>
 <h2>Dónde está y qué contiene</h2>
 <p>El archivo está en tu carpeta Library de usuario, junto a archivos complementarios terminados en <code>-wal</code> y <code>-shm</code> que contienen las escrituras recientes. La tabla principal es <code>ZOBJECT</code>. Cada fila es un evento con una hora de inicio y de fin y un nombre de "stream" que indica qué tipo de evento es. Los que importan para Tiempo de uso:</p>
 <ul>
@@ -210,7 +210,7 @@ nav.crumbs { font-size: small; }
 <aside class="box">
 <h2>Screen Time History</h2>
 <p><img src="/assets/icon-256.png" width="40" height="40" alt="">Tiempo de uso de Apple guarda unas cuatro semanas. Screen Time History es una app para Mac que conserva cada día desde que la instalas, también los del iPhone gracias a Compartir entre dispositivos, para que puedas consultar semanas, meses y años y exportarlos.</p>
-<p><a href="/"><b>Sobre la app</b></a> &middot; <a href="/download/ScreenTimeHistory-1.0.27.dmg">Descargar para Mac</a> <small>(macOS 14 o posterior)</small></p>
+<p><a href="/"><b>Sobre la app</b></a> &middot; <a href="/download/latest">Descargar para Mac</a> <small>(macOS 14 o posterior)</small></p>
 </aside>
 <nav>
 <h2>Preguntas relacionadas</h2>

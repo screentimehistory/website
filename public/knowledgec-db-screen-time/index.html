@@ -167,7 +167,7 @@ nav.crumbs { font-size: small; }
 <h1>knowledgeC.db and Screen Time on Mac, explained</h1>
 <p><small>Updated <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>knowledgeC.db is a SQLite database where macOS records activity such as which app was in use and when.</b> The per-user copy is at <code>~/Library/Application Support/Knowledge/knowledgeC.db</code>, and it's one of the sources behind Screen Time. You can read it with the built-in <code>sqlite3</code> tool once Terminal has Full Disk Access, ideally on a copy. It is undocumented, covers only about the same four weeks as the Screen Time report, and on recent macOS versions much usage data has moved to a newer store called Biome.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/ScreenTimeHistory-1.0.27.dmg"><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest"><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <h2>Where it is and what's inside</h2>
 <p>The file sits in your user Library, next to companion files ending in <code>-wal</code> and <code>-shm</code> that hold recent writes. The main table is <code>ZOBJECT</code>. Each row is an event with a start and end time and a "stream" name that says what kind of event it is. The ones relevant to Screen Time:</p>
 <ul>
@@ -210,7 +210,7 @@ nav.crumbs { font-size: small; }
 <aside class="box">
 <h2>Screen Time History</h2>
 <p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apple&#x27;s Screen Time keeps about four weeks. Screen Time History is a Mac app that keeps every day from the day you install it, iPhone included through Share Across Devices, so you can look back by week, month and year and export it.</p>
-<p><a href="/"><b>About the app</b></a> &middot; <a href="/download/ScreenTimeHistory-1.0.27.dmg">Download for Mac</a> <small>(macOS 14 or later)</small></p>
+<p><a href="/"><b>About the app</b></a> &middot; <a href="/download/latest">Download for Mac</a> <small>(macOS 14 or later)</small></p>
 </aside>
 <nav>
 <h2>Related questions</h2>
