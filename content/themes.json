@@ -86,7 +86,8 @@
         "change-app-time-limit-iphone",
         "screen-time-app-android",
         "limit-total-screen-time-iphone",
-        "always-allowed-apps-screen-time"
+        "always-allowed-apps-screen-time",
+        "samsung-screen-time"
       ]
     },
     {
@@ -130,7 +131,8 @@
         "change-screen-time-passcode",
         "turn-off-screen-time-passcode",
         "screen-time-passcode",
-        "iphone-auto-lock-time"
+        "iphone-auto-lock-time",
+        "why-focus-mode-keeps-turning-on"
       ]
     },
     {
@@ -259,7 +261,15 @@
         "books-about-phone-addiction",
         "focus-vs-do-not-disturb",
         "is-gaming-better-than-doomscrolling",
-        "psychological-effects-of-phone-addiction"
+        "psychological-effects-of-phone-addiction",
+        "phone-addiction-withdrawal",
+        "app-timer-android",
+        "driving-focus-iphone",
+        "apple-watch-focus-mode",
+        "digital-detox-for-teens",
+        "digital-detox-day",
+        "ipad-focus-mode",
+        "causes-of-phone-addiction"
       ]
     }
   ]

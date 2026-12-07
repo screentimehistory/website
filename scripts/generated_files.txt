@@ -2,9 +2,11 @@
 activitywatch-alternative-mac/index.html
 always-allowed-apps-screen-time/index.html
 app-limits-iphone/index.html
+app-timer-android/index.html
 app-usage-android/index.html
 app-usage-iphone/index.html
 apple-screen-time-parental-controls/index.html
+apple-watch-focus-mode/index.html
 apple-watch-screen-time/index.html
 apps-to-manage-screen-time/index.html
 ar/average-screen-time/index.html
@@ -51,6 +53,7 @@ best-screen-time-app-mac/index.html
 bloomscrolling/index.html
 books-about-phone-addiction/index.html
 brick-app/index.html
+causes-of-phone-addiction/index.html
 change-app-time-limit-iphone/index.html
 change-screen-time-passcode/index.html
 change-screen-time-settings-mac/index.html
@@ -161,7 +164,9 @@ delete-screen-time-history/index.html
 delete-screen-time-one-app/index.html
 digital-detox-apps/index.html
 digital-detox-benefits/index.html
+digital-detox-day/index.html
 digital-detox-for-mental-health/index.html
+digital-detox-for-teens/index.html
 digital-detox-plan/index.html
 digital-detox-retreat/index.html
 digital-detox/index.html
@@ -174,6 +179,7 @@ doomscrolling-effects-on-brain/index.html
 doomscrolling-statistics/index.html
 doomscrolling/index.html
 dopamine-detox/index.html
+driving-focus-iphone/index.html
 dumbphone/index.html
 effects-of-screen-time-on-adults/index.html
 es/app-usage-iphone/index.html
@@ -366,6 +372,7 @@ id/total-screen-time-all-time/index.html
 id/weekly-screen-time-report/index.html
 id/yearly-screen-time/index.html
 instagram-screen-time/index.html
+ipad-focus-mode/index.html
 ipad-screen-time-history/index.html
 ipad-screen-time-not-working/index.html
 iphone-auto-lock-time/index.html
@@ -551,6 +558,7 @@ phantom-vibration-syndrome/index.html
 phone-addiction-help/index.html
 phone-addiction-statistics/index.html
 phone-addiction-test/index.html
+phone-addiction-withdrawal/index.html
 phone-addiction/index.html
 phone-free-time/index.html
 pl/average-screen-time/index.html
@@ -685,6 +693,7 @@ ru/total-screen-time-all-time/index.html
 ru/weekly-screen-time-report/index.html
 ru/yearly-screen-time/index.html
 safari-screen-time/index.html
+samsung-screen-time/index.html
 screen-distance-iphone/index.html
 screen-time-30-day-challenge/index.html
 screen-time-and-adhd/index.html
@@ -973,6 +982,7 @@ what-is-screen-time/index.html
 what-to-do-instead-of-doomscrolling/index.html
 whatsapp-focus-mode/index.html
 where-is-screen-time-on-mac/index.html
+why-focus-mode-keeps-turning-on/index.html
 work-focus-iphone/index.html
 yearly-screen-time/index.html
 youtube-screen-time/index.html
