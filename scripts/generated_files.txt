@@ -488,6 +488,7 @@ limit-total-screen-time-iphone/index.html
 lock-apps-iphone/index.html
 mac-screen-time-by-app/index.html
 mac-screen-time-history/index.html
+mac-screen-time-too-high/index.html
 mac-screen-timeout/index.html
 minimalist-phone/index.html
 monthly-screen-time-report/index.html

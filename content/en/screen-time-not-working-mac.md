@@ -20,7 +20,7 @@ schema: howto
 ## Screen Time shows zero or no data
 
 - **Reporting was just turned on.** Screen Time doesn't fill in the past. You'll see data from today onward.
-- **The Mac was idle.** Screen Time records use while the Mac is awake and unlocked. A Mac left asleep or on the lock screen adds nothing.
+- **The Mac was idle.** Screen Time is meant to record use while the Mac is awake and unlocked, so a quiet day can really be low. (The opposite problem, hours counted while the Mac sat locked or asleep, is covered in [why Mac Screen Time is so high](/mac-screen-time-too-high/).)
 - **After a macOS update.** Users in Apple's community forums have reported Mac Screen Time showing zero after point updates (for example, [this thread about macOS Sequoia 15.4.1](https://discussions.apple.com/thread/256056586)). Usually the fix is the next update, or turning App & Website Activity off and on.
 - **Only websites show.** If the list shows websites but few apps, check that you're in the app view and not filtered to one category.
 

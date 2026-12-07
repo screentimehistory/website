@@ -185,6 +185,7 @@ One page per question, answer first (English; other languages under /<lang>/faq/
 - [What is the Screen Time passcode on iPhone? (and how it's different)](https://screentimehistory.com/screen-time-passcode/): The Screen Time passcode is a separate 4-digit code that locks Screen Time settings and lets you add time past a limit. Who sets it, where it lives in iOS 27, and recovery.
 - [How to change the screen lock time on iPhone (Auto-Lock)](https://screentimehistory.com/iphone-auto-lock-time/): Change how long your iPhone screen stays on in Settings > Display & Brightness > Auto-Lock. Options, why it's greyed out or stuck at 30 seconds, and how screen timeout differs from Screen Time.
 - [Why does Focus mode keep turning on? 8 causes and how to find yours](https://screentimehistory.com/why-focus-mode-keeps-turning-on/): A Focus that turns itself on is almost always following a rule you or another device set. How to tell which Focus it is, the eight usual triggers (schedules, Sleep, Driving, workouts, other devices, Shortcuts) and how to stop each.
+- [Why is my Mac Screen Time so high? When Apple counts time you weren't there](https://screentimehistory.com/mac-screen-time-too-high/): Mac Screen Time can count hours while the Mac sits locked, asleep or idle with an app open. Here's where the extra time comes from and how to check your real number.
 
 ### Screen Time on Mac
 
