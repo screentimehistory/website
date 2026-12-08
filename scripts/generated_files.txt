@@ -53,6 +53,7 @@ best-screen-time-app-mac/index.html
 bloomscrolling/index.html
 books-about-phone-addiction/index.html
 brick-app/index.html
+carplay-screen-time/index.html
 causes-of-phone-addiction/index.html
 change-app-time-limit-iphone/index.html
 change-screen-time-passcode/index.html
@@ -175,6 +176,10 @@ digital-wellbeing-android/index.html
 digital-wellbeing-iphone/index.html
 discord-screen-time/index.html
 do-blue-light-glasses-work/index.html
+does-facetime-count-as-screen-time/index.html
+does-kindle-count-as-screen-time/index.html
+does-music-count-as-screen-time/index.html
+does-screen-time-count-when-locked/index.html
 doomscrolling-effects-on-brain/index.html
 doomscrolling-statistics/index.html
 doomscrolling/index.html
@@ -334,6 +339,7 @@ hi/share-across-devices-not-working/index.html
 hi/total-screen-time-all-time/index.html
 hi/weekly-screen-time-report/index.html
 hi/yearly-screen-time/index.html
+hidden-apps-screen-time/index.html
 how-much-screen-time-is-too-much/index.html
 how-much-time-on-my-phone/index.html
 how-to-break-phone-addiction/index.html
@@ -380,6 +386,7 @@ iphone-pickups/index.html
 iphone-vs-mac-screen-time/index.html
 is-full-disk-access-safe-mac/index.html
 is-gaming-better-than-doomscrolling/index.html
+is-screen-time-accurate/index.html
 is-screen-time-bad/index.html
 it/average-screen-time/index.html
 it/compare-screen-time-months/index.html
@@ -696,6 +703,7 @@ ru/yearly-screen-time/index.html
 safari-screen-time/index.html
 samsung-screen-time/index.html
 screen-distance-iphone/index.html
+screen-time-24-hours/index.html
 screen-time-30-day-challenge/index.html
 screen-time-and-adhd/index.html
 screen-time-and-anxiety/index.html
@@ -949,6 +957,7 @@ uk/share-across-devices-not-working/index.html
 uk/total-screen-time-all-time/index.html
 uk/weekly-screen-time-report/index.html
 uk/yearly-screen-time/index.html
+user-authentication-screen-time/index.html
 vi/average-screen-time/index.html
 vi/compare-screen-time-months/index.html
 vi/export-screen-time-data-iphone/index.html
@@ -984,6 +993,7 @@ what-to-do-instead-of-doomscrolling/index.html
 whatsapp-focus-mode/index.html
 where-is-screen-time-on-mac/index.html
 why-focus-mode-keeps-turning-on/index.html
+why-is-my-screen-time-so-high/index.html
 work-focus-iphone/index.html
 yearly-screen-time/index.html
 youtube-screen-time/index.html

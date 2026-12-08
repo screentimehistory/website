@@ -133,7 +133,12 @@
         "screen-time-passcode",
         "iphone-auto-lock-time",
         "why-focus-mode-keeps-turning-on",
-        "mac-screen-time-too-high"
+        "mac-screen-time-too-high",
+        "is-screen-time-accurate",
+        "why-is-my-screen-time-so-high",
+        "screen-time-24-hours",
+        "user-authentication-screen-time",
+        "does-screen-time-count-when-locked"
       ]
     },
     {
@@ -182,7 +187,12 @@
         "lock-apps-iphone",
         "focus-mode-android",
         "app-usage-android",
-        "whatsapp-focus-mode"
+        "whatsapp-focus-mode",
+        "does-music-count-as-screen-time",
+        "does-facetime-count-as-screen-time",
+        "carplay-screen-time",
+        "does-kindle-count-as-screen-time",
+        "hidden-apps-screen-time"
       ]
     },
     {
