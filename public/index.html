@@ -53,6 +53,9 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
 .story ul { margin: 0; padding-left: 20px; }
 .story li { margin: 2px 0; white-space: nowrap; }
 .story img { border-radius: 6px; }
+.dl { display: inline-block; box-sizing: border-box; width: 190px; text-align: center; font-size: 1.15em; padding: 10px 8px; border: 2px solid currentColor; border-radius: 10px; text-decoration: none; }
+.dl small { font-size: 0.7em; }
+@media (max-width: 759px) { .story { flex-direction: column; align-items: flex-start; } }
 .more { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px 24px; }
 /* 236px keeps the three screenshots (16:9-ish, 700x404) no taller than the questions beside them */
 .more .shots { flex: 0 1 236px; display: flex; flex-direction: column; gap: 8px; }
@@ -92,7 +95,7 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
 <li>Gotta measure it first.</li>
 <li>So here we are.</li>
 </ul>
-<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="A thinking monkey">
+<a class="dl" id="dl" href="/download/latest"><b>Download for Mac</b><br><small>FREE &middot; no account &middot; macOS 14+</small></a>
 </div>
 <div class="meta">
 <div><h3>Download</h3>Mac: <a href="/download/latest"><b>Download</b></a> <small><span data-mac-version>1.0.27</span> &middot; macOS 14+</small><br><small>iPhone: coming soon</small></div>
@@ -153,6 +156,19 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
 <small><a href="/faq/">FAQ</a> &middot; <a href="/privacy">Privacy</a> &middot; Not affiliated with Apple.</small>
 
 <script>
+(function () {
+  // phones and tablets can't install a Mac app: offer to send the link to their Mac instead
+  var a = document.getElementById('dl');
+  if (!a || !(/iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent)))) return;
+  var link = 'https://screentimehistory.com/?ref=send-to-mac';
+  a.innerHTML = '<b>Send it to your Mac</b><br><small>FREE Mac app &middot; open this link on your Mac</small>';
+  a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+  a.addEventListener('click', function (e) {
+    if (!navigator.share) return;
+    e.preventDefault();
+    navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+  });
+})();
 (function () {
   var f = document.getElementById('fb'), st = document.getElementById('fbstatus');
   document.querySelectorAll('a[data-kind]').forEach(function (a) {
