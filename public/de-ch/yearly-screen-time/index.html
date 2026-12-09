@@ -150,13 +150,20 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
-/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
-#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
-  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+/* the landing page's story + monkey + big Download button, in a modal in the middle of the screen */
+#pop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 12px; }
 #pop[hidden] { display: none; }
-#pop img { vertical-align: middle; margin-inline-end: 8px; }
-#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
-@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
+#pop .in { position: relative; box-sizing: border-box; width: 100%; max-width: 560px; max-height: 100%; overflow: auto;
+  background: Canvas; color: CanvasText; border-radius: 12px; padding: 22px 20px 20px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+#pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+#pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
+#pop .story ul { margin: 0; padding-left: 20px; }
+#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story img { width: 190px; height: auto; border-radius: 6px; }
+#pop .noline { justify-content: center; }
+#pop .dl { display: block; margin-top: 16px; text-align: center; font-size: 1.15em; padding: 10px 8px; border: 2px solid currentColor; border-radius: 10px; text-decoration: none; }
+#pop .dl small { font-size: 0.7em; }
+@media (max-width: 480px) { #pop .story { font-size: 1em; } #pop .story img { width: 120px; } }
 </style>
 </head>
 <body>
@@ -201,7 +208,15 @@ nav.crumbs { font-size: small; }
 <p><a href="/">Screen Time History</a> ist eine Mac-App, die jeden Tag der Bildschirmzeit ab der Installation aufbewahrt. Nach einem Jahr kann sie die Jahressumme, den Tagesdurchschnitt und die Veränderung zum vorherigen Zeitraum mit Nutzungszeit pro App zeigen. Bei aktiviertem «Geräteübergreifend teilen» ist dein iPhone dabei. Die Jahresansicht umfasst nur Tage seit der Installation; frühere kann sie nicht wiederherstellen.</p>
 </article>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: speichert deine Bildschirmzeit über Apples 4 Wochen hinaus &middot; <a href="/download/latest" data-dl><b>Für den Mac laden</b></a> <small>(macOS 14 oder neuer)</small></p>
-<p id="pop" hidden data-send="An deinen Mac senden"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: speichert deine Bildschirmzeit über Apples 4 Wochen hinaus &middot; <a href="/download/latest" data-dl><b>Für den Mac laden</b></a> <small>(macOS 14 oder neuer)</small><button type="button" aria-label="Close">&times;</button></p>
+<div id="pop" hidden data-send="An deinen Mac senden" role="dialog" aria-modal="true" aria-label="Screen Time History">
+<div class="in">
+<button type="button" class="x" aria-label="Close">&times;</button>
+<div class="story noline">
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">
+</div>
+<a class="dl" href="/download/latest" data-dl><b>Für den Mac laden</b><br><small>macOS 14 oder neuer</small></a>
+</div>
+</div>
 <script>
 (function () {
   var pop = document.getElementById('pop');
@@ -212,7 +227,7 @@ nav.crumbs { font-size: small; }
   if (mobile && send) {
     var link = 'https://screentimehistory.com/?ref=send-to-mac';
     document.querySelectorAll('a[data-dl]').forEach(function (a) {
-      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      var b = a.querySelector('b'); if (b) b.textContent = send;
       a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
       a.addEventListener('click', function (e) {
         if (!navigator.share) return;
@@ -226,10 +241,13 @@ nav.crumbs { font-size: small; }
     if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
   }
   window.addEventListener('scroll', check, { passive: true });
-  pop.querySelector('button').addEventListener('click', function () {
+  function close() {
     pop.hidden = true;
     try { localStorage.setItem('popClosed', '1'); } catch (e) {}
-  });
+  }
+  pop.querySelector('.x').addEventListener('click', close);
+  pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
 })();
 </script>
 <nav>
