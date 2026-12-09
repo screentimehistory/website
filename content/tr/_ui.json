@@ -23,5 +23,6 @@
     "mac": "Mac'te Ekran Süresi",
     "other": "Diğer sorular"
   },
-  "cta_short": "Ekran Süresi'ni Apple'ın 4 haftasından sonra da saklar"
+  "cta_short": "Ekran Süresi'ni Apple'ın 4 haftasından sonra da saklar",
+  "send_to_mac": "Mac'ine gönder"
 }

@@ -25,5 +25,6 @@
     "apps": "Le temps passé dans chaque app",
     "wellbeing": "Bien-être numérique"
   },
-  "cta_short": "conserve votre Temps d'écran au-delà des 4 semaines d'Apple"
+  "cta_short": "conserve votre Temps d'écran au-delà des 4 semaines d'Apple",
+  "send_to_mac": "Envoyez-le sur votre Mac"
 }

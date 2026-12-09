@@ -24,5 +24,7 @@
     "other": "Weitere Fragen",
     "apps": "Bildschirmzeit einzelner Apps",
     "wellbeing": "Digitales Wohlbefinden"
-  }
+  },
+  "cta_short": "speichert deine Bildschirmzeit über Apples 4 Wochen hinaus",
+  "send_to_mac": "An deinen Mac senden"
 }

@@ -24,5 +24,7 @@
     "other": "기타 질문",
     "apps": "앱별 사용 시간",
     "wellbeing": "디지털 웰빙"
-  }
+  },
+  "cta_short": "Apple의 4주가 지나도 스크린 타임을 보관합니다",
+  "send_to_mac": "Mac으로 보내기"
 }

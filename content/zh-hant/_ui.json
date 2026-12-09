@@ -24,5 +24,7 @@
     "other": "更多問題",
     "apps": "特定 App 的使用時間",
     "wellbeing": "數位健康"
-  }
+  },
+  "cta_short": "保存超過 Apple 4 週期限的螢幕使用時間",
+  "send_to_mac": "傳送到你的 Mac"
 }

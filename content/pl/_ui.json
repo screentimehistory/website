@@ -24,5 +24,7 @@
     "other": "Pozostałe pytania",
     "apps": "Czas spędzony w poszczególnych aplikacjach",
     "wellbeing": "Cyfrowy dobrostan"
-  }
+  },
+  "cta_short": "zachowuje Czas przed ekranem dłużej niż 4 tygodnie Apple",
+  "send_to_mac": "Wyślij na swojego Maca"
 }

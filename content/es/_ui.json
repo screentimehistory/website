@@ -23,5 +23,6 @@
     "mac": "Tiempo de uso en el Mac",
     "other": "Más preguntas"
   },
-  "cta_short": "guarda tu Tiempo de uso más allá de las 4 semanas de Apple"
+  "cta_short": "guarda tu Tiempo de uso más allá de las 4 semanas de Apple",
+  "send_to_mac": "Envíalo a tu Mac"
 }
