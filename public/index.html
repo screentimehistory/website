@@ -36,6 +36,8 @@ hr { margin: 12px 0; }
 header { display: flex; align-items: center; gap: 10px; }
 header .title { flex: 1; }
 header .title img { float: left; margin-right: 10px; }
+/* the page title as a real h1, looking exactly like the old <font size="5"><b> */
+header h1 { display: inline; font-size: x-large; font-weight: bold; margin: 0; }
 header .coffee { display: flex; align-items: center; gap: 10px; text-align: right; font-size: 1.05em; line-height: 1.25; }
 .top { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: stretch; }
 .top .left { flex: 1 1 360px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
@@ -64,8 +66,8 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
   .top .story img { width: 120px; }
 }
 .more { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px 24px; }
-/* 236px keeps the three screenshots (16:9-ish, 700x404) no taller than the questions beside them */
-.more .shots { flex: 0 1 236px; display: flex; flex-direction: column; gap: 8px; }
+/* 256px keeps the three screenshots (16:9-ish, 700x404) about as tall as the questions beside them */
+.more .shots { flex: 0 1 256px; display: flex; flex-direction: column; gap: 8px; }
 .more .shots img { width: 100%; height: auto; border-radius: 8px; }
 .more .qa { flex: 1 1 360px; }
 .more .qa h3:first-child { margin-top: 0; }
@@ -84,7 +86,7 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
 <header>
   <div class="title">
     <img src="/assets/icon-256.png" width="56" height="56" alt="">
-    <font size="5"><b>Screen Time History</b></font><br>
+    <h1>Screen Time History</h1><br>
     <small>iPhone deletes your Screen Time after four weeks. This keeps it.</small>
   </div>
   <a class="coffee" href="https://buymeacoffee.com/rsemihkoca"><span>Buy me<br>a coffee</span><img src="/assets/coffee-qr.svg" width="64" height="64" alt="QR code: buy me a coffee" border="0"></a>
