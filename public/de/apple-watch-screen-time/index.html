@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Bildschirmzeit auf der Apple Watch: Was wird erfasst? · Screen Time History</title>
 <meta name="description" content="Für die verwaltete Apple Watch eines Kindes dokumentiert Apple Bildschirmzeit und Beschränkungen. Für die eigene Watch gibt es keinen Nutzungsbericht.">
 <link rel="canonical" href="https://screentimehistory.com/de/apple-watch-screen-time/">
@@ -122,6 +123,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -132,7 +140,7 @@ nav.crumbs { font-size: small; }
 <h1>Bildschirmzeit auf der Apple Watch: Was wird erfasst?</h1>
 <p><small>Aktualisiert <time datetime="2026-12-02">2026-12-02</time></small></p>
 <p><b>Das hängt davon ab, wem die Watch gehört.</b> Für die Apple Watch eines Kindes, die ein Elternteil eingerichtet hat und verwaltet („Apple Watch für deine Kinder“, früher „Familienkonfiguration“), dokumentiert Apple Bildschirmzeit-Einstellungen und einen Aktivitätsbericht, den Eltern auf ihrem iPhone öffnen können. Für deine eigene Apple Watch, die mit deinem eigenen iPhone gekoppelt ist, dokumentiert Apple keinen Bildschirmzeit-Nutzungsbericht: Die Hilfeseiten zum Anzeigen der Bildschirmzeit beschreiben iPhone, iPad und Mac, nicht die App-Nutzung auf der Watch. Wenn du wissen möchtest, wie viel du deine Watch nutzt, liefern Apples Werkzeuge keine verlässliche Zahl.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: speichert deine Bildschirmzeit über Apples 4 Wochen hinaus &middot; <a href="/download/latest"><b>Für Mac laden</b></a> <small>(macOS 14 oder neuer)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: speichert deine Bildschirmzeit über Apples 4 Wochen hinaus &middot; <a href="/download/latest" data-dl><b>Für Mac laden</b></a> <small>(macOS 14 oder neuer)</small></p>
 <h2>Deine eigene Apple Watch</h2>
 <p>Auf der Watch selbst gibt es keinen Bildschirmzeit-Bericht. Auch Apples Anleitung zum Anzeigen der Bildschirmzeit-Übersichten (<a href="https://support.apple.com/guide/iphone/iphbfa595995/ios" rel="nofollow noopener">Bildschirmzeit für dich selbst auf dem iPhone festlegen</a>) sagt nicht, dass die Apple-Watch-Nutzung enthalten ist. In der Praxis gilt:</p>
 <ul>
@@ -173,11 +181,37 @@ nav.crumbs { font-size: small; }
 <h3>Kann ich auf der Apple Watch App-Limits einrichten?</h3>
 <p>Für die verwaltete Watch eines Kindes ja, vom iPhone eines Elternteils aus. Auf deiner eigenen Watch können geräteübergreifend geteilte Bildschirmzeit-Einstellungen gelten. Apples Dokumentation konzentriert sich aber auf iPhone, iPad und Mac.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Die Bildschirmzeit von Apple speichert nur etwa vier Wochen. Screen Time History ist eine Mac-App, die jeden Tag ab der Installation aufbewahrt, dein iPhone über „Geräteübergreifend teilen“ inklusive. So kannst du nach Woche, Monat und Jahr zurückblicken und alles exportieren.</p>
-<p><a href="/"><b>Über die App</b></a> &middot; <a href="/download/latest">Für Mac laden</a> <small>(macOS 14 oder neuer)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: speichert deine Bildschirmzeit über Apples 4 Wochen hinaus &middot; <a href="/download/latest" data-dl><b>Für Mac laden</b></a> <small>(macOS 14 oder neuer)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: speichert deine Bildschirmzeit über Apples 4 Wochen hinaus &middot; <a href="/download/latest" data-dl><b>Für Mac laden</b></a> <small>(macOS 14 oder neuer)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Ähnliche Fragen</h2>
 <ul>

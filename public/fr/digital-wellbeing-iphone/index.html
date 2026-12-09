@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Bien-être numérique sur iPhone : où retrouver les fonctions d’Android · Screen Time History</title>
 <meta name="description" content="L’iPhone n’a pas l’app Bien-être numérique : Temps d’écran et Concentration offrent les équivalents pour le suivi, les limites d’apps et le sommeil.">
 <link rel="canonical" href="https://screentimehistory.com/fr/digital-wellbeing-iphone/">
@@ -144,6 +145,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -154,7 +162,7 @@ nav.crumbs { font-size: small; }
 <h1>Bien-être numérique sur iPhone : où retrouver les fonctions d’Android</h1>
 <p><small>Mis à jour le <time datetime="2026-12-02">2026-12-02</time></small></p>
 <p><b>Pas sous ce nom. Bien-être numérique est une fonction Android de Google ; sur iPhone, les mêmes outils se trouvent dans Temps d’écran et Concentration.</b> Le tableau de bord correspond au rapport Temps d’écran, les minuteurs d’apps à Temps accordés (Limites d’app sous iOS 26 et les versions antérieures), le mode Coucher au mode de concentration Repos associé à Programme de temps d’écran, et les nuances de gris à un filtre de couleur. Rien à télécharger : tout est dans Réglages.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserve votre Temps d&#x27;écran au-delà des 4 semaines d&#x27;Apple &middot; <a href="/download/latest"><b>Télécharger pour Mac</b></a> <small>(macOS 14 ou version ultérieure)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserve votre Temps d&#x27;écran au-delà des 4 semaines d&#x27;Apple &middot; <a href="/download/latest" data-dl><b>Télécharger pour Mac</b></a> <small>(macOS 14 ou version ultérieure)</small></p>
 <h2>Les équivalents, fonction par fonction</h2>
 <table>
 <tr><th>Bien-être numérique (Android)</th><th>Sur iPhone</th></tr>
@@ -194,11 +202,37 @@ nav.crumbs { font-size: small; }
 <h2>Ce qu’apporte Screen Time History</h2>
 <p>Si vous avez un Mac, <a href="/">Screen Time History</a> conserve le Temps d’écran de votre iPhone au-delà des quatre semaines d’Apple (via Partager entre les appareils), dès son installation, ainsi que celui de votre Mac. Il affiche les mois et les années, les apps les plus utilisées, une carte de chaleur par heure et les activations. Il ne fait que lire les données : les limites restent dans les réglages Apple.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Temps d’écran d’Apple conserve environ quatre semaines. Screen Time History est une app Mac qui garde chaque journée dès son installation, y compris celles de ton iPhone grâce à Partager entre les appareils. Tu peux ainsi consulter et exporter ton historique par semaine, mois et année.</p>
-<p><a href="/"><b>À propos de l’app</b></a> &middot; <a href="/download/latest">Télécharger pour Mac</a> <small>(macOS 14 ou version ultérieure)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserve votre Temps d&#x27;écran au-delà des 4 semaines d&#x27;Apple &middot; <a href="/download/latest" data-dl><b>Télécharger pour Mac</b></a> <small>(macOS 14 ou version ultérieure)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserve votre Temps d&#x27;écran au-delà des 4 semaines d&#x27;Apple &middot; <a href="/download/latest" data-dl><b>Télécharger pour Mac</b></a> <small>(macOS 14 ou version ultérieure)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Questions liées</h2>
 <ul>

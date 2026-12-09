@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>스크린타임 모든 기기에서 공유 안 됨 해결 방법 · Screen Time History</title>
 <meta name="description" content="모든 기기에서 공유를 쓰려면 각 기기에 같은 Apple 계정으로 로그인하고 공유 옵션을 각각 켜야 합니다. 앱 및 웹사이트 활동도 양쪽에서 켜져 있는지 확인하세요. 설정이 맞아도 iCloud 동기화가 몇 시간 늦을 수 있으며, 잠자기·오프라인·저전력 상태에서는 더 늦어질 수 있습니다.">
 <link rel="canonical" href="https://screentimehistory.com/ko/share-across-devices-not-working/">
@@ -134,6 +135,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

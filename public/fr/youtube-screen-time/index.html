@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Comment voir son temps passé sur YouTube sur iPhone et Mac · Screen Time History</title>
 <meta name="description" content="Consultez Durée de visionnage dans YouTube ou Temps d’écran sur iPhone et Mac. Ajoutez un rappel de pause ou une limite quotidienne pour YouTube.">
 <link rel="canonical" href="https://screentimehistory.com/fr/youtube-screen-time/">
@@ -96,6 +97,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -106,7 +114,7 @@ nav.crumbs { font-size: small; }
 <h1>Comment voir son temps passé sur YouTube sur iPhone et Mac</h1>
 <p><small>Mis à jour le <time datetime="2026-12-02">2026-12-02</time></small></p>
 <p><b>Dans l’app YouTube, touchez votre photo de profil, puis Durée de visionnage.</b> Vous y trouverez votre moyenne quotidienne et la durée d’aujourd’hui, sur les sept derniers jours. Temps d’écran d’Apple mesure l’utilisation de la même app du côté de l’appareil : <b>Réglages</b> &gt; <b>Temps d’écran</b> &gt; <b>Moyenne quotidienne</b> (sous iOS 26 et les versions antérieures : <b>Voir toute l’activité (apps et sites web)</b>), puis touchez <b>YouTube</b>. Sur Mac, YouTube apparaît généralement sous <code>youtube.com</code>, dans <b>Sites web</b>, dans <b>Réglages Système</b> &gt; <b>Temps d’écran</b> &gt; <b>Activité dans les apps et sur les sites web</b>.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserve votre Temps d&#x27;écran au-delà des 4 semaines d&#x27;Apple &middot; <a href="/download/latest"><b>Télécharger pour Mac</b></a> <small>(macOS 14 ou version ultérieure)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserve votre Temps d&#x27;écran au-delà des 4 semaines d&#x27;Apple &middot; <a href="/download/latest" data-dl><b>Télécharger pour Mac</b></a> <small>(macOS 14 ou version ultérieure)</small></p>
 <h2>La page Durée de visionnage de YouTube</h2>
 <p>La <a href="https://support.google.com/youtube/answer/9052667" rel="nofollow noopener">page d’aide de Google sur la durée de visionnage</a> décrit la marche à suivre :</p>
 <ol>
@@ -158,11 +166,37 @@ nav.crumbs { font-size: small; }
 <h3>YouTube Music est-il compté comme YouTube ?</h3>
 <p>Non. Il s’agit d’une app distincte, avec sa propre ligne dans Temps d’écran. Google précise que Durée de visionnage exclut l’app YouTube Music et YouTube TV.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Temps d’écran d’Apple conserve environ quatre semaines. Screen Time History est une app Mac qui garde chaque journée dès son installation, y compris celles de ton iPhone grâce à Partager entre les appareils. Tu peux ainsi consulter et exporter ton historique par semaine, mois et année.</p>
-<p><a href="/"><b>À propos de l’app</b></a> &middot; <a href="/download/latest">Télécharger pour Mac</a> <small>(macOS 14 ou version ultérieure)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserve votre Temps d&#x27;écran au-delà des 4 semaines d&#x27;Apple &middot; <a href="/download/latest" data-dl><b>Télécharger pour Mac</b></a> <small>(macOS 14 ou version ultérieure)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserve votre Temps d&#x27;écran au-delà des 4 semaines d&#x27;Apple &middot; <a href="/download/latest" data-dl><b>Télécharger pour Mac</b></a> <small>(macOS 14 ou version ultérieure)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Questions liées</h2>
 <ul>

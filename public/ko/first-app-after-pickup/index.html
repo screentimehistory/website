@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>스크린타임에서 화면을 깨운 후 처음 사용한 앱이란? · Screen Time History</title>
 <meta name="description" content="화면을 깨운 후 처음 사용한 앱 목록은 아이폰을 집어 든 뒤 어떤 앱을 가장 먼저 열었는지와 그 횟수를 보여 줍니다. 스크린 타임의 화면 깨우기 아래에서 일별·주별로 확인할 수 있습니다. 사용 시간이 아니라 횟수이며, 기록은 다른 스크린 타임 데이터처럼 약 4주만 남습니다.">
 <link rel="canonical" href="https://screentimehistory.com/ko/first-app-after-pickup/">
@@ -149,6 +150,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

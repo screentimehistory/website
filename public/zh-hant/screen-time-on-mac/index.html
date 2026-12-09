@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Mac 螢幕使用時間怎麼開啟、怎麼看？ · Screen Time History</title>
 <meta name="description" content="在 Mac 打開「系統設定 &gt; 螢幕使用時間 &gt; App 與網站活動」，開啟後就會記錄 App 與網站的使用情況。想在 Mac 查看 iPhone 或 iPad，需在每部裝置開啟「在所有裝置上共享」，並登入同一個 Apple 帳號。報告可切換每天、每週及單一裝置，但只保留約四週，也沒有內建匯出功能。">
 <link rel="canonical" href="https://screentimehistory.com/zh-hant/screen-time-on-mac/">
@@ -125,6 +126,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

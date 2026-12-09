@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Apple Watch tem Tempo de Uso? O que dá para ver e controlar · Screen Time History</title>
 <meta name="description" content="A Apple documenta controles e um relatório do Tempo de Uso para o Apple Watch de uma criança, mas não para o seu próprio relógio. Veja o que é possível.">
 <link rel="canonical" href="https://screentimehistory.com/pt-br/apple-watch-screen-time/">
@@ -122,6 +123,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -132,7 +140,7 @@ nav.crumbs { font-size: small; }
 <h1>Apple Watch tem Tempo de Uso? O que dá para ver e controlar</h1>
 <p><small>Atualizado em <time datetime="2026-12-02">2026-12-02</time></small></p>
 <p><b>Depende de quem usa o relógio.</b> Para o Apple Watch de uma criança configurado e gerenciado por um responsável (Apple Watch para as Crianças, antes chamado Configuração Familiar), a Apple documenta controles do Tempo de Uso e um relatório de atividade que o responsável pode abrir pelo iPhone. Para o seu próprio Apple Watch, emparelhado com o seu iPhone, a Apple não documenta um relatório de uso: as páginas de ajuda sobre o Tempo de Uso descrevem iPhone, iPad e Mac, não o uso de apps no relógio. Se você quer saber quanto usa o seu relógio, as ferramentas da Apple não fornecem um número confiável.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda seu Tempo de Uso além das 4 semanas da Apple &middot; <a href="/download/latest"><b>Baixar para Mac</b></a> <small>(macOS 14 ou posterior)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda seu Tempo de Uso além das 4 semanas da Apple &middot; <a href="/download/latest" data-dl><b>Baixar para Mac</b></a> <small>(macOS 14 ou posterior)</small></p>
 <h2>Seu próprio Apple Watch</h2>
 <p>Não há um relatório do Tempo de Uso no relógio em si, e o guia da Apple sobre os resumos do Tempo de Uso (<a href="https://support.apple.com/guide/iphone/iphbfa595995/ios" rel="nofollow noopener">Configure o Tempo de Uso para você no iPhone</a>) não informa que o uso do Apple Watch esteja incluído. Na prática:</p>
 <ul>
@@ -173,11 +181,37 @@ nav.crumbs { font-size: small; }
 <h3>Posso definir Limites de Apps no Apple Watch?</h3>
 <p>Para o relógio de uma criança gerenciado por um responsável, sim, pelo iPhone do responsável. No seu próprio relógio, os ajustes do Tempo de Uso compartilhados entre dispositivos podem se aplicar, mas a documentação da Apple se concentra em iPhone, iPad e Mac.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">O Tempo de Uso da Apple guarda cerca de quatro semanas. O Screen Time History é um app para Mac que guarda todos os dias a partir da instalação, incluindo o iPhone via Sincronizar Entre Dispositivos, para você ver tudo por semana, mês e ano e exportar.</p>
-<p><a href="/"><b>Sobre o app</b></a> &middot; <a href="/download/latest">Baixar para Mac</a> <small>(macOS 14 ou posterior)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda seu Tempo de Uso além das 4 semanas da Apple &middot; <a href="/download/latest" data-dl><b>Baixar para Mac</b></a> <small>(macOS 14 ou posterior)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda seu Tempo de Uso além das 4 semanas da Apple &middot; <a href="/download/latest" data-dl><b>Baixar para Mac</b></a> <small>(macOS 14 ou posterior)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Perguntas relacionadas</h2>
 <ul>

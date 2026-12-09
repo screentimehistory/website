@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>How to set up Screen Time on iPad (for yourself or a child) · Screen Time History</title>
 <meta name="description" content="Turn on Screen Time on iPad, set Screen Time Schedule and Time Allowances (Downtime, App Limits on iPadOS 26), set it up for a child, and see all devices.">
 <link rel="canonical" href="https://screentimehistory.com/screen-time-ipad/">
@@ -95,6 +96,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -105,7 +113,7 @@ nav.crumbs { font-size: small; }
 <h1>How to set up Screen Time on iPad (for yourself or a child)</h1>
 <p><small>Updated <time datetime="2026-12-02">2026-12-02</time></small></p>
 <p><b>Open Settings on the iPad, tap Screen Time and turn on App &amp; Website Activity; from then on the iPad records which apps you use and for how long.</b> On iPadOS 27 the menus match iPhone: <b>Daily Average</b> for the report, <b>Screen Time Schedule</b> and <b>Time Allowances</b> for limits (on iPadOS 26 and earlier: <b>See All App &amp; Website Activity</b>, <b>Downtime</b> and <b>App Limits</b>). For a child's iPad, set it up from the parent's device through Family Sharing, ideally with the child signed in to their own Apple Account.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest"><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <h2>Turn on Screen Time on your iPad</h2>
 <ol>
 <li>Open <b>Settings</b> on the iPad and tap <b>Screen Time</b>.</li>
@@ -149,11 +157,37 @@ nav.crumbs { font-size: small; }
 <h2>Where Screen Time History helps</h2>
 <p>iPads keep about four weeks of Screen Time like every Apple device. <a href="/">Screen Time History</a> is a Mac app that keeps every day of your Mac's Screen Time from install, plus your iPhone when Share Across Devices is on, side by side. It's built around Mac and iPhone; a child's iPad on a separate Apple Account isn't included.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apple&#x27;s Screen Time keeps about four weeks. Screen Time History is a Mac app that keeps every day from the day you install it, iPhone included through Share Across Devices, so you can look back by week, month and year and export it.</p>
-<p><a href="/"><b>About the app</b></a> &middot; <a href="/download/latest">Download for Mac</a> <small>(macOS 14 or later)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Related questions</h2>
 <ul>

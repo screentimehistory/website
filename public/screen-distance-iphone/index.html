@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Screen Distance on iPhone: what it does and how to turn it on or off · Screen Time History</title>
 <meta name="description" content="Screen Distance uses the Face ID camera to warn you when you hold your iPhone closer than 12 inches for too long. Where to find it in iOS 27 and iOS 26, turning it off, and kids&#x27; defaults.">
 <link rel="canonical" href="https://screentimehistory.com/screen-distance-iphone/">
@@ -90,6 +91,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -100,7 +108,7 @@ nav.crumbs { font-size: small; }
 <h1>Screen Distance on iPhone: what it does and how to turn it on or off</h1>
 <p><small>Updated <time datetime="2026-12-02">2026-12-02</time></small></p>
 <p><b>Screen Distance is a Screen Time feature that uses the TrueDepth (Face ID) camera to notice when you hold your iPhone or iPad closer than about 12 inches (30 cm) for an extended time, then covers the screen with a prompt to move it farther away.</b> On iOS 27 you'll find it under <b>Settings &gt; Screen Time &gt; Content &amp; Privacy Restrictions &gt; Screen Distance</b>. On iOS 26 and earlier it's directly under <b>Settings &gt; Screen Time &gt; Screen Distance</b>. It's on by default for children under 13 in a Family Sharing group.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest"><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <h2>Turn Screen Distance on or off</h2>
 <h3>iOS 27</h3>
 <p>Following Apple's <a href="https://support.apple.com/105007" rel="nofollow noopener">What is Screen Distance?</a> (updated September 2026):</p>
@@ -148,11 +156,37 @@ nav.crumbs { font-size: small; }
 <h3>Is it on iPad and Mac?</h3>
 <p>On iPad with Face ID, yes, in the same Screen Time settings. Apple documents it for iPhone and iPad only, since it needs the TrueDepth camera.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apple&#x27;s Screen Time keeps about four weeks. Screen Time History is a Mac app that keeps every day from the day you install it, iPhone included through Share Across Devices, so you can look back by week, month and year and export it.</p>
-<p><a href="/"><b>About the app</b></a> &middot; <a href="/download/latest">Download for Mac</a> <small>(macOS 14 or later)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Related questions</h2>
 <ul>

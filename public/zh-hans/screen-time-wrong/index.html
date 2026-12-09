@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>屏幕使用时间不准？总时长过高或过低的原因 · Screen Time History</title>
 <meta name="description" content="屏幕使用时间看起来不准，往往是合并了多台设备、App 一直留在亮着的屏幕上，或时区变化把记录归到了别的日期。先只选当前设备，再在每天视图找出异常 App，查看小时图表。少数情况确实是更新后的统计故障，可尝试重启和更新系统；关闭再开启活动统计会清除历史，不能把它当作无损的修复办法。">
 <link rel="canonical" href="https://screentimehistory.com/zh-hans/screen-time-wrong/">
@@ -148,6 +149,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>¿Tiempo de uso está mal? Por qué el total parece demasiado alto o bajo · Screen Time History</title>
 <meta name="description" content="Tiempo de uso suele parecer erróneo porque suma todos tus dispositivos, cuenta el tiempo que una app está en pantalla o apunta el uso en otro día. Cómo comprobarlo.">
 <link rel="canonical" href="https://screentimehistory.com/es/screen-time-wrong/">
@@ -148,6 +149,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -158,7 +166,7 @@ nav.crumbs { font-size: small; }
 <h1>¿Tiempo de uso está mal? Por qué el total parece demasiado alto o bajo</h1>
 <p><small>Actualizado <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Normalmente está contando algo que no esperabas, no inventándose datos.</b> Los motivos más comunes son: el informe combina todos tus dispositivos porque Compartir entre dispositivos está activado, una app se quedó en pantalla mientras no la mirabas (un vídeo, mapas, una pantalla que nunca se bloqueó sola) o el uso cayó en otro día tras un cambio de zona horaria o de hora. A veces es un fallo real, a menudo después de una actualización, en el que una app u "Otros" no para de sumar tiempo; reiniciar e instalar la actualización de software suele arreglarlo.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda tu Tiempo de uso más allá de las 4 semanas de Apple &middot; <a href="/download/latest"><b>Descargar para Mac</b></a> <small>(macOS 14 o posterior)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda tu Tiempo de uso más allá de las 4 semanas de Apple &middot; <a href="/download/latest" data-dl><b>Descargar para Mac</b></a> <small>(macOS 14 o posterior)</small></p>
 <h2>Comprueba de dónde sale el número</h2>
 <ol>
 <li>Abre <b>Ajustes</b> &gt; <b>Tiempo de uso</b> &gt; <b>Promedio diario</b> (en iOS 26 y versiones anteriores: <b>Ver toda la actividad (apps/sitios web)</b>).</li>
@@ -190,11 +198,37 @@ nav.crumbs { font-size: small; }
 <h2>Dónde ayuda Screen Time History</h2>
 <p><a href="/">Screen Time History</a> muestra los mismos datos que registra Apple, así que no corrige un día mal contado. Lo que sí hace es que los días raros se detecten antes: el mapa de calor por horas muestra el uso de noche o a horas poco habituales, y puedes ver el iPhone y el Mac lado a lado para saber de qué dispositivo salió un total. Conserva ese historial desde el día en que la instalas.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Tiempo de uso de Apple guarda unas cuatro semanas. Screen Time History es una app para Mac que conserva cada día desde que la instalas, también los del iPhone gracias a Compartir entre dispositivos, para que puedas consultar semanas, meses y años y exportarlos.</p>
-<p><a href="/"><b>Sobre la app</b></a> &middot; <a href="/download/latest">Descargar para Mac</a> <small>(macOS 14 o posterior)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda tu Tiempo de uso más allá de las 4 semanas de Apple &middot; <a href="/download/latest" data-dl><b>Descargar para Mac</b></a> <small>(macOS 14 o posterior)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda tu Tiempo de uso más allá de las 4 semanas de Apple &middot; <a href="/download/latest" data-dl><b>Descargar para Mac</b></a> <small>(macOS 14 o posterior)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Preguntas relacionadas</h2>
 <ul>

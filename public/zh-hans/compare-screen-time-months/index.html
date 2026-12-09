@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>怎么对比不同月份的屏幕使用时间？ · Screen Time History</title>
 <meta name="description" content="Apple 的屏幕使用时间不能直接对比月份，只能比较本周和上周，而且仅保留约四周记录。想看这个月是否比上个月用得少，需要自行保存每周的日均时长，再算出每月平均值。比较时应使用相同的设备范围，并优先看日均而不是总时长，避免月份天数不同影响结果；已删除的月份无法补回。">
 <link rel="canonical" href="https://screentimehistory.com/zh-hans/compare-screen-time-months/">
@@ -125,6 +126,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Ask to Buy: how to turn it on and approve requests (iOS 27) · Screen Time History</title>
 <meta name="description" content="Ask to Buy makes a child request approval before downloading apps or making in-app purchases. Apple&#x27;s steps to turn it on, approve in Messages, and fix missing requests.">
 <link rel="canonical" href="https://screentimehistory.com/ask-to-buy/">
@@ -101,6 +102,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -111,7 +119,7 @@ nav.crumbs { font-size: small; }
 <h1>Ask to Buy: how to turn it on and approve requests (iOS 27)</h1>
 <p><small>Updated <time datetime="2026-12-02">2026-12-02</time></small></p>
 <p><b>On iOS 27, open Settings &gt; Family, tap your child's name, then Apps &amp; Websites &gt; Restrictions &gt; Ask to Buy, and turn on Require Purchase Approval.</b> After that, when your child tries to download an app or make an in-app purchase, you get a request in Messages and can approve or decline it. Ask to Buy works only inside a Family Sharing group, only for children, and depending on where you live it may already be on by default.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest"><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <h2>What Ask to Buy covers</h2>
 <p>According to Apple's article <a href="https://support.apple.com/105055" rel="nofollow noopener">Approve what your child can purchase and download with Ask to Buy</a>:</p>
 <ul>
@@ -170,11 +178,37 @@ nav.crumbs { font-size: small; }
 <h3>Can my teenager turn Ask to Buy off?</h3>
 <p>No. Only the organizer or a parent/guardian can change it, and in some regions it can't be turned off until 18.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apple&#x27;s Screen Time keeps about four weeks. Screen Time History is a Mac app that keeps every day from the day you install it, iPhone included through Share Across Devices, so you can look back by week, month and year and export it.</p>
-<p><a href="/"><b>About the app</b></a> &middot; <a href="/download/latest">Download for Mac</a> <small>(macOS 14 or later)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Related questions</h2>
 <ul>

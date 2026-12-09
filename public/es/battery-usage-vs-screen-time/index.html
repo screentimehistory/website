@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Por qué Batería y Tiempo de uso muestran cifras distintas en iPhone · Screen Time History</title>
 <meta name="description" content="Batería mide energía y Tiempo de uso mide cuánto usas las apps, a veces sumando varios dispositivos. Para saber cuánto usas el móvil, consulta Tiempo de uso.">
 <link rel="canonical" href="https://screentimehistory.com/es/battery-usage-vs-screen-time/">
@@ -130,6 +131,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -140,7 +148,7 @@ nav.crumbs { font-size: small; }
 <h1>Por qué Batería y Tiempo de uso muestran cifras distintas en iPhone</h1>
 <p><small>Actualizado <time datetime="2026-12-02">2026-12-02</time></small></p>
 <p><b>Miden cosas distintas.</b> <b>Ajustes &gt; Batería</b> trata de energía: cuánta carga ha consumido cada app, también al funcionar en segundo plano o con la pantalla sin actividad. <b>Tiempo de uso</b> trata de ti: cuánto tiempo estuvo cada app en pantalla y en uso, agrupado por días y semanas y, posiblemente, sumado entre tus dispositivos. Por eso una app puede estar entre las primeras en Batería y apenas aparecer en Tiempo de uso (por ejemplo, una app de navegación o música), y los totales rara vez coinciden. Para saber cuánto tiempo pasas con el móvil, usa Tiempo de uso.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda tu Tiempo de uso más allá de las 4 semanas de Apple &middot; <a href="/download/latest"><b>Descargar para Mac</b></a> <small>(macOS 14 o posterior)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda tu Tiempo de uso más allá de las 4 semanas de Apple &middot; <a href="/download/latest" data-dl><b>Descargar para Mac</b></a> <small>(macOS 14 o posterior)</small></p>
 <h2>Dónde está cada cifra</h2>
 <h3>Batería</h3>
 <ol>
@@ -189,11 +197,37 @@ nav.crumbs { font-size: small; }
 <h3>¿Puedo ver el tiempo diario de pantalla encendida en Batería?</h3>
 <p>Según la versión de iOS, al tocar un día en Batería se muestra la actividad de ese día. Para comparar totales diarios a lo largo de varias semanas, resulta más cómoda la vista <b>Semana</b> de Tiempo de uso.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Tiempo de uso de Apple guarda unas cuatro semanas. Screen Time History es una app para Mac que conserva cada día desde que la instalas, también los del iPhone gracias a Compartir entre dispositivos, para que puedas consultar semanas, meses y años y exportarlos.</p>
-<p><a href="/"><b>Sobre la app</b></a> &middot; <a href="/download/latest">Descargar para Mac</a> <small>(macOS 14 o posterior)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda tu Tiempo de uso más allá de las 4 semanas de Apple &middot; <a href="/download/latest" data-dl><b>Descargar para Mac</b></a> <small>(macOS 14 o posterior)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda tu Tiempo de uso más allá de las 4 semanas de Apple &middot; <a href="/download/latest" data-dl><b>Descargar para Mac</b></a> <small>(macOS 14 o posterior)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Preguntas relacionadas</h2>
 <ul>

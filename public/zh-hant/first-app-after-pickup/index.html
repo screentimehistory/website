@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>螢幕使用時間「拿起後首次使用」是什麼意思？ · Screen Time History</title>
 <meta name="description" content="「拿起後首次使用」會列出你拿起 iPhone 後最先使用的 App，以及各自成為第一個 App 的次數，不是使用分鐘數。到「設定 &gt; 螢幕使用時間」打開每日或每週報告，在「拿起頻率」圖表下方就能找到。配合通知數量和每週拿起次數比較，可以了解哪些 App 最容易讓你習慣性打開手機。">
 <link rel="canonical" href="https://screentimehistory.com/zh-hant/first-app-after-pickup/">
@@ -149,6 +150,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

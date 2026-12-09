@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>imasdk.googleapis.com in Screen Time: what it is and why it shows up · Screen Time History</title>
 <meta name="description" content="imasdk.googleapis.com and doubleclick.net in Screen Time are Google ad domains loaded inside apps and games. Not a hack. How to find the app behind them.">
 <link rel="canonical" href="https://screentimehistory.com/imasdk-googleapis-screen-time/">
@@ -132,6 +133,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -142,7 +150,7 @@ nav.crumbs { font-size: small; }
 <h1>imasdk.googleapis.com in Screen Time: what it is and why it shows up</h1>
 <p><small>Updated <time datetime="2026-12-09">2026-12-09</time></small></p>
 <p><b>imasdk.googleapis.com is a Google domain that apps use to load video ads, so it appears in Screen Time when an app or game shows you an ad through a built-in web view.</b> "IMA SDK" stands for Google's Interactive Media Ads software kit, which many free apps and games use to play ads. Screen Time sees the ad loading as a website and lists the domain next to your apps. It doesn't mean your phone was hacked or that you opened that site yourself. Other ad and security domains, such as googleads.g.doubleclick.net, adx.doubleclick.net and recaptcha.net, show up the same way.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest"><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <h2>Why an ad domain gets its own Screen Time row</h2>
 <p>Screen Time lists websites by domain, and it counts web content that an app opens inside itself, not only pages you open in Safari. When a game shows a 30-second video ad, the ad usually loads from Google's ad servers inside the game. Screen Time can record that time under the ad domain instead of, or as well as, under the game.</p>
 <p>Common domains people ask about:</p>
@@ -189,11 +197,37 @@ nav.crumbs { font-size: small; }
 <h3>Will it disappear on its own?</h3>
 <p>Yes, with the rest of Apple's report. Screen Time keeps about four weeks of history, so old rows age out once the app stops loading ads.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apple&#x27;s Screen Time keeps about four weeks. Screen Time History is a Mac app that keeps every day from the day you install it, iPhone included through Share Across Devices, so you can look back by week, month and year and export it.</p>
-<p><a href="/"><b>About the app</b></a> &middot; <a href="/download/latest">Download for Mac</a> <small>(macOS 14 or later)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Related questions</h2>
 <ul>

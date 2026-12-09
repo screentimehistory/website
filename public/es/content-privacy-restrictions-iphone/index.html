@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Restricciones de contenido y privacidad en iPhone (iOS 27 y 26) · Screen Time History</title>
 <meta name="description" content="En iOS 27, las restricciones están en Tiempo de uso para ti y en Familia para tus hijos. Permiten filtrar contenido, bloquear funciones y controlar compras.">
 <link rel="canonical" href="https://screentimehistory.com/es/content-privacy-restrictions-iphone/">
@@ -91,6 +92,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -101,7 +109,7 @@ nav.crumbs { font-size: small; }
 <h1>Restricciones de contenido y privacidad en iPhone (iOS 27 y 26)</h1>
 <p><small>Actualizado <time datetime="2026-12-02">2026-12-02</time></small></p>
 <p><b>En tu propio iPhone con iOS 27, ve a Ajustes &gt; Tiempo de uso &gt; Restricciones.</b> Ahí puedes bloquear contenido según su clasificación, desactivar funciones integradas como AirDrop o Cámara y controlar Siri y Apple Intelligence. Para un menor, iOS 27 divide los controles: abre <b>Ajustes &gt; Familia</b>, toca su nombre y usa <b>Restricciones de Contenido y Privacidad</b> para las clasificaciones, Siri y la privacidad, y <b>Apps y Sitios Web</b> para bloquear apps, compras del App Store y sitios web. En iOS 26 y versiones anteriores, todo está en <b>Ajustes &gt; Tiempo de uso &gt; Restricciones de contenido y privacidad</b>.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda tu Tiempo de uso más allá de las 4 semanas de Apple &middot; <a href="/download/latest"><b>Descargar para Mac</b></a> <small>(macOS 14 o posterior)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda tu Tiempo de uso más allá de las 4 semanas de Apple &middot; <a href="/download/latest" data-dl><b>Descargar para Mac</b></a> <small>(macOS 14 o posterior)</small></p>
 <h2>En tu propio iPhone (iOS 27)</h2>
 <p>Según el <a href="https://support.apple.com/guide/iphone/block-features-or-content-with-screen-time-iph3ff83f3b1/27/ios/27" rel="nofollow noopener">Manual de uso del iPhone para iOS 27</a> de Apple:</p>
 <p><b>Clasificaciones de contenido (Música, Apple TV, Libros y más)</b></p>
@@ -160,11 +168,37 @@ nav.crumbs { font-size: small; }
 <h3>¿Se aplican también al iPad y al Mac?</h3>
 <p>Con Compartir entre dispositivos activado, Apple indica que los ajustes de Tiempo de uso se comparten entre tus dispositivos con la misma cuenta de Apple. Los ajustes de un menor se aplican a los dispositivos en los que usa su cuenta.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Tiempo de uso de Apple guarda unas cuatro semanas. Screen Time History es una app para Mac que conserva cada día desde que la instalas, también los del iPhone gracias a Compartir entre dispositivos, para que puedas consultar semanas, meses y años y exportarlos.</p>
-<p><a href="/"><b>Sobre la app</b></a> &middot; <a href="/download/latest">Descargar para Mac</a> <small>(macOS 14 o posterior)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda tu Tiempo de uso más allá de las 4 semanas de Apple &middot; <a href="/download/latest" data-dl><b>Descargar para Mac</b></a> <small>(macOS 14 o posterior)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda tu Tiempo de uso más allá de las 4 semanas de Apple &middot; <a href="/download/latest" data-dl><b>Descargar para Mac</b></a> <small>(macOS 14 o posterior)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Preguntas relacionadas</h2>
 <ul>

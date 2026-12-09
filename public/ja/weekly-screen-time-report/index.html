@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>iPhoneのスクリーンタイム週間レポートはいつ届く？見方と通知の設定 · Screen Time History</title>
 <meta name="description" content="スクリーンタイムの週間レポートは、iPhoneに週1回（たいてい日曜）届く通知です。オン・オフは「設定」&gt;「通知」&gt;「スクリーンタイム」で切り替えられます。">
 <link rel="canonical" href="https://screentimehistory.com/ja/weekly-screen-time-report/">
@@ -156,6 +157,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -166,7 +174,7 @@ nav.crumbs { font-size: small; }
 <h1>iPhoneのスクリーンタイム週間レポートはいつ届く？見方と通知の設定</h1>
 <p><small>更新日 <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>週に1回通知で届き、同じレポートはいつでも開けます。</b> スクリーンタイムがオンなら、iPhoneに「スクリーンタイムの週間レポート」の通知が届きます。多くの人は日曜の朝に受け取っています。タップするとその週のまとめが開きます。見逃しても、週の表示は <b>設定 &gt; スクリーンタイム &gt; 1日の平均</b>（iOS 26以前は <b>すべてのアプリとWebサイトのアクティビティを確認する</b>）<b>&gt; 週</b> でいつでも見られます。</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest"><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
 <h2>週間レポートを開く</h2>
 <h3>iPhone・iPadの場合</h3>
 <ol>
@@ -211,11 +219,37 @@ nav.crumbs { font-size: small; }
 <h2>Screen Time Historyでできること</h2>
 <p>Appleの週間レポートは約4週間で消えてしまいます。<a href="/">Screen Time History</a> は、インストールした日からの毎日を保存するMacアプリです。「デバイス間で共有」がオンならiPhoneの分も含まれるので、あとからどの週でも開いて、合計、1日の平均、前の週からの増減を確認できます。週ごとの通知は送らず、Appleがすでに削除した週を取り戻すこともできません。</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Appleのスクリーンタイムに残るのは約4週間分だけ。Screen Time Historyはインストールした日からの毎日を保存するMacアプリです。「デバイス間で共有」を使えばiPhoneの分も残せるので、週・月・年単位で振り返ったり書き出したりできます。</p>
-<p><a href="/"><b>アプリについて</b></a> &middot; <a href="/download/latest">Mac版をダウンロード</a> <small>(macOS 14以降)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>関連する質問</h2>
 <ul>

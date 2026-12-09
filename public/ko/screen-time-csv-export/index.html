@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>스크린타임 CSV로 내보내는 방법 · Screen Time History</title>
 <meta name="description" content="스크린 타임에는 CSV 내보내기가 없습니다. Mac에서는 전체 디스크 접근 권한을 부여한 터미널에서 sqlite3로 knowledgeC.db를 조회해 CSV를 만들 수 있습니다. 아이폰만 있다면 스크린샷의 숫자를 직접 옮겨야 하며, 약 4주보다 오래된 기록은 추출할 수 없습니다.">
 <link rel="canonical" href="https://screentimehistory.com/ko/screen-time-csv-export/">
@@ -135,6 +136,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

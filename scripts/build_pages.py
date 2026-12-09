@@ -322,22 +322,69 @@ nav.crumbs { font-size: small; }
 .box h2 { margin-top: 6px; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
-.cta img { vertical-align: middle; margin-inline-end: 8px; }"""
+.cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }"""
 
+
+
+def cta_line(ui, lang, dl, attrs=' class="cta"'):
+    """One-line download prompt; only where cta_short is written in that language (None elsewhere)."""
+    if lang != "en" and "cta_short" not in LOCAL_UI_KEYS.get(lang, set()):
+        return None
+    e = html.escape
+    return ('<p%s><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>%s</b>: %s &middot; '
+            '<a href="%s" data-dl><b>%s</b></a> <small>(%s)</small></p>' % (
+                attrs, e(ui["box_title"]), e(ui["cta_short"]), dl[0], e(ui["box_download"]), e(ui["box_requires"])))
 
 
 def top_cta(body_html, ui, lang, dl):
-    """One-line download prompt after the first paragraph (the answer), only where cta_short is written in that language."""
-    if lang != "en" and "cta_short" not in LOCAL_UI_KEYS.get(lang, set()):
-        return body_html
+    """The download line after the first paragraph (the answer)."""
+    cta = cta_line(ui, lang, dl)
     k = body_html.find("</p>")
-    if k < 0:
+    if cta is None or k < 0:
         return body_html
-    e = html.escape
-    cta = ('\n<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>%s</b>: %s &middot; '
-           '<a href="%s"><b>%s</b></a> <small>(%s)</small></p>' % (
-               e(ui["box_title"]), e(ui["cta_short"]), dl[0], e(ui["box_download"]), e(ui["box_requires"])))
-    return body_html[:k + 4] + cta + body_html[k + 4:]
+    return body_html[:k + 4] + "\n" + cta + body_html[k + 4:]
+
+
+# Shown once the reader is past 60% of the page; x hides it and it stays hidden on later pages.
+# English phones get "Send it to your Mac" (share sheet, mail fallback) instead of a download they can't use.
+POP_JS = """<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
+"""
+
 
 def head(lang, title, description, canonical, alternates, ld, og_type):
     L = LANG[lang]
@@ -353,6 +400,7 @@ def head(lang, title, description, canonical, alternates, ld, og_type):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>{t}</title>
 <meta name="description" content="{d}">
 <link rel="canonical" href="{c}">
@@ -469,10 +517,16 @@ def render_page(page, pages, ui, dl):
              "<main>\n<article>\n<h1>%s</h1>\n" % e(meta["title"]),
              '<p><small>%s <time datetime="%s">%s</time></small></p>\n' % (e(ui["updated"]), meta["updated"], meta["updated"]),
              top_cta(body_html, ui, lang, dl), "\n</article>\n"]
-    parts.append(
-        '<aside class="box">\n<h2>%s</h2>\n<p><img src="/assets/icon-256.png" width="40" height="40" alt="">%s</p>\n'
-        '<p><a href="/"><b>%s</b></a> &middot; <a href="%s">%s</a> <small>(%s)</small></p>\n</aside>\n' % (
-            e(ui["box_title"]), e(ui["box_text"]), e(ui["box_more"]), dl[0], e(ui["box_download"]), e(ui["box_requires"])))
+    line = cta_line(ui, lang, dl)
+    if line:  # bottom = the same line as the top, plus the closable corner pop-up
+        parts.append(line + "\n")
+        parts.append(cta_line(ui, lang, dl, ' id="pop" hidden').replace(
+            "</p>", '<button type="button" aria-label="Close">&times;</button></p>') + "\n" + POP_JS)
+    else:  # languages without cta_short yet keep the longer box
+        parts.append(
+            '<aside class="box">\n<h2>%s</h2>\n<p><img src="/assets/icon-256.png" width="40" height="40" alt="">%s</p>\n'
+            '<p><a href="/"><b>%s</b></a> &middot; <a href="%s">%s</a> <small>(%s)</small></p>\n</aside>\n' % (
+                e(ui["box_title"]), e(ui["box_text"]), e(ui["box_more"]), dl[0], e(ui["box_download"]), e(ui["box_requires"])))
     if related:
         parts.append("<nav>\n<h2>%s</h2>\n<ul>\n%s\n</ul>\n</nav>\n" % (e(ui["related"]), "\n".join(related)))
     parts.append("</main>\n")

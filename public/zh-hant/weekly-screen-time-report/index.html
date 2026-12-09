@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>iPhone 螢幕使用時間每週報告怎麼看？何時會通知？ · Screen Time History</title>
 <meta name="description" content="iPhone 的螢幕使用時間每週報告以通知送達，多數人會在週日早上收到，但 Apple 沒有公布固定時程。錯過通知也能隨時到「設定 &gt; 螢幕使用時間」打開每週檢視。想開啟或關閉提醒，前往「設定 &gt; 通知 &gt; 螢幕使用時間」即可；關閉通知不會停止記錄，但報告本身仍只保留約四週。">
 <link rel="canonical" href="https://screentimehistory.com/zh-hant/weekly-screen-time-report/">
@@ -156,6 +157,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

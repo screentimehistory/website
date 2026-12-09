@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>iPhone、Mac 平均螢幕使用時間怎麼看？ · Screen Time History</title>
 <meta name="description" content="在 iPhone 的「設定 &gt; 螢幕使用時間 &gt; 每日平均」切到「週」，頂端就會顯示每日平均值，以及和上週相比的增減百分比。iOS 26 或更早版本請點「查看所有 App 與網站活動」。Mac 也能查看每週數據，但 Apple 沒有提供每月或每年的平均值，計算時也要留意是否包含其他裝置。">
 <link rel="canonical" href="https://screentimehistory.com/zh-hant/average-screen-time/">
@@ -141,6 +142,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

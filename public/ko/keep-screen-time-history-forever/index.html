@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>스크린타임 기록을 계속 보관하는 방법 · Screen Time History</title>
 <meta name="description" content="스크린 타임은 약 4주가 지나면 기록을 삭제하므로 계속 보관하려면 사라지기 전에 따로 저장해야 합니다. 매주 스크린샷을 찍거나 사용 시간을 직접 기록하고, 매일 저장하는 앱을 이용할 수도 있습니다. 이미 삭제된 날짜는 어떤 방법으로도 되살릴 수 없습니다.">
 <link rel="canonical" href="https://screentimehistory.com/ko/keep-screen-time-history-forever/">
@@ -135,6 +136,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

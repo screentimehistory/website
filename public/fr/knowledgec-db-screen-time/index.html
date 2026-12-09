@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>knowledgeC.db et Temps d’écran sur Mac, comment ça marche ? · Screen Time History</title>
 <meta name="description" content="knowledgeC.db enregistre l’usage des apps sur Mac pour Temps d’écran. Voici où la trouver, comment la lire sans risque et pourquoi elle garde si peu de données.">
 <link rel="canonical" href="https://screentimehistory.com/fr/knowledgec-db-screen-time/">
@@ -157,6 +158,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -167,7 +175,7 @@ nav.crumbs { font-size: small; }
 <h1>knowledgeC.db et Temps d’écran sur Mac, comment ça marche ?</h1>
 <p><small>Mis à jour le <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>knowledgeC.db est une base SQLite où macOS enregistre des activités, notamment l’app utilisée et le moment de son utilisation.</b> La copie propre à ton compte se trouve dans <code>~/Library/Application Support/Knowledge/knowledgeC.db</code>. C’est l’une des sources de Temps d’écran. Tu peux la lire avec l’outil intégré <code>sqlite3</code>, après avoir accordé l’accès complet au disque à Terminal, de préférence en travaillant sur une copie. Elle n’est pas documentée et couvre à peu près les mêmes quatre semaines que le rapport Temps d’écran. Sur les versions récentes de macOS, une grande partie des données d’utilisation a été déplacée vers un nouveau système de stockage appelé Biome.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserve votre Temps d&#x27;écran au-delà des 4 semaines d&#x27;Apple &middot; <a href="/download/latest"><b>Télécharger pour Mac</b></a> <small>(macOS 14 ou version ultérieure)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserve votre Temps d&#x27;écran au-delà des 4 semaines d&#x27;Apple &middot; <a href="/download/latest" data-dl><b>Télécharger pour Mac</b></a> <small>(macOS 14 ou version ultérieure)</small></p>
 <h2>Où elle se trouve et ce qu’elle contient</h2>
 <p>Le fichier est dans la bibliothèque de ton compte, à côté de fichiers annexes se terminant par <code>-wal</code> et <code>-shm</code>, qui contiennent les écritures récentes. La table principale est <code>ZOBJECT</code>. Chaque ligne correspond à un événement, avec une heure de début, une heure de fin et un nom de flux qui indique le type d’événement. Ceux qui concernent Temps d’écran :</p>
 <ul>
@@ -207,11 +215,37 @@ nav.crumbs { font-size: small; }
 <h2>Ce que Screen Time History apporte</h2>
 <p><a href="/">Screen Time History</a> est une app Mac qui lit les données de Temps d’écran avec l’accès complet au disque. Tu n’as donc pas à écrire de requêtes ni à suivre les changements de format. Elle conserve chaque journée dès son installation, y compris celles de l’iPhone si Partager entre les appareils est activé, mais ne peut pas récupérer les journées déjà supprimées par le système.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Temps d’écran d’Apple conserve environ quatre semaines. Screen Time History est une app Mac qui garde chaque journée dès son installation, y compris celles de ton iPhone grâce à Partager entre les appareils. Tu peux ainsi consulter et exporter ton historique par semaine, mois et année.</p>
-<p><a href="/"><b>À propos de l’app</b></a> &middot; <a href="/download/latest">Télécharger pour Mac</a> <small>(macOS 14 ou version ultérieure)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserve votre Temps d&#x27;écran au-delà des 4 semaines d&#x27;Apple &middot; <a href="/download/latest" data-dl><b>Télécharger pour Mac</b></a> <small>(macOS 14 ou version ultérieure)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserve votre Temps d&#x27;écran au-delà des 4 semaines d&#x27;Apple &middot; <a href="/download/latest" data-dl><b>Télécharger pour Mac</b></a> <small>(macOS 14 ou version ultérieure)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Questions liées</h2>
 <ul>

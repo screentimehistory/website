@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>螢幕使用時間為什麼歸零？如何手動重置？ · Screen Time History</title>
 <meta name="description" content="螢幕使用時間在每天午夜和新的一週開始時歸零，是正常的重新計算，不代表舊紀錄消失。若整段歷史都不見，可能曾關閉 App 與網站活動、更換 Apple 帳號，或清除及更換裝置。想手動重置，可關閉再開啟活動功能，但這會清除該裝置全部使用紀錄並停止已設定的限制，請先截圖保存想保留的資料。">
 <link rel="canonical" href="https://screentimehistory.com/zh-hant/screen-time-reset/">
@@ -141,6 +142,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

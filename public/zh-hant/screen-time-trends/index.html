@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>如何查看螢幕使用時間的長期趨勢？ · Screen Time History</title>
 <meta name="description" content="Apple 的螢幕使用時間只能看約四週的短期變化，包含每週圖表、每日平均，以及和上週相比的增減百分比，沒有跨月或跨年的趨勢圖。想追蹤長期變化，需要每週自行記下平均值、總時間、拿起次數與主要 App，或使用會保存每日資料的 App。記錄時應固定選擇相同裝置，缺少資料的週次不要當成零。">
 <link rel="canonical" href="https://screentimehistory.com/zh-hant/screen-time-trends/">
@@ -141,6 +142,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

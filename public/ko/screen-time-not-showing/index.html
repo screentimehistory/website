@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>아이폰·Mac 스크린타임 안 나옴 해결 방법 · Screen Time History</title>
 <meta name="description" content="스크린 타임에 데이터가 안 나오면 앱 및 웹사이트 활동이 꺼졌거나, 다른 기기를 선택했거나, 리포트 표시가 멈췄을 수 있습니다. 설정을 확인한 뒤 재시작하고 최신 버전으로 업데이트하세요. 약 4주보다 오래된 날짜가 없는 것은 정상이며, 껐다 켜면 기존 기록이 삭제됩니다.">
 <link rel="canonical" href="https://screentimehistory.com/ko/screen-time-not-showing/">
@@ -128,6 +129,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

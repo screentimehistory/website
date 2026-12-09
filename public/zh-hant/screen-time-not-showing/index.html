@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>iPhone、Mac 螢幕使用時間沒有顯示資料怎麼辦？ · Screen Time History</title>
 <meta name="description" content="螢幕使用時間沒有資料，先檢查「App 與網站活動」是否開啟，以及是否選錯裝置。若報告仍空白，可能剛重置、尚未累積資料，或報告暫時卡住，可依序切換每日與每週檢視、重新啟動及更新系統。約四週以前的日期消失則屬正常。不要急著關閉再開啟此功能，因為那會清除該裝置現有的歷史紀錄。">
 <link rel="canonical" href="https://screentimehistory.com/zh-hant/screen-time-not-showing/">
@@ -128,6 +129,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

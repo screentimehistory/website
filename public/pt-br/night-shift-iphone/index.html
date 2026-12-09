@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Night Shift no iPhone: como ativar, programar e se ajuda no sono · Screen Time History</title>
 <meta name="description" content="Ative o Night Shift pela Central de Controle ou em Ajustes &gt; Tela e Brilho. Programe os horários, ajuste a cor e veja o que um estudo descobriu sobre o sono.">
 <link rel="canonical" href="https://screentimehistory.com/pt-br/night-shift-iphone/">
@@ -96,6 +97,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -106,7 +114,7 @@ nav.crumbs { font-size: small; }
 <h1>Night Shift no iPhone: como ativar, programar e se ajuda no sono</h1>
 <p><small>Atualizado em <time datetime="2026-12-02">2026-12-02</time></small></p>
 <p><b>Abra a Central de Controle, mantenha o controle de Brilho pressionado e toque no botão Night Shift.</b> Para ativar automaticamente, abra <b>Ajustes &gt; Tela e Brilho &gt; Night Shift</b>, ative <b>Agendado</b> e escolha <b>Do Pôr ao Nascer do Sol</b> ou um horário personalizado. O Night Shift deixa as cores da tela mais quentes à noite. Isso pode ser mais confortável para os olhos, mas um estudo controlado não encontrou melhora no sono em comparação com usar o celular sem o recurso.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda seu Tempo de Uso além das 4 semanas da Apple &middot; <a href="/download/latest"><b>Baixar para Mac</b></a> <small>(macOS 14 ou posterior)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda seu Tempo de Uso além das 4 semanas da Apple &middot; <a href="/download/latest" data-dl><b>Baixar para Mac</b></a> <small>(macOS 14 ou posterior)</small></p>
 <p>As etapas seguem o guia da Apple <a href="https://support.apple.com/guide/iphone/iph60ba71065/ios" rel="nofollow noopener">Ajuste o brilho e a cor da tela no iPhone</a> para iOS 27; são as mesmas no iOS 26.</p>
 <h2>Ative o Night Shift agora (Central de Controle)</h2>
 <ol>
@@ -151,11 +159,37 @@ nav.crumbs { font-size: small; }
 <h3>Devo deixar o Night Shift ligado o tempo todo?</h3>
 <p>É uma questão de conforto. Algumas pessoas mantêm uma programação personalizada durante toda a noite; as cores ficam menos fiéis com o recurso ativado, então desative para editar fotos.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">O Tempo de Uso da Apple guarda cerca de quatro semanas. O Screen Time History é um app para Mac que guarda todos os dias a partir da instalação, incluindo o iPhone via Sincronizar Entre Dispositivos, para você ver tudo por semana, mês e ano e exportar.</p>
-<p><a href="/"><b>Sobre o app</b></a> &middot; <a href="/download/latest">Baixar para Mac</a> <small>(macOS 14 ou posterior)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda seu Tempo de Uso além das 4 semanas da Apple &middot; <a href="/download/latest" data-dl><b>Baixar para Mac</b></a> <small>(macOS 14 ou posterior)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda seu Tempo de Uso além das 4 semanas da Apple &middot; <a href="/download/latest" data-dl><b>Baixar para Mac</b></a> <small>(macOS 14 ou posterior)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 </main>
 <p><small>Outros idiomas: <a href="/night-shift-iphone/" hreflang="en" lang="en">English</a> &middot; <a href="/de/night-shift-iphone/" hreflang="de" lang="de">Deutsch</a> &middot; <a href="/es/night-shift-iphone/" hreflang="es" lang="es">Español</a> &middot; <a href="/fr/night-shift-iphone/" hreflang="fr" lang="fr">Français</a> &middot; <a href="/ja/night-shift-iphone/" hreflang="ja" lang="ja">日本語</a> &middot; <a href="/tr/night-shift-iphone/" hreflang="tr" lang="tr">Türkçe</a></small></p>
 <hr>

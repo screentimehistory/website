@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Sincronizar Entre Dispositivos do Tempo de Uso não funciona? Soluções · Screen Time History</title>
 <meta name="description" content="Sincronizar Entre Dispositivos exige a mesma Conta Apple e a opção ativada em cada aparelho. Veja como conferir os dois e o que fazer quando a sincronia demora.">
 <link rel="canonical" href="https://screentimehistory.com/pt-br/share-across-devices-not-working/">
@@ -134,6 +135,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -144,7 +152,7 @@ nav.crumbs { font-size: small; }
 <h1>Sincronizar Entre Dispositivos do Tempo de Uso não funciona? Soluções</h1>
 <p><small>Atualizado em <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Confira duas coisas primeiro: a mesma Conta Apple e a opção ativada em todos os aparelhos.</b> Sincronizar Entre Dispositivos só junta aparelhos com sessão iniciada na mesma Conta Apple, e a Apple diz que a opção precisa ser ativada separadamente em cada aparelho que você quer incluir. Se as duas coisas estão certas, o problema geralmente é de tempo: o uso é sincronizado pelo iCloud e pode atrasar horas, principalmente quando um aparelho está em repouso, offline ou no Modo Pouca Energia.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda seu Tempo de Uso além das 4 semanas da Apple &middot; <a href="/download/latest"><b>Baixar para Mac</b></a> <small>(macOS 14 ou posterior)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda seu Tempo de Uso além das 4 semanas da Apple &middot; <a href="/download/latest" data-dl><b>Baixar para Mac</b></a> <small>(macOS 14 ou posterior)</small></p>
 <h2>Configure o Sincronizar Entre Dispositivos do jeito certo</h2>
 <ol>
 <li>No iPhone, abra <b>Ajustes</b> e toque no seu nome no topo. Anote o e-mail da Conta Apple.</li>
@@ -178,11 +186,37 @@ nav.crumbs { font-size: small; }
 <h2>Onde o Screen Time History ajuda</h2>
 <p>O <a href="/">Screen Time History</a> depende do Sincronizar Entre Dispositivos para incluir o seu iPhone: ele lê o uso do iPhone que foi sincronizado com o Mac, então essa sincronização precisa estar funcionando antes. Quando estiver, o app guarda cada dia sincronizado, iPhone e Mac lado a lado, a partir do dia da instalação, em vez de perdê-los depois de cerca de quatro semanas.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">O Tempo de Uso da Apple guarda cerca de quatro semanas. O Screen Time History é um app para Mac que guarda todos os dias a partir da instalação, incluindo o iPhone via Sincronizar Entre Dispositivos, para você ver tudo por semana, mês e ano e exportar.</p>
-<p><a href="/"><b>Sobre o app</b></a> &middot; <a href="/download/latest">Baixar para Mac</a> <small>(macOS 14 ou posterior)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda seu Tempo de Uso além das 4 semanas da Apple &middot; <a href="/download/latest" data-dl><b>Baixar para Mac</b></a> <small>(macOS 14 ou posterior)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: guarda seu Tempo de Uso além das 4 semanas da Apple &middot; <a href="/download/latest" data-dl><b>Baixar para Mac</b></a> <small>(macOS 14 ou posterior)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Perguntas relacionadas</h2>
 <ul>

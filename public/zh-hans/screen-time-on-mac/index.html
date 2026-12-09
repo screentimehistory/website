@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Mac 屏幕使用时间在哪里，怎么开启和查看？ · Screen Time History</title>
 <meta name="description" content="在 Mac 打开“苹果菜单 &gt; 系统设置 &gt; 屏幕使用时间 &gt; App 与网站活动”，开启后会记录 App 和网站用量。想在 Mac 查看 iPhone 或 iPad，需在每台设备开启“在设备之间共享”，并登录同一 Apple 账户。报告约保留四周，没有导出按钮；仅开启统计不会限制 App，限额和家长控制需另行设置。">
 <link rel="canonical" href="https://screentimehistory.com/zh-hans/screen-time-on-mac/">
@@ -125,6 +126,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

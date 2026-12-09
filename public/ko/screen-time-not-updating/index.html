@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>스크린타임 업데이트 안 됨 원인과 해결 방법 · Screen Time History</title>
 <meta name="description" content="스크린 타임은 소프트웨어 업데이트 후, 저전력 모드 사용 중, 또는 기기 간 동기화가 느릴 때 수치 갱신이 멈출 수 있습니다. 재시작과 업데이트를 하고 모든 기기에서 공유를 확인하세요. 다른 기기의 기록은 몇 시간 늦을 수도 있으며, 껐다 켜기 전에는 기록을 저장해야 합니다.">
 <link rel="canonical" href="https://screentimehistory.com/ko/screen-time-not-updating/">
@@ -130,6 +131,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

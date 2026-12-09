@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>스크린타임 초기화되는 이유와 직접 초기화하는 법 · Screen Time History</title>
 <meta name="description" content="스크린 타임은 매일 자정과 새 주가 시작될 때 수치를 새로 계산합니다. 전체 기록이 0으로 초기화됐다면 기능을 껐거나 Apple 계정·기기를 바꾼 경우일 수 있습니다. 앱 및 웹사이트 활동을 껐다 켜면 직접 초기화할 수 있지만 해당 기기의 사용 기록도 함께 삭제됩니다.">
 <link rel="canonical" href="https://screentimehistory.com/ko/screen-time-reset/">
@@ -141,6 +142,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

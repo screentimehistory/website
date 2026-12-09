@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Gesamte Bildschirmzeit seit Beginn anzeigen – geht das? · Screen Time History</title>
 <meta name="description" content="Apple zeigt keine Bildschirmzeit-Gesamtsumme seit Beginn, nur etwa vier Wochen. Du kannst sie aus dem Tagesdurchschnitt schätzen oder ab heute selbst summieren.">
 <link rel="canonical" href="https://screentimehistory.com/de/total-screen-time-all-time/">
@@ -149,6 +150,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -159,7 +167,7 @@ nav.crumbs { font-size: small; }
 <h1>Gesamte Bildschirmzeit seit Beginn anzeigen – geht das?</h1>
 <p><small>Aktualisiert <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>In der Bildschirmzeit gibt es keine Gesamtsumme seit Beginn.</b> Der größte Wert, den Apple zeigt, ist die Summe einer Woche. Der Bericht reicht nur etwa vier Wochen zurück. Deine Nutzung über die gesamte bisherige Zeit wurde nie an einem für dich zugänglichen Ort gespeichert. Du kannst sie aus deinem Tagesdurchschnitt schätzen oder ab heute eine fortlaufende Summe führen, damit daraus mit der Zeit ein echter Wert wird.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: speichert deine Bildschirmzeit über Apples 4 Wochen hinaus &middot; <a href="/download/latest"><b>Für Mac laden</b></a> <small>(macOS 14 oder neuer)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: speichert deine Bildschirmzeit über Apples 4 Wochen hinaus &middot; <a href="/download/latest" data-dl><b>Für Mac laden</b></a> <small>(macOS 14 oder neuer)</small></p>
 <h2>Die vorhandenen Zahlen finden</h2>
 <ol>
 <li>Öffne <b>Einstellungen</b> und tippe auf <b>Bildschirmzeit</b>.</li>
@@ -197,11 +205,37 @@ nav.crumbs { font-size: small; }
 <h2>Wo Screen Time History hilft</h2>
 <p><a href="/">Screen Time History</a> kann keine echte lebenslange Gesamtsumme berechnen, weil Apple vor der Installation alles gelöscht hat, was älter als wenige Wochen war. Ab dem Installationstag bewahrt die Mac-App jeden Tag auf. Ihre Jahresansichten und Summen wachsen so zu einer echten Langzeitaufzeichnung, mit Nutzungszeit pro App und bei aktiviertem „Geräteübergreifend teilen“ auch mit deinem iPhone.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Die Bildschirmzeit von Apple speichert nur etwa vier Wochen. Screen Time History ist eine Mac-App, die jeden Tag ab der Installation aufbewahrt, dein iPhone über „Geräteübergreifend teilen“ inklusive. So kannst du nach Woche, Monat und Jahr zurückblicken und alles exportieren.</p>
-<p><a href="/"><b>Über die App</b></a> &middot; <a href="/download/latest">Für Mac laden</a> <small>(macOS 14 oder neuer)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: speichert deine Bildschirmzeit über Apples 4 Wochen hinaus &middot; <a href="/download/latest" data-dl><b>Für Mac laden</b></a> <small>(macOS 14 oder neuer)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: speichert deine Bildschirmzeit über Apples 4 Wochen hinaus &middot; <a href="/download/latest" data-dl><b>Für Mac laden</b></a> <small>(macOS 14 oder neuer)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Ähnliche Fragen</h2>
 <ul>

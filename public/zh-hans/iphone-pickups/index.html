@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>iPhone 屏幕使用时间的“拿起次数”是什么意思？ · Screen Time History</title>
 <meta name="description" content="屏幕使用时间里的“拿起次数”表示你在一段停用之后唤醒设备并开始使用的次数，不是使用分钟数。打开“设置 &gt; 屏幕使用时间”的活动报告，向下滚动即可查看当天或整周总数、每小时分布，以及拿起后首先使用的 App。开启设备共享时还可能包含 iPad 和 Mac；记录与其他使用数据一样，约保留四周。">
 <link rel="canonical" href="https://screentimehistory.com/zh-hans/iphone-pickups/">
@@ -149,6 +150,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

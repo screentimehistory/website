@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>iPhone&#x27;da Ekran Süresi verileri nasıl dışa aktarılır? · Screen Time History</title>
 <meta name="description" content="iPhone&#x27;da Ekran Süresi dışa aktarılamaz. Raporu ekran görüntüsüyle kaydedin ya da Tüm Aygıtlarla Paylaş ile Mac&#x27;e eşzamanlayıp verileri oradan alın.">
 <link rel="canonical" href="https://screentimehistory.com/tr/export-screen-time-data-iphone/">
@@ -157,6 +158,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
@@ -167,7 +175,7 @@ nav.crumbs { font-size: small; }
 <h1>iPhone&#x27;da Ekran Süresi verileri nasıl dışa aktarılır?</h1>
 <p><small>Güncellendi <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>iPhone'da dışa aktarma seçeneği yok.</b> iOS'taki Ekran Süresi'nde dışa aktarma, paylaşma ya da indirme düğmesi bulunmuyor ve uygulamalar telefondaki ham verileri okuyamıyor. Pratikte iki yolunuz var: raporu elle kopyalamak (ekran görüntüsü ya da not) veya <b>Tüm Aygıtlarla Paylaş</b>'ı açıp iPhone kullanımının bir Mac'e eşzamanlanmasını sağlamak ve verileri Mac'ten almak. Her iki durumda da yalnızca yaklaşık son dört haftayı alabilirsiniz, çünkü Apple'ın sakladığı bu kadar.</p>
-<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Ekran Süresi&#x27;ni Apple&#x27;ın 4 haftasından sonra da saklar &middot; <a href="/download/latest"><b>Mac için indir</b></a> <small>(macOS 14 veya daha yenisi)</small></p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Ekran Süresi&#x27;ni Apple&#x27;ın 4 haftasından sonra da saklar &middot; <a href="/download/latest" data-dl><b>Mac için indir</b></a> <small>(macOS 14 veya daha yenisi)</small></p>
 <h2>1. yol: raporu elle kopyalayın</h2>
 <ol>
 <li><b>Ayarlar &gt; Ekran Süresi</b>'ni açın ve <b>Günlük Ortalama</b>'ya dokunun (iOS 26 ve öncesinde: <b>Tüm Etkinlikleri Gör</b>).</li>
@@ -204,11 +212,37 @@ nav.crumbs { font-size: small; }
 <h2>Screen Time History nerede işe yarar?</h2>
 <p><a href="/">Screen Time History</a> bir Mac uygulaması olduğu için 2. yolu izler: Tüm Aygıtlarla Paylaş açıkken Mac'e eşzamanlanan iPhone Ekran Süresi verilerini okur, yüklendiği günden itibaren her günü saklar ve tüm geçmiş için günlük, uygulama başına süreyi dışa aktarabilir. iPhone uygulaması yakında App Store'da. Yüklenmeden önce Apple'ın sildiği günleri dışa aktaramaz.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apple&#x27;ın Ekran Süresi yaklaşık dört haftayı saklar. Screen Time History, yüklediğiniz günden itibaren her günü saklayan bir Mac uygulamasıdır; Tüm Aygıtlarla Paylaş sayesinde iPhone verileri de dahil. Böylece geçmişinize hafta, ay ve yıl bazında bakabilir ve dışa aktarabilirsiniz.</p>
-<p><a href="/"><b>Uygulama hakkında</b></a> &middot; <a href="/download/latest">Mac için indir</a> <small>(macOS 14 veya daha yenisi)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Ekran Süresi&#x27;ni Apple&#x27;ın 4 haftasından sonra da saklar &middot; <a href="/download/latest" data-dl><b>Mac için indir</b></a> <small>(macOS 14 veya daha yenisi)</small></p>
+<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Ekran Süresi&#x27;ni Apple&#x27;ın 4 haftasından sonra da saklar &middot; <a href="/download/latest" data-dl><b>Mac için indir</b></a> <small>(macOS 14 veya daha yenisi)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  if (mobile && document.documentElement.lang === 'en') {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>İlgili sorular</h2>
 <ul>

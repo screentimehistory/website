@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>屏幕使用时间不更新、数字不动怎么办？ · Screen Time History</title>
 <meta name="description" content="屏幕使用时间不更新通常只是延迟，并不代表数据丢失。先彻底关闭并重开设置，确认活动统计开启，再重启设备、更新系统和检查自动日期时间。查看另一台设备的数据时，要让双方联网并开启“在设备之间共享”，同步有时会慢数小时。若连续几天不动，再考虑会清除历史的重置办法，操作前先保存截图。">
 <link rel="canonical" href="https://screentimehistory.com/zh-hans/screen-time-not-updating/">
@@ -130,6 +131,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

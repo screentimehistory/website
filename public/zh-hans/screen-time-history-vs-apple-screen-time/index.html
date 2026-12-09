@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>Screen Time History 和 Apple 屏幕使用时间有什么区别？ · Screen Time History</title>
 <meta name="description" content="Apple 的屏幕使用时间负责统计用量、设置限额和家长控制，但只显示约四周历史。Screen Time History 是配合它使用的 Mac App，从安装当天起保存每天记录，支持按月、按年回顾和导出，却不阻止或限制 App。两者读取相同数据，需要保持 Apple 的活动统计开启，也都无法恢复已经删除的日期。">
 <link rel="canonical" href="https://screentimehistory.com/zh-hans/screen-time-history-vs-apple-screen-time/">
@@ -157,6 +158,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>

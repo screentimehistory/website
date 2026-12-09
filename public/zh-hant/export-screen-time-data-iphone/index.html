@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 <title>iPhone 螢幕使用時間如何匯出？ · Screen Time History</title>
 <meta name="description" content="iPhone 沒有螢幕使用時間匯出功能。你可以把報告截圖或手動記入試算表，也能在 iPhone 與 Mac 開啟「在所有裝置上共享」，讓使用資料同步到 Mac 後再匯出。這兩種方式都只能取得 Apple 尚未刪除的最近約四週紀錄，無法找回更早的日期；若要保留長期資料，必須提前保存。">
 <link rel="canonical" href="https://screentimehistory.com/zh-hant/export-screen-time-data-iphone/">
@@ -157,6 +158,13 @@ nav.crumbs { font-size: small; }
 .box img { float: left; margin: 4px 10px 0 0; }
 .cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
 .cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the same line, popping up in the corner once the reader is deep into the page; x closes it for good */
+#pop { position: fixed; right: 16px; bottom: 16px; max-width: 340px; margin: 0; padding: 10px 34px 10px 12px;
+  background: Canvas; color: CanvasText; border: 1px solid #999; border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,.25); }
+#pop[hidden] { display: none; }
+#pop img { vertical-align: middle; margin-inline-end: 8px; }
+#pop button { position: absolute; top: 4px; right: 6px; border: 0; background: none; color: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
+@media (max-width: 600px) { #pop { left: 8px; right: 8px; bottom: 8px; max-width: none; } }
 </style>
 </head>
 <body>
