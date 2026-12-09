@@ -58,7 +58,9 @@ causes-of-phone-addiction/index.html
 change-app-time-limit-iphone/index.html
 change-screen-time-passcode/index.html
 change-screen-time-settings-mac/index.html
+check-screen-time-windows/index.html
 chrome-screen-time/index.html
+clear-safari-history-screen-time/index.html
 clear-screen-time-ipad/index.html
 communication-limits/index.html
 compare-screen-time-months/index.html
@@ -180,6 +182,7 @@ does-facetime-count-as-screen-time/index.html
 does-kindle-count-as-screen-time/index.html
 does-music-count-as-screen-time/index.html
 does-screen-time-count-when-locked/index.html
+does-screen-time-show-deleted-apps/index.html
 doomscrolling-effects-on-brain/index.html
 doomscrolling-statistics/index.html
 doomscrolling/index.html
@@ -377,6 +380,7 @@ id/share-across-devices-not-working/index.html
 id/total-screen-time-all-time/index.html
 id/weekly-screen-time-report/index.html
 id/yearly-screen-time/index.html
+imasdk-googleapis-screen-time/index.html
 instagram-screen-time/index.html
 ipad-focus-mode/index.html
 ipad-screen-time-history/index.html
@@ -597,6 +601,7 @@ pl/share-across-devices-not-working/index.html
 pl/total-screen-time-all-time/index.html
 pl/weekly-screen-time-report/index.html
 pl/yearly-screen-time/index.html
+private-browsing-screen-time/index.html
 psychological-effects-of-phone-addiction/index.html
 pt-br/app-usage-iphone/index.html
 pt-br/apple-watch-screen-time/index.html
@@ -736,6 +741,7 @@ screen-time-history-vs-apple-screen-time/index.html
 screen-time-ios-27-changes/index.html
 screen-time-ipad/index.html
 screen-time-journal/index.html
+screen-time-limit-going-off-early/index.html
 screen-time-limits-vs-tracking/index.html
 screen-time-new-iphone/index.html
 screen-time-not-adding-up/index.html
@@ -766,6 +772,7 @@ screen-time-time-zone-travel/index.html
 screen-time-tracker-app/index.html
 screen-time-tracker-mac-no-subscription/index.html
 screen-time-trends/index.html
+screen-time-turned-off-by-itself/index.html
 screen-time-vs-digital-wellbeing/index.html
 screen-time-website-history/index.html
 screen-time-weekly-report-notification/index.html
@@ -781,6 +788,7 @@ see-screen-time-from-months-ago/index.html
 see-screen-time-last-month/index.html
 see-screen-time-specific-day/index.html
 see-screen-time-yesterday/index.html
+share-across-devices-screen-time/index.html
 signs-of-phone-addiction/index.html
 sitemap-ar.xml
 sitemap-cs.xml

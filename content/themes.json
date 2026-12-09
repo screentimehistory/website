@@ -87,7 +87,12 @@
         "screen-time-app-android",
         "limit-total-screen-time-iphone",
         "always-allowed-apps-screen-time",
-        "samsung-screen-time"
+        "samsung-screen-time",
+        "imasdk-googleapis-screen-time",
+        "check-screen-time-windows",
+        "does-screen-time-show-deleted-apps",
+        "private-browsing-screen-time",
+        "share-across-devices-screen-time"
       ]
     },
     {
@@ -138,7 +143,10 @@
         "why-is-my-screen-time-so-high",
         "screen-time-24-hours",
         "user-authentication-screen-time",
-        "does-screen-time-count-when-locked"
+        "does-screen-time-count-when-locked",
+        "clear-safari-history-screen-time",
+        "screen-time-limit-going-off-early",
+        "screen-time-turned-off-by-itself"
       ]
     },
     {
