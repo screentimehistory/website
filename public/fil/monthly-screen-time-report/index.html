@@ -143,6 +143,7 @@ nav.crumbs { font-size: small; }
 <h1>May buwanang Screen Time report ba sa iPhone?</h1>
 <p><small>Na-update <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Wala, hindi gumagawa ng buwanang report ang Apple.</b> <b>Day</b> at <b>Week</b> view lang ang mayroon sa <b>Screen Time</b> sa iPhone, iPad at Mac, at mga apat na linggo lang ang itinatago nito. Para makuha ang buwanang numero, kailangan mong kuwentahin ito mula sa mga weekly o daily total bago mawala ang pinakalumang mga linggo.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: itinatago ang Screen Time mo lampas sa 4 na linggo ng Apple &middot; <a href="/download/latest" data-dl><b>I-download para sa Mac</b></a> <small>(macOS 14 o mas bago)</small></p>
 <h2>Paano mano-manong kuwentahin ang Screen Time ngayong buwan</h2>
 <p>Ang pinakatumpak na paraan ay pagsamahin ang mga araw na sakop ng buwan, dahil hindi tumutugma ang mga linggo sa simula at katapusan ng buwan.</p>
 <ol>
@@ -173,11 +174,38 @@ nav.crumbs { font-size: small; }
 <h2>Paano nakakatulong ang Screen Time History</h2>
 <p>Ang <a href="/">Screen Time History</a> ay Mac app na nagtatago ng bawat araw ng <b>Screen Time</b> mula nang i-install mo ito at nagpapakita ng monthly total at daily average, kasama ang pagbabago mula sa nakaraang buwan, para sa Mac at, kapag naka-on ang <b>Share Across Devices</b>, sa iPhone mo rin. Hindi mo na kailangang kumopya kada linggo. Hindi nito mapupunan ang mga buwan bago ito na-install.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Mga apat na linggo lang ang itinatago ng Screen Time ng Apple. Ang Screen Time History ay Mac app na nagtatago ng bawat araw mula nang i-install mo ito, kasama ang iPhone sa pamamagitan ng Share Across Devices. Balikan ang bawat linggo, buwan at taon, at i-export ang data.</p>
-<p><a href="/"><b>Tungkol sa app</b></a> &middot; <a href="/download/latest">I-download para sa Mac</a> <small>(macOS 14 o mas bago)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: itinatago ang Screen Time mo lampas sa 4 na linggo ng Apple &middot; <a href="/download/latest" data-dl><b>I-download para sa Mac</b></a> <small>(macOS 14 o mas bago)</small></p>
+<p id="pop" hidden data-send="Ipadala sa iyong Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: itinatago ang Screen Time mo lampas sa 4 na linggo ng Apple &middot; <a href="/download/latest" data-dl><b>I-download para sa Mac</b></a> <small>(macOS 14 o mas bago)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Mga kaugnay na tanong</h2>
 <ul>

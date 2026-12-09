@@ -146,6 +146,7 @@ nav.crumbs { font-size: small; }
 <h1>Timp de utilizare nu afișează date pe iPhone sau Mac?</h1>
 <p><small>Actualizat <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Verifică mai întâi dacă Activitate aplicații și site‑uri web este activată.</b> Dacă nu, Timp de utilizare nu înregistrează nimic și raportul rămâne gol. Dacă este activată și raportul tot nu arată date, cauzele obișnuite sunt dispozitivul greșit selectat pe Mac, o resetare recentă după care încă nu s-au adunat date sau o eroare de raportare care se rezolvă prin repornire ori actualizare software. Este normal să lipsească zilele mai vechi de aproximativ patru săptămâni: Apple le șterge.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: păstrează Timpul de utilizare după cele 4 săptămâni ale Apple &middot; <a href="/download/latest" data-dl><b>Descarcă pentru Mac</b></a> <small>(macOS 14 sau o versiune ulterioară)</small></p>
 <h2>Cum repari un raport Timp de utilizare gol</h2>
 <ol>
 <li>Deschide <b>Configurări</b> &gt; <b>Timp de utilizare</b> (pe Mac: <b>Configurări sistem</b> &gt; <b>Timp de utilizare</b>).</li>
@@ -172,11 +173,38 @@ nav.crumbs { font-size: small; }
 <h2>Cum te ajută Screen Time History</h2>
 <p><a href="/">Screen Time History</a> citește datele Timp de utilizare pe care Mac-ul le înregistrează deja, deci nu poate repara un raport pentru care Apple nu înregistrează date. După ce Timp de utilizare funcționează din nou, păstrează fiecare zi de pe Mac și zilele iPhone-ului când Partajare între dispozitive este activată. Astfel, un raport gol sau resetat mai târziu nu îți ia și utilizarea din trecut.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Funcția Timp de utilizare de la Apple păstrează aproximativ patru săptămâni. Screen Time History este o aplicație pentru Mac care păstrează fiecare zi de la instalare, inclusiv datele iPhone-ului prin Partajare între dispozitive. Poți consulta istoricul pe săptămâni, luni și ani și poți exporta datele.</p>
-<p><a href="/"><b>Despre aplicație</b></a> &middot; <a href="/download/latest">Descarcă pentru Mac</a> <small>(macOS 14 sau o versiune ulterioară)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: păstrează Timpul de utilizare după cele 4 săptămâni ale Apple &middot; <a href="/download/latest" data-dl><b>Descarcă pentru Mac</b></a> <small>(macOS 14 sau o versiune ulterioară)</small></p>
+<p id="pop" hidden data-send="Trimite-l pe Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: păstrează Timpul de utilizare după cele 4 săptămâni ale Apple &middot; <a href="/download/latest" data-dl><b>Descarcă pentru Mac</b></a> <small>(macOS 14 sau o versiune ulterioară)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Întrebări similare</h2>
 <ul>

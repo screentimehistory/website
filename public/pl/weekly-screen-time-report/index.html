@@ -174,6 +174,7 @@ nav.crumbs { font-size: small; }
 <h1>Tygodniowy raport Czasu przed ekranem — kiedy przychodzi i gdzie go znaleźć?</h1>
 <p><small>Aktualizacja <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Przychodzi jako powiadomienie raz w tygodniu, a ten sam raport możesz otworzyć w dowolnej chwili.</b> Przy włączonym Czasie przed ekranem iPhone wyświetla powiadomienie z podsumowaniem tygodniowym — większość osób widzi je w niedzielę rano. Stuknięcie otwiera podsumowanie tygodnia. Jeśli je przegapisz, pełny widok tygodniowy zawsze jest w <b>Ustawienia &gt; Czas przed ekranem &gt; Średnia dzienna</b> (w iOS 26 i starszych: <b>Cała aktywność (aplikacje i witryny)</b>) <b>&gt; Tydzień</b>.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: zachowuje Czas przed ekranem dłużej niż 4 tygodnie Apple &middot; <a href="/download/latest" data-dl><b>Pobierz na Maca</b></a> <small>(macOS 14 lub nowszy)</small></p>
 <h2>Jak otworzyć raport tygodniowy</h2>
 <h3>Na iPhonie lub iPadzie</h3>
 <ol>
@@ -218,11 +219,38 @@ nav.crumbs { font-size: small; }
 <h2>W czym pomaga Screen Time History</h2>
 <p>Raport tygodniowy Apple znika po około czterech tygodniach. <a href="/">Screen Time History</a> to aplikacja na Maca zachowująca każdy dzień od instalacji, także z iPhone’a po włączeniu opcji Na wszystkich urządzeniach. Możesz później otworzyć dowolny wcześniejszy tydzień z sumą, średnią dzienną i zmianą względem poprzedniego. Nie wysyła powiadomienia tygodniowego i nie odzyska tygodni usuniętych przez Apple.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Czas przed ekranem Apple przechowuje dane z około czterech tygodni. Screen Time History to aplikacja na Maca, która zachowuje każdy dzień od instalacji — również z iPhone’a dzięki opcji Na wszystkich urządzeniach. Możesz przeglądać tygodnie, miesiące i lata oraz eksportować dane.</p>
-<p><a href="/"><b>O aplikacji</b></a> &middot; <a href="/download/latest">Pobierz na Maca</a> <small>(macOS 14 lub nowszy)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: zachowuje Czas przed ekranem dłużej niż 4 tygodnie Apple &middot; <a href="/download/latest" data-dl><b>Pobierz na Maca</b></a> <small>(macOS 14 lub nowszy)</small></p>
+<p id="pop" hidden data-send="Wyślij na swojego Maca"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: zachowuje Czas przed ekranem dłużej niż 4 tygodnie Apple &middot; <a href="/download/latest" data-dl><b>Pobierz na Maca</b></a> <small>(macOS 14 lub nowszy)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Powiązane pytania</h2>
 <ul>

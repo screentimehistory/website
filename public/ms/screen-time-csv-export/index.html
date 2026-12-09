@@ -153,6 +153,7 @@ nav.crumbs { font-size: small; }
 <h1>Bolehkah Masa Skrin dieksport ke CSV?</h1>
 <p><small>Dikemas kini <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Bukan daripada Masa Skrin Apple; ia tidak menyediakan eksport CSV atau format lain.</b> Pada Mac, anda boleh membuat CSV sendiri dengan menjalankan pertanyaan pada pangkalan data sistem <code>knowledgeC.db</code> menggunakan alat terbina dalam <code>sqlite3</code>, selepas memberi Terminal Akses Cakera Penuh. Datanya hanya meliputi kira-kira empat minggu terakhir, dan angkanya mungkin tidak sepadan tepat dengan laporan Apple. Tanpa Mac, satu-satunya cara ialah menaip angka daripada tangkap layar ke dalam hamparan.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: menyimpan Masa Skrin anda melebihi 4 minggu Apple &middot; <a href="/download/latest" data-dl><b>Muat turun untuk Mac</b></a> <small>(macOS 14 atau lebih baharu)</small></p>
 <h2>Membuat CSV daripada knowledgeC.db pada Mac</h2>
 <ol>
 <li>Buka <b>menu Apple &gt; Seting Sistem &gt; Privasi &amp; Keselamatan &gt; Akses Cakera Penuh</b>, aktifkannya untuk <b>Terminal</b> (gunakan butang <b>+</b> untuk menambahkannya jika tiada dalam senarai), kemudian keluar dan buka semula Terminal.</li>
@@ -196,11 +197,38 @@ ORDER BY day, minutes DESC;
 <h2>Bagaimana Screen Time History membantu</h2>
 <p><a href="/">Screen Time History</a> ialah app Mac yang membaca data Masa Skrin yang sama dengan Akses Cakera Penuh, jadi anda tidak memerlukan Terminal atau SQL. Ia menyimpan setiap hari sejak dipasang, termasuk iPhone apabila Kongsi Merentas Peranti diaktifkan, dan mengeksport masa harian setiap app untuk seluruh sejarah. Ia tidak boleh mengeksport hari yang Apple buang sebelum pemasangan.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Masa Skrin Apple menyimpan data kira-kira empat minggu. Screen Time History ialah app Mac yang menyimpan setiap hari sejak dipasang, termasuk iPhone melalui Kongsi Merentas Peranti. Anda boleh menyemak minggu, bulan dan tahun terdahulu serta mengeksport datanya.</p>
-<p><a href="/"><b>Tentang app ini</b></a> &middot; <a href="/download/latest">Muat turun untuk Mac</a> <small>(macOS 14 atau lebih baharu)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: menyimpan Masa Skrin anda melebihi 4 minggu Apple &middot; <a href="/download/latest" data-dl><b>Muat turun untuk Mac</b></a> <small>(macOS 14 atau lebih baharu)</small></p>
+<p id="pop" hidden data-send="Hantar ke Mac anda"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: menyimpan Masa Skrin anda melebihi 4 minggu Apple &middot; <a href="/download/latest" data-dl><b>Muat turun untuk Mac</b></a> <small>(macOS 14 atau lebih baharu)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Soalan berkaitan</h2>
 <ul>

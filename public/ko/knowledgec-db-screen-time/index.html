@@ -175,6 +175,7 @@ nav.crumbs { font-size: small; }
 <h1>Mac의 knowledgeC.db와 스크린타임 데이터 읽는 법</h1>
 <p><small>최종 업데이트 <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>knowledgeC.db는 어떤 앱을 언제 사용했는지 등의 활동을 macOS가 기록하는 SQLite 데이터베이스입니다.</b> 사용자별 파일은 <code>~/Library/Application Support/Knowledge/knowledgeC.db</code>에 있으며, 스크린 타임의 데이터 출처 중 하나입니다. 터미널에 전체 디스크 접근 권한을 부여하면 기본 제공 <code>sqlite3</code> 도구로 읽을 수 있고, 복사본을 읽는 것이 좋습니다. 구조는 공개되어 있지 않고 기록도 스크린 타임 리포트와 비슷한 약 4주뿐입니다. 최근 macOS에서는 많은 사용 데이터가 Biome이라는 새 저장소로 옮겨졌습니다.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Apple의 4주가 지나도 스크린 타임을 보관합니다 &middot; <a href="/download/latest" data-dl><b>Mac용 다운로드</b></a> <small>(macOS 14 이상 필요)</small></p>
 <h2>위치와 저장 내용</h2>
 <p>파일은 사용자 라이브러리에 있고, 옆에는 최근 쓰기 내용을 담는 <code>-wal</code>, <code>-shm</code> 파일이 있습니다. 기본 테이블은 <code>ZOBJECT</code>입니다. 각 행은 시작 시각, 종료 시각, 이벤트 종류를 나타내는 ‘스트림’ 이름이 있는 이벤트입니다. 스크린 타임과 관련된 스트림은 다음과 같습니다.</p>
 <ul>
@@ -214,11 +215,38 @@ nav.crumbs { font-size: small; }
 <h2>Screen Time History가 도움이 되는 경우</h2>
 <p>Mac 앱 <a href="/">Screen Time History</a>는 전체 디스크 접근 권한으로 스크린 타임을 읽습니다. 직접 쿼리를 작성하거나 형식 변경을 따라갈 필요가 없습니다. 설치한 날부터 매일 저장하며 모든 기기에서 공유를 켜면 아이폰도 포함됩니다. 시스템이 이미 삭제한 날짜는 되살릴 수 없습니다.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apple 스크린 타임은 약 4주 동안의 기록만 보관합니다. Mac 앱 Screen Time History는 설치한 날부터 매일의 기록을 저장합니다. 모든 기기에서 공유를 켜면 아이폰도 포함되어 주별·월별·연도별로 확인하고 내보낼 수 있습니다.</p>
-<p><a href="/"><b>앱 알아보기</b></a> &middot; <a href="/download/latest">Mac용 다운로드</a> <small>(macOS 14 이상 필요)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Apple의 4주가 지나도 스크린 타임을 보관합니다 &middot; <a href="/download/latest" data-dl><b>Mac용 다운로드</b></a> <small>(macOS 14 이상 필요)</small></p>
+<p id="pop" hidden data-send="Mac으로 보내기"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Apple의 4주가 지나도 스크린 타임을 보관합니다 &middot; <a href="/download/latest" data-dl><b>Mac용 다운로드</b></a> <small>(macOS 14 이상 필요)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>관련 질문</h2>
 <ul>

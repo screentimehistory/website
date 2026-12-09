@@ -153,6 +153,7 @@ nav.crumbs { font-size: small; }
 <h1>Czy można wyeksportować Czas przed ekranem do CSV?</h1>
 <p><small>Aktualizacja <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Nie bezpośrednio z funkcji Apple — nie ma eksportu do CSV ani żadnego innego formatu.</b> Na Macu możesz utworzyć CSV samodzielnie, odpytując bazę systemową <code>knowledgeC.db</code> wbudowanym narzędziem <code>sqlite3</code>, po nadaniu Terminalowi pełnego dostępu do dysku. Dane obejmą tylko ostatnie około cztery tygodnie, a liczby mogą nie pokrywać się dokładnie z raportem Apple. Bez Maca pozostaje przepisywanie liczb ze zrzutów do arkusza.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: zachowuje Czas przed ekranem dłużej niż 4 tygodnie Apple &middot; <a href="/download/latest" data-dl><b>Pobierz na Maca</b></a> <small>(macOS 14 lub nowszy)</small></p>
 <h2>Utwórz CSV z knowledgeC.db na Macu</h2>
 <ol>
 <li>Otwórz <b>menu Apple &gt; Ustawienia systemowe &gt; Prywatność i ochrona &gt; Pełny dostęp do dysku</b>, włącz dostęp dla aplikacji <b>Terminal</b> (jeśli go nie ma na liście, dodaj go przyciskiem <b>+</b>), a potem zamknij i otwórz Terminal ponownie.</li>
@@ -196,11 +197,38 @@ ORDER BY day, minutes DESC;
 <h2>W czym pomaga Screen Time History</h2>
 <p><a href="/">Screen Time History</a> to aplikacja na Maca odczytująca te same dane dzięki pełnemu dostępowi do dysku — bez Terminala i SQL. Zachowuje każdy dzień od instalacji, także z iPhone’a po włączeniu opcji Na wszystkich urządzeniach, i eksportuje dzienny czas aplikacji z całej historii. Nie wyeksportuje dni usuniętych przez Apple przed instalacją.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Czas przed ekranem Apple przechowuje dane z około czterech tygodni. Screen Time History to aplikacja na Maca, która zachowuje każdy dzień od instalacji — również z iPhone’a dzięki opcji Na wszystkich urządzeniach. Możesz przeglądać tygodnie, miesiące i lata oraz eksportować dane.</p>
-<p><a href="/"><b>O aplikacji</b></a> &middot; <a href="/download/latest">Pobierz na Maca</a> <small>(macOS 14 lub nowszy)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: zachowuje Czas przed ekranem dłużej niż 4 tygodnie Apple &middot; <a href="/download/latest" data-dl><b>Pobierz na Maca</b></a> <small>(macOS 14 lub nowszy)</small></p>
+<p id="pop" hidden data-send="Wyślij na swojego Maca"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: zachowuje Czas przed ekranem dłużej niż 4 tygodnie Apple &middot; <a href="/download/latest" data-dl><b>Pobierz na Maca</b></a> <small>(macOS 14 lub nowszy)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Powiązane pytania</h2>
 <ul>

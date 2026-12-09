@@ -167,6 +167,7 @@ nav.crumbs { font-size: small; }
 <h1>Mac 屏幕使用时间怎么导出？</h1>
 <p><small>更新日期 <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>“系统设置”不能导出屏幕使用时间。</b> Mac 的屏幕使用时间面板没有导出、分享或存储选项。要获取数据，可以手动复制报告、用“终端”读取底层数据库，或使用能读取屏幕使用时间的 App。所有方式都只能读取 Apple 仍保留的内容，也就是最近约四周。</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: 保存超过 Apple 4 周期限的屏幕使用时间 &middot; <a href="/download/latest" data-dl><b>下载 Mac 版</b></a> <small>(需要 macOS 14 或更高版本)</small></p>
 <h2>方法一：从“系统设置”复制报告</h2>
 <ol>
 <li>选取<b>苹果菜单 &gt; 系统设置</b>，点按边栏中的<b>屏幕使用时间</b>。</li>
@@ -202,11 +203,38 @@ nav.crumbs { font-size: small; }
 <h2>Screen Time History 能帮上什么忙</h2>
 <p><a href="/">Screen Time History</a> 是一款适用于 macOS 14 或更高版本的 Mac App，获得完全磁盘访问权限后读取屏幕使用时间，从安装当天起保存每天的数据（开启“在设备之间共享”后包含 iPhone），并导出整个历史中的每日各 App 时长。安装前 Apple 已删除的日期无法导出。</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apple 的屏幕使用时间只保留约四周记录。Screen Time History 是一款 Mac App，从安装当天起保存每天的数据；开启“在设备之间共享”后也能保存 iPhone 的记录，方便按周、月、年回顾和导出。</p>
-<p><a href="/"><b>了解这款 App</b></a> &middot; <a href="/download/latest">下载 Mac 版</a> <small>(需要 macOS 14 或更高版本)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: 保存超过 Apple 4 周期限的屏幕使用时间 &middot; <a href="/download/latest" data-dl><b>下载 Mac 版</b></a> <small>(需要 macOS 14 或更高版本)</small></p>
+<p id="pop" hidden data-send="发送到你的 Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: 保存超过 Apple 4 周期限的屏幕使用时间 &middot; <a href="/download/latest" data-dl><b>下载 Mac 版</b></a> <small>(需要 macOS 14 或更高版本)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>相关问题</h2>
 <ul>

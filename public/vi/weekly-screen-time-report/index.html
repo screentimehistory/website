@@ -174,6 +174,7 @@ nav.crumbs { font-size: small; }
 <h1>Báo cáo Thời gian sử dụng hằng tuần trên iPhone: khi nào có, xem ở đâu?</h1>
 <p><small>Cập nhật <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Báo cáo đến dưới dạng thông báo mỗi tuần, và bạn có thể mở cùng báo cáo đó bất cứ lúc nào.</b> Khi Thời gian sử dụng được bật, iPhone gửi thông báo báo cáo hằng tuần; phần lớn người dùng thấy vào sáng Chủ nhật. Chạm thông báo sẽ mở phần tổng kết tuần. Nếu bỏ lỡ, chế độ xem tuần đầy đủ luôn có tại <b>Cài đặt &gt; Thời gian sử dụng &gt; Trung bình hàng ngày</b> (trên iOS 26 trở về trước: <b>Xem Hoạt động ứng dụng &amp; web</b>) <b>&gt; Tuần</b>.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: lưu Thời gian sử dụng lâu hơn 4 tuần của Apple &middot; <a href="/download/latest" data-dl><b>Tải về cho Mac</b></a> <small>(macOS 14 trở lên)</small></p>
 <h2>Cách mở báo cáo tuần</h2>
 <h3>Trên iPhone hoặc iPad</h3>
 <ol>
@@ -218,11 +219,38 @@ nav.crumbs { font-size: small; }
 <h2>Screen Time History giúp được gì?</h2>
 <p>Báo cáo tuần của Apple biến mất sau khoảng bốn tuần. <a href="/">Screen Time History</a> là ứng dụng Mac lưu từng ngày kể từ khi cài đặt, bao gồm iPhone khi bật Chia sẻ trên các thiết bị, để sau này bạn mở bất kỳ tuần đã lưu nào với tổng thời gian, mức trung bình mỗi ngày và thay đổi so với tuần trước. Ứng dụng không gửi thông báo hằng tuần và không thể khôi phục những tuần Apple đã xóa.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Thời gian sử dụng của Apple chỉ lưu khoảng bốn tuần. Screen Time History là ứng dụng Mac lưu dữ liệu từng ngày kể từ khi cài đặt, bao gồm cả iPhone qua Chia sẻ trên các thiết bị, để bạn xem lại theo tuần, tháng, năm và xuất dữ liệu.</p>
-<p><a href="/"><b>Về ứng dụng</b></a> &middot; <a href="/download/latest">Tải về cho Mac</a> <small>(macOS 14 trở lên)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: lưu Thời gian sử dụng lâu hơn 4 tuần của Apple &middot; <a href="/download/latest" data-dl><b>Tải về cho Mac</b></a> <small>(macOS 14 trở lên)</small></p>
+<p id="pop" hidden data-send="Gửi sang máy Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: lưu Thời gian sử dụng lâu hơn 4 tuần của Apple &middot; <a href="/download/latest" data-dl><b>Tải về cho Mac</b></a> <small>(macOS 14 trở lên)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Câu hỏi liên quan</h2>
 <ul>

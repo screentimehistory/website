@@ -143,6 +143,7 @@ nav.crumbs { font-size: small; }
 <h1>Cách bật và xem Thời gian sử dụng trên Mac</h1>
 <p><small>Cập nhật <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Mở menu Apple &gt; Cài đặt hệ thống &gt; Thời gian sử dụng, rồi bấm Hoạt động ứng dụng &amp; web.</b> Nếu chưa bật, bấm <b>Bật Hoạt động ứng dụng &amp; web</b> để Mac bắt đầu ghi lại các ứng dụng và trang web bạn dùng. Để xem cả iPhone hoặc iPad trên Mac, hãy bật <b>Chia sẻ trên các thiết bị</b> trên mọi thiết bị, tất cả đăng nhập cùng Tài khoản Apple. Giống iPhone, Mac chỉ hiển thị khoảng bốn tuần gần nhất.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: lưu Thời gian sử dụng lâu hơn 4 tuần của Apple &middot; <a href="/download/latest" data-dl><b>Tải về cho Mac</b></a> <small>(macOS 14 trở lên)</small></p>
 <h2>Bật Thời gian sử dụng trên Mac</h2>
 <ol>
 <li>Chọn <b>menu Apple</b> &gt; <b>Cài đặt hệ thống</b>, rồi bấm <b>Thời gian sử dụng</b> trong thanh bên. Có thể bạn cần cuộn thanh bên xuống.</li>
@@ -175,11 +176,38 @@ nav.crumbs { font-size: small; }
 <h2>Screen Time History giúp được gì?</h2>
 <p><a href="/">Screen Time History</a> là ứng dụng Mac (macOS 14 trở lên) đọc cùng dữ liệu Thời gian sử dụng mà Cài đặt hệ thống hiển thị và lưu từng ngày kể từ khi cài đặt. Khi bật Chia sẻ trên các thiết bị, ứng dụng bao gồm iPhone và hiển thị cạnh Mac, với tổng thời gian theo ngày, tuần, tháng và năm. Ứng dụng không đặt giới hạn hay thay thế công cụ kiểm soát của Apple.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Thời gian sử dụng của Apple chỉ lưu khoảng bốn tuần. Screen Time History là ứng dụng Mac lưu dữ liệu từng ngày kể từ khi cài đặt, bao gồm cả iPhone qua Chia sẻ trên các thiết bị, để bạn xem lại theo tuần, tháng, năm và xuất dữ liệu.</p>
-<p><a href="/"><b>Về ứng dụng</b></a> &middot; <a href="/download/latest">Tải về cho Mac</a> <small>(macOS 14 trở lên)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: lưu Thời gian sử dụng lâu hơn 4 tuần của Apple &middot; <a href="/download/latest" data-dl><b>Tải về cho Mac</b></a> <small>(macOS 14 trở lên)</small></p>
+<p id="pop" hidden data-send="Gửi sang máy Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: lưu Thời gian sử dụng lâu hơn 4 tuần của Apple &middot; <a href="/download/latest" data-dl><b>Tải về cho Mac</b></a> <small>(macOS 14 trở lên)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Câu hỏi liên quan</h2>
 <ul>

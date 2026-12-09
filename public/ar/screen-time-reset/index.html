@@ -159,6 +159,7 @@ nav.crumbs { font-size: small; }
 <h1>لماذا عادت مدة استخدام الجهاز إلى الصفر؟ وكيف أعيد تعيينها؟</h1>
 <p><small>آخر تحديث <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>غالبًا هي بداية يوم أو أسبوع جديد بشكل طبيعي.</b> يبدأ عداد «اليوم» من جديد عند منتصف الليل، ويبدأ عرض الأسبوع أسبوعًا جديدًا كل سبعة أيام، لذلك من الطبيعي أن تعود الأرقام إلى الصفر. أما إذا اختفى السجل كله، فقد مسحه شيء: إيقاف نشاط التطبيقات والمواقع الإلكترونية، أو تغيير حساب Apple، أو مسح الجهاز أو استبداله. وإذا أردت إعادة التعيين عمدًا، فإن إيقاف تسجيل النشاط ثم تشغيله يفعل ذلك، لكنه يحذف سجل ذلك الجهاز أيضًا.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: يحتفظ بمدة استخدام الجهاز بعد أسابيع Apple الأربعة &middot; <a href="/download/latest" data-dl><b>تنزيل لـ Mac</b></a> <small>(يتطلب macOS 14 أو أحدث)</small></p>
 <h2>بدايات جديدة طبيعية لا تستدعي القلق</h2>
 <ul>
 <li><b>كل يوم عند منتصف الليل</b>، يبدأ إجمالي اليوم من الصفر. يظل الأمس موجودًا ضمن عرض <b>يوم</b> في التقرير.</li>
@@ -194,11 +195,38 @@ nav.crumbs { font-size: small; }
 <h2>كيف يساعدك Screen Time History؟</h2>
 <p><a href="/">Screen Time History</a> تطبيق لـ Mac يحفظ كل يوم منذ تثبيته، بما في ذلك iPhone عند تشغيل المشاركة على جميع الأجهزة. إذا أُعيد تعيين تقرير Apple لاحقًا، تبقى الأيام المحفوظة في التطبيق وفي نسخته الاحتياطية على iCloud الخاص بك. لا يستطيع استعادة أي شيء مُسح قبل تثبيته.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">تحتفظ مدة استخدام الجهاز من Apple بنحو أربعة أسابيع. أما Screen Time History فهو تطبيق لـ Mac يحفظ كل يوم بدءًا من تثبيته، بما في ذلك بيانات iPhone عبر المشاركة على جميع الأجهزة، لتراجع استخدامك بالأسبوع والشهر والسنة وتصدّره.</p>
-<p><a href="/"><b>عن التطبيق</b></a> &middot; <a href="/download/latest">تنزيل لـ Mac</a> <small>(يتطلب macOS 14 أو أحدث)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: يحتفظ بمدة استخدام الجهاز بعد أسابيع Apple الأربعة &middot; <a href="/download/latest" data-dl><b>تنزيل لـ Mac</b></a> <small>(يتطلب macOS 14 أو أحدث)</small></p>
+<p id="pop" hidden data-send="أرسله إلى جهاز Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: يحتفظ بمدة استخدام الجهاز بعد أسابيع Apple الأربعة &middot; <a href="/download/latest" data-dl><b>تنزيل لـ Mac</b></a> <small>(يتطلب macOS 14 أو أحدث)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>أسئلة ذات صلة</h2>
 <ul>

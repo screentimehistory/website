@@ -152,6 +152,7 @@ nav.crumbs { font-size: small; }
 <h1>Screen Time का Share Across Devices काम नहीं कर रहा?</h1>
 <p><small>अपडेट किया गया <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>पहले दो बातें जाँचें: एक ही Apple खाता और हर डिवाइस पर विकल्प चालू होना।</b> सभी डिवाइस पर शेयर करें सिर्फ़ एक ही Apple खाते से साइन इन डिवाइस जोड़ता है। Apple के मुताबिक़ शामिल करने वाले हर डिवाइस पर यह विकल्प अलग से चालू करना होता है। दोनों सही हों, तो समस्या आम तौर पर देरी की है: इस्तेमाल iCloud से सिंक होता है और घंटों पीछे हो सकता है, ख़ासकर कोई डिवाइस सोया हो, ऑफ़लाइन हो या कम पावर मोड में हो।</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Apple के 4 हफ़्तों के बाद भी आपका स्क्रीन टाइम सहेजता है &middot; <a href="/download/latest" data-dl><b>Mac के लिए डाउनलोड करें</b></a> <small>(macOS 14 या बाद का संस्करण)</small></p>
 <h2>सभी डिवाइस पर शेयर करें सही तरह सेट करें</h2>
 <ol>
 <li>iPhone पर <b>सेटिंग</b> खोलें और ऊपर अपने नाम पर टैप करें। Apple खाते का ईमेल देखें।</li>
@@ -185,11 +186,38 @@ nav.crumbs { font-size: small; }
 <h2>Screen Time History कहाँ काम आता है</h2>
 <p><a href="/">Screen Time History</a> iPhone शामिल करने के लिए सभी डिवाइस पर शेयर करें पर निर्भर है: यह Mac पर सिंक हुआ iPhone इस्तेमाल पढ़ता है, इसलिए पहले सिंक ठीक काम करना चाहिए। उसके बाद ऐप इंस्टॉल करने के दिन से हर सिंक हुआ दिन रखता है, iPhone और Mac साथ-साथ, लगभग चार हफ़्तों बाद उन्हें खोने के बजाय।</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apple का स्क्रीन टाइम लगभग चार हफ़्तों का डेटा रखता है। Screen Time History एक Mac ऐप है जो इंस्टॉल करने के दिन से हर दिन का डेटा सहेजता है। सभी डिवाइस पर शेयर करें चालू होने पर iPhone का डेटा भी शामिल होता है। आप हफ़्ते, महीने या साल के हिसाब से पुराना डेटा देख और एक्सपोर्ट कर सकते हैं।</p>
-<p><a href="/"><b>ऐप के बारे में</b></a> &middot; <a href="/download/latest">Mac के लिए डाउनलोड करें</a> <small>(macOS 14 या बाद का संस्करण)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Apple के 4 हफ़्तों के बाद भी आपका स्क्रीन टाइम सहेजता है &middot; <a href="/download/latest" data-dl><b>Mac के लिए डाउनलोड करें</b></a> <small>(macOS 14 या बाद का संस्करण)</small></p>
+<p id="pop" hidden data-send="इसे अपने Mac पर भेजें"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Apple के 4 हफ़्तों के बाद भी आपका स्क्रीन टाइम सहेजता है &middot; <a href="/download/latest" data-dl><b>Mac के लिए डाउनलोड करें</b></a> <small>(macOS 14 या बाद का संस्करण)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>इसी से जुड़े सवाल</h2>
 <ul>

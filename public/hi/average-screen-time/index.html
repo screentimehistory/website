@@ -159,6 +159,7 @@ nav.crumbs { font-size: small; }
 <h1>iPhone और Mac पर औसत Screen Time कैसे देखें?</h1>
 <p><small>अपडेट किया गया <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>सप्ताह व्यू खोलें: सबसे ऊपर बड़े अंकों में रोज़ का औसत दिखता है।</b> iPhone पर <b>सेटिंग &gt; स्क्रीन टाइम &gt; दैनिक औसत</b> खोलें (iOS 26 और पहले: <b>सभी ऐप और वेबसाइट ऐक्टिविटी देखें</b>) और <b>सप्ताह</b> पर टैप करें। स्क्रीन टाइम उस हफ़्ते का रोज़ का औसत और पिछले हफ़्ते के मुक़ाबले उसमें बढ़ोतरी या कमी दिखाता है। Apple सिर्फ़ साप्ताहिक औसत निकालता है; महीने या साल का औसत नहीं मिलता।</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Apple के 4 हफ़्तों के बाद भी आपका स्क्रीन टाइम सहेजता है &middot; <a href="/download/latest" data-dl><b>Mac के लिए डाउनलोड करें</b></a> <small>(macOS 14 या बाद का संस्करण)</small></p>
 <h2>रोज़ का औसत कहाँ देखें</h2>
 <h3>iPhone या iPad पर</h3>
 <ol>
@@ -194,11 +195,38 @@ nav.crumbs { font-size: small; }
 <h2>Screen Time History कहाँ काम आता है</h2>
 <p>Apple सिर्फ़ पिछले कुछ हफ़्तों का साप्ताहिक औसत देता है। <a href="/">Screen Time History</a> एक Mac ऐप है जो इंस्टॉल करने के दिन से हर दिन का डेटा रखता है और किसी भी हफ़्ते, महीने या साल का रोज़ का औसत तथा पिछली अवधि से बदलाव दिखाता है। इसमें Mac और, सभी डिवाइस पर शेयर करें चालू होने पर, iPhone शामिल हैं। इसकी हिस्ट्री इंस्टॉल करने के दिन से शुरू होती है।</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apple का स्क्रीन टाइम लगभग चार हफ़्तों का डेटा रखता है। Screen Time History एक Mac ऐप है जो इंस्टॉल करने के दिन से हर दिन का डेटा सहेजता है। सभी डिवाइस पर शेयर करें चालू होने पर iPhone का डेटा भी शामिल होता है। आप हफ़्ते, महीने या साल के हिसाब से पुराना डेटा देख और एक्सपोर्ट कर सकते हैं।</p>
-<p><a href="/"><b>ऐप के बारे में</b></a> &middot; <a href="/download/latest">Mac के लिए डाउनलोड करें</a> <small>(macOS 14 या बाद का संस्करण)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Apple के 4 हफ़्तों के बाद भी आपका स्क्रीन टाइम सहेजता है &middot; <a href="/download/latest" data-dl><b>Mac के लिए डाउनलोड करें</b></a> <small>(macOS 14 या बाद का संस्करण)</small></p>
+<p id="pop" hidden data-send="इसे अपने Mac पर भेजें"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Apple के 4 हफ़्तों के बाद भी आपका स्क्रीन टाइम सहेजता है &middot; <a href="/download/latest" data-dl><b>Mac के लिए डाउनलोड करें</b></a> <small>(macOS 14 या बाद का संस्करण)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>इसी से जुड़े सवाल</h2>
 <ul>

@@ -175,6 +175,7 @@ nav.crumbs { font-size: small; }
 <h1>knowledgeC.db 是什麼？如何讀取 Mac 螢幕使用時間資料？</h1>
 <p><small>更新日期 <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>knowledgeC.db 是 macOS 用來記錄活動的 SQLite 資料庫，例如什麼時間正在使用哪個 App。</b> 各使用者的檔案位於 <code>~/Library/Application Support/Knowledge/knowledgeC.db</code>，是螢幕使用時間的資料來源之一。授予「終端機」「完全取用磁碟」權限後，就能用內建的 <code>sqlite3</code> 工具讀取，最好先製作副本再操作。Apple 沒有公開它的規格；它與螢幕使用時間報告一樣，只涵蓋約四週，而且新版 macOS 已將許多使用資料移到稱為 Biome 的新儲存區。</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: 保存超過 Apple 4 週期限的螢幕使用時間 &middot; <a href="/download/latest" data-dl><b>下載 Mac 版</b></a> <small>(需要 macOS 14 或以上版本)</small></p>
 <h2>檔案在哪裡？裡面有什麼？</h2>
 <p>檔案位於使用者的「資源庫」，旁邊以 <code>-wal</code>、<code>-shm</code> 結尾的附屬檔案保存近期寫入內容。主要資料表是 <code>ZOBJECT</code>。每一列代表一個事件，有開始時間、結束時間，以及表示事件類型的「stream」名稱。與螢幕使用時間有關的包括：</p>
 <ul>
@@ -214,11 +215,38 @@ nav.crumbs { font-size: small; }
 <h2>Screen Time History 能幫上什麼忙？</h2>
 <p><a href="/">Screen Time History</a> 是一款 Mac App，透過「完全取用磁碟」權限讀取螢幕使用時間資料，讓你不必自行寫查詢或追蹤格式變化。它從安裝當天起保存每天的紀錄，開啟「在所有裝置上共享」後也包含 iPhone，但無法找回系統已移除的日期。</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apple 的螢幕使用時間只保留約四週。Screen Time History 是一款 Mac App，從安裝當天起保存每天的紀錄；開啟「在所有裝置上共享」後，也能保存 iPhone 的資料，讓你依週、月、年回顧並匯出。</p>
-<p><a href="/"><b>關於這款 App</b></a> &middot; <a href="/download/latest">下載 Mac 版</a> <small>(需要 macOS 14 或以上版本)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: 保存超過 Apple 4 週期限的螢幕使用時間 &middot; <a href="/download/latest" data-dl><b>下載 Mac 版</b></a> <small>(需要 macOS 14 或以上版本)</small></p>
+<p id="pop" hidden data-send="傳送到你的 Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: 保存超過 Apple 4 週期限的螢幕使用時間 &middot; <a href="/download/latest" data-dl><b>下載 Mac 版</b></a> <small>(需要 macOS 14 或以上版本)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>相關問題</h2>
 <ul>

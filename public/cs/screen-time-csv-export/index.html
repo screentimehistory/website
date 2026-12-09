@@ -153,6 +153,7 @@ nav.crumbs { font-size: small; }
 <h1>Jak exportovat Čas u obrazovky do CSV</h1>
 <p><small>Aktualizováno <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Přímo z Času u obrazovky od Applu ne; nemá export do CSV ani jiný export.</b> Na Macu si můžete CSV vytvořit sami dotazem nad systémovou databází <code>knowledgeC.db</code> vestavěným nástrojem <code>sqlite3</code>, pokud Terminálu povolíte úplný přístup k disku. Pokryje jen asi poslední čtyři týdny a čísla se nemusí přesně shodovat s přehledem Applu. Bez Macu zbývá přepisovat údaje ze snímků do tabulky.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: uchová váš Čas u obrazovky i po 4 týdnech od Applu &middot; <a href="/download/latest" data-dl><b>Stáhnout pro Mac</b></a> <small>(macOS 14 nebo novější)</small></p>
 <h2>Vytvoření CSV z knowledgeC.db na Macu</h2>
 <ol>
 <li>Otevřete <b>nabídku Apple &gt; Nastavení systému &gt; Soukromí a zabezpečení &gt; Úplný přístup k disku</b>, povolte ho pro <b>Terminál</b> (pokud chybí, přidejte ho tlačítkem <b>+</b>) a Terminál ukončete a znovu otevřete.</li>
@@ -196,11 +197,38 @@ ORDER BY day, minutes DESC;
 <h2>S čím pomůže Screen Time History</h2>
 <p><a href="/">Screen Time History</a> je aplikace pro Mac, která s úplným přístupem k disku čte stejná data Času u obrazovky, takže nepotřebujete Terminál ani SQL. Uchovává každý den od instalace, včetně iPhonu při zapnuté volbě Sdílet mezi zařízeními, a exportuje denní časy jednotlivých aplikací za celou historii. Dny odstraněné Applem před instalací exportovat nedokáže.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Čas u obrazovky od Applu uchovává přibližně čtyři týdny. Screen Time History je aplikace pro Mac, která ukládá každý den od instalace, včetně iPhonu přes Sdílet mezi zařízeními. Můžete se vracet k týdnům, měsícům i rokům a data exportovat.</p>
-<p><a href="/"><b>O aplikaci</b></a> &middot; <a href="/download/latest">Stáhnout pro Mac</a> <small>(macOS 14 nebo novější)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: uchová váš Čas u obrazovky i po 4 týdnech od Applu &middot; <a href="/download/latest" data-dl><b>Stáhnout pro Mac</b></a> <small>(macOS 14 nebo novější)</small></p>
+<p id="pop" hidden data-send="Pošlete si to do Macu"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: uchová váš Čas u obrazovky i po 4 týdnech od Applu &middot; <a href="/download/latest" data-dl><b>Stáhnout pro Mac</b></a> <small>(macOS 14 nebo novější)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Související otázky</h2>
 <ul>

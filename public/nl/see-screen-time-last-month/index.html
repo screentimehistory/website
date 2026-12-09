@@ -153,6 +153,7 @@ nav.crumbs { font-size: small; }
 <h1>Je schermtijd van vorige maand bekijken</h1>
 <p><small>Bijgewerkt <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Tel de weken op, want er is geen maandweergave.</b> Schermtijd van Apple toont alleen dagen en weken en bewaart grofweg de laatste vier weken. Bedoel je met 'vorige maand' de afgelopen 30 dagen? Dan kun je die uit de weektotalen reconstrueren. Bedoel je een kalendermaand die meer dan een paar weken geleden eindigde? Dan is het eerste deel van die maand waarschijnlijk al verwijderd.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: bewaart je Schermtijd langer dan de 4 weken van Apple &middot; <a href="/download/latest" data-dl><b>Download voor Mac</b></a> <small>(macOS 14 of nieuwer)</small></p>
 <h2>De schermtijd van vorige maand optellen op je iPhone</h2>
 <ol>
 <li>Open <b>Instellingen</b> en tik op <b>Schermtijd</b>.</li>
@@ -187,11 +188,38 @@ nav.crumbs { font-size: small; }
 <h2>Wat heb je aan Screen Time History?</h2>
 <p><a href="/">Screen Time History</a> is een Mac-app die vanaf de installatie elke dag aan Schermtijdgegevens bewaart en maandtotalen en daggemiddelden direct toont, met de verandering ten opzichte van de vorige maand en de meestgebruikte apps van die maand. Als Deel op alle apparaten aanstaat, verschijnen iPhone en Mac naast elkaar. Een maand die Apple vóór de installatie al had verwijderd, kan de app niet aanvullen.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Schermtijd van Apple bewaart ongeveer vier weken. Screen Time History is een Mac-app die vanaf de installatie elke dag bewaart, ook van je iPhone via Deel op alle apparaten. Zo kun je per week, maand en jaar terugkijken en je gegevens exporteren.</p>
-<p><a href="/"><b>Over de app</b></a> &middot; <a href="/download/latest">Download voor Mac</a> <small>(macOS 14 of nieuwer)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: bewaart je Schermtijd langer dan de 4 weken van Apple &middot; <a href="/download/latest" data-dl><b>Download voor Mac</b></a> <small>(macOS 14 of nieuwer)</small></p>
+<p id="pop" hidden data-send="Stuur het naar je Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: bewaart je Schermtijd langer dan de 4 weken van Apple &middot; <a href="/download/latest" data-dl><b>Download voor Mac</b></a> <small>(macOS 14 of nieuwer)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Gerelateerde vragen</h2>
 <ul>

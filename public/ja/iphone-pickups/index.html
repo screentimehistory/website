@@ -212,17 +212,18 @@ nav.crumbs { font-size: small; }
 <p><a href="/">Screen Time History</a> は、インストールした日からスクリーンタイムを毎日保存するMacアプリです。持ち上げ/再開や、そのあと最初に使ったアプリも残るので、何ヶ月かけて回数が減っているかを確認できます。「デバイス間で共有」がオンならiPhoneも対象です。インストール前の持ち上げ/再開は取り戻せません。</p>
 </article>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
-<p id="pop" hidden><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small><button type="button" aria-label="Close">&times;</button></p>
+<p id="pop" hidden data-send="Macに送る"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small><button type="button" aria-label="Close">&times;</button></p>
 <script>
 (function () {
   var pop = document.getElementById('pop');
   if (!pop) return;
   try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
   var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
-  if (mobile && document.documentElement.lang === 'en') {
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
     var link = 'https://screentimehistory.com/?ref=send-to-mac';
     document.querySelectorAll('a[data-dl]').forEach(function (a) {
-      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
       a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
       a.addEventListener('click', function (e) {
         if (!navigator.share) return;

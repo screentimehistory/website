@@ -146,6 +146,7 @@ nav.crumbs { font-size: small; }
 <h1>Skärmtid visar inga data på iPhone eller Mac – så löser du det</h1>
 <p><small>Uppdaterad <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Börja med att kontrollera att App- och webbplatsaktivitet är aktiverat.</b> Om funktionen är avstängd registrerar Skärmtid ingenting och rapporten förblir tom. Är den på men rapporten ändå tom är vanliga orsaker att fel enhet valts på Mac, att en nylig nollställning gjort att det ännu finns lite data eller att ett rapporteringsfel kan lösas med omstart eller uppdatering. Att dagar äldre än ungefär fyra veckor saknas är normalt. Apple raderar dem.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: sparar din Skärmtid längre än Apples 4 veckor &middot; <a href="/download/latest" data-dl><b>Hämta för Mac</b></a> <small>(macOS 14 eller senare)</small></p>
 <h2>Åtgärda en tom skärmtidsrapport</h2>
 <ol>
 <li>Öppna <b>Inställningar</b> &gt; <b>Skärmtid</b> (på Mac: <b>Systeminställningar</b> &gt; <b>Skärmtid</b>).</li>
@@ -172,11 +173,38 @@ nav.crumbs { font-size: small; }
 <h2>När Screen Time History är till hjälp</h2>
 <p><a href="/">Screen Time History</a> läser de skärmtidsdata som din Mac redan registrerar och kan därför inte laga en rapport som Apple inte registrerar något till. När Skärmtid fungerar igen sparar appen varje dag på din Mac, och din iPhones dagar när Dela mellan enheter är aktiverat. En senare tom eller nollställd rapport tar då inte din tidigare användning med sig.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apples Skärmtid sparar ungefär fyra veckor. Screen Time History är en Mac-app som sparar varje dag från installationen, även för iPhone via Dela mellan enheter. Du kan gå tillbaka till tidigare veckor, månader och år och exportera uppgifterna.</p>
-<p><a href="/"><b>Om appen</b></a> &middot; <a href="/download/latest">Hämta för Mac</a> <small>(macOS 14 eller senare)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: sparar din Skärmtid längre än Apples 4 veckor &middot; <a href="/download/latest" data-dl><b>Hämta för Mac</b></a> <small>(macOS 14 eller senare)</small></p>
+<p id="pop" hidden data-send="Skicka till din Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: sparar din Skärmtid längre än Apples 4 veckor &middot; <a href="/download/latest" data-dl><b>Hämta för Mac</b></a> <small>(macOS 14 eller senare)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Relaterade frågor</h2>
 <ul>

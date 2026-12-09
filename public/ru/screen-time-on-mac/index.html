@@ -143,6 +143,7 @@ nav.crumbs { font-size: small; }
 <h1>Как включить и посмотреть Экранное время на Mac</h1>
 <p><small>Обновлено <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Откройте меню Apple &gt; Системные настройки &gt; Экранное время, затем нажмите «Активность приложений и сайтов».</b> Если учет еще не включен, включите его соответствующей кнопкой: Mac начнет записывать использование приложений и сайтов. Чтобы видеть на Mac также iPhone или iPad, включите <b>Учет на всех устройствах</b> на каждом устройстве с одним и тем же Аккаунтом Apple. Как и на iPhone, Mac показывает лишь примерно последние четыре недели.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: сохраняет Экранное время дольше 4 недель Apple &middot; <a href="/download/latest" data-dl><b>Скачать для Mac</b></a> <small>(macOS 14 или новее)</small></p>
 <h2>Как включить Экранное время на Mac</h2>
 <ol>
 <li>Выберите <b>меню Apple</b> &gt; <b>Системные настройки</b> и нажмите <b>Экранное время</b> в боковом меню. Возможно, потребуется прокрутить меню вниз.</li>
@@ -175,11 +176,38 @@ nav.crumbs { font-size: small; }
 <h2>Чем поможет Screen Time History</h2>
 <p><a href="/">Screen Time History</a> — приложение для Mac с macOS 14 или новее. Оно читает те же данные, которые показывают Системные настройки, и сохраняет каждый день начиная с установки. При включенном «Учете на всех устройствах» оно учитывает iPhone и показывает его рядом с Mac, с итогами за день, неделю, месяц и год. Оно не задает ограничения и не заменяет управление Apple.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Экранное время Apple хранит данные примерно за четыре недели. Screen Time History — приложение для Mac, которое сохраняет каждый день начиная с установки, в том числе данные iPhone через «Учет на всех устройствах». Можно просматривать недели, месяцы и годы и выгружать данные.</p>
-<p><a href="/"><b>О приложении</b></a> &middot; <a href="/download/latest">Скачать для Mac</a> <small>(macOS 14 или новее)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: сохраняет Экранное время дольше 4 недель Apple &middot; <a href="/download/latest" data-dl><b>Скачать для Mac</b></a> <small>(macOS 14 или новее)</small></p>
+<p id="pop" hidden data-send="Отправить на Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: сохраняет Экранное время дольше 4 недель Apple &middot; <a href="/download/latest" data-dl><b>Скачать для Mac</b></a> <small>(macOS 14 или новее)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Похожие вопросы</h2>
 <ul>

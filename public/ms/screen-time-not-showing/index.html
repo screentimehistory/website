@@ -146,6 +146,7 @@ nav.crumbs { font-size: small; }
 <h1>Masa Skrin tidak memaparkan data pada iPhone atau Mac?</h1>
 <p><small>Dikemas kini <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Mula dengan memastikan Aktiviti App &amp; Tapak Web diaktifkan.</b> Jika tidak, Masa Skrin tidak merekodkan apa-apa dan laporan kekal kosong. Jika sudah aktif tetapi laporan masih kosong, punca biasa ialah peranti yang salah dipilih (pada Mac), penetapan semula baru-baru ini yang menyebabkan data masih sedikit, atau gangguan laporan yang boleh diselesaikan dengan memulakan semula peranti atau mengemas kini perisian. Hari yang lebih lama daripada kira-kira empat minggu memang lazimnya tiada: Apple memadamkannya.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: menyimpan Masa Skrin anda melebihi 4 minggu Apple &middot; <a href="/download/latest" data-dl><b>Muat turun untuk Mac</b></a> <small>(macOS 14 atau lebih baharu)</small></p>
 <h2>Mengatasi laporan Masa Skrin yang kosong</h2>
 <ol>
 <li>Buka <b>Seting</b> &gt; <b>Masa Skrin</b> (pada Mac: <b>Seting Sistem</b> &gt; <b>Masa Skrin</b>).</li>
@@ -172,11 +173,38 @@ nav.crumbs { font-size: small; }
 <h2>Bagaimana Screen Time History membantu</h2>
 <p><a href="/">Screen Time History</a> membaca data Masa Skrin yang sudah direkodkan Mac, jadi ia tidak boleh membaiki laporan yang tidak direkodkan Apple. Setelah Masa Skrin berfungsi semula, ia menyimpan setiap hari pada Mac dan hari iPhone apabila Kongsi Merentas Peranti diaktifkan, supaya laporan yang kosong atau diset semula kemudian tidak menyebabkan penggunaan terdahulu anda turut hilang.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Masa Skrin Apple menyimpan data kira-kira empat minggu. Screen Time History ialah app Mac yang menyimpan setiap hari sejak dipasang, termasuk iPhone melalui Kongsi Merentas Peranti. Anda boleh menyemak minggu, bulan dan tahun terdahulu serta mengeksport datanya.</p>
-<p><a href="/"><b>Tentang app ini</b></a> &middot; <a href="/download/latest">Muat turun untuk Mac</a> <small>(macOS 14 atau lebih baharu)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: menyimpan Masa Skrin anda melebihi 4 minggu Apple &middot; <a href="/download/latest" data-dl><b>Muat turun untuk Mac</b></a> <small>(macOS 14 atau lebih baharu)</small></p>
+<p id="pop" hidden data-send="Hantar ke Mac anda"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: menyimpan Masa Skrin anda melebihi 4 minggu Apple &middot; <a href="/download/latest" data-dl><b>Muat turun untuk Mac</b></a> <small>(macOS 14 atau lebih baharu)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Soalan berkaitan</h2>
 <ul>

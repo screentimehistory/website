@@ -175,6 +175,7 @@ nav.crumbs { font-size: small; }
 <h1>Poți vedea timpul de utilizare de acum câteva luni?</h1>
 <p><small>Actualizat <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Nu poți, cel puțin nu în Timp de utilizare de la Apple.</b> iPhone-ul, iPad-ul și Mac-ul păstrează aproximativ ultimele patru săptămâni de utilizare, iar zilele mai vechi sunt șterse automat. Nu există o configurare, o opțiune iCloud sau un meniu ascuns care să readucă datele de acum câteva luni. Poți verifica până unde mai ajunge dispozitivul tău, poți căuta înregistrări făcute de tine și poți începe să păstrezi un istoric de azi.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: păstrează Timpul de utilizare după cele 4 săptămâni ale Apple &middot; <a href="/download/latest" data-dl><b>Descarcă pentru Mac</b></a> <small>(macOS 14 sau o versiune ulterioară)</small></p>
 <h2>Verifică cele mai vechi date pe care încă le ai</h2>
 <h3>Pe iPhone sau iPad</h3>
 <ol>
@@ -215,11 +216,38 @@ nav.crumbs { font-size: small; }
 <h2>Cum te ajută Screen Time History</h2>
 <p><a href="/">Screen Time History</a> nu poate recupera lunile șterse deja de Apple; istoricul ei începe în ziua instalării. De atunci, aplicația pentru Mac păstrează fiecare zi din Timp de utilizare, inclusiv iPhone-ul când Partajare între dispozitive este activată. Astfel, peste câteva luni vei putea deschide oricare dintre acele luni și vei vedea totaluri, medii zilnice și timp pe aplicații.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Funcția Timp de utilizare de la Apple păstrează aproximativ patru săptămâni. Screen Time History este o aplicație pentru Mac care păstrează fiecare zi de la instalare, inclusiv datele iPhone-ului prin Partajare între dispozitive. Poți consulta istoricul pe săptămâni, luni și ani și poți exporta datele.</p>
-<p><a href="/"><b>Despre aplicație</b></a> &middot; <a href="/download/latest">Descarcă pentru Mac</a> <small>(macOS 14 sau o versiune ulterioară)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: păstrează Timpul de utilizare după cele 4 săptămâni ale Apple &middot; <a href="/download/latest" data-dl><b>Descarcă pentru Mac</b></a> <small>(macOS 14 sau o versiune ulterioară)</small></p>
+<p id="pop" hidden data-send="Trimite-l pe Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: păstrează Timpul de utilizare după cele 4 săptămâni ale Apple &middot; <a href="/download/latest" data-dl><b>Descarcă pentru Mac</b></a> <small>(macOS 14 sau o versiune ulterioară)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Întrebări similare</h2>
 <ul>

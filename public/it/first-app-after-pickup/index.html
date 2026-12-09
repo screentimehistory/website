@@ -167,6 +167,7 @@ nav.crumbs { font-size: small; }
 <h1>Cosa significa la prima app usata dopo un’attivazione schermo</h1>
 <p><small>Aggiornato <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>È l’elenco delle app che hai aperto per prime quando hai ripreso il dispositivo, con il numero di volte in cui ciascuna è stata la prima.</b> Se Messaggi indica 25, significa che in 25 attivazioni Messaggi è stata la prima app usata. L’elenco si trova in <b>Impostazioni &gt; Tempo di utilizzo &gt; Media giornaliera</b> (su iOS 26 e precedenti: <b>Visualizza attività su app e siti web</b>), subito sotto il grafico <b>Attivazioni schermo</b>, per un giorno o una settimana.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserva il tuo Tempo di utilizzo oltre le 4 settimane di Apple &middot; <a href="/download/latest" data-dl><b>Scarica per Mac</b></a> <small>(macOS 14 o successivo)</small></p>
 <h2>Dove trovarlo</h2>
 <h3>Su iPhone o iPad</h3>
 <ol>
@@ -209,11 +210,38 @@ nav.crumbs { font-size: small; }
 <h2>Quando è utile Screen Time History</h2>
 <p><a href="/">Screen Time History</a> è un’app per Mac che conserva ogni giorno di Tempo di utilizzo a partire dall’installazione, comprese le attivazioni e la prima app usata dopo ciascuna. Puoi così confrontare questo elenco tra mesi, anziché solo tra le ultime settimane. Include l’iPhone quando Condividi sui dispositivi è attivo e la cronologia inizia il giorno dell’installazione.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Tempo di utilizzo di Apple conserva circa quattro settimane. Screen Time History è un’app per Mac che conserva ogni giorno a partire dall’installazione, anche per iPhone grazie a Condividi sui dispositivi. Puoi così consultare settimane, mesi e anni precedenti ed esportare i dati.</p>
-<p><a href="/"><b>Scopri l’app</b></a> &middot; <a href="/download/latest">Scarica per Mac</a> <small>(macOS 14 o successivo)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserva il tuo Tempo di utilizzo oltre le 4 settimane di Apple &middot; <a href="/download/latest" data-dl><b>Scarica per Mac</b></a> <small>(macOS 14 o successivo)</small></p>
+<p id="pop" hidden data-send="Invialo al tuo Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: conserva il tuo Tempo di utilizzo oltre le 4 settimane di Apple &middot; <a href="/download/latest" data-dl><b>Scarica per Mac</b></a> <small>(macOS 14 o successivo)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Domande correlate</h2>
 <ul>

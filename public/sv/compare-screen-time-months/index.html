@@ -143,6 +143,7 @@ nav.crumbs { font-size: small; }
 <h1>Jämföra skärmtid mellan månader</h1>
 <p><small>Uppdaterad <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Det går inte i Apples Skärmtid.</b> Den enda inbyggda jämförelsen är procentsatsen överst i vyn <b>Vecka</b>, som jämför den här veckans dagliga genomsnitt med förra veckans. Eftersom Apple bara sparar ungefär fyra veckor är förra månaden oftast delvis eller helt borta. För att jämföra månader behöver du själv spara varje månads dagliga genomsnitt.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: sparar din Skärmtid längre än Apples 4 veckor &middot; <a href="/download/latest" data-dl><b>Hämta för Mac</b></a> <small>(macOS 14 eller senare)</small></p>
 <h2>Så börjar du jämföra månad för månad</h2>
 <ol>
 <li>Skapa en anteckning eller ett kalkylblad med kolumner för veckans startdatum, veckans totala tid och dagligt genomsnitt.</li>
@@ -175,11 +176,38 @@ nav.crumbs { font-size: small; }
 <h2>När Screen Time History är till hjälp</h2>
 <p><a href="/">Screen Time History</a> är en Mac-app som sparar varje dags skärmtid från installationen och visar månadssummor och dagliga genomsnitt med förändringen från föregående månad, samt tid per app och kategori. Det gäller Mac och, med Dela mellan enheter aktiverat, även iPhone. Du slipper anteckna själv, men kan bara jämföra månader från installationsdagen och framåt.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apples Skärmtid sparar ungefär fyra veckor. Screen Time History är en Mac-app som sparar varje dag från installationen, även för iPhone via Dela mellan enheter. Du kan gå tillbaka till tidigare veckor, månader och år och exportera uppgifterna.</p>
-<p><a href="/"><b>Om appen</b></a> &middot; <a href="/download/latest">Hämta för Mac</a> <small>(macOS 14 eller senare)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: sparar din Skärmtid längre än Apples 4 veckor &middot; <a href="/download/latest" data-dl><b>Hämta för Mac</b></a> <small>(macOS 14 eller senare)</small></p>
+<p id="pop" hidden data-send="Skicka till din Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: sparar din Skärmtid längre än Apples 4 veckor &middot; <a href="/download/latest" data-dl><b>Hämta för Mac</b></a> <small>(macOS 14 eller senare)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Relaterade frågor</h2>
 <ul>

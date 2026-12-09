@@ -166,6 +166,7 @@ nav.crumbs { font-size: small; }
 <h1>Vì sao Thời gian sử dụng bị sai, quá cao hoặc quá thấp?</h1>
 <p><small>Cập nhật <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Thường là hệ thống đang tính những gì bạn không ngờ tới, chứ không tự tạo số liệu.</b> Các nguyên nhân phổ biến nhất: báo cáo gộp mọi thiết bị do bật Chia sẻ trên các thiết bị; ứng dụng vẫn trên màn hình khi bạn không nhìn (video, bản đồ, màn hình không bao giờ tự khóa); hoặc hoạt động bị xếp sang ngày khác sau khi đổi múi giờ hay đồng hồ. Đôi khi đây thực sự là lỗi, thường sau bản cập nhật, khiến một ứng dụng hoặc mục “Khác” liên tục cộng thời gian; khởi động lại và cập nhật phần mềm thường xử lý được.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: lưu Thời gian sử dụng lâu hơn 4 tuần của Apple &middot; <a href="/download/latest" data-dl><b>Tải về cho Mac</b></a> <small>(macOS 14 trở lên)</small></p>
 <h2>Kiểm tra số liệu đến từ đâu</h2>
 <ol>
 <li>Mở <b>Cài đặt</b> &gt; <b>Thời gian sử dụng</b> &gt; <b>Trung bình hàng ngày</b> (trên iOS 26 trở về trước: <b>Xem Hoạt động ứng dụng &amp; web</b>).</li>
@@ -197,11 +198,38 @@ nav.crumbs { font-size: small; }
 <h2>Screen Time History giúp được gì?</h2>
 <p><a href="/">Screen Time History</a> hiển thị cùng dữ liệu Apple ghi lại nên không sửa được ngày tính sai. Nhưng ứng dụng giúp nhận ra ngày bất thường dễ hơn: bản đồ nhiệt theo khung giờ cho thấy hoạt động ban đêm hoặc các giờ lạ, và bạn có thể xem iPhone cạnh Mac để biết tổng thời gian đến từ máy nào. Lịch sử được lưu từ ngày bạn cài đặt.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Thời gian sử dụng của Apple chỉ lưu khoảng bốn tuần. Screen Time History là ứng dụng Mac lưu dữ liệu từng ngày kể từ khi cài đặt, bao gồm cả iPhone qua Chia sẻ trên các thiết bị, để bạn xem lại theo tuần, tháng, năm và xuất dữ liệu.</p>
-<p><a href="/"><b>Về ứng dụng</b></a> &middot; <a href="/download/latest">Tải về cho Mac</a> <small>(macOS 14 trở lên)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: lưu Thời gian sử dụng lâu hơn 4 tuần của Apple &middot; <a href="/download/latest" data-dl><b>Tải về cho Mac</b></a> <small>(macOS 14 trở lên)</small></p>
+<p id="pop" hidden data-send="Gửi sang máy Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: lưu Thời gian sử dụng lâu hơn 4 tuần của Apple &middot; <a href="/download/latest" data-dl><b>Tải về cho Mac</b></a> <small>(macOS 14 trở lên)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Câu hỏi liên quan</h2>
 <ul>

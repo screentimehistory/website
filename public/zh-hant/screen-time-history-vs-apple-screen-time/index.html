@@ -175,6 +175,7 @@ nav.crumbs { font-size: small; }
 <h1>Screen Time History 與 Apple 螢幕使用時間有什麼不同？</h1>
 <p><small>更新日期 <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>用途不同，而且可以一起使用。</b> Apple 的螢幕使用時間會測量使用情況，也能進行控制：「使用時限」與「螢幕使用時間排程」（iOS 26 或更早版本為「App 限制」與「停用時間」）、通訊限制及分級保護控制，但只顯示最近約四週。Screen Time History 是讀取並保存相同資料的 Mac App，讓你日後回顧幾個月或幾年的紀錄；它本身沒有控制功能。多數使用者會繼續開啟 Apple 的螢幕使用時間，因為 Screen Time History 依賴它運作。</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: 保存超過 Apple 4 週期限的螢幕使用時間 &middot; <a href="/download/latest" data-dl><b>下載 Mac 版</b></a> <small>(需要 macOS 14 或以上版本)</small></p>
 <h2>功能比較</h2>
 <table>
 <tr><th></th><th>Apple 螢幕使用時間</th><th>Screen Time History</th></tr>
@@ -217,11 +218,38 @@ nav.crumbs { font-size: small; }
 <h2>Screen Time History 能幫上什麼忙？</h2>
 <p>如果你想了解過去，例如上個月、去年，或習慣隨時間的變化，<a href="/">Screen Time History</a> 能從安裝當天起，補上 Apple 四週範圍以外的空缺。如果你想限制或封鎖使用，它就幫不上忙；Apple 的螢幕使用時間才是適合的工具。</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apple 的螢幕使用時間只保留約四週。Screen Time History 是一款 Mac App，從安裝當天起保存每天的紀錄；開啟「在所有裝置上共享」後，也能保存 iPhone 的資料，讓你依週、月、年回顧並匯出。</p>
-<p><a href="/"><b>關於這款 App</b></a> &middot; <a href="/download/latest">下載 Mac 版</a> <small>(需要 macOS 14 或以上版本)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: 保存超過 Apple 4 週期限的螢幕使用時間 &middot; <a href="/download/latest" data-dl><b>下載 Mac 版</b></a> <small>(需要 macOS 14 或以上版本)</small></p>
+<p id="pop" hidden data-send="傳送到你的 Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: 保存超過 Apple 4 週期限的螢幕使用時間 &middot; <a href="/download/latest" data-dl><b>下載 Mac 版</b></a> <small>(需要 macOS 14 或以上版本)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>相關問題</h2>
 <ul>

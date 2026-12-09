@@ -152,6 +152,7 @@ nav.crumbs { font-size: small; }
 <h1>แชร์ทุกอุปกรณ์ของเวลาหน้าจอไม่ทำงาน แก้อย่างไร</h1>
 <p><small>อัปเดต <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>ตรวจสองอย่างก่อน คือบัญชี Apple เดียวกัน และเปิดสวิตช์ทุกเครื่อง</b> แชร์ทุกอุปกรณ์รวมเฉพาะเครื่องที่ลงชื่อเข้าใช้ด้วยบัญชี Apple เดียวกัน และ Apple ระบุว่าต้องเปิดตัวเลือกนี้แยกในทุกอุปกรณ์ที่ต้องการรวม หากถูกทั้งสองอย่าง ปัญหามักเป็นเวลา ข้อมูลการใช้ซิงค์ผ่าน iCloud และอาจช้าหลายชั่วโมง โดยเฉพาะเมื่อเครื่องพักอยู่ ออฟไลน์ หรือใช้โหมดพลังงานต่ำ</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: เก็บเวลาหน้าจอไว้ได้นานกว่า 4 สัปดาห์ของ Apple &middot; <a href="/download/latest" data-dl><b>ดาวน์โหลดสำหรับ Mac</b></a> <small>(macOS 14 หรือใหม่กว่า)</small></p>
 <h2>ตั้งค่าแชร์ทุกอุปกรณ์ให้ถูกต้อง</h2>
 <ol>
 <li>บน iPhone เปิด <b>การตั้งค่า</b> แล้วแตะชื่อของคุณด้านบน ดูอีเมลบัญชี Apple</li>
@@ -185,11 +186,38 @@ nav.crumbs { font-size: small; }
 <h2>Screen Time History ช่วยตรงไหน</h2>
 <p><a href="/">Screen Time History</a> ต้องอาศัยแชร์ทุกอุปกรณ์เพื่อรวม iPhone โดยอ่านการใช้ iPhone ที่ซิงค์ถึง Mac แล้ว จึงต้องแก้การซิงค์ให้ทำงานก่อน เมื่อทำงาน แอปจะเก็บทุกวันที่ซิงค์มา แสดง iPhone กับ Mac คู่กันตั้งแต่วันที่ติดตั้ง แทนที่จะสูญเสียข้อมูลหลังประมาณสี่สัปดาห์</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">เวลาหน้าจอของ Apple เก็บข้อมูลไว้ประมาณสี่สัปดาห์ Screen Time History เป็นแอป Mac ที่เก็บข้อมูลทุกวันตั้งแต่วันที่ติดตั้ง รวมถึง iPhone ผ่านแชร์ทุกอุปกรณ์ จึงดูย้อนหลังเป็นสัปดาห์ เดือน และปี รวมทั้งส่งออกข้อมูลได้</p>
-<p><a href="/"><b>เกี่ยวกับแอป</b></a> &middot; <a href="/download/latest">ดาวน์โหลดสำหรับ Mac</a> <small>(macOS 14 หรือใหม่กว่า)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: เก็บเวลาหน้าจอไว้ได้นานกว่า 4 สัปดาห์ของ Apple &middot; <a href="/download/latest" data-dl><b>ดาวน์โหลดสำหรับ Mac</b></a> <small>(macOS 14 หรือใหม่กว่า)</small></p>
+<p id="pop" hidden data-send="ส่งไปที่ Mac ของคุณ"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: เก็บเวลาหน้าจอไว้ได้นานกว่า 4 สัปดาห์ของ Apple &middot; <a href="/download/latest" data-dl><b>ดาวน์โหลดสำหรับ Mac</b></a> <small>(macOS 14 หรือใหม่กว่า)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>คำถามที่เกี่ยวข้อง</h2>
 <ul>

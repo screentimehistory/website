@@ -153,6 +153,7 @@ nav.crumbs { font-size: small; }
 <h1>지난달 스크린타임 확인하는 방법</h1>
 <p><small>최종 업데이트 <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>월 보기가 없으므로 주별 수치를 더해야 합니다.</b> Apple 스크린 타임은 일별·주별만 보여 주고 최근 약 4주를 보관합니다. ‘지난 한 달’이 최근 30일이라는 뜻이라면 주별 합계로 다시 계산할 수 있습니다. 몇 주 전에 끝난 달력상의 지난달을 뜻한다면 그 달 앞부분은 이미 삭제됐을 가능성이 큽니다.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Apple의 4주가 지나도 스크린 타임을 보관합니다 &middot; <a href="/download/latest" data-dl><b>Mac용 다운로드</b></a> <small>(macOS 14 이상 필요)</small></p>
 <h2>아이폰에서 지난달 합산하기</h2>
 <ol>
 <li><b>설정</b>을 열고 <b>스크린 타임</b>을 탭합니다.</li>
@@ -187,11 +188,38 @@ nav.crumbs { font-size: small; }
 <h2>Screen Time History가 도움이 되는 경우</h2>
 <p>Mac 앱 <a href="/">Screen Time History</a>는 설치한 날부터 매일의 데이터를 보관하고, 월간 합계와 일일 평균, 지난달 대비 변화, 그달의 가장 많이 사용한 앱을 바로 보여 줍니다. 모든 기기에서 공유를 켜면 아이폰과 Mac이 나란히 표시됩니다. 설치 전에 Apple이 삭제한 달은 채울 수 없습니다.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Apple 스크린 타임은 약 4주 동안의 기록만 보관합니다. Mac 앱 Screen Time History는 설치한 날부터 매일의 기록을 저장합니다. 모든 기기에서 공유를 켜면 아이폰도 포함되어 주별·월별·연도별로 확인하고 내보낼 수 있습니다.</p>
-<p><a href="/"><b>앱 알아보기</b></a> &middot; <a href="/download/latest">Mac용 다운로드</a> <small>(macOS 14 이상 필요)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Apple의 4주가 지나도 스크린 타임을 보관합니다 &middot; <a href="/download/latest" data-dl><b>Mac용 다운로드</b></a> <small>(macOS 14 이상 필요)</small></p>
+<p id="pop" hidden data-send="Mac으로 보내기"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Apple의 4주가 지나도 스크린 타임을 보관합니다 &middot; <a href="/download/latest" data-dl><b>Mac용 다운로드</b></a> <small>(macOS 14 이상 필요)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>관련 질문</h2>
 <ul>

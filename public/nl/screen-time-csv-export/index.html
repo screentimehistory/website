@@ -153,6 +153,7 @@ nav.crumbs { font-size: small; }
 <h1>Kun je Schermtijd exporteren als CSV?</h1>
 <p><small>Bijgewerkt <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Niet vanuit Schermtijd van Apple; dat heeft geen CSV-export of andere exportfunctie.</b> Op een Mac kun je zelf een CSV maken door de systeemdatabase <code>knowledgeC.db</code> te bevragen met het ingebouwde programma <code>sqlite3</code>, nadat je Terminal Volledige schijftoegang hebt gegeven. Dat levert alleen de laatste vier weken of daaromtrent op en de cijfers komen mogelijk niet precies overeen met het rapport van Apple. Zonder Mac kun je alleen de cijfers uit schermafbeeldingen in een spreadsheet overtypen.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: bewaart je Schermtijd langer dan de 4 weken van Apple &middot; <a href="/download/latest" data-dl><b>Download voor Mac</b></a> <small>(macOS 14 of nieuwer)</small></p>
 <h2>Een CSV maken uit knowledgeC.db op de Mac</h2>
 <ol>
 <li>Open <b>Apple-menu &gt; Systeeminstellingen &gt; Privacy en beveiliging &gt; Volledige schijftoegang</b>, zet de toegang aan voor <b>Terminal</b> (voeg het met de knop <b>+</b> toe als het niet in de lijst staat) en sluit Terminal af en open het opnieuw.</li>
@@ -196,11 +197,38 @@ ORDER BY day, minutes DESC;
 <h2>Wat heb je aan Screen Time History?</h2>
 <p><a href="/">Screen Time History</a> is een Mac-app die dezelfde Schermtijdgegevens uitleest met Volledige schijftoegang. Je hebt dus geen Terminal of SQL nodig. De app bewaart vanaf de installatie elke dag, ook van je iPhone als Deel op alle apparaten aanstaat, en exporteert de dagelijkse gebruiksduur per app voor de hele geschiedenis. Dagen die Apple vóór de installatie al heeft verwijderd, kan de app niet exporteren.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Schermtijd van Apple bewaart ongeveer vier weken. Screen Time History is een Mac-app die vanaf de installatie elke dag bewaart, ook van je iPhone via Deel op alle apparaten. Zo kun je per week, maand en jaar terugkijken en je gegevens exporteren.</p>
-<p><a href="/"><b>Over de app</b></a> &middot; <a href="/download/latest">Download voor Mac</a> <small>(macOS 14 of nieuwer)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: bewaart je Schermtijd langer dan de 4 weken van Apple &middot; <a href="/download/latest" data-dl><b>Download voor Mac</b></a> <small>(macOS 14 of nieuwer)</small></p>
+<p id="pop" hidden data-send="Stuur het naar je Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: bewaart je Schermtijd langer dan de 4 weken van Apple &middot; <a href="/download/latest" data-dl><b>Download voor Mac</b></a> <small>(macOS 14 of nieuwer)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Gerelateerde vragen</h2>
 <ul>

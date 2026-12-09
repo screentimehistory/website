@@ -175,6 +175,7 @@ nav.crumbs { font-size: small; }
 <h1>knowledgeC.db dan Masa Skrin pada Mac, diterangkan</h1>
 <p><small>Dikemas kini <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>knowledgeC.db ialah pangkalan data SQLite tempat macOS merekodkan aktiviti seperti app yang sedang digunakan dan waktunya.</b> Salinan bagi setiap pengguna berada di <code>~/Library/Application Support/Knowledge/knowledgeC.db</code>, dan ia ialah salah satu sumber data Masa Skrin. Anda boleh membacanya menggunakan alat terbina dalam <code>sqlite3</code> setelah Terminal mendapat Akses Cakera Penuh, sebaik-baiknya pada salinan. Ia tidak didokumentasikan, meliputi kira-kira empat minggu yang sama seperti laporan Masa Skrin, dan pada versi macOS terkini, banyak data penggunaan telah berpindah ke stor baharu bernama Biome.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: menyimpan Masa Skrin anda melebihi 4 minggu Apple &middot; <a href="/download/latest" data-dl><b>Muat turun untuk Mac</b></a> <small>(macOS 14 atau lebih baharu)</small></p>
 <h2>Lokasi dan kandungannya</h2>
 <p>Fail ini berada dalam Library pengguna anda, bersebelahan fail iringan yang berakhir dengan <code>-wal</code> dan <code>-shm</code>, yang menyimpan penulisan terkini. Jadual utamanya ialah <code>ZOBJECT</code>. Setiap baris ialah peristiwa dengan masa mula, masa tamat dan nama “strim” yang menunjukkan jenis peristiwa itu. Yang berkaitan dengan Masa Skrin:</p>
 <ul>
@@ -214,11 +215,38 @@ nav.crumbs { font-size: small; }
 <h2>Bagaimana Screen Time History membantu</h2>
 <p><a href="/">Screen Time History</a> ialah app Mac yang membaca data Masa Skrin dengan Akses Cakera Penuh, jadi anda tidak perlu menulis pertanyaan atau mengikuti perubahan format sendiri. Ia menyimpan setiap hari sejak dipasang, termasuk iPhone apabila Kongsi Merentas Peranti diaktifkan, dan tidak boleh mengembalikan hari yang sudah dibuang oleh sistem.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Masa Skrin Apple menyimpan data kira-kira empat minggu. Screen Time History ialah app Mac yang menyimpan setiap hari sejak dipasang, termasuk iPhone melalui Kongsi Merentas Peranti. Anda boleh menyemak minggu, bulan dan tahun terdahulu serta mengeksport datanya.</p>
-<p><a href="/"><b>Tentang app ini</b></a> &middot; <a href="/download/latest">Muat turun untuk Mac</a> <small>(macOS 14 atau lebih baharu)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: menyimpan Masa Skrin anda melebihi 4 minggu Apple &middot; <a href="/download/latest" data-dl><b>Muat turun untuk Mac</b></a> <small>(macOS 14 atau lebih baharu)</small></p>
+<p id="pop" hidden data-send="Hantar ke Mac anda"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: menyimpan Masa Skrin anda melebihi 4 minggu Apple &middot; <a href="/download/latest" data-dl><b>Muat turun untuk Mac</b></a> <small>(macOS 14 atau lebih baharu)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Soalan berkaitan</h2>
 <ul>

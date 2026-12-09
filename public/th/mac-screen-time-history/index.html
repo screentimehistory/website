@@ -167,6 +167,7 @@ nav.crumbs { font-size: small; }
 <h1>วิธีดูประวัติเวลาหน้าจอย้อนหลังบน Mac</h1>
 <p><small>อัปเดต <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>เปิด การตั้งค่าระบบ &gt; เวลาหน้าจอ &gt; กิจกรรมบนแอปและเว็บไซต์ แล้วย้อนกลับด้วยลูกศรหรือเมนูวันที่ที่แสดงขึ้น</b> ดูได้ทั้งรายวันและรายสัปดาห์ สำหรับ Mac เครื่องเดียวหรือทุกอุปกรณ์ ประวัติย้อนหลังได้เพียงประมาณสี่สัปดาห์ macOS จะลบวันที่เก่ากว่านั้น และไม่มีการตั้งค่า การส่งออก หรือสำเนา iCloud ที่เก็บไว้นานกว่านี้</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: เก็บเวลาหน้าจอไว้ได้นานกว่า 4 สัปดาห์ของ Apple &middot; <a href="/download/latest" data-dl><b>ดาวน์โหลดสำหรับ Mac</b></a> <small>(macOS 14 หรือใหม่กว่า)</small></p>
 <h2>ดูวันและสัปดาห์ก่อนหน้าบน Mac</h2>
 <ol>
 <li>เลือก <b>เมนู Apple</b> &gt; <b>การตั้งค่าระบบ</b> แล้วคลิก <b>เวลาหน้าจอ</b> ในแถบด้านข้าง</li>
@@ -193,11 +194,38 @@ nav.crumbs { font-size: small; }
 <h2>Screen Time History ช่วยตรงไหน</h2>
 <p><a href="/">Screen Time History</a> เป็นแอป Mac ที่อ่านข้อมูลชุดเดียวกันนี้เมื่อคุณอนุญาตการเข้าถึงดิสก์แบบเต็ม และเก็บทุกวันตั้งแต่วันที่ติดตั้ง จึงมีมุมมองรายเดือนและรายปี ค่าเฉลี่ยต่อวัน เวลาแยกตามแอป และส่งออกประวัติทั้งหมดได้ เมื่อเปิดแชร์ทุกอุปกรณ์จะรวม iPhone ด้วย แต่กู้วันที่ macOS ลบไปก่อนติดตั้งไม่ได้</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">เวลาหน้าจอของ Apple เก็บข้อมูลไว้ประมาณสี่สัปดาห์ Screen Time History เป็นแอป Mac ที่เก็บข้อมูลทุกวันตั้งแต่วันที่ติดตั้ง รวมถึง iPhone ผ่านแชร์ทุกอุปกรณ์ จึงดูย้อนหลังเป็นสัปดาห์ เดือน และปี รวมทั้งส่งออกข้อมูลได้</p>
-<p><a href="/"><b>เกี่ยวกับแอป</b></a> &middot; <a href="/download/latest">ดาวน์โหลดสำหรับ Mac</a> <small>(macOS 14 หรือใหม่กว่า)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: เก็บเวลาหน้าจอไว้ได้นานกว่า 4 สัปดาห์ของ Apple &middot; <a href="/download/latest" data-dl><b>ดาวน์โหลดสำหรับ Mac</b></a> <small>(macOS 14 หรือใหม่กว่า)</small></p>
+<p id="pop" hidden data-send="ส่งไปที่ Mac ของคุณ"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: เก็บเวลาหน้าจอไว้ได้นานกว่า 4 สัปดาห์ของ Apple &middot; <a href="/download/latest" data-dl><b>ดาวน์โหลดสำหรับ Mac</b></a> <small>(macOS 14 หรือใหม่กว่า)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>คำถามที่เกี่ยวข้อง</h2>
 <ul>

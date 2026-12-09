@@ -167,6 +167,7 @@ nav.crumbs { font-size: small; }
 <h1>Jak sprawdzić łączny czas przed ekranem od początku?</h1>
 <p><small>Aktualizacja <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Czas przed ekranem nie ma sumy za cały okres używania.</b> Największa suma pokazywana przez Apple dotyczy jednego tygodnia, a raport sięga tylko około czterech tygodni wstecz. Całe użycie z poprzednich lat nigdy nie było przechowywane w dostępnym dla Ciebie miejscu. Możesz je oszacować ze średniej dziennej albo od dzisiaj prowadzić narastającą sumę, która z czasem będzie oparta na rzeczywistych danych.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: zachowuje Czas przed ekranem dłużej niż 4 tygodnie Apple &middot; <a href="/download/latest" data-dl><b>Pobierz na Maca</b></a> <small>(macOS 14 lub nowszy)</small></p>
 <h2>Znajdź dostępne liczby</h2>
 <ol>
 <li>Otwórz <b>Ustawienia</b> i stuknij w <b>Czas przed ekranem</b>.</li>
@@ -204,11 +205,38 @@ nav.crumbs { font-size: small; }
 <h2>W czym pomaga Screen Time History</h2>
 <p><a href="/">Screen Time History</a> nie obliczy prawdziwej sumy ze wszystkich lat, bo Apple usunęło wszystko starsze niż kilka tygodni przed instalacją aplikacji. Od dnia instalacji aplikacja na Maca zachowuje każdy dzień. Widoki roczne i sumy stają się więc rzeczywistą długoterminową historią, z czasem aplikacji i danymi iPhone’a po włączeniu opcji Na wszystkich urządzeniach.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Czas przed ekranem Apple przechowuje dane z około czterech tygodni. Screen Time History to aplikacja na Maca, która zachowuje każdy dzień od instalacji — również z iPhone’a dzięki opcji Na wszystkich urządzeniach. Możesz przeglądać tygodnie, miesiące i lata oraz eksportować dane.</p>
-<p><a href="/"><b>O aplikacji</b></a> &middot; <a href="/download/latest">Pobierz na Maca</a> <small>(macOS 14 lub nowszy)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: zachowuje Czas przed ekranem dłużej niż 4 tygodnie Apple &middot; <a href="/download/latest" data-dl><b>Pobierz na Maca</b></a> <small>(macOS 14 lub nowszy)</small></p>
+<p id="pop" hidden data-send="Wyślij na swojego Maca"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: zachowuje Czas przed ekranem dłużej niż 4 tygodnie Apple &middot; <a href="/download/latest" data-dl><b>Pobierz na Maca</b></a> <small>(macOS 14 lub nowszy)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Powiązane pytania</h2>
 <ul>

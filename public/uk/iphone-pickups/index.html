@@ -167,6 +167,7 @@ nav.crumbs { font-size: small; }
 <h1>Що означають «Підняття» в Екранному часі iPhone?</h1>
 <p><small>Оновлено <time datetime="2026-12-01">2026-12-01</time></small></p>
 <p><b>Підняття — кількість разів, коли ви взяли пристрій і почали ним користуватися.</b> Екранний час рахує кожен випадок, коли ви пробуджуєте iPhone і щось робите на ньому після перерви. Загальна кількість, розподіл за годинами й перші відкриті програми є в <b>Параметри &gt; Екранний час &gt; Середнє щодня</b> (в iOS 26 і раніших версіях — <b>Показати всю активність</b>), у розділі <b>Підняття</b> нижче на сторінці.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: зберігає Екранний час довше за 4 тижні Apple &middot; <a href="/download/latest" data-dl><b>Завантажити для Mac</b></a> <small>(macOS 14 або новіша)</small></p>
 <h2>Як переглянути підняття</h2>
 <h3>На iPhone або iPad</h3>
 <ol>
@@ -210,11 +211,38 @@ nav.crumbs { font-size: small; }
 <h2>Чим допоможе Screen Time History</h2>
 <p><a href="/">Screen Time History</a> — програма для Mac, яка зберігає кожен день Екранного часу від встановлення, зокрема підняття й першу програму після кожного з них. Так можна бачити, чи зменшується кількість піднять упродовж місяців. Вона охоплює iPhone зі ввімкненою Синхронізацією пристроїв. Підняття до встановлення відновити неможливо.</p>
 </article>
-<aside class="box">
-<h2>Screen Time History</h2>
-<p><img src="/assets/icon-256.png" width="40" height="40" alt="">Екранний час Apple зберігає приблизно чотири тижні. Screen Time History — програма для Mac, яка зберігає кожен день від моменту встановлення, зокрема дані iPhone через Синхронізацію пристроїв. Переглядайте історію за тижнями, місяцями й роками та експортуйте її.</p>
-<p><a href="/"><b>Про програму</b></a> &middot; <a href="/download/latest">Завантажити для Mac</a> <small>(macOS 14 або новіша)</small></p>
-</aside>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: зберігає Екранний час довше за 4 тижні Apple &middot; <a href="/download/latest" data-dl><b>Завантажити для Mac</b></a> <small>(macOS 14 або новіша)</small></p>
+<p id="pop" hidden data-send="Надіслати на Mac"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: зберігає Екранний час довше за 4 тижні Apple &middot; <a href="/download/latest" data-dl><b>Завантажити для Mac</b></a> <small>(macOS 14 або новіша)</small><button type="button" aria-label="Close">&times;</button></p>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  pop.querySelector('button').addEventListener('click', function () {
+    pop.hidden = true;
+    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+  });
+})();
+</script>
 <nav>
 <h2>Пов’язані запитання</h2>
 <ul>

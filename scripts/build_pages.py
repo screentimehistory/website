@@ -353,17 +353,18 @@ def top_cta(body_html, ui, lang, dl):
 
 
 # Shown once the reader is past 60% of the page; x hides it and it stays hidden on later pages.
-# English phones get "Send it to your Mac" (share sheet, mail fallback) instead of a download they can't use.
+# Phones get "Send it to your Mac" (ui send_to_mac) (share sheet, mail fallback) instead of a download they can't use.
 POP_JS = """<script>
 (function () {
   var pop = document.getElementById('pop');
   if (!pop) return;
   try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
   var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
-  if (mobile && document.documentElement.lang === 'en') {
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
     var link = 'https://screentimehistory.com/?ref=send-to-mac';
     document.querySelectorAll('a[data-dl]').forEach(function (a) {
-      a.innerHTML = '<b>Send it to your Mac</b>';
+      a.innerHTML = '<b></b>'; a.firstChild.textContent = send;
       a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
       a.addEventListener('click', function (e) {
         if (!navigator.share) return;
@@ -520,7 +521,7 @@ def render_page(page, pages, ui, dl):
     line = cta_line(ui, lang, dl)
     if line:  # bottom = the same line as the top, plus the closable corner pop-up
         parts.append(line + "\n")
-        parts.append(cta_line(ui, lang, dl, ' id="pop" hidden').replace(
+        parts.append(cta_line(ui, lang, dl, ' id="pop" hidden data-send="%s"' % e(ui["send_to_mac"])).replace(
             "</p>", '<button type="button" aria-label="Close">&times;</button></p>') + "\n" + POP_JS)
     else:  # languages without cta_short yet keep the longer box
         parts.append(
