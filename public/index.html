@@ -53,9 +53,8 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
 .story ul { margin: 0; padding-left: 20px; }
 .story li { margin: 2px 0; white-space: nowrap; }
 .story img { border-radius: 6px; }
-.dl { display: inline-block; box-sizing: border-box; width: 190px; text-align: center; font-size: 1.15em; padding: 10px 8px; border: 2px solid currentColor; border-radius: 10px; text-decoration: none; }
+.dl { align-self: stretch; box-sizing: border-box; text-align: center; font-size: 1.15em; padding: 10px 8px; border: 2px solid currentColor; border-radius: 10px; text-decoration: none; }
 .dl small { font-size: 0.7em; }
-@media (max-width: 759px) { .story { flex-direction: column; align-items: flex-start; } }
 .more { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px 24px; }
 /* 236px keeps the three screenshots (16:9-ish, 700x404) no taller than the questions beside them */
 .more .shots { flex: 0 1 236px; display: flex; flex-direction: column; gap: 8px; }
@@ -95,8 +94,9 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
 <li>Gotta measure it first.</li>
 <li>So here we are.</li>
 </ul>
-<a class="dl" id="dl" href="/download/latest"><b>Download for Mac</b><br><small>FREE &middot; no account &middot; macOS 14+</small></a>
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="A thinking monkey">
 </div>
+<a class="dl" id="dl" href="/download/latest"><b>Download for Mac</b><br><small>FREE &middot; no account &middot; macOS 14+</small></a>
 <div class="meta">
 <div><h3>Download</h3>Mac: <a href="/download/latest"><b>Download</b></a> <small><span data-mac-version>1.0.27</span> &middot; macOS 14+</small><br><small>iPhone: coming soon</small></div>
 <div><h3>Tested on</h3>&#9989; <small>macOS 26.4.1 &middot; Apple M5</small><br><small><a href="#feedback" data-kind="works">Works on yours? Tell us</a></small></div>
