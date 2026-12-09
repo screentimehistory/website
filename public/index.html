@@ -60,10 +60,26 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
 .dl .size { font-weight: normal; opacity: .9; }
 .sub { margin: -4px 0 0; text-align: center; line-height: 1.5; }
 /* phone: smaller story and monkey so both fit side by side */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+/* phone: every line stays on one line; sizes follow the screen width (vw) so nothing wraps or overlaps */
 @media (max-width: 600px) {
-  .top .story { font-size: 1em; }
-  .story li { white-space: normal; }
-  .top .story img { width: 120px; }
+  body { padding: 6px 12px; }
+  hr { margin: 8px 0; }
+  header { flex-wrap: wrap; gap: 2px 8px; }
+  header .title { display: contents; }
+  header .title img { float: none; width: 38px; height: 38px; margin: 0; }
+  header .title br { display: none; }
+  header h1 { display: block; flex: 1; font-size: 5.4vw; white-space: nowrap; }
+  header .title small { order: 3; flex-basis: 100%; font-size: 3.1vw; white-space: nowrap; }
+  header .coffee { font-size: 3vw; gap: 6px; }
+  header .coffee img { width: 40px; height: 40px; }
+  .top .story { font-size: 4.3vw; padding: 0; }
+  .top .story li { margin: 4px 0; white-space: nowrap; }
+  .story ul { padding-left: 4.5vw; }
+  .top .story img { width: 30vw; }
+  .dl { font-size: 4.6vw; padding: 14px 8px; }
+  .sub { margin-top: -2px; line-height: 1.35; }
+  .sub small { font-size: 2.9vw; white-space: nowrap; }
 }
 .more { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px 24px; }
 /* 256px keeps the three screenshots (16:9-ish, 700x404) about as tall as the questions beside them */
