@@ -11,7 +11,13 @@
 //    the latest DMG; the landing page shows the latest version. Cached for five minutes.
 //  - Visit counting for backlink attribution: each page view and download writes one row to
 //    D1 (database "sth-visits", table visits): source (?ref= tag or referring host), path,
-//    country, device. No cookies, no IP addresses.
+//    country, device. No cookies, no IP addresses. uah = 12 hex chars of SHA-256(User-Agent + country),
+//    only to spot bursts from one client; the User-Agent itself is not stored.
+//    device='bot': bot User-Agent, no Accept-Language (every real browser sends one), 3+ hits from one
+//    client in the same second (link previews), or 8+ referer-less views from one client within a
+//    minute or 15+ within six hours (crawls); then that client's rows from the last six hours are re-tagged too.
+//    kind='update': a DMG fetched by the app itself (no "Mozilla" in the User-Agent: Sparkle/CFNetwork),
+//    so kind='download' counts people downloading from a browser.
 import { EmailMessage } from "cloudflare:email";
 
 // Sender must be on a zone with Email Routing on; rsemihkoca.com has it (only the inbox sees this address).
@@ -158,11 +164,24 @@ async function track(env, request, url, kind, status) {
       if (OWN.test(r.hostname)) { refTag = refTag || r.searchParams.get("ref") || ""; refHost = "(self)"; }
     } catch {}
     const source = refTag ? "ref:" + refTag : refHost || "(direct)";
-    const device = BOT.test(ua) ? "bot" : /iPhone|iPad|Android|Mobile/i.test(ua) ? "mobile" : /Macintosh/i.test(ua) ? "mac" : "desktop";
-    await env.DB.prepare("INSERT INTO visits (kind, source, path, ref_host, ref_tag, country, device, lang, referer, status) VALUES (?,?,?,?,?,?,?,?,?,?)")
+    const country = request.cf?.country || "";
+    const lang = (request.headers.get("Accept-Language") || "").slice(0, 2);
+    let device = BOT.test(ua) ? "bot" : /iPhone|iPad|Android|Mobile/i.test(ua) ? "mobile" : /Macintosh/i.test(ua) ? "mac" : "desktop";
+    if (kind === "download" && device !== "bot" && !/Mozilla/.test(ua)) { kind = "update"; device = "app"; }
+    else if (device !== "bot" && kind === "view" && !lang) device = "bot";
+    const h = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(ua + "|" + country)));
+    const uah = [...h.slice(0, 6)].map(b => b.toString(16).padStart(2, "0")).join("");
+    await env.DB.prepare("INSERT INTO visits (kind, source, path, ref_host, ref_tag, country, device, lang, referer, status, uah) VALUES (?,?,?,?,?,?,?,?,?,?,?)")
       .bind(kind, source.slice(0, 200), url.pathname.slice(0, 200), refHost.slice(0, 100), refTag.slice(0, 100),
-            request.cf?.country || "", device, (request.headers.get("Accept-Language") || "").slice(0, 2),
-            refererRaw.slice(0, 300), status).run();
+            country, device, lang, refererRaw.slice(0, 300), status, uah).run();
+    if (device === "bot" || kind !== "view") return;
+    // bursts from one client: link previews (same second) or crawls (many referer-less pages in a minute)
+    const b = await env.DB.prepare(
+      "SELECT sum(ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now')) AS same_sec, " +
+      "sum(referer = '' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-60 seconds')) AS no_ref_min, sum(referer = '') AS no_ref_6h " +
+      "FROM visits WHERE uah = ? AND kind = 'view' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-6 hours')").bind(uah).first();
+    if ((b?.same_sec || 0) >= 3 || (b?.no_ref_min || 0) >= 8 || (b?.no_ref_6h || 0) >= 15)
+      await env.DB.prepare("UPDATE visits SET device = 'bot' WHERE uah = ? AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-6 hours')").bind(uah).run();
   } catch {}
 }
 
