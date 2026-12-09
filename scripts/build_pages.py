@@ -370,7 +370,7 @@ def pop_modal(ui, lang, dl):
     """The landing page's top block as a modal: story (English only for now) + thinking monkey + big Download button."""
     e = html.escape
     story = "<ul>\n%s\n</ul>\n" % "\n".join("<li>%s</li>" % x for x in STORY_EN) if lang == "en" else ""
-    sub = "FREE / no account / macOS 14+" if lang == "en" else e(ui["box_requires"])
+    sub = "FREE / no account / no subscription / macOS 14+" if lang == "en" else e(ui["box_requires"])
     label = e(ui["box_download"])
     return ('<div id="pop" hidden data-send="%s" role="dialog" aria-modal="true" aria-label="Screen Time History">\n<div class="in">\n'
             '<button type="button" class="x" aria-label="Close">&times;</button>\n'
