@@ -41,6 +41,7 @@ export default {
     if ((request.method === "GET" || request.method === "HEAD") && !url.pathname.startsWith("/download/")) res = await fromD1(env, url, request);
     if (!res) res = await env.ASSETS.fetch(request);
     if (url.pathname === "/" || url.pathname === "/index.html") res = await withVersion(res, ctx);
+    else res = await withSize(res, ctx);
     const type = res.headers.get("Content-Type") || "";
     if (request.method === "GET" && (type.includes("text/html") || url.pathname.startsWith("/download/"))) {
       ctx.waitUntil(track(env, request, url, url.pathname.startsWith("/download/") ? "download" : "view", res.status));
@@ -70,7 +71,9 @@ async function latest(ctx) {
   if (!xml) return null;
   const version = (xml.match(/<sparkle:shortVersionString>([^<]+)</) || [])[1];
   const dmg = (xml.match(/<enclosure[^>]*\surl="([^"]+)"/) || [])[1];
-  return version && dmg ? { xml, version, dmg } : null;
+  const bytes = +((xml.match(/<enclosure[^>]*\slength="(\d+)"/) || [])[1] || 0);
+  const size = bytes ? (bytes / 1e6).toFixed(1) + " MB" : "";
+  return version && dmg ? { xml, version, dmg, size } : null;
 }
 
 async function appcast(ctx) {
@@ -79,7 +82,7 @@ async function appcast(ctx) {
   return new Response(rel.xml, { headers: { "Content-Type": "application/xml; charset=utf-8", "Cache-Control": "public, max-age=300" } });
 }
 
-/// The landing page names the latest version: [data-mac-version] and the JSON-LD softwareVersion.
+/// The landing page names the latest version: [data-mac-version], its DMG size [data-mac-size] and the JSON-LD softwareVersion.
 async function withVersion(res, ctx) {
   if (!(res.headers.get("Content-Type") || "").includes("text/html")) return res;
   const rel = await latest(ctx);
@@ -87,11 +90,20 @@ async function withVersion(res, ctx) {
   let ld = "";
   return new HTMLRewriter()
     .on("[data-mac-version]", { element(el) { el.setInnerContent(rel.version); } })
+    .on("[data-mac-size]", { element(el) { if (rel.size) el.setInnerContent(rel.size); } })
     .on('script[type="application/ld+json"]', { text(t) {
       ld += t.text; t.remove();
       if (t.lastInTextNode) t.after(ld.replace(/"softwareVersion":\s*"[^"]*"/, `"softwareVersion": "${rel.version}"`), { html: true });
     } })
     .transform(res);
+}
+
+/// Content pages name the DMG size in their download pop-up: [data-mac-size].
+async function withSize(res, ctx) {
+  if (res.status !== 200 || !(res.headers.get("Content-Type") || "").includes("text/html")) return res;
+  const rel = await latest(ctx);
+  if (!rel || !rel.size) return res;
+  return new HTMLRewriter().on("[data-mac-size]", { element(el) { el.setInnerContent(rel.size); } }).transform(res);
 }
 
 async function fromD1(env, url, request) {

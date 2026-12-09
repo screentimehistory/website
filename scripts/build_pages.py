@@ -334,9 +334,11 @@ nav.crumbs { font-size: small; }
 #pop .story li { margin: 7px 0; }
 #pop .story img { width: 190px; height: auto; border-radius: 6px; }
 #pop .noline { justify-content: center; }
-#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #5856d6; color: #fff;
-  font-size: 1.2em; letter-spacing: .04em; padding: 12px 8px; border-radius: 10px; text-decoration: none; }
-#pop .dl svg { width: 1.4em; height: 1.4em; fill: currentColor; flex: none; }
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #5856d6; color: #fff; white-space: nowrap;
+  font-size: clamp(1em, 4.4vw, 1.2em); font-weight: bold; padding: 20px 10px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+#pop .dl:hover { background: #4644c0; }
+#pop .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
+#pop .dl .size { font-weight: normal; opacity: .9; }
 #pop .sub { margin: 6px 0 0; text-align: center; }
 @media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 1em; gap: 8px; } #pop .story ul { padding-left: 18px; } #pop .story img { width: 110px; } }"""
 
@@ -361,7 +363,7 @@ def top_cta(body_html, ui, lang, dl):
     return body_html[:k + 4] + "\n" + cta + body_html[k + 4:]
 
 
-MAC_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v10H4V5zm2 1v7h12V6H6zM1 17h22v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2v-1z"/></svg>')
+MAC_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>')
 STORY_EN = ["Too much screen time?", "Me too. &#128546;", "How do I cut it down? &#8594;", "Gotta measure it first.", "So here we are."]
 
 
@@ -369,12 +371,12 @@ def pop_modal(ui, lang, dl):
     """The landing page's top block as a modal: story (English only for now) + thinking monkey + big Download button."""
     e = html.escape
     story = "<ul>\n%s\n</ul>\n" % "\n".join("<li>%s</li>" % x for x in STORY_EN) if lang == "en" else ""
-    sub = "FREE &middot; no account &middot; macOS 14+" if lang == "en" else e(ui["box_requires"])
-    label = "DOWNLOAD" if lang == "en" else e(ui["box_download"])
+    sub = "FREE / no account / macOS 14+" if lang == "en" else e(ui["box_requires"])
+    label = e(ui["box_download"])
     return ('<div id="pop" hidden data-send="%s" role="dialog" aria-modal="true" aria-label="Screen Time History">\n<div class="in">\n'
             '<button type="button" class="x" aria-label="Close">&times;</button>\n'
             '<div class="story%s">\n%s<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">\n</div>\n'
-            '<a class="dl" href="%s" data-dl aria-label="%s">%s<b>%s</b></a>\n<p class="sub"><small>%s</small></p>\n</div>\n</div>\n') % (
+            '<a class="dl" href="%s" data-dl aria-label="%s">%s<b>%s</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>\n<p class="sub"><small>%s</small></p>\n</div>\n</div>\n') % (
                 e(ui["send_to_mac"]), "" if story else " noline", story, dl[0], e(ui["box_download"]), MAC_ICON, label, sub)
 
 
@@ -390,6 +392,7 @@ POP_JS = """<script>
     var link = 'https://screentimehistory.com/?ref=send-to-mac';
     document.querySelectorAll('a[data-dl]').forEach(function (a) {
       var b = a.querySelector('b'); if (b) b.textContent = send;
+      var sz = a.querySelector('.size'); if (sz) sz.remove();
       if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
       a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
       a.addEventListener('click', function (e) {
