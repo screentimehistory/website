@@ -173,7 +173,7 @@ nav.crumbs { font-size: small; }
 (function () {
   var pop = document.getElementById('pop');
   if (!pop) return;
-  try { if (localStorage.getItem('popClosed')) return; } catch (e) {}
+  try { if (localStorage.getItem('stModalClosed')) return; } catch (e) {}
   var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
   var send = pop.getAttribute('data-send');
   if (mobile && send) {
@@ -195,7 +195,7 @@ nav.crumbs { font-size: small; }
   window.addEventListener('scroll', check, { passive: true });
   function close() {
     pop.hidden = true;
-    try { localStorage.setItem('popClosed', '1'); } catch (e) {}
+    try { localStorage.setItem('stModalClosed', '1'); } catch (e) {}
   }
   pop.querySelector('.x').addEventListener('click', close);
   pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
