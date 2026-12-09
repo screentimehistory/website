@@ -32,11 +32,11 @@
 <style>
 /* layout only; everything else is the browser's own look */
 body { max-width: 860px; margin: 0 auto; padding: 8px 16px; }
-hr { margin: 18px 0; }
-header { display: flex; align-items: flex-start; gap: 10px; }
+hr { margin: 12px 0; }
+header { display: flex; align-items: center; gap: 10px; }
 header .title { flex: 1; }
 header .title img { float: left; margin-right: 10px; }
-header .coffee { text-align: center; font-size: small; }
+header .coffee { display: flex; align-items: center; gap: 10px; text-align: right; font-size: 1.05em; line-height: 1.25; }
 .top { display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: stretch; }
 .top .left { flex: 1 1 360px; display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
 .top .story { flex: 1; justify-content: space-between; font-size: 1.1em; padding: 6px 0; }
@@ -52,9 +52,8 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
 .story img { border-radius: 6px; }
 /* solid download button, one line: Apple logo + Download for Mac (size) */
 .dl { align-self: stretch; display: flex; align-items: center; justify-content: center; gap: 10px; box-sizing: border-box; white-space: nowrap;
-  background: #5856d6; color: #fff; font-size: clamp(1em, 4.4vw, 1.25em); font-weight: bold; padding: 20px 10px; border-radius: 10px;
+  background: #4644c0; color: #fff; font-size: clamp(1em, 4.4vw, 1.25em); font-weight: bold; padding: 16px 10px; border-radius: 10px;
   text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
-.dl:hover { background: #4644c0; }
 .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
 .dl .size { font-weight: normal; opacity: .9; }
 .sub { margin: -4px 0 0; text-align: center; line-height: 1.5; }
@@ -65,12 +64,13 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
   .top .story img { width: 120px; }
 }
 .more { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px 24px; }
-/* 236px keeps the three screenshots (16:9-ish, 700x404) no taller than the questions beside them */
-.more .shots { flex: 0 1 236px; display: flex; flex-direction: column; gap: 8px; }
+/* 206px keeps the three screenshots (16:9-ish, 700x404) no taller than the questions beside them */
+.more .shots { flex: 0 1 206px; display: flex; flex-direction: column; gap: 8px; }
 .more .shots img { width: 100%; height: auto; border-radius: 8px; }
 .more .qa { flex: 1 1 360px; }
 .more .qa h3:first-child { margin-top: 0; }
-.more .qa p { text-indent: 1.5em; }
+.more .qa p { text-indent: 1.5em; margin: 4px 0 8px; }
+.more .qa h3 { margin: 10px 0 2px; }
 #fb { display: flex; gap: 6px; align-items: center; }
 #fb input[name=message] { flex: 1; }
 #fb input { box-sizing: border-box; margin: 2px 0; font: inherit; }
@@ -88,7 +88,7 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
     <font size="5"><b>Screen Time History</b></font><br>
     <small>iPhone deletes your Screen Time after four weeks. This keeps it.</small>
   </div>
-  <a class="coffee" href="https://buymeacoffee.com/rsemihkoca"><img src="/assets/coffee-qr.svg" width="64" height="64" alt="QR code: buy me a coffee" border="0"><br>Buy me<br>a coffee</a>
+  <a class="coffee" href="https://buymeacoffee.com/rsemihkoca"><span>Buy me<br>a coffee</span><img src="/assets/coffee-qr.svg" width="64" height="64" alt="QR code: buy me a coffee" border="0"></a>
 </header>
 
 <hr>
