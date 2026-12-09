@@ -50,9 +50,18 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
 .story ul { margin: 0; padding-left: 20px; }
 .story li { margin: 2px 0; white-space: nowrap; }
 .story img { border-radius: 6px; }
-.dl { align-self: stretch; box-sizing: border-box; text-align: center; font-size: 1.15em; padding: 10px 8px; border: 2px solid currentColor; border-radius: 10px; text-decoration: none; }
-.dl small { font-size: 0.7em; }
-.ios { margin: -2px 0 0; text-align: center; }
+/* solid download button: one line, Mac icon + DOWNLOAD */
+.dl { align-self: stretch; display: flex; align-items: center; justify-content: center; gap: 10px; box-sizing: border-box;
+  background: #5856d6; color: #fff; font-size: 1.25em; letter-spacing: .04em; padding: 12px 8px; border-radius: 10px; text-decoration: none; }
+.dl:hover { background: #4644c0; }
+.dl svg { width: 1.4em; height: 1.4em; fill: currentColor; flex: none; }
+.sub { margin: -4px 0 0; text-align: center; line-height: 1.5; }
+/* phone: smaller story and monkey so both fit side by side */
+@media (max-width: 600px) {
+  .top .story { font-size: 1em; }
+  .story li { white-space: normal; }
+  .top .story img { width: 120px; }
+}
 .more { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px 24px; }
 /* 236px keeps the three screenshots (16:9-ish, 700x404) no taller than the questions beside them */
 .more .shots { flex: 0 1 236px; display: flex; flex-direction: column; gap: 8px; }
@@ -94,8 +103,8 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
 </ul>
 <img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="A thinking monkey">
 </div>
-<a class="dl" id="dl" href="/download/latest"><b>Download for Mac</b><br><small>FREE &middot; no account &middot; macOS 14+ &middot; v<span data-mac-version>1.0.27</span></small></a>
-<p class="ios"><small>iPhone app: waiting for Apple review &#128546; &middot; it'll be FREE too</small></p>
+<a class="dl" id="dl" href="/download/latest" aria-label="Download for Mac"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v10H4V5zm2 1v7h12V6H6zM1 17h22v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2v-1z"/></svg><b>DOWNLOAD</b></a>
+<p class="sub"><small>FREE &middot; no account &middot; macOS 14+ &middot; version <span data-mac-version>1.0.27</span></small><br><small>iPhone app: waiting for Apple review &#128546; &middot; it'll be FREE too</small></p>
 </div>
 
 <div class="right">
@@ -156,7 +165,8 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
   var a = document.getElementById('dl');
   if (!a || !(/iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent)))) return;
   var link = 'https://screentimehistory.com/?ref=send-to-mac';
-  a.innerHTML = '<b>Send it to your Mac</b><br><small>FREE Mac app &middot; open this link on your Mac</small>';
+  a.querySelector('b').textContent = 'Send it to your Mac';
+  a.setAttribute('aria-label', 'Send it to your Mac');
   a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
   a.addEventListener('click', function (e) {
     if (!navigator.share) return;

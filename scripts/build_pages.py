@@ -331,12 +331,14 @@ nav.crumbs { font-size: small; }
 #pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
 #pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
 #pop .story ul { margin: 0; padding-left: 20px; }
-#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story li { margin: 7px 0; }
 #pop .story img { width: 190px; height: auto; border-radius: 6px; }
 #pop .noline { justify-content: center; }
-#pop .dl { display: block; margin-top: 16px; text-align: center; font-size: 1.15em; padding: 10px 8px; border: 2px solid currentColor; border-radius: 10px; text-decoration: none; }
-#pop .dl small { font-size: 0.7em; }
-@media (max-width: 480px) { #pop .story { font-size: 1em; } #pop .story img { width: 120px; } }"""
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #5856d6; color: #fff;
+  font-size: 1.2em; letter-spacing: .04em; padding: 12px 8px; border-radius: 10px; text-decoration: none; }
+#pop .dl svg { width: 1.4em; height: 1.4em; fill: currentColor; flex: none; }
+#pop .sub { margin: 6px 0 0; text-align: center; }
+@media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 1em; gap: 8px; } #pop .story ul { padding-left: 18px; } #pop .story img { width: 110px; } }"""
 
 
 
@@ -359,6 +361,7 @@ def top_cta(body_html, ui, lang, dl):
     return body_html[:k + 4] + "\n" + cta + body_html[k + 4:]
 
 
+MAC_ICON = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v10H4V5zm2 1v7h12V6H6zM1 17h22v1a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2v-1z"/></svg>')
 STORY_EN = ["Too much screen time?", "Me too. &#128546;", "How do I cut it down? &#8594;", "Gotta measure it first.", "So here we are."]
 
 
@@ -367,26 +370,27 @@ def pop_modal(ui, lang, dl):
     e = html.escape
     story = "<ul>\n%s\n</ul>\n" % "\n".join("<li>%s</li>" % x for x in STORY_EN) if lang == "en" else ""
     sub = "FREE &middot; no account &middot; macOS 14+" if lang == "en" else e(ui["box_requires"])
+    label = "DOWNLOAD" if lang == "en" else e(ui["box_download"])
     return ('<div id="pop" hidden data-send="%s" role="dialog" aria-modal="true" aria-label="Screen Time History">\n<div class="in">\n'
             '<button type="button" class="x" aria-label="Close">&times;</button>\n'
             '<div class="story%s">\n%s<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">\n</div>\n'
-            '<a class="dl" href="%s" data-dl><b>%s</b><br><small>%s</small></a>\n</div>\n</div>\n') % (
-                e(ui["send_to_mac"]), "" if story else " noline", story, dl[0], e(ui["box_download"]), sub)
+            '<a class="dl" href="%s" data-dl aria-label="%s">%s<b>%s</b></a>\n<p class="sub"><small>%s</small></p>\n</div>\n</div>\n') % (
+                e(ui["send_to_mac"]), "" if story else " noline", story, dl[0], e(ui["box_download"]), MAC_ICON, label, sub)
 
 
-# Modal shown once the reader is past 60% of the page; x / backdrop / Esc closes it and it stays closed on later pages.
+# Modal shown once the reader is past 60% of the page; x / backdrop / Esc closes it for this page; every page shows it again.
 # Phones get "Send it to your Mac" (ui send_to_mac) (share sheet, mail fallback) instead of a download they can't use.
 POP_JS = """<script>
 (function () {
   var pop = document.getElementById('pop');
   if (!pop) return;
-  try { if (localStorage.getItem('stModalClosed')) return; } catch (e) {}
   var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
   var send = pop.getAttribute('data-send');
   if (mobile && send) {
     var link = 'https://screentimehistory.com/?ref=send-to-mac';
     document.querySelectorAll('a[data-dl]').forEach(function (a) {
       var b = a.querySelector('b'); if (b) b.textContent = send;
+      if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
       a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
       a.addEventListener('click', function (e) {
         if (!navigator.share) return;
@@ -402,7 +406,6 @@ POP_JS = """<script>
   window.addEventListener('scroll', check, { passive: true });
   function close() {
     pop.hidden = true;
-    try { localStorage.setItem('stModalClosed', '1'); } catch (e) {}
   }
   pop.querySelector('.x').addEventListener('click', close);
   pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
