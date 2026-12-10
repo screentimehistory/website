@@ -16,7 +16,7 @@
 //    device='bot': bot User-Agent, no Accept-Language (every real browser sends one), 3+ hits from one
 //    client in the same second (link previews), or 8+ referer-less views from one client within a
 //    minute or 15+ within six hours (crawls); then that client's rows from the last six hours are re-tagged too.
-//    js=1: the page's script called POST /api/_seen after loading, so a real browser rendered it. Rotating-proxy
+//    js=1: the page's script called POST /api/_seen, so a real browser rendered it. Rotating-proxy
 //    crawlers (a new IP and User-Agent per request, one page each) never do; count humans as js=1.
 //    js is NULL on rows from before 2026-12-10, 0 until the beacon arrives.
 //    kind='update': a DMG fetched by the app itself (no "Mozilla" in the User-Agent: Sparkle/CFNetwork),
@@ -113,8 +113,8 @@ async function withVersion(res, ctx) {
     .transform(res);
 }
 
-// one beacon per page load; the worker matches it to the view row by client hash + path
-const SEEN = "<script>addEventListener('load',function(){try{navigator.sendBeacon('/api/_seen',location.pathname)}catch(e){}})</script>";
+// one beacon per page view, sent as soon as the end of <body> runs (not on load, so quick bounces count); the worker matches it to the view row by client hash + path
+const SEEN = "<script>try{navigator.sendBeacon('/api/_seen',location.pathname)}catch(e){}</script>";
 function withSeen(res) {
   return new HTMLRewriter().on("body", { element(el) { el.append(SEEN, { html: true }); } }).transform(res);
 }
