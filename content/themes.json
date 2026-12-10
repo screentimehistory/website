@@ -104,7 +104,8 @@
         "knowledgec-db-screen-time",
         "screen-time-spreadsheet",
         "screen-time-shortcuts-automation",
-        "screen-time-database-biome"
+        "screen-time-database-biome",
+        "apple-screen-time-api"
       ]
     },
     {
@@ -146,7 +147,10 @@
         "does-screen-time-count-when-locked",
         "clear-safari-history-screen-time",
         "screen-time-limit-going-off-early",
-        "screen-time-turned-off-by-itself"
+        "screen-time-turned-off-by-itself",
+        "forgot-passcode-option-missing",
+        "screen-time-passcode-failed-attempts",
+        "how-to-pause-screen-time"
       ]
     },
     {
@@ -200,7 +204,8 @@
         "does-facetime-count-as-screen-time",
         "carplay-screen-time",
         "does-kindle-count-as-screen-time",
-        "hidden-apps-screen-time"
+        "hidden-apps-screen-time",
+        "turn-off-tiktok-screen-time"
       ]
     },
     {
@@ -288,7 +293,9 @@
         "digital-detox-for-teens",
         "digital-detox-day",
         "ipad-focus-mode",
-        "causes-of-phone-addiction"
+        "causes-of-phone-addiction",
+        "active-vs-passive-screen-time",
+        "benefits-of-screen-time"
       ]
     }
   ]

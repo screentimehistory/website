@@ -1,10 +1,12 @@
 20-20-20-rule/index.html
+active-vs-passive-screen-time/index.html
 activitywatch-alternative-mac/index.html
 always-allowed-apps-screen-time/index.html
 app-limits-iphone/index.html
 app-timer-android/index.html
 app-usage-android/index.html
 app-usage-iphone/index.html
+apple-screen-time-api/index.html
 apple-screen-time-parental-controls/index.html
 apple-watch-focus-mode/index.html
 apple-watch-screen-time/index.html
@@ -48,6 +50,7 @@ average-screen-time-us/index.html
 average-screen-time/index.html
 average-social-media-screen-time/index.html
 battery-usage-vs-screen-time/index.html
+benefits-of-screen-time/index.html
 best-screen-time-app-iphone/index.html
 best-screen-time-app-mac/index.html
 bloomscrolling/index.html
@@ -269,6 +272,7 @@ focus-mode-iphone/index.html
 focus-mode-mac/index.html
 focus-status-iphone/index.html
 focus-vs-do-not-disturb/index.html
+forgot-passcode-option-missing/index.html
 forgot-screen-time-passcode/index.html
 fr/app-usage-iphone/index.html
 fr/apple-watch-screen-time/index.html
@@ -349,6 +353,7 @@ how-to-break-phone-addiction/index.html
 how-to-break-up-with-your-phone/index.html
 how-to-check-screen-time-iphone/index.html
 how-to-check-screen-time-on-mac/index.html
+how-to-pause-screen-time/index.html
 how-to-reduce-screen-time/index.html
 how-to-stop-scrolling/index.html
 how-to-turn-off-focus-iphone/index.html
@@ -755,6 +760,7 @@ screen-time-not-working-mac/index.html
 screen-time-not-working/index.html
 screen-time-notifications-count/index.html
 screen-time-on-mac/index.html
+screen-time-passcode-failed-attempts/index.html
 screen-time-passcode/index.html
 screen-time-privacy-who-can-see/index.html
 screen-time-recommendations-by-age/index.html
@@ -936,6 +942,7 @@ turn-off-do-not-disturb-iphone/index.html
 turn-off-screen-time-mac/index.html
 turn-off-screen-time-passcode/index.html
 turn-off-screen-time/index.html
+turn-off-tiktok-screen-time/index.html
 turn-off-weekly-screen-time-report/index.html
 uk/average-screen-time/index.html
 uk/compare-screen-time-months/index.html

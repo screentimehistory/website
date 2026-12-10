@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Apple&#x27;s Screen Time API explained: what apps can and can&#x27;t do · Screen Time History</title>
+<meta name="description" content="Apple&#x27;s Screen Time API (Family Controls, Managed Settings, Device Activity) lets apps block apps and show usage on iPhone, but not read or export your raw Screen Time history. What it allows, what it doesn&#x27;t, and why.">
+<link rel="canonical" href="https://screentimehistory.com/apple-screen-time-api/">
+<link rel="alternate" hreflang="en" href="https://screentimehistory.com/apple-screen-time-api/">
+<link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/apple-screen-time-api/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Apple&#x27;s Screen Time API explained: what apps can and can&#x27;t do · Screen Time History">
+<meta property="og:description" content="Apple&#x27;s Screen Time API (Family Controls, Managed Settings, Device Activity) lets apps block apps and show usage on iPhone, but not read or export your raw Screen Time history. What it allows, what it doesn&#x27;t, and why.">
+<meta property="og:url" content="https://screentimehistory.com/apple-screen-time-api/">
+<meta property="og:image" content="https://screentimehistory.com/assets/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screen Time History">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Apple's Screen Time API explained: what apps can and can't do",
+ "description": "Apple's Screen Time API (Family Controls, Managed Settings, Device Activity) lets apps block apps and show usage on iPhone, but not read or export your raw Screen Time history. What it allows, what it doesn't, and why.",
+ "inLanguage": "en",
+ "url": "https://screentimehistory.com/apple-screen-time-api/",
+ "mainEntityOfPage": "https://screentimehistory.com/apple-screen-time-api/",
+ "dateModified": "2026-12-10",
+ "datePublished": "2026-12-10",
+ "about": "What is Apple's Screen Time API?",
+ "image": "https://screentimehistory.com/assets/icon-512.png",
+ "author": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://screentimehistory.com/assets/icon-512.png"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "en",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Can a website or Shortcut read my Screen Time?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Shortcuts has no action that returns Screen Time totals, and websites have no access. Workarounds are covered on Screen Time and Shortcuts."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do Screen Time API apps send my data to their servers?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "They can't send the report data from the sandboxed extension. They may still collect other things you give them, such as an account or your settings, so read each app's privacy label."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is the API available on Android?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No, it's Apple-only. Android has its own usage-stats permission, which works differently; see screen time on Android."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Screen Time History",
+   "item": "https://screentimehistory.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "FAQ",
+   "item": "https://screentimehistory.com/faq/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Apple's Screen Time API explained: what apps can and can't do",
+   "item": "https://screentimehistory.com/apple-screen-time-api/"
+  }
+ ]
+}
+</script>
+<style>
+/* layout only; everything else is the browser's own look */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { max-width: 860px; margin: 0 auto; padding: 8px 16px; line-height: 1.45; }
+hr { margin: 6px 0; }
+h1 { font-size: 1.5em; margin: 12px 0 2px; }
+h2 { font-size: 1.2em; margin: 20px 0 4px; }
+h3 { font-size: 1.05em; margin: 14px 0 2px; }
+p { margin: 6px 0; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 3px 8px; text-align: start; vertical-align: top; }
+pre { overflow-x: auto; }
+nav.crumbs { font-size: small; }
+.box { border: 1px solid #ccc; padding: 4px 14px 8px; margin: 22px 0 8px; }
+.box h2 { margin-top: 6px; }
+.box img { float: left; margin: 4px 10px 0 0; }
+.cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
+.cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the landing page's story + monkey + big Download button, in a modal in the middle of the screen */
+#pop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 12px; }
+#pop[hidden] { display: none; }
+#pop .in { position: relative; box-sizing: border-box; width: 100%; max-width: 560px; max-height: 100%; overflow: auto;
+  background: Canvas; color: CanvasText; border-radius: 12px; padding: 22px 20px 20px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+#pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+#pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
+#pop .story ul { margin: 0; padding-left: 20px; }
+#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story img { width: 190px; height: auto; border-radius: 6px; }
+#pop .noline { justify-content: center; }
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #4644c0; color: #fff; white-space: nowrap;
+  font-size: clamp(1em, 4.4vw, 1.2em); font-weight: bold; padding: 20px 10px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+#pop .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
+#pop .dl .size { font-weight: normal; opacity: .9; }
+#pop .sub { margin: 6px 0 0; text-align: center; }
+@media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 4.1vw; gap: 8px; } #pop .story ul { padding-left: 4.5vw; } #pop .story img { width: 28vw; } #pop .dl { font-size: 4.4vw; } #pop .sub small { font-size: 3vw; white-space: nowrap; } }
+</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Screen Time History</a> &rsaquo; <a href="/faq/">FAQ</a> &rsaquo; Apple&#x27;s Screen Time API explained: what apps can and can&#x27;t do</nav>
+<hr>
+<main>
+<article>
+<h1>Apple&#x27;s Screen Time API explained: what apps can and can&#x27;t do</h1>
+<p><small>Updated <time datetime="2026-12-10">2026-12-10</time></small></p>
+<p><b>Apple's Screen Time API is a set of iOS frameworks, Family Controls, Managed Settings and Device Activity, that lets approved third-party apps block or limit apps and show usage reports on iPhone and iPad.</b> It was introduced with iOS 15 for parental-control apps, and iOS 16 added "individual" authorization so people can use these apps on their own device. What it does not do is hand your usage numbers to the app: report data stays inside a sandboxed extension that can't send it anywhere, so no iPhone app can export your Screen Time history through it.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
+<h2>The three frameworks</h2>
+<table>
+<tr><th>Framework</th><th>What it does</th></tr>
+<tr><td><b>Family Controls</b></td><td>Asks for permission (a parent for a child's device, or you for your own) and provides the app picker. Without this authorization nothing else works.</td></tr>
+<tr><td><b>Managed Settings</b></td><td>Applies restrictions: shield (block) chosen apps, categories or websites, block app deletion, and so on.</td></tr>
+<tr><td><b>Device Activity</b></td><td>Runs code when a schedule starts or ends, or when usage passes a threshold, so an app can apply or lift blocks. Its report extension draws usage charts.</td></tr>
+</table>
+<p>Apps that use them need a special Family Controls entitlement from Apple before they can be distributed.</p>
+<h2>What apps can and can't see</h2>
+<ul>
+<li><b>Usage reports are shown, not shared.</b> A Device Activity report extension can display your time per app inside the app's interface. Apple's <a href="https://developer.apple.com/documentation/deviceactivity/deviceactivityreport" rel="nofollow noopener">DeviceActivityReport documentation</a> says the extension runs in a sandbox that prevents it from making network requests or moving sensitive content outside the extension, and developers on Apple's forums report that writes to shared storage from the extension are blocked too.</li>
+<li><b>Apps are tokens, not names.</b> When you pick apps to block, the developer receives opaque tokens rather than a readable list of your apps.</li>
+<li><b>No history download.</b> There's no call that returns your past days of Screen Time as numbers, and no web API from Apple for Screen Time data.</li>
+<li><b>Same four-week window.</b> Reports draw on the same data as Apple's Screen Time, so they can't show further back than the device keeps (about four weeks).</li>
+</ul>
+<p>That's why most iPhone screen time apps either block apps (via Managed Settings) or show charts inside their own screens, but can't give you a CSV of your usage.</p>
+<h2>Why Apple built it this way</h2>
+<p>Screen Time data reveals a lot: which apps you use, when you sleep, which sites you visit. Keeping it in a sealed extension means an app can help you limit use without learning your habits. The trade-off is that you can't easily take your own data with you. Apple's own Settings app offers no export either; see <a href="/export-screen-time-data-iphone/">export Screen Time data from iPhone</a>.</p>
+<h2>What about the Mac?</h2>
+<p>On a Mac, the usage report you see in <b>System Settings &gt; Screen Time &gt; App &amp; Website Activity</b> is stored in a local database on the Mac. macOS protects that location, so an app can read it only after you grant <b>Full Disk Access</b> in <b>System Settings &gt; Privacy &amp; Security</b>. That's a user permission, not part of the Screen Time API. Details: <a href="/screen-time-database-biome/">the Screen Time database</a> and <a href="/is-full-disk-access-safe-mac/">is Full Disk Access safe?</a></p>
+<h2>Common questions</h2>
+<h3>Can a website or Shortcut read my Screen Time?</h3>
+<p>No. Shortcuts has no action that returns Screen Time totals, and websites have no access. Workarounds are covered on <a href="/screen-time-shortcuts-automation/">Screen Time and Shortcuts</a>.</p>
+<h3>Do Screen Time API apps send my data to their servers?</h3>
+<p>They can't send the report data from the sandboxed extension. They may still collect other things you give them, such as an account or your settings, so read each app's privacy label.</p>
+<h3>Is the API available on Android?</h3>
+<p>No, it's Apple-only. Android has its own usage-stats permission, which works differently; see <a href="/screen-time-android/">screen time on Android</a>.</p>
+<h2>Where Screen Time History helps</h2>
+<p>Because iPhone apps can't export Screen Time, <a href="/">Screen Time History</a> works on the Mac instead. It's a FREE Mac app (macOS 14 or later) that, with Full Disk Access, reads the Screen Time data your Mac stores, including your iPhone's when Share Across Devices is on, saves every day from install onward, and lets you export daily per-app totals. No account and no analytics; the history is backed up to your own iCloud.</p>
+</article>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
+<div id="pop" hidden data-send="Send it to your Mac" role="dialog" aria-modal="true" aria-label="Screen Time History">
+<div class="in">
+<button type="button" class="x" aria-label="Close">&times;</button>
+<div class="story">
+<ul>
+<li>Too much screen time?</li>
+<li>Me too. &#128546;</li>
+<li>How do I cut it down? &#8594;</li>
+<li>Gotta measure it first.</li>
+<li>So here we are.</li>
+</ul>
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">
+</div>
+<a class="dl" href="/download/latest" data-dl aria-label="Download for Mac"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Download for Mac</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<p class="sub"><small>FREE / no account / no subscription / macOS 14+</small></p>
+</div>
+</div>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      var b = a.querySelector('b'); if (b) b.textContent = send;
+      var sz = a.querySelector('.size'); if (sz) sz.remove();
+      if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  function close() {
+    pop.hidden = true;
+  }
+  pop.querySelector('.x').addEventListener('click', close);
+  pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
+})();
+</script>
+<nav>
+<h2>Related questions</h2>
+<ul>
+<li><a href="/export-screen-time-data-iphone/">How to export Screen Time data from your iPhone</a></li>
+<li><a href="/screen-time-database-biome/">Where is the Screen Time database on Mac? (Biome and knowledgeC)</a></li>
+<li><a href="/knowledgec-db-screen-time/">knowledgeC.db and Screen Time on Mac, explained</a></li>
+<li><a href="/is-full-disk-access-safe-mac/">Is it safe to give an app Full Disk Access on a Mac?</a></li>
+<li><a href="/best-screen-time-app-iphone/">Best screen time apps for iPhone: an honest comparison</a></li>
+<li><a href="/screen-time-privacy-who-can-see/">Who can see your Screen Time? Privacy explained</a></li>
+</ul>
+</nav>
+</main>
+<hr>
+<small><a href="/">Screen Time History</a> &middot; <a href="/privacy">Privacy</a> &middot; Not affiliated with Apple.</small>
+</body>
+</html>
