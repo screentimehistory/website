@@ -95,6 +95,9 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 @media (min-width: 760px) { .top .right { border-left: 1px solid #ccc; padding-left: 20px; } }
 /* phone: questions first, then the screenshots full width at the very bottom */
 @media (max-width: 759px) { .more .shots { order: 2; flex-basis: 100%; } }
+  .listed-on { margin: 8px 0 0; }
+  .listed-on img { display: block; }
+  @media (prefers-color-scheme: dark) { .listed-on img { background: #fff; border-radius: 6px; padding: 2px 6px; } }
 </style>
 </head>
 <body>
