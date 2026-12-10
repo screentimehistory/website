@@ -95,7 +95,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 @media (min-width: 760px) { .top .right { border-left: 1px solid #ccc; padding-left: 20px; } }
 /* phone: questions first, then the screenshots full width at the very bottom */
 @media (max-width: 759px) { .more .shots { order: 2; flex-basis: 100%; } }
-  .listed-on { margin: 8px 0 0; }
+  .listed-on { margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
   .listed-on img { display: block; }
   @media (prefers-color-scheme: dark) { .listed-on img { background: #fff; border-radius: 6px; padding: 2px 6px; } }
 </style>
@@ -180,7 +180,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 
 <hr>
 <small><a href="/faq/">FAQ</a> &middot; <a href="/privacy">Privacy</a> &middot; Not affiliated with Apple.</small>
-<p class="listed-on"><a href="https://macbase.app/apps/screen-time-history?ref=badge" target="_blank" rel="noopener"><img src="https://macbase.app/badge/featured-on-macbase.svg" alt="Screen Time History is featured on MacBase" height="36" style="height:36px;width:auto" loading="lazy"></a></p>
+<p class="listed-on"><a href="https://macbase.app/apps/screen-time-history?ref=badge" target="_blank" rel="noopener"><img src="https://macbase.app/badge/featured-on-macbase.svg" alt="Screen Time History is featured on MacBase" height="36" style="height:36px;width:auto" loading="lazy"></a> <a href="https://macpip.com/apps/screen-time-history?ref=badge" target="_blank" rel="noopener"><img src="https://macpip.com/badge/screen-time-history.svg" alt="Listed on MacPip" height="36" style="height:36px;width:auto" loading="lazy"></a></p>
 
 <script>
 (function () {
