@@ -16,6 +16,9 @@
 //    device='bot': bot User-Agent, no Accept-Language (every real browser sends one), 3+ hits from one
 //    client in the same second (link previews), or 8+ referer-less views from one client within a
 //    minute or 15+ within six hours (crawls); then that client's rows from the last six hours are re-tagged too.
+//    js=1: the page's script called POST /api/_seen after loading, so a real browser rendered it. Rotating-proxy
+//    crawlers (a new IP and User-Agent per request, one page each) never do; count humans as js=1.
+//    js is NULL on rows from before 2026-12-10, 0 until the beacon arrives.
 //    kind='update': a DMG fetched by the app itself (no "Mozilla" in the User-Agent: Sparkle/CFNetwork),
 //    so kind='download' counts people downloading from a browser.
 import { EmailMessage } from "cloudflare:email";
@@ -35,6 +38,11 @@ export default {
       return res;
     }
     if (url.pathname === "/api/_ingest") return ingest(request, env);
+    if (url.pathname === "/api/_seen") {
+      // the body must be read before the response goes out
+      if (request.method === "POST") { const body = await request.text().catch(() => ""); ctx.waitUntil(seen(env, request, body)); }
+      return new Response(null, { status: 204 });
+    }
     if (url.pathname === "/appcast.xml") return appcast(ctx);
     if (url.pathname === "/download/latest" || /^\/download\/ScreenTimeHistory-[\d.]+\.dmg$/.test(url.pathname)) {
       const rel = await latest(ctx);
@@ -49,6 +57,7 @@ export default {
     if (url.pathname === "/" || url.pathname === "/index.html") res = await withVersion(res, ctx);
     else res = await withSize(res, ctx);
     const type = res.headers.get("Content-Type") || "";
+    if (res.status === 200 && type.includes("text/html")) res = withSeen(res);
     if (request.method === "GET" && (type.includes("text/html") || url.pathname.startsWith("/download/"))) {
       ctx.waitUntil(track(env, request, url, url.pathname.startsWith("/download/") ? "download" : "view", res.status));
     }
@@ -102,6 +111,28 @@ async function withVersion(res, ctx) {
       if (t.lastInTextNode) t.after(ld.replace(/"softwareVersion":\s*"[^"]*"/, `"softwareVersion": "${rel.version}"`), { html: true });
     } })
     .transform(res);
+}
+
+// one beacon per page load; the worker matches it to the view row by client hash + path
+const SEEN = "<script>addEventListener('load',function(){try{navigator.sendBeacon('/api/_seen',location.pathname)}catch(e){}})</script>";
+function withSeen(res) {
+  return new HTMLRewriter().on("body", { element(el) { el.append(SEEN, { html: true }); } }).transform(res);
+}
+
+async function uahOf(request) {
+  const h = new Uint8Array(await crypto.subtle.digest("SHA-256",
+    new TextEncoder().encode((request.headers.get("User-Agent") || "") + "|" + (request.cf?.country || ""))));
+  return [...h.slice(0, 6)].map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
+async function seen(env, request, body) {
+  if (!env.DB) return;
+  try {
+    const path = String(body || "").slice(0, 200);
+    if (!path.startsWith("/")) return;
+    await env.DB.prepare("UPDATE visits SET js = 1 WHERE rowid = (SELECT rowid FROM visits WHERE uah = ? AND path = ? AND kind = 'view' " +
+      "AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-30 minutes') ORDER BY ts DESC LIMIT 1)").bind(await uahOf(request), path).run();
+  } catch {}
 }
 
 /// Content pages name the DMG size in their download pop-up: [data-mac-size].
@@ -169,9 +200,8 @@ async function track(env, request, url, kind, status) {
     let device = BOT.test(ua) ? "bot" : /iPhone|iPad|Android|Mobile/i.test(ua) ? "mobile" : /Macintosh/i.test(ua) ? "mac" : "desktop";
     if (kind === "download" && device !== "bot" && !/Mozilla/.test(ua)) { kind = "update"; device = "app"; }
     else if (device !== "bot" && kind === "view" && !lang) device = "bot";
-    const h = new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(ua + "|" + country)));
-    const uah = [...h.slice(0, 6)].map(b => b.toString(16).padStart(2, "0")).join("");
-    await env.DB.prepare("INSERT INTO visits (kind, source, path, ref_host, ref_tag, country, device, lang, referer, status, uah) VALUES (?,?,?,?,?,?,?,?,?,?,?)")
+    const uah = await uahOf(request);
+    await env.DB.prepare("INSERT INTO visits (kind, source, path, ref_host, ref_tag, country, device, lang, referer, status, uah, js) VALUES (?,?,?,?,?,?,?,?,?,?,?,0)")
       .bind(kind, source.slice(0, 200), url.pathname.slice(0, 200), refHost.slice(0, 100), refTag.slice(0, 100),
             country, device, lang, refererRaw.slice(0, 300), status, uah).run();
     if (device === "bot" || kind !== "view") return;
