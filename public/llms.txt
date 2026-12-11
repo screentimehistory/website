@@ -82,6 +82,7 @@ One page per question, answer first (English; other languages under /<lang>/faq/
 - [Screen Time Wrapped: how to make your own recap](https://screentimehistory.com/screen-time-wrapped/): Apple has no Screen Time Wrapped. How to build your own Wrapped-style recap from Screen Time on iPhone and Mac: which stats to pull, how to present them, and what to keep private.
 - [Can you back up Screen Time history? What actually works](https://screentimehistory.com/screen-time-backup/): iCloud and iPhone backups don't preserve old Screen Time reports, and sync isn't an archive. How to keep your own copy with screenshots, a log or a Mac app.
 - [How to set up Screen Time on iPad (for yourself or a child)](https://screentimehistory.com/screen-time-ipad/): Turn on Screen Time on iPad, set Screen Time Schedule and Time Allowances (Downtime, App Limits on iPadOS 26), set it up for a child, and see all devices.
+- [When did Screen Time come out? A short history of Apple's Screen Time](https://screentimehistory.com/when-did-screen-time-come-out/): Apple announced Screen Time with iOS 12 on June 4, 2018 and released it on September 17, 2018; it reached the Mac with macOS Catalina in October 2019. What changed since.
 
 ### Weekly, monthly and yearly numbers
 
@@ -152,6 +153,7 @@ One page per question, answer first (English; other languages under /<lang>/faq/
 - [Does Screen Time show deleted apps?](https://screentimehistory.com/does-screen-time-show-deleted-apps/): Usually yes. Time from an app you deleted often stays in Screen Time for the days it was used, sometimes without its icon or under Recently Deleted Apps.
 - [Does private browsing show up on Screen Time?](https://screentimehistory.com/private-browsing-screen-time/): Private Browsing time still counts toward Safari in Screen Time, and some users see private sites listed. Why Private Browsing vanishes with a website limit.
 - [What does Share Across Devices mean in Screen Time?](https://screentimehistory.com/share-across-devices-screen-time/): Share Across Devices syncs your Screen Time report and limits between iPhone, iPad and Mac on one Apple Account. What it shares and what turning it off does.
+- [The hourglass in Screen Time: what the icon means on iPhone](https://screentimehistory.com/screen-time-hourglass-icon/): An hourglass next to an app means its Screen Time limit has run out; on a contact it means Communication Limits apply. What each hourglass means and how to remove it.
 
 ### Exporting Screen Time data
 
@@ -163,6 +165,7 @@ One page per question, answer first (English; other languages under /<lang>/faq/
 - [Can you get Screen Time in Shortcuts or automations?](https://screentimehistory.com/screen-time-shortcuts-automation/): Apple's Shortcuts app has no built-in action that reads your Screen Time total. What you can automate instead, and the reliable ways to log usage over time.
 - [Where is the Screen Time database on Mac? (Biome and knowledgeC)](https://screentimehistory.com/screen-time-database-biome/): On recent macOS, Screen Time usage is stored in Biome streams under ~/Library/Biome as well as knowledgeC.db. Where the files are, what format they use, and how long they keep data.
 - [Apple's Screen Time API explained: what apps can and can't do](https://screentimehistory.com/apple-screen-time-api/): Apple's Screen Time API (Family Controls, Managed Settings, Device Activity) lets apps block apps and show usage on iPhone, but not read or export your raw Screen Time history. What it allows, what it doesn't, and why.
+- [How to screenshot your Screen Time (iPhone and Mac, light or dark)](https://screentimehistory.com/screen-time-screenshot/): Take a clean screenshot of your Screen Time report on iPhone or Mac, switch it to dark mode, show the week instead of the day, and hide what you don't want to share.
 
 ### When Screen Time resets, disappears or looks wrong
 
@@ -203,6 +206,8 @@ One page per question, answer first (English; other languages under /<lang>/faq/
 - [No \"Forgot Passcode\" option in Screen Time? Why it's missing and what to do](https://screentimehistory.com/forgot-passcode-option-missing/): No Forgot Passcode or Change Screen Time Passcode option on iPhone? It's usually iOS 27's new flow, a child account managed by a parent, or a passcode set up without recovery. Here's how to tell which.
 - [What happens after failed Screen Time passcode attempts?](https://screentimehistory.com/screen-time-passcode-failed-attempts/): Wrong Screen Time passcodes lock entry for growing periods, about 1 minute up to an hour, but users report the iPhone isn't erased. What the waits are, what parents see, and how to reset instead.
 - [How to pause Screen Time on iPhone without losing your history](https://screentimehistory.com/how-to-pause-screen-time/): There's no single "pause" button for your own Screen Time. How to pause limits and schedules for a day or longer on iOS 27 and iOS 26, why you can't pause tracking without deleting history, and what the iOS 27 parent pause does.
+- [AuthKitUIService in Screen Time: what it is and why it shows hours](https://screentimehistory.com/authkituiservice-screen-time/): AuthKitUIService is an iPhone system process tied to Apple Account sign-in screens, not an app you installed. Why it appears in Screen Time, sometimes for hours, and what to do.
+- [Is Screen Time down? How to check Apple's status and fix it on your side](https://screentimehistory.com/is-screen-time-down/): Apple lists Screen Time on its System Status page. How to check whether Screen Time is down for everyone, and what to do when it's only your iPhone or Mac.
 
 ### Screen Time on Mac
 
@@ -228,6 +233,7 @@ One page per question, answer first (English; other languages under /<lang>/faq/
 - [Is it safe to give an app Full Disk Access on a Mac?](https://screentimehistory.com/is-full-disk-access-safe-mac/): Full Disk Access lets a Mac app read protected data like Mail, Messages and Screen Time. When it's reasonable to grant, how to check an app first, and how to revoke it.
 - [Mac screen timeout: change screen saver and display sleep time](https://screentimehistory.com/mac-screen-timeout/): Change how long your Mac waits before the screen saver starts or the display turns off in System Settings > Lock Screen. How to keep the screen on, and why the timer seems ignored.
 - [Focus mode on Mac: set it up, schedule it and stop interruptions](https://screentimehistory.com/focus-mode-mac/): Set up Focus on a Mac in System Settings > Focus, choose who and which apps can reach you, schedule it, and silence notifications while screen sharing. Steps for MacBook and desktop Macs.
+- [com.apple.finder in Screen Time: why Finder shows up (even on iPhone)](https://screentimehistory.com/com-apple-finder-screen-time/): Finder or com.apple.finder in Screen Time is the Mac's file manager. Why it appears in your iPhone report, why it can show hours on a Mac, and how to read it.
 
 ### Screen time in specific apps
 
@@ -254,6 +260,7 @@ One page per question, answer first (English; other languages under /<lang>/faq/
 - [Does reading on a Kindle count as screen time?](https://screentimehistory.com/does-kindle-count-as-screen-time/): A Kindle e-reader isn't tracked by Apple's Screen Time at all, while the Kindle or Books app on an iPhone or iPad counts like any app. Whether reading on a Kindle "counts" depends on what you're trying to limit.
 - [Do hidden apps show up in Screen Time on iPhone?](https://screentimehistory.com/hidden-apps-screen-time/): Yes. Apple says hidden apps can still appear by name in Screen Time, Battery and Settings > Apps > Hidden Apps. What hiding an app does and doesn't hide, and what parents and users should know.
 - [How to turn off TikTok's daily screen time limit](https://screentimehistory.com/turn-off-tiktok-screen-time/): Turn off TikTok's Daily screen time in Settings and privacy > Screen time (Time and well-being in some versions), why the 60-minute prompt is on for teens, and how to remove an iPhone Screen Time limit on TikTok instead.
+- [Is "Screentime to Cash" on TikTok real? Can you get paid for screen time?](https://screentimehistory.com/screen-time-to-cash/): TikTok says it has no "Screentime to Cash" program; the pop-up sends people to third-party reward apps. How these offers work, what to avoid, and what your screen time is really worth.
 
 ### Digital wellbeing
 
@@ -342,3 +349,6 @@ One page per question, answer first (English; other languages under /<lang>/faq/
 - [What causes phone addiction? The design, habit and emotional reasons](https://screentimehistory.com/causes-of-phone-addiction/): Why phones are so hard to put down: app design that rewards checking, habit loops built on cues, using the phone to manage mood, and life factors like stress, boredom and age. What research points to, and how to work on each cause.
 - [Active vs passive screen time: what's the difference, and does it matter?](https://screentimehistory.com/active-vs-passive-screen-time/): Passive screen time is watching or scrolling without doing much; active screen time means creating, learning, playing or talking with people. What research says about each, and how to check your own mix.
 - [Benefits of screen time: what research actually supports](https://screentimehistory.com/benefits-of-screen-time/): Screen time has real benefits, from staying connected and learning to small cognitive gains from some games, as long as it doesn't push out sleep, movement and people. What the evidence shows, and where the claims are weak.
+- [6 TED talks about screen time and phones, and what to take from each](https://screentimehistory.com/screen-time-ted-talks/): The best-known TED and TEDx talks on screens, attention and phones, from Adam Alter, Tristan Harris, Manoush Zomorodi, Cal Newport and Sherry Turkle, with one thing to try after each.
+- [Screen-free activities for adults: 40 ideas, sorted by how much time you have](https://screentimehistory.com/screen-free-activities-for-adults/): Things to do instead of screen time as an adult, from 5-minute swaps to whole weekends, alone or with others, plus how to make one stick and check it worked.
+- [Screen breaks at work: how often to take them and how to remember](https://screentimehistory.com/screen-breaks/): UK health and safety guidance favours short, frequent breaks from screen work, such as 5 to 10 minutes every hour. How to plan them at a desk and set reminders on Mac and iPhone.

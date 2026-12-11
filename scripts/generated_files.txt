@@ -41,6 +41,7 @@ ar/weekly-screen-time-report/index.html
 ar/yearly-screen-time/index.html
 ask-to-buy/index.html
 attention-span-and-phones/index.html
+authkituiservice-screen-time/index.html
 average-phone-screen-time/index.html
 average-screen-time-adults/index.html
 average-screen-time-by-age/index.html
@@ -65,6 +66,7 @@ check-screen-time-windows/index.html
 chrome-screen-time/index.html
 clear-safari-history-screen-time/index.html
 clear-screen-time-ipad/index.html
+com-apple-finder-screen-time/index.html
 communication-limits/index.html
 compare-screen-time-months/index.html
 content-privacy-restrictions-iphone/index.html
@@ -397,6 +399,7 @@ is-full-disk-access-safe-mac/index.html
 is-gaming-better-than-doomscrolling/index.html
 is-screen-time-accurate/index.html
 is-screen-time-bad/index.html
+is-screen-time-down/index.html
 it/average-screen-time/index.html
 it/compare-screen-time-months/index.html
 it/export-screen-time-data-iphone/index.html
@@ -712,7 +715,9 @@ ru/weekly-screen-time-report/index.html
 ru/yearly-screen-time/index.html
 safari-screen-time/index.html
 samsung-screen-time/index.html
+screen-breaks/index.html
 screen-distance-iphone/index.html
+screen-free-activities-for-adults/index.html
 screen-time-24-hours/index.html
 screen-time-30-day-challenge/index.html
 screen-time-and-adhd/index.html
@@ -743,6 +748,7 @@ screen-time-has-been-restricted/index.html
 screen-time-history-app-mac/index.html
 screen-time-history-privacy-local/index.html
 screen-time-history-vs-apple-screen-time/index.html
+screen-time-hourglass-icon/index.html
 screen-time-ios-27-changes/index.html
 screen-time-ipad/index.html
 screen-time-journal/index.html
@@ -770,11 +776,14 @@ screen-time-reset-after-ios-update/index.html
 screen-time-reset/index.html
 screen-time-rules/index.html
 screen-time-schedule-ios-27/index.html
+screen-time-screenshot/index.html
 screen-time-shortcuts-automation/index.html
 screen-time-spreadsheet/index.html
 screen-time-stats-explained/index.html
 screen-time-students/index.html
+screen-time-ted-talks/index.html
 screen-time-time-zone-travel/index.html
+screen-time-to-cash/index.html
 screen-time-tracker-app/index.html
 screen-time-tracker-mac-no-subscription/index.html
 screen-time-trends/index.html
@@ -1006,6 +1015,7 @@ what-is-focus-mode/index.html
 what-is-screen-time/index.html
 what-to-do-instead-of-doomscrolling/index.html
 whatsapp-focus-mode/index.html
+when-did-screen-time-come-out/index.html
 where-is-screen-time-on-mac/index.html
 why-focus-mode-keeps-turning-on/index.html
 why-is-my-screen-time-so-high/index.html

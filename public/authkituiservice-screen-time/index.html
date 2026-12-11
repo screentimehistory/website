@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AuthKitUIService in Screen Time: what it is and why it shows hours · Screen Time History</title>
+<meta name="description" content="AuthKitUIService is an iPhone system process tied to Apple Account sign-in screens, not an app you installed. Why it appears in Screen Time, sometimes for hours, and what to do.">
+<link rel="canonical" href="https://screentimehistory.com/authkituiservice-screen-time/">
+<link rel="alternate" hreflang="en" href="https://screentimehistory.com/authkituiservice-screen-time/">
+<link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/authkituiservice-screen-time/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="AuthKitUIService in Screen Time: what it is and why it shows hours · Screen Time History">
+<meta property="og:description" content="AuthKitUIService is an iPhone system process tied to Apple Account sign-in screens, not an app you installed. Why it appears in Screen Time, sometimes for hours, and what to do.">
+<meta property="og:url" content="https://screentimehistory.com/authkituiservice-screen-time/">
+<meta property="og:image" content="https://screentimehistory.com/assets/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screen Time History">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "AuthKitUIService in Screen Time: what it is and why it shows hours",
+ "description": "AuthKitUIService is an iPhone system process tied to Apple Account sign-in screens, not an app you installed. Why it appears in Screen Time, sometimes for hours, and what to do.",
+ "inLanguage": "en",
+ "url": "https://screentimehistory.com/authkituiservice-screen-time/",
+ "mainEntityOfPage": "https://screentimehistory.com/authkituiservice-screen-time/",
+ "dateModified": "2026-12-11",
+ "datePublished": "2026-12-11",
+ "about": "What is AuthKitUIService on my iPhone Screen Time?",
+ "image": "https://screentimehistory.com/assets/icon-512.png",
+ "author": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://screentimehistory.com/assets/icon-512.png"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "en",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Does AuthKitUIService count toward my total Screen Time?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, it adds to the day's total like any other entry. If it shows hours, your total is inflated by the same amount. See why Screen Time doesn't add up."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why does it appear on my Mac too?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "With Share Across Devices on, entries from one device appear in the combined report. Switch the device filter to one device to see where it came from."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Will Apple fix it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Apple hasn't commented publicly. Reports drop off after some updates and come back after others."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Screen Time History",
+   "item": "https://screentimehistory.com/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "FAQ",
+   "item": "https://screentimehistory.com/faq/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "AuthKitUIService in Screen Time: what it is and why it shows hours",
+   "item": "https://screentimehistory.com/authkituiservice-screen-time/"
+  }
+ ]
+}
+</script>
+<style>
+/* layout only; everything else is the browser's own look */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { max-width: 860px; margin: 0 auto; padding: 8px 16px; line-height: 1.45; }
+hr { margin: 6px 0; }
+h1 { font-size: 1.5em; margin: 12px 0 2px; }
+h2 { font-size: 1.2em; margin: 20px 0 4px; }
+h3 { font-size: 1.05em; margin: 14px 0 2px; }
+p { margin: 6px 0; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 3px 8px; text-align: start; vertical-align: top; }
+pre { overflow-x: auto; }
+nav.crumbs { font-size: small; }
+.box { border: 1px solid #ccc; padding: 4px 14px 8px; margin: 22px 0 8px; }
+.box h2 { margin-top: 6px; }
+.box img { float: left; margin: 4px 10px 0 0; }
+.cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
+.cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the landing page's story + monkey + big Download button, in a modal in the middle of the screen */
+#pop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 12px; }
+#pop[hidden] { display: none; }
+#pop .in { position: relative; box-sizing: border-box; width: 100%; max-width: 560px; max-height: 100%; overflow: auto;
+  background: Canvas; color: CanvasText; border-radius: 12px; padding: 22px 20px 20px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+#pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+#pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
+#pop .story ul { margin: 0; padding-left: 20px; }
+#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story img { width: 190px; height: auto; border-radius: 6px; }
+#pop .noline { justify-content: center; }
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #4644c0; color: #fff; white-space: nowrap;
+  font-size: clamp(1em, 4.4vw, 1.2em); font-weight: bold; padding: 20px 10px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+#pop .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
+#pop .dl .size { font-weight: normal; opacity: .9; }
+#pop .sub { margin: 6px 0 0; text-align: center; }
+@media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 4.1vw; gap: 8px; } #pop .story ul { padding-left: 4.5vw; } #pop .story img { width: 28vw; } #pop .dl { font-size: 4.4vw; } #pop .sub small { font-size: 3vw; white-space: nowrap; } }
+</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Screen Time History</a> &rsaquo; <a href="/faq/">FAQ</a> &rsaquo; AuthKitUIService in Screen Time: what it is and why it shows hours</nav>
+<hr>
+<main>
+<article>
+<h1>AuthKitUIService in Screen Time: what it is and why it shows hours</h1>
+<p><small>Updated <time datetime="2026-12-11">2026-12-11</time></small></p>
+<p><b>AuthKitUIService is a part of iOS, not an app someone installed. The name points to Apple's sign-in system: it draws the screens where you confirm your Apple Account, such as password prompts and sign-in sheets.</b> Apple doesn't document why it appears in Screen Time, but many iPhone owners have reported it there since iOS 18, sometimes with minutes, sometimes with hours (<a href="https://discussions.apple.com/thread/255827083" rel="nofollow noopener">Apple Community</a>). A few minutes is normal. Hours usually mean Screen Time is counting the wrong thing, and an iOS update or restart is the usual fix.</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
+<h2>Where you'll see it</h2>
+<p>It shows up in the app list of your Screen Time report, usually with a blank or generic icon:</p>
+<ul>
+<li><b>iOS 27:</b> Settings &gt; Screen Time &gt; <b>Daily Average</b>, then scroll to the app list.</li>
+<li><b>iOS 26 and earlier:</b> Settings &gt; Screen Time &gt; <b>See All App &amp; Website Activity</b>.</li>
+</ul>
+<p>You may also see related system entries with similar names, such as <b>Authentication Services UI</b> or <b>FamilyControlsAuthenticationUI</b>. They are system screens too, not hidden apps.</p>
+<h2>What the related entries probably are</h2>
+<table>
+<tr><th>Entry</th><th>What it likely covers</th></tr>
+<tr><td>AuthKitUIService</td><td>Apple Account sign-in and password sheets</td></tr>
+<tr><td>Authentication Services UI</td><td>Sign-in sheets apps open through iOS, such as Sign in with Apple or passkeys</td></tr>
+<tr><td>FamilyControlsAuthenticationUI</td><td>The permission prompt when you allow an app to use Screen Time controls. A developer reports it appearing on individual accounts after granting that permission to an app (<a href="https://developer.apple.com/forums/thread/719587" rel="nofollow noopener">Apple Developer Forums</a>)</td></tr>
+<tr><td>User Authentication</td><td>Face ID, Touch ID and passcode screens; see <a href="/user-authentication-screen-time/">User Authentication in Screen Time</a></td></tr>
+</table>
+<p>Apple hasn't published a list, so treat this table as a best reading of the names and of user reports, not official definitions.</p>
+<h2>Why it can show hours</h2>
+<p>Users report a few patterns:</p>
+<ul>
+<li><b>It mirrors another app.</b> One user noticed the AuthKitUIService time matched the time of another app almost exactly (<a href="https://discussions.apple.com/thread/256039077" rel="nofollow noopener">Apple Community</a>). That suggests the time is being credited to the wrong entry, not that a sign-in screen was open for hours.</li>
+<li><b>A stuck prompt.</b> A sign-in sheet that stayed open in the background, for example an Apple Account password request you dismissed, can keep logging time.</li>
+<li><b>A bug in a specific iOS version.</b> An Apple Community reply called it a likely bug and suggested updating iOS (<a href="https://discussions.apple.com/thread/255827083" rel="nofollow noopener">Apple Community</a>). Some users also see it in Battery with high usage (<a href="https://discussions.apple.com/thread/256059429" rel="nofollow noopener">Apple Community</a>).</li>
+</ul>
+<h2>What to do</h2>
+<ol>
+<li><b>Update iOS</b> in Settings &gt; General &gt; Software Update.</li>
+<li><b>Restart the iPhone.</b></li>
+<li><b>Clear pending sign-in requests.</b> Open Settings and tap your name; if it asks for your Apple Account password, enter it. Check Settings for any "Update Apple Account Settings" banner.</li>
+<li><b>Compare with the other apps.</b> If AuthKitUIService has the same time as another app, the real time probably belongs to that app.</li>
+<li><b>If it's still hours after an update,</b> users report that turning <b>Share Across Devices</b> off and on again helped. It didn't stick for everyone.</li>
+</ol>
+<p>You can't hide or delete the entry by itself. Screen Time has no per-app delete; see <a href="/delete-screen-time-one-app/">delete one app from Screen Time</a>.</p>
+<h2>Is it a virus or someone logging in?</h2>
+<p>No sign of that. It's a built-in process name, and seeing it doesn't mean anyone else is signing into your account. If you're worried, check the devices listed under Settings &gt; your name, and change your Apple Account password if you see one you don't recognise.</p>
+<h2>Common questions</h2>
+<h3>Does AuthKitUIService count toward my total Screen Time?</h3>
+<p>Yes, it adds to the day's total like any other entry. If it shows hours, your total is inflated by the same amount. See <a href="/screen-time-not-adding-up/">why Screen Time doesn't add up</a>.</p>
+<h3>Why does it appear on my Mac too?</h3>
+<p>With Share Across Devices on, entries from one device appear in the combined report. Switch the device filter to one device to see where it came from.</p>
+<h3>Will Apple fix it?</h3>
+<p>Apple hasn't commented publicly. Reports drop off after some updates and come back after others.</p>
+<h2>Where Screen Time History helps</h2>
+<p>If a system entry keeps inflating some days, it helps to see which days were affected over months, not just the last few weeks. <a href="/">Screen Time History</a> is a FREE Mac app that saves each day of Screen Time from your Mac, and your iPhone with Share Across Devices on, from the day you install it, with per-app totals you can export. It can't correct Apple's numbers or recover days from before it was installed.</p>
+</article>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
+<div id="pop" hidden data-send="Send it to your Mac" role="dialog" aria-modal="true" aria-label="Screen Time History">
+<div class="in">
+<button type="button" class="x" aria-label="Close">&times;</button>
+<div class="story">
+<ul>
+<li>Too much screen time?</li>
+<li>Me too. &#128546;</li>
+<li>How do I cut it down? &#8594;</li>
+<li>Gotta measure it first.</li>
+<li>So here we are.</li>
+</ul>
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">
+</div>
+<a class="dl" href="/download/latest" data-dl aria-label="Download for Mac"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Download for Mac</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<p class="sub"><small>FREE / no account / no subscription / macOS 14+</small></p>
+</div>
+</div>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      var b = a.querySelector('b'); if (b) b.textContent = send;
+      var sz = a.querySelector('.size'); if (sz) sz.remove();
+      if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  function close() {
+    pop.hidden = true;
+  }
+  pop.querySelector('.x').addEventListener('click', close);
+  pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
+})();
+</script>
+<nav>
+<h2>Related questions</h2>
+<ul>
+<li><a href="/user-authentication-screen-time/">What is &quot;User Authentication&quot; in Screen Time?</a></li>
+<li><a href="/screen-time-24-hours/">Why does my Screen Time say 24 hours on Settings? (and how to fix it)</a></li>
+<li><a href="/is-screen-time-accurate/">Is Screen Time accurate? What Apple counts and where it goes wrong</a></li>
+<li><a href="/why-is-my-screen-time-so-high/">Why is my Screen Time so high? Find what&#x27;s really adding the hours</a></li>
+<li><a href="/screen-time-not-adding-up/">Why doesn&#x27;t my Screen Time add up? App times vs. the total</a></li>
+<li><a href="/imasdk-googleapis-screen-time/">imasdk.googleapis.com in Screen Time: what it is and why it shows up</a></li>
+</ul>
+</nav>
+</main>
+<hr>
+<small><a href="/">Screen Time History</a> &middot; <a href="/privacy">Privacy</a> &middot; Not affiliated with Apple.</small>
+</body>
+</html>

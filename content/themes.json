@@ -19,7 +19,8 @@
         "screen-time-year-in-review",
         "screen-time-wrapped",
         "screen-time-backup",
-        "screen-time-ipad"
+        "screen-time-ipad",
+        "when-did-screen-time-come-out"
       ]
     },
     {
@@ -92,7 +93,8 @@
         "check-screen-time-windows",
         "does-screen-time-show-deleted-apps",
         "private-browsing-screen-time",
-        "share-across-devices-screen-time"
+        "share-across-devices-screen-time",
+        "screen-time-hourglass-icon"
       ]
     },
     {
@@ -105,7 +107,8 @@
         "screen-time-spreadsheet",
         "screen-time-shortcuts-automation",
         "screen-time-database-biome",
-        "apple-screen-time-api"
+        "apple-screen-time-api",
+        "screen-time-screenshot"
       ]
     },
     {
@@ -150,7 +153,9 @@
         "screen-time-turned-off-by-itself",
         "forgot-passcode-option-missing",
         "screen-time-passcode-failed-attempts",
-        "how-to-pause-screen-time"
+        "how-to-pause-screen-time",
+        "authkituiservice-screen-time",
+        "is-screen-time-down"
       ]
     },
     {
@@ -177,7 +182,8 @@
         "turn-off-screen-time-mac",
         "is-full-disk-access-safe-mac",
         "mac-screen-timeout",
-        "focus-mode-mac"
+        "focus-mode-mac",
+        "com-apple-finder-screen-time"
       ]
     },
     {
@@ -205,7 +211,8 @@
         "carplay-screen-time",
         "does-kindle-count-as-screen-time",
         "hidden-apps-screen-time",
-        "turn-off-tiktok-screen-time"
+        "turn-off-tiktok-screen-time",
+        "screen-time-to-cash"
       ]
     },
     {
@@ -295,7 +302,10 @@
         "ipad-focus-mode",
         "causes-of-phone-addiction",
         "active-vs-passive-screen-time",
-        "benefits-of-screen-time"
+        "benefits-of-screen-time",
+        "screen-time-ted-talks",
+        "screen-free-activities-for-adults",
+        "screen-breaks"
       ]
     }
   ]
