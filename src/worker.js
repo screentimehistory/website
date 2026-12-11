@@ -13,7 +13,8 @@
 //    D1 (database "sth-visits", table visits): source (?ref= tag or referring host), path,
 //    country, device. No cookies, no IP addresses. uah = 12 hex chars of SHA-256(User-Agent + country),
 //    only to spot bursts from one client; the User-Agent itself is not stored.
-//    device='bot': bot User-Agent, no Accept-Language (every real browser sends one), 3+ hits from one
+//    device='bot': bot User-Agent, no Accept-Language (every real browser sends one) on a view or download,
+//    a Referer with no path (forged; browsers always send at least "/"), a download from a client already tagged bot, 3+ hits from one
 //    client in the same second (link previews), or 8+ referer-less views from one client within a
 //    minute or 15+ within six hours (crawls); then that client's rows from the last six hours are re-tagged too.
 //    js=1: the page's script called POST /api/_seen, so a real browser rendered it. Rotating-proxy
@@ -114,7 +115,7 @@ async function withVersion(res, ctx) {
 }
 
 // one beacon per page view, sent as soon as the end of <body> runs (not on load, so quick bounces count); the worker matches it to the view row by client hash + path
-const SEEN = "<script>try{navigator.sendBeacon('/api/_seen',location.pathname)}catch(e){}</script>";
+const SEEN = "<script>(function(p){try{if(navigator.sendBeacon&&navigator.sendBeacon('/api/_seen',p))return}catch(e){}try{fetch('/api/_seen',{method:'POST',body:p,keepalive:true})}catch(e){}})(location.pathname)</script>";
 function withSeen(res) {
   return new HTMLRewriter().on("body", { element(el) { el.append(SEEN, { html: true }); } }).transform(res);
 }
@@ -199,8 +200,12 @@ async function track(env, request, url, kind, status) {
     const lang = (request.headers.get("Accept-Language") || "").slice(0, 2);
     let device = BOT.test(ua) ? "bot" : /iPhone|iPad|Android|Mobile/i.test(ua) ? "mobile" : /Macintosh/i.test(ua) ? "mac" : "desktop";
     if (kind === "download" && device !== "bot" && !/Mozilla/.test(ua)) { kind = "update"; device = "app"; }
-    else if (device !== "bot" && kind === "view" && !lang) device = "bot";
+    else if (device !== "bot" && (kind === "view" || kind === "download") && !lang) device = "bot";
+    // browsers always send a path in Referer (at least "/"); a bare "http://screentimehistory.com" is forged
+    if (device !== "bot" && /^https?:\/\/[^\/]+$/.test(refererRaw)) device = "bot";
     const uah = await uahOf(request);
+    // a download from a client already tagged bot in the last six hours is a bot too
+    if (kind === "download" && device !== "bot" && await env.DB.prepare("SELECT 1 FROM visits WHERE uah = ? AND device = 'bot' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-6 hours') LIMIT 1").bind(uah).first()) device = "bot";
     await env.DB.prepare("INSERT INTO visits (kind, source, path, ref_host, ref_tag, country, device, lang, referer, status, uah, js) VALUES (?,?,?,?,?,?,?,?,?,?,?,0)")
       .bind(kind, source.slice(0, 200), url.pathname.slice(0, 200), refHost.slice(0, 100), refTag.slice(0, 100),
             country, device, lang, refererRaw.slice(0, 300), status, uah).run();
