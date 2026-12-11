@@ -204,8 +204,9 @@ async function track(env, request, url, kind, status) {
     // browsers always send a path in Referer (at least "/"); a bare "http://screentimehistory.com" is forged
     if (device !== "bot" && /^https?:\/\/[^\/]+$/.test(refererRaw)) device = "bot";
     const uah = await uahOf(request);
-    // a download from a client already tagged bot in the last six hours is a bot too
-    if (kind === "download" && device !== "bot" && await env.DB.prepare("SELECT 1 FROM visits WHERE uah = ? AND device = 'bot' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-6 hours') LIMIT 1").bind(uah).first()) device = "bot";
+    // a view or download from a client already tagged bot in the last six hours is a bot too
+    // (indexed lookup; it also skips the burst check below, so a crawl costs one write per hit)
+    if ((kind === "view" || kind === "download") && device !== "bot" && await env.DB.prepare("SELECT 1 FROM visits WHERE uah = ? AND device = 'bot' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-6 hours') LIMIT 1").bind(uah).first()) device = "bot";
     await env.DB.prepare("INSERT INTO visits (kind, source, path, ref_host, ref_tag, country, device, lang, referer, status, uah, js) VALUES (?,?,?,?,?,?,?,?,?,?,?,0)")
       .bind(kind, source.slice(0, 200), url.pathname.slice(0, 200), refHost.slice(0, 100), refTag.slice(0, 100),
             country, device, lang, refererRaw.slice(0, 300), status, uah).run();
@@ -216,7 +217,7 @@ async function track(env, request, url, kind, status) {
       "sum(referer = '' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-60 seconds')) AS no_ref_min, sum(referer = '') AS no_ref_6h " +
       "FROM visits WHERE uah = ? AND kind = 'view' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-6 hours')").bind(uah).first();
     if ((b?.same_sec || 0) >= 3 || (b?.no_ref_min || 0) >= 8 || (b?.no_ref_6h || 0) >= 15)
-      await env.DB.prepare("UPDATE visits SET device = 'bot' WHERE uah = ? AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-6 hours')").bind(uah).run();
+      await env.DB.prepare("UPDATE visits SET device = 'bot' WHERE uah = ? AND device != 'bot' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-6 hours')").bind(uah).run();
   } catch {}
 }
 
