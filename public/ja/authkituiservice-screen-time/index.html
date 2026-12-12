@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>スクリーンタイムのAuthKitUIServiceとは？何時間も表示される原因と対処法 · Screen Time History</title>
+<meta name="description" content="AuthKitUIServiceは、Apple Accountへのサインイン画面を表示するiPhoneのシステムプロセスです。自分で入れたアプリではなく、表示されるだけで不正ログインを意味するものでもありません。スクリーンタイムで何時間も記録される原因や、iOSの更新・再起動などの対処法を解説します。">
+<link rel="canonical" href="https://screentimehistory.com/ja/authkituiservice-screen-time/">
+<link rel="alternate" hreflang="en" href="https://screentimehistory.com/authkituiservice-screen-time/">
+<link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/authkituiservice-screen-time/">
+<link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/authkituiservice-screen-time/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="スクリーンタイムのAuthKitUIServiceとは？何時間も表示される原因と対処法 · Screen Time History">
+<meta property="og:description" content="AuthKitUIServiceは、Apple Accountへのサインイン画面を表示するiPhoneのシステムプロセスです。自分で入れたアプリではなく、表示されるだけで不正ログインを意味するものでもありません。スクリーンタイムで何時間も記録される原因や、iOSの更新・再起動などの対処法を解説します。">
+<meta property="og:url" content="https://screentimehistory.com/ja/authkituiservice-screen-time/">
+<meta property="og:image" content="https://screentimehistory.com/assets/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screen Time History">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "スクリーンタイムのAuthKitUIServiceとは？何時間も表示される原因と対処法",
+ "description": "AuthKitUIServiceは、Apple Accountへのサインイン画面を表示するiPhoneのシステムプロセスです。自分で入れたアプリではなく、表示されるだけで不正ログインを意味するものでもありません。スクリーンタイムで何時間も記録される原因や、iOSの更新・再起動などの対処法を解説します。",
+ "inLanguage": "ja",
+ "url": "https://screentimehistory.com/ja/authkituiservice-screen-time/",
+ "mainEntityOfPage": "https://screentimehistory.com/ja/authkituiservice-screen-time/",
+ "dateModified": "2026-12-11",
+ "datePublished": "2026-12-11",
+ "about": "iPhoneのスクリーンタイムに出るAuthKitUIServiceとは？",
+ "image": "https://screentimehistory.com/assets/icon-512.png",
+ "author": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://screentimehistory.com/assets/icon-512.png"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "ja",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "AuthKitUIServiceはスクリーンタイムの合計に含まれる?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "はい。ほかの項目と同じように、その日の合計に加算されます。何時間も表示されていれば、その分だけ合計も多くなります。スクリーンタイムの合計が合わない理由 を参照してください。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Macにも表示されるのはなぜ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "「デバイス間で共有」がオンだと、あるデバイスの項目が合算レポートにも表示されます。表示対象を1台に絞ると、どのデバイスの記録か確認できます。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Appleは修正する予定?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Appleからの公式な発表はありません。更新後に報告が減ることもあれば、別の更新後に再び増えることもあります。"
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Screen Time History",
+   "item": "https://screentimehistory.com/ja/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "よくある質問",
+   "item": "https://screentimehistory.com/ja/faq/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "スクリーンタイムのAuthKitUIServiceとは？何時間も表示される原因と対処法",
+   "item": "https://screentimehistory.com/ja/authkituiservice-screen-time/"
+  }
+ ]
+}
+</script>
+<style>
+/* layout only; everything else is the browser's own look */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { max-width: 860px; margin: 0 auto; padding: 8px 16px; line-height: 1.45; }
+hr { margin: 6px 0; }
+h1 { font-size: 1.5em; margin: 12px 0 2px; }
+h2 { font-size: 1.2em; margin: 20px 0 4px; }
+h3 { font-size: 1.05em; margin: 14px 0 2px; }
+p { margin: 6px 0; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 3px 8px; text-align: start; vertical-align: top; }
+pre { overflow-x: auto; }
+nav.crumbs { font-size: small; }
+.box { border: 1px solid #ccc; padding: 4px 14px 8px; margin: 22px 0 8px; }
+.box h2 { margin-top: 6px; }
+.box img { float: left; margin: 4px 10px 0 0; }
+.cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
+.cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the landing page's story + monkey + big Download button, in a modal in the middle of the screen */
+#pop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 12px; }
+#pop[hidden] { display: none; }
+#pop .in { position: relative; box-sizing: border-box; width: 100%; max-width: 560px; max-height: 100%; overflow: auto;
+  background: Canvas; color: CanvasText; border-radius: 12px; padding: 22px 20px 20px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+#pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+#pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
+#pop .story ul { margin: 0; padding-left: 20px; }
+#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story img { width: 190px; height: auto; border-radius: 6px; }
+#pop .noline { justify-content: center; }
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #4644c0; color: #fff; white-space: nowrap;
+  font-size: clamp(1em, 4.4vw, 1.2em); font-weight: bold; padding: 20px 10px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+#pop .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
+#pop .dl .size { font-weight: normal; opacity: .9; }
+#pop .sub { margin: 6px 0 0; text-align: center; }
+@media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 4.1vw; gap: 8px; } #pop .story ul { padding-left: 4.5vw; } #pop .story img { width: 28vw; } #pop .dl { font-size: 4.4vw; } #pop .sub small { font-size: 3vw; white-space: nowrap; } }
+</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">Screen Time History</a> &rsaquo; <a href="/ja/faq/">よくある質問</a> &rsaquo; スクリーンタイムのAuthKitUIServiceとは？何時間も表示される原因と対処法</nav>
+<hr>
+<main>
+<article>
+<h1>スクリーンタイムのAuthKitUIServiceとは？何時間も表示される原因と対処法</h1>
+<p><small>更新日 <time datetime="2026-12-11">2026-12-11</time></small></p>
+<p><b>AuthKitUIServiceはiOSの一部で、誰かがインストールしたアプリではありません。名前が示すのはAppleのサインインの仕組みで、Apple Accountのパスワード入力や確認などの画面を表示します。</b> スクリーンタイムに出る理由をAppleは説明していませんが、iOS 18以降、数分から数時間の使用時間が表示されるという報告が多数あります（<a href="https://discussions.apple.com/thread/255827083" rel="nofollow noopener">Apple Community</a>）。数分なら正常です。何時間も表示される場合は、スクリーンタイムが別の使用時間を誤って計上していることが多く、通常はiOSの更新や再起動で対処します。</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<h2>どこに表示されるか</h2>
+<p>スクリーンタイムのアプリ一覧に、アイコンが空白、または汎用アイコンの項目として表示されます。</p>
+<ul>
+<li><b>iOS 27：</b> 設定 &gt; スクリーンタイム &gt; <b>1日の平均</b> を開き、アプリ一覧までスクロールします。</li>
+<li><b>iOS 26以前：</b> 設定 &gt; スクリーンタイム &gt; <b>すべてのアプリとWebサイトのアクティビティを確認する</b> を開きます。</li>
+</ul>
+<p><b>Authentication Services UI</b> や <b>FamilyControlsAuthenticationUI</b> など、似た名前の項目が出ることもあります。これらもシステムの画面で、隠しアプリではありません。</p>
+<h2>関連する項目は何を表しているのか</h2>
+<table>
+<tr><th>項目</th><th>含まれると考えられるもの</th></tr>
+<tr><td>AuthKitUIService</td><td>Apple Accountのサインイン画面やパスワード入力画面</td></tr>
+<tr><td>Authentication Services UI</td><td>「Appleでサインイン」やパスキーなど、アプリがiOSを通じて開くサインイン画面</td></tr>
+<tr><td>FamilyControlsAuthenticationUI</td><td>アプリにスクリーンタイムの管理機能の利用を許可するときの確認画面。ある開発者は、アプリにこの権限を許可した後、個人のアカウントでも表示されたと報告しています（<a href="https://developer.apple.com/forums/thread/719587" rel="nofollow noopener">Apple Developer Forums</a>）。</td></tr>
+<tr><td>User Authentication</td><td>Face ID、Touch ID、パスコードの画面。<a href="/ja/user-authentication-screen-time/">スクリーンタイムのUser Authentication</a> を参照してください。</td></tr>
+</table>
+<p>Appleが一覧を公開しているわけではありません。この表は、名前と利用者の報告から読み取れる範囲の説明であり、公式な定義ではありません。</p>
+<h2>何時間も表示される理由</h2>
+<p>利用者からは、次のような状況が報告されています。</p>
+<ul>
+<li><b>ほかのアプリと使用時間が重なっている。</b> AuthKitUIServiceと別のアプリの時間がほぼ一致していたという報告があります（<a href="https://discussions.apple.com/thread/256039077" rel="nofollow noopener">Apple Community</a>）。サインイン画面を何時間も開いていたのではなく、別の項目に時間が誤って割り当てられている可能性があります。</li>
+<li><b>確認画面の処理が残っている。</b> 閉じたはずのApple Accountのパスワード要求など、サインイン画面がバックグラウンドに残り、時間を記録し続けることがあります。</li>
+<li><b>特定のiOSバージョンの不具合。</b> Apple Communityには、不具合の可能性が高いとしてiOSの更新を勧める回答があります（<a href="https://discussions.apple.com/thread/255827083" rel="nofollow noopener">Apple Community</a>）。「バッテリー」でも使用量が多く表示されるという報告もあります（<a href="https://discussions.apple.com/thread/256059429" rel="nofollow noopener">Apple Community</a>）。</li>
+</ul>
+<h2>対処法</h2>
+<ol>
+<li>設定 &gt; 一般 &gt; ソフトウェアアップデートで <b>iOSを更新します</b>。</li>
+<li><b>iPhoneを再起動します</b>。</li>
+<li><b>保留中のサインイン要求を確認します。</b> 設定で自分の名前をタップし、Apple Accountのパスワードを求められたら入力します。「Apple Account設定をアップデート」などの案内が出ていないかも確認してください。</li>
+<li><b>ほかのアプリの時間と比べます。</b> AuthKitUIServiceと同じ時間のアプリがあれば、本来はそのアプリの使用時間である可能性があります。</li>
+<li><b>更新後も何時間も表示される場合は、</b> <b>デバイス間で共有</b> を一度オフにしてからオンにすると改善したという報告があります。ただし、全員に効果が続いたわけではありません。</li>
+</ol>
+<p>この項目だけを非表示にしたり削除したりすることはできません。スクリーンタイムにはアプリ単位の削除機能がありません。<a href="/ja/delete-screen-time-one-app/">特定のアプリだけスクリーンタイムから削除できるか</a> を参照してください。</p>
+<h2>ウイルスや他人のログインではないのか</h2>
+<p>それを示すものではありません。もともと組み込まれているプロセスの名前なので、表示されただけで誰かがアカウントにサインインしているとはいえません。心配なら、設定 &gt; 自分の名前でデバイス一覧を確認し、見覚えのないものがあればApple Accountのパスワードを変更してください。</p>
+<h2>よくある質問</h2>
+<h3>AuthKitUIServiceはスクリーンタイムの合計に含まれる?</h3>
+<p>はい。ほかの項目と同じように、その日の合計に加算されます。何時間も表示されていれば、その分だけ合計も多くなります。<a href="/ja/screen-time-not-adding-up/">スクリーンタイムの合計が合わない理由</a> を参照してください。</p>
+<h3>Macにも表示されるのはなぜ?</h3>
+<p>「デバイス間で共有」がオンだと、あるデバイスの項目が合算レポートにも表示されます。表示対象を1台に絞ると、どのデバイスの記録か確認できます。</p>
+<h3>Appleは修正する予定?</h3>
+<p>Appleからの公式な発表はありません。更新後に報告が減ることもあれば、別の更新後に再び増えることもあります。</p>
+<h2>Screen Time Historyでできること</h2>
+<p>システムの項目によって一部の日の合計が膨らむ場合、直近数週間だけでなく、数ヶ月分を見てどの日に影響したかを確認できると役立ちます。<a href="/">Screen Time History</a> は、インストールした日からMacのスクリーンタイムを毎日保存する無料のMacアプリです。「デバイス間で共有」がオンならiPhoneの分も保存し、アプリごとの合計をエクスポートできます。Appleの数値を修正したり、インストール前の日の記録を復元したりすることはできません。</p>
+</article>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<div id="pop" hidden data-send="Macに送る" role="dialog" aria-modal="true" aria-label="Screen Time History">
+<div class="in">
+<button type="button" class="x" aria-label="Close">&times;</button>
+<div class="story noline">
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">
+</div>
+<a class="dl" href="/download/latest" data-dl aria-label="Mac版をダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Mac版をダウンロード</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<p class="sub"><small>macOS 14以降</small></p>
+</div>
+</div>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      var b = a.querySelector('b'); if (b) b.textContent = send;
+      var sz = a.querySelector('.size'); if (sz) sz.remove();
+      if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  function close() {
+    pop.hidden = true;
+  }
+  pop.querySelector('.x').addEventListener('click', close);
+  pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
+})();
+</script>
+<nav>
+<h2>関連する質問</h2>
+<ul>
+<li><a href="/ja/user-authentication-screen-time/">スクリーンタイムの「User Authentication」とは？長時間表示される理由</a></li>
+<li><a href="/ja/screen-time-24-hours/">スクリーンタイムで「設定」が24時間になるのはなぜ？原因と直し方</a></li>
+<li><a href="/ja/is-screen-time-accurate/">スクリーンタイムは正確？おかしい数字になる原因と確認方法</a></li>
+<li><a href="/ja/why-is-my-screen-time-so-high/">スクリーンタイムが多すぎるのはなぜ？使用時間が長い原因の調べ方</a></li>
+<li><a href="/ja/screen-time-not-adding-up/">スクリーンタイムの合計が合わないのはなぜ？アプリ別の時間との違い</a></li>
+<li><a href="/ja/imasdk-googleapis-screen-time/">スクリーンタイムのimasdk.googleapis.comとは？表示される理由と確認方法</a></li>
+</ul>
+</nav>
+</main>
+<p><small>他の言語: <a href="/authkituiservice-screen-time/" hreflang="en" lang="en">English</a></small></p>
+<hr>
+<small><a href="/ja/">Screen Time History</a> &middot; <a href="/privacy">プライバシー</a> &middot; Appleとは提携していません。</small>
+</body>
+</html>

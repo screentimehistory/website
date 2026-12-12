@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Spotifyはスクリーンタイムに含まれる？再生時間がほとんど出ない理由 · Screen Time History</title>
+<meta name="description" content="Spotifyがスクリーンタイムに含まれるのは、アプリを画面に表示して使っている間だけです。画面を消した音楽やポッドキャストの再生は、ほとんど記録されません。iPhone・Macでの見方、実際に聴いた時間を調べる方法、バッテリー使用量やSpotifyまとめとの違いを解説します。">
+<link rel="canonical" href="https://screentimehistory.com/ja/spotify-screen-time/">
+<link rel="alternate" hreflang="en" href="https://screentimehistory.com/spotify-screen-time/">
+<link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/spotify-screen-time/">
+<link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/spotify-screen-time/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Spotifyはスクリーンタイムに含まれる？再生時間がほとんど出ない理由 · Screen Time History">
+<meta property="og:description" content="Spotifyがスクリーンタイムに含まれるのは、アプリを画面に表示して使っている間だけです。画面を消した音楽やポッドキャストの再生は、ほとんど記録されません。iPhone・Macでの見方、実際に聴いた時間を調べる方法、バッテリー使用量やSpotifyまとめとの違いを解説します。">
+<meta property="og:url" content="https://screentimehistory.com/ja/spotify-screen-time/">
+<meta property="og:image" content="https://screentimehistory.com/assets/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screen Time History">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "HowTo",
+ "name": "Spotifyはスクリーンタイムに含まれる？再生時間がほとんど出ない理由",
+ "description": "Spotifyがスクリーンタイムに含まれるのは、アプリを画面に表示して使っている間だけです。画面を消した音楽やポッドキャストの再生は、ほとんど記録されません。iPhone・Macでの見方、実際に聴いた時間を調べる方法、バッテリー使用量やSpotifyまとめとの違いを解説します。",
+ "inLanguage": "ja",
+ "url": "https://screentimehistory.com/ja/spotify-screen-time/",
+ "dateModified": "2026-12-02",
+ "step": [
+  {
+   "@type": "HowToStep",
+   "position": 1,
+   "text": "設定 > スクリーンタイム を開き、1日の平均（iOS 26以前は すべてのアプリとWebサイトのアクティビティを確認する）をタップします。"
+  },
+  {
+   "@type": "HowToStep",
+   "position": 2,
+   "text": "日 または 週 を選びます。"
+  },
+  {
+   "@type": "HowToStep",
+   "position": 3,
+   "text": "よく使われたもの までスクロールして Spotify をタップします。カテゴリ別なら通常 エンターテイメント にあります。"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Screen Time History",
+   "item": "https://screentimehistory.com/ja/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "よくある質問",
+   "item": "https://screentimehistory.com/ja/faq/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Spotifyはスクリーンタイムに含まれる？再生時間がほとんど出ない理由",
+   "item": "https://screentimehistory.com/ja/spotify-screen-time/"
+  }
+ ]
+}
+</script>
+<style>
+/* layout only; everything else is the browser's own look */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { max-width: 860px; margin: 0 auto; padding: 8px 16px; line-height: 1.45; }
+hr { margin: 6px 0; }
+h1 { font-size: 1.5em; margin: 12px 0 2px; }
+h2 { font-size: 1.2em; margin: 20px 0 4px; }
+h3 { font-size: 1.05em; margin: 14px 0 2px; }
+p { margin: 6px 0; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 3px 8px; text-align: start; vertical-align: top; }
+pre { overflow-x: auto; }
+nav.crumbs { font-size: small; }
+.box { border: 1px solid #ccc; padding: 4px 14px 8px; margin: 22px 0 8px; }
+.box h2 { margin-top: 6px; }
+.box img { float: left; margin: 4px 10px 0 0; }
+.cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
+.cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the landing page's story + monkey + big Download button, in a modal in the middle of the screen */
+#pop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 12px; }
+#pop[hidden] { display: none; }
+#pop .in { position: relative; box-sizing: border-box; width: 100%; max-width: 560px; max-height: 100%; overflow: auto;
+  background: Canvas; color: CanvasText; border-radius: 12px; padding: 22px 20px 20px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+#pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+#pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
+#pop .story ul { margin: 0; padding-left: 20px; }
+#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story img { width: 190px; height: auto; border-radius: 6px; }
+#pop .noline { justify-content: center; }
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #4644c0; color: #fff; white-space: nowrap;
+  font-size: clamp(1em, 4.4vw, 1.2em); font-weight: bold; padding: 20px 10px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+#pop .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
+#pop .dl .size { font-weight: normal; opacity: .9; }
+#pop .sub { margin: 6px 0 0; text-align: center; }
+@media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 4.1vw; gap: 8px; } #pop .story ul { padding-left: 4.5vw; } #pop .story img { width: 28vw; } #pop .dl { font-size: 4.4vw; } #pop .sub small { font-size: 3vw; white-space: nowrap; } }
+</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">Screen Time History</a> &rsaquo; <a href="/ja/faq/">よくある質問</a> &rsaquo; Spotifyはスクリーンタイムに含まれる？再生時間がほとんど出ない理由</nav>
+<hr>
+<main>
+<article>
+<h1>Spotifyはスクリーンタイムに含まれる？再生時間がほとんど出ない理由</h1>
+<p><small>更新日 <time datetime="2026-12-02">2026-12-02</time></small></p>
+<p><b>数えられるのは、Spotifyが画面に表示されている時間だけです。</b> Appleのスクリーンタイムは、アプリを画面上で使っている時間を測ります。iPhoneをロックした状態や、別のアプリを使いながら音楽・ポッドキャストを再生しても、ほとんど、あるいはまったく加算されません。何時間も聴いたのにSpotifyが1日数分と出るのはそのためです。聴いた時間を知りたいなら、Spotifyの統計やSpotifyまとめを使ってください。</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<h2>スクリーンタイムでSpotifyを見る</h2>
+<h3>iPhone・iPad</h3>
+<ol>
+<li><b>設定 &gt; スクリーンタイム</b> を開き、<b>1日の平均</b>（iOS 26以前は <b>すべてのアプリとWebサイトのアクティビティを確認する</b>）をタップします。</li>
+<li><b>日</b> または <b>週</b> を選びます。</li>
+<li><b>よく使われたもの</b> までスクロールして <b>Spotify</b> をタップします。カテゴリ別なら通常 <b>エンターテイメント</b> にあります。</li>
+</ol>
+<p>この数値は、曲を探す、検索する、プレイリストを作る、再生中の画面を見る、といった時間です。Spotifyのウィジェットやロック画面の操作も、ほとんど含まれません。</p>
+<h3>Mac</h3>
+<ol>
+<li><b>システム設定 &gt; スクリーンタイム &gt; アプリとウェブサイトのアクティビティ</b> を開きます。</li>
+<li><b>アプリ</b> の <b>Spotify</b> を探します。Web Playerを使う場合は、<b>Webサイト</b> の <code>open.spotify.com</code> を確認します。</li>
+<li>矢印で日や週を選びます。</li>
+</ol>
+<p>Macでも通常、Spotifyのウインドウを操作している間が数えられます。仕事中に背後で再生しているだけでは増えません。</p>
+<h2>実際に聴いた時間を調べる方法</h2>
+<ul>
+<li><b>リスニングレポート。</b> Spotifyのモバイルアプリでプロフィール画像をタップし、<b>リスニングレポート</b> を開きます。2025年後半に60ヶ国以上で提供が始まり、週ごとのトップアーティストや楽曲が分かります（<a href="https://techcrunch.com/2025/11/06/spotify-now-lets-you-see-weekly-listening-stats/" rel="nofollow noopener">TechCrunch</a>）。提供開始時点では、聴いた分数は表示されませんでした。</li>
+<li><b>Spotifyまとめ。</b> 年に1回、その年の大部分の期間に聴いた合計時間が分単位で表示されます。</li>
+<li><b>データのダウンロード。</b> Spotifyアカウントの <b>プライバシー</b> 設定で、自分のデータのコピーをリクエストできます。拡張ストリーミング履歴には再生ごとの長さがあるため、表計算ソフトで合計できます。届くまで数日かかることがあります。</li>
+</ul>
+<p>どれもスクリーンタイムのように1分ごとに確認するものではなく、画面がついていた時間を測るものでもありません。</p>
+<h2>「バッテリー」に表示されるSpotify</h2>
+<p>iPhoneがSpotifyを動かしているか確かめたいなら、<b>設定 &gt; バッテリー</b> を見ます。バックグラウンド再生も電力を使うため、Spotifyはスクリーンタイムより上位に出ることがあります。測っているものが違います。<a href="/ja/battery-usage-vs-screen-time/">バッテリー使用量とスクリーンタイムの違い</a> を参照してください。</p>
+<h2>スクリーンタイムでSpotifyを制限する</h2>
+<p>聴く時間ではなく、Spotify内を眺めたり探したりする時間を減らしたいなら、次のように設定します。</p>
+<ol>
+<li><b>設定 &gt; スクリーンタイム &gt; 許容時間</b>（iOS 26以前は <b>アプリ使用時間の制限</b>）を開きます。</li>
+<li><b>Spotify</b> の制限を追加し、1日の時間を設定して保存します。</li>
+</ol>
+<p>制限が数えるのは画面上の使用時間だけなので、すでにバックグラウンドで流れている音楽は止まりません。音楽はそのままに、アプリを触る時間だけ減らしたい場合に合っています。</p>
+<h2>Spotifyの数値が多すぎる・少なすぎる場合</h2>
+<ul>
+<li><b>多すぎる：</b> 机の上や車内などで、歌詞や再生中の画面を開いたままにしていると、その間はすべてスクリーンタイムになります。</li>
+<li><b>少なすぎる：</b> ほとんどの音楽を画面を消して聴いているなら、正常な動作で、不具合ではありません。</li>
+<li><b>まったく出ない：</b> 使用時間がごく短いアプリは短い一覧に出ないため、<b>さらに表示</b> をタップします。Macでは <b>デバイス</b> のポップアップメニューで、対象のデバイスが合っているかも確認してください。</li>
+</ul>
+<p>全般的な数値の食い違いは、<a href="/ja/screen-time-not-adding-up/">スクリーンタイムの合計が合わない場合</a> を参照してください。</p>
+<h2>Screen Time Historyでできること</h2>
+<p><a href="/">Screen Time History</a> は、インストールした日からAppleのスクリーンタイムを保存するMacアプリです。「デバイス間で共有」がオンならiPhoneも対象です。Spotifyの画面上の使用時間を日・月・年ごとに確認し、iPhoneとMacを並べて見られます。Appleのレポートと同じく、バックグラウンドで聴いた時間は測らず、Spotifyアカウントにも接続しません。</p>
+<h2>よくある質問</h2>
+<h3>画面を消してSpotifyを聴くとスクリーンタイムになる?</h3>
+<p>いいえ。スクリーンタイムが数えるのは、アプリが画面に表示され、使用中になっている時間です。バックグラウンドの音声はスクリーンタイムではありません。</p>
+<h3>Spotifyのスクリーンタイムと、Spotifyまとめの再生時間は同じ?</h3>
+<p>違います。Spotifyまとめは再生、スクリーンタイムは画面上での使用を数えます。通常は大きく違い、Spotifyまとめの時間のほうがずっと長くなります。</p>
+</article>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<div id="pop" hidden data-send="Macに送る" role="dialog" aria-modal="true" aria-label="Screen Time History">
+<div class="in">
+<button type="button" class="x" aria-label="Close">&times;</button>
+<div class="story noline">
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">
+</div>
+<a class="dl" href="/download/latest" data-dl aria-label="Mac版をダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Mac版をダウンロード</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<p class="sub"><small>macOS 14以降</small></p>
+</div>
+</div>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      var b = a.querySelector('b'); if (b) b.textContent = send;
+      var sz = a.querySelector('.size'); if (sz) sz.remove();
+      if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  function close() {
+    pop.hidden = true;
+  }
+  pop.querySelector('.x').addEventListener('click', close);
+  pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
+})();
+</script>
+<nav>
+<h2>関連する質問</h2>
+<ul>
+<li><a href="/ja/screen-time-by-app/">スクリーンタイムでアプリごとの使用時間を見る方法｜iPhone・Mac</a></li>
+<li><a href="/ja/battery-usage-vs-screen-time/">バッテリーとスクリーンタイムの時間が違う理由：どちらを見るべき？</a></li>
+<li><a href="/ja/youtube-screen-time/">YouTubeの視聴時間を確認する方法：iPhone・Macのスクリーンタイム</a></li>
+<li><a href="/ja/screen-time-not-adding-up/">スクリーンタイムの合計が合わないのはなぜ？アプリ別の時間との違い</a></li>
+<li><a href="/ja/screen-time-wrapped/">Screen Time Wrappedはある？スクリーンタイムのまとめを作る方法</a></li>
+</ul>
+</nav>
+</main>
+<p><small>他の言語: <a href="/spotify-screen-time/" hreflang="en" lang="en">English</a></small></p>
+<hr>
+<small><a href="/ja/">Screen Time History</a> &middot; <a href="/privacy">プライバシー</a> &middot; Appleとは提携していません。</small>
+</body>
+</html>

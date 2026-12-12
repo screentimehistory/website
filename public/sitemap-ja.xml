@@ -9,7 +9,7 @@
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/faq/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/faq/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://screentimehistory.com/ar/faq/"/>
     <xhtml:link rel="alternate" hreflang="cs" href="https://screentimehistory.com/cs/faq/"/>
@@ -105,6 +105,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/apple-watch-screen-time/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/apps-to-manage-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/apps-to-manage-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/apps-to-manage-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/apps-to-manage-screen-time/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/ask-to-buy/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/ask-to-buy/"/>
@@ -115,6 +122,13 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screentimehistory.com/pt-br/ask-to-buy/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://screentimehistory.com/tr/ask-to-buy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/ask-to-buy/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/authkituiservice-screen-time/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/authkituiservice-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/authkituiservice-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/authkituiservice-screen-time/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/average-phone-screen-time/</loc>
@@ -230,6 +244,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/brick-app/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/change-app-time-limit-iphone/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/change-app-time-limit-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/change-app-time-limit-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/change-app-time-limit-iphone/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/change-screen-time-passcode/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/change-screen-time-passcode/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/change-screen-time-passcode/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/change-screen-time-passcode/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/change-screen-time-settings-mac/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/change-screen-time-settings-mac/"/>
@@ -237,11 +265,32 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/change-screen-time-settings-mac/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/check-screen-time-windows/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/check-screen-time-windows/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/check-screen-time-windows/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/check-screen-time-windows/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/chrome-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/chrome-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/chrome-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/chrome-screen-time/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/clear-safari-history-screen-time/</loc>
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/clear-safari-history-screen-time/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/clear-safari-history-screen-time/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/clear-safari-history-screen-time/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/clear-screen-time-ipad/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/clear-screen-time-ipad/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/clear-screen-time-ipad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/clear-screen-time-ipad/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/com-apple-finder-screen-time/</loc>
@@ -313,6 +362,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/daily-average-screen-time-explained/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/delete-screen-time-history/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/delete-screen-time-history/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/delete-screen-time-history/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/delete-screen-time-history/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/delete-screen-time-one-app/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/delete-screen-time-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/delete-screen-time-one-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/delete-screen-time-one-app/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/digital-wellbeing-android/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/digital-wellbeing-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/digital-wellbeing-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/digital-wellbeing-android/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/digital-wellbeing-iphone/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/digital-wellbeing-iphone/"/>
@@ -323,6 +393,20 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screentimehistory.com/pt-br/digital-wellbeing-iphone/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://screentimehistory.com/tr/digital-wellbeing-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/digital-wellbeing-iphone/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/discord-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/discord-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/discord-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/discord-screen-time/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/does-screen-time-count-when-locked/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/does-screen-time-count-when-locked/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/does-screen-time-count-when-locked/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/does-screen-time-count-when-locked/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/does-screen-time-show-deleted-apps/</loc>
@@ -394,6 +478,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/export-screen-time-data-mac/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/facebook-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/facebook-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/facebook-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/facebook-screen-time/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/first-app-after-pickup/</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/first-app-after-pickup/"/>
@@ -432,6 +523,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/focus-mode-mac/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/forgot-passcode-option-missing/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/forgot-passcode-option-missing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/forgot-passcode-option-missing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/forgot-passcode-option-missing/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/forgot-screen-time-passcode/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/forgot-screen-time-passcode/"/>
@@ -467,6 +565,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/how-much-screen-time-is-too-much/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/how-much-time-on-my-phone/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/how-much-time-on-my-phone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/how-much-time-on-my-phone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/how-much-time-on-my-phone/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/how-to-check-screen-time-iphone/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/how-to-check-screen-time-iphone/"/>
@@ -486,11 +591,46 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/how-to-check-screen-time-on-mac/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/how-to-pause-screen-time/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/how-to-pause-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/how-to-pause-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/how-to-pause-screen-time/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/imasdk-googleapis-screen-time/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/imasdk-googleapis-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/imasdk-googleapis-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/imasdk-googleapis-screen-time/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/instagram-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/instagram-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/instagram-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/instagram-screen-time/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/ipad-screen-time-history/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/ipad-screen-time-history/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/ipad-screen-time-history/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/ipad-screen-time-history/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/ipad-screen-time-not-working/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/ipad-screen-time-not-working/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/ipad-screen-time-not-working/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/ipad-screen-time-not-working/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/iphone-auto-lock-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/iphone-auto-lock-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/iphone-auto-lock-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/iphone-auto-lock-time/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/iphone-pickups/</loc>
@@ -536,6 +676,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/is-full-disk-access-safe-mac/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/is-full-disk-access-safe-mac/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/is-full-disk-access-safe-mac/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/is-screen-time-accurate/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/is-screen-time-accurate/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/is-screen-time-accurate/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/is-screen-time-accurate/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/is-screen-time-down/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/is-screen-time-down/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/is-screen-time-down/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/is-screen-time-down/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/keep-screen-time-history-forever/</loc>
@@ -600,6 +754,34 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/knowledgec-db-screen-time/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/late-night-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/late-night-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/late-night-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/late-night-screen-time/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/limit-social-media-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/limit-social-media-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/limit-social-media-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/limit-social-media-time/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/limit-total-screen-time-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/limit-total-screen-time-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/limit-total-screen-time-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/limit-total-screen-time-iphone/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/lock-apps-iphone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/lock-apps-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/lock-apps-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/lock-apps-iphone/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/mac-screen-time-by-app/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/mac-screen-time-by-app/"/>
@@ -636,6 +818,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://screentimehistory.com/zh-hans/mac-screen-time-history/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://screentimehistory.com/zh-hant/mac-screen-time-history/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/mac-screen-time-history/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/mac-screen-time-too-high/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/mac-screen-time-too-high/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/mac-screen-time-too-high/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/mac-screen-time-too-high/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/mac-screen-timeout/</loc>
@@ -676,6 +865,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/monthly-screen-time-report/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/netflix-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/netflix-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/netflix-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/netflix-screen-time/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/night-shift-iphone/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/night-shift-iphone/"/>
@@ -709,6 +905,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/private-browsing-screen-time/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/reddit-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/reddit-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/reddit-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/reddit-screen-time/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/reduce-pickups/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/reduce-pickups/"/>
@@ -730,6 +933,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/rescuetime-alternative-mac/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/roblox-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/roblox-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/roblox-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/roblox-screen-time/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/safari-screen-time/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/safari-screen-time/"/>
@@ -742,6 +952,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/safari-screen-time/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/samsung-screen-time/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/samsung-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/samsung-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/samsung-screen-time/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/screen-time-24-hours/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-24-hours/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-24-hours/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-24-hours/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/screen-time-30-day-challenge/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-30-day-challenge/"/>
@@ -749,11 +973,32 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-30-day-challenge/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/screen-time-android/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-android/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/screen-time-app-android/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-app-android/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-app-android/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-app-android/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/screen-time-backup/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-backup/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-backup/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-backup/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/screen-time-before-bed/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-before-bed/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-before-bed/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-before-bed/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/screen-time-by-app/</loc>
@@ -972,6 +1217,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-history-vs-apple-screen-time/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/screen-time-hourglass-icon/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-hourglass-icon/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-hourglass-icon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-hourglass-icon/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/screen-time-ios-27-changes/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-ios-27-changes/"/>
@@ -998,6 +1250,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-journal/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/screen-time-limit-going-off-early/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-limit-going-off-early/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-limit-going-off-early/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-limit-going-off-early/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/screen-time-limits-vs-tracking/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-limits-vs-tracking/"/>
@@ -1005,11 +1264,39 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-limits-vs-tracking/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/screen-time-new-iphone/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-new-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-new-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-new-iphone/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/screen-time-not-adding-up/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-not-adding-up/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-not-adding-up/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-not-adding-up/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/screen-time-not-available-7-days/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-not-available-7-days/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-not-available-7-days/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-not-available-7-days/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/screen-time-not-blocking-apps/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-not-blocking-apps/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-not-blocking-apps/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-not-blocking-apps/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/screen-time-not-resetting-at-midnight/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-not-resetting-at-midnight/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-not-resetting-at-midnight/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-not-resetting-at-midnight/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/screen-time-not-showing-apps/</loc>
@@ -1060,6 +1347,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://screentimehistory.com/zh-hans/screen-time-not-updating/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://screentimehistory.com/zh-hant/screen-time-not-updating/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-not-updating/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/screen-time-not-working/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-not-working/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-not-working/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-not-working/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/screen-time-not-working-mac/</loc>
@@ -1114,11 +1408,25 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-passcode/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/screen-time-passcode-failed-attempts/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-passcode-failed-attempts/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-passcode-failed-attempts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-passcode-failed-attempts/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/screen-time-privacy-who-can-see/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-privacy-who-can-see/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-privacy-who-can-see/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-privacy-who-can-see/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/screen-time-remote-work/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-remote-work/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-remote-work/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-remote-work/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/screen-time-report-meaning/</loc>
@@ -1159,6 +1467,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-reset/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/screen-time-reset-after-ios-update/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-reset-after-ios-update/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-reset-after-ios-update/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-reset-after-ios-update/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/screen-time-screenshot/</loc>
     <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-screenshot/"/>
@@ -1185,6 +1500,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-stats-explained/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-stats-explained/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-stats-explained/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/screen-time-students/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-students/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-students/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-students/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/screen-time-time-zone-travel/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-time-zone-travel/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-time-zone-travel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-time-zone-travel/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/screen-time-tracker-app/</loc>
@@ -1230,6 +1559,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://screentimehistory.com/zh-hans/screen-time-trends/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://screentimehistory.com/zh-hant/screen-time-trends/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-trends/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/screen-time-turned-off-by-itself/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-turned-off-by-itself/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-turned-off-by-itself/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-turned-off-by-itself/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/screen-time-vs-digital-wellbeing/</loc>
@@ -1407,6 +1743,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/see-screen-time-yesterday/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/share-across-devices-greyed-out/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/share-across-devices-greyed-out/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/share-across-devices-greyed-out/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/share-across-devices-greyed-out/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/share-across-devices-not-working/</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ar" href="https://screentimehistory.com/ar/share-across-devices-not-working/"/>
@@ -1436,11 +1779,39 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://screentimehistory.com/zh-hant/share-across-devices-not-working/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/share-across-devices-screen-time/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/share-across-devices-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/share-across-devices-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/share-across-devices-screen-time/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/snapchat-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/snapchat-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/snapchat-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/snapchat-screen-time/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/spotify-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/spotify-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/spotify-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/spotify-screen-time/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/stayfree-iphone-alternative/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/stayfree-iphone-alternative/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/stayfree-iphone-alternative/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/stayfree-iphone-alternative/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/tiktok-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/tiktok-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/tiktok-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/tiktok-screen-time/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/timing-app-alternative/</loc>
@@ -1495,6 +1866,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/track-mac-app-usage/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/turn-off-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/turn-off-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/turn-off-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/turn-off-screen-time/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/turn-off-screen-time-mac/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/turn-off-screen-time-mac/"/>
@@ -1502,11 +1880,32 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/turn-off-screen-time-mac/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/turn-off-screen-time-passcode/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/turn-off-screen-time-passcode/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/turn-off-screen-time-passcode/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/turn-off-screen-time-passcode/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/turn-off-weekly-screen-time-report/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/turn-off-weekly-screen-time-report/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/turn-off-weekly-screen-time-report/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/turn-off-weekly-screen-time-report/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/user-authentication-screen-time/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/user-authentication-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/user-authentication-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/user-authentication-screen-time/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/weekend-vs-weekday-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/weekend-vs-weekday-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/weekend-vs-weekday-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/weekend-vs-weekday-screen-time/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/weekly-screen-time-report/</loc>
@@ -1538,6 +1937,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://screentimehistory.com/zh-hant/weekly-screen-time-report/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/what-is-screen-time/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/what-is-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/what-is-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/what-is-screen-time/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/when-did-screen-time-come-out/</loc>
     <lastmod>2026-12-11</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/when-did-screen-time-come-out/"/>
@@ -1550,6 +1956,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/where-is-screen-time-on-mac/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/where-is-screen-time-on-mac/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/where-is-screen-time-on-mac/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/why-focus-mode-keeps-turning-on/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/why-focus-mode-keeps-turning-on/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/why-focus-mode-keeps-turning-on/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/why-focus-mode-keeps-turning-on/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/why-is-my-screen-time-so-high/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/why-is-my-screen-time-so-high/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/why-is-my-screen-time-so-high/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/why-is-my-screen-time-so-high/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/yearly-screen-time/</loc>
