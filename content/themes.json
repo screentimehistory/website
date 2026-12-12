@@ -155,7 +155,8 @@
         "screen-time-passcode-failed-attempts",
         "how-to-pause-screen-time",
         "authkituiservice-screen-time",
-        "is-screen-time-down"
+        "is-screen-time-down",
+        "share-across-devices-greyed-out"
       ]
     },
     {
@@ -305,7 +306,16 @@
         "benefits-of-screen-time",
         "screen-time-ted-talks",
         "screen-free-activities-for-adults",
-        "screen-breaks"
+        "screen-breaks",
+        "revenge-bedtime-procrastination",
+        "what-is-brain-rot",
+        "phubbing",
+        "popcorn-brain",
+        "attention-economy",
+        "email-apnea",
+        "screen-time-research",
+        "scheduled-summary-iphone",
+        "reduce-interruptions-focus"
       ]
     }
   ]

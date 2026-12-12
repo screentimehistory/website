@@ -40,6 +40,7 @@ ar/total-screen-time-all-time/index.html
 ar/weekly-screen-time-report/index.html
 ar/yearly-screen-time/index.html
 ask-to-buy/index.html
+attention-economy/index.html
 attention-span-and-phones/index.html
 authkituiservice-screen-time/index.html
 average-phone-screen-time/index.html
@@ -195,6 +196,7 @@ dopamine-detox/index.html
 driving-focus-iphone/index.html
 dumbphone/index.html
 effects-of-screen-time-on-adults/index.html
+email-apnea/index.html
 es/app-usage-iphone/index.html
 es/apple-watch-screen-time/index.html
 es/ask-to-buy/index.html
@@ -581,6 +583,7 @@ phone-addiction-test/index.html
 phone-addiction-withdrawal/index.html
 phone-addiction/index.html
 phone-free-time/index.html
+phubbing/index.html
 pl/average-screen-time/index.html
 pl/compare-screen-time-months/index.html
 pl/export-screen-time-data-iphone/index.html
@@ -609,6 +612,7 @@ pl/share-across-devices-not-working/index.html
 pl/total-screen-time-all-time/index.html
 pl/weekly-screen-time-report/index.html
 pl/yearly-screen-time/index.html
+popcorn-brain/index.html
 private-browsing-screen-time/index.html
 psychological-effects-of-phone-addiction/index.html
 pt-br/app-usage-iphone/index.html
@@ -653,9 +657,11 @@ pt-br/weekly-screen-time-report/index.html
 pt-br/yearly-screen-time/index.html
 pt-br/youtube-screen-time/index.html
 reddit-screen-time/index.html
+reduce-interruptions-focus/index.html
 reduce-pickups/index.html
 reduce-screen-time-measure-first/index.html
 rescuetime-alternative-mac/index.html
+revenge-bedtime-procrastination/index.html
 ro/average-screen-time/index.html
 ro/compare-screen-time-months/index.html
 ro/export-screen-time-data-iphone/index.html
@@ -715,6 +721,7 @@ ru/weekly-screen-time-report/index.html
 ru/yearly-screen-time/index.html
 safari-screen-time/index.html
 samsung-screen-time/index.html
+scheduled-summary-iphone/index.html
 screen-breaks/index.html
 screen-distance-iphone/index.html
 screen-free-activities-for-adults/index.html
@@ -772,6 +779,7 @@ screen-time-privacy-who-can-see/index.html
 screen-time-recommendations-by-age/index.html
 screen-time-remote-work/index.html
 screen-time-report-meaning/index.html
+screen-time-research/index.html
 screen-time-reset-after-ios-update/index.html
 screen-time-reset/index.html
 screen-time-rules/index.html
@@ -803,6 +811,7 @@ see-screen-time-from-months-ago/index.html
 see-screen-time-last-month/index.html
 see-screen-time-specific-day/index.html
 see-screen-time-yesterday/index.html
+share-across-devices-greyed-out/index.html
 share-across-devices-screen-time/index.html
 signs-of-phone-addiction/index.html
 sitemap-ar.xml
@@ -1011,6 +1020,7 @@ vi/total-screen-time-all-time/index.html
 vi/weekly-screen-time-report/index.html
 vi/yearly-screen-time/index.html
 weekend-vs-weekday-screen-time/index.html
+what-is-brain-rot/index.html
 what-is-focus-mode/index.html
 what-is-screen-time/index.html
 what-to-do-instead-of-doomscrolling/index.html
