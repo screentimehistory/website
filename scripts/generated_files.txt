@@ -435,6 +435,7 @@ ja/apple-watch-screen-time/index.html
 ja/ask-to-buy/index.html
 ja/average-screen-time/index.html
 ja/battery-usage-vs-screen-time/index.html
+ja/brick-app/index.html
 ja/communication-limits/index.html
 ja/compare-screen-time-months/index.html
 ja/content-privacy-restrictions-iphone/index.html
@@ -443,7 +444,9 @@ ja/export-screen-time-data-iphone/index.html
 ja/export-screen-time-data-mac/index.html
 ja/faq/index.html
 ja/first-app-after-pickup/index.html
+ja/free-screen-time-app/index.html
 ja/how-to-check-screen-time-iphone/index.html
+ja/index.html
 ja/iphone-pickups/index.html
 ja/keep-screen-time-history-forever/index.html
 ja/knowledgec-db-screen-time/index.html

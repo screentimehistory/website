@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://screentimehistory.com/ja/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/faq/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/faq/"/>
@@ -109,6 +116,13 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screentimehistory.com/pt-br/battery-usage-vs-screen-time/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://screentimehistory.com/tr/battery-usage-vs-screen-time/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/battery-usage-vs-screen-time/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/brick-app/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/brick-app/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/brick-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/brick-app/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/communication-limits/</loc>
@@ -269,6 +283,13 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://screentimehistory.com/zh-hans/first-app-after-pickup/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://screentimehistory.com/zh-hant/first-app-after-pickup/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/first-app-after-pickup/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/free-screen-time-app/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/free-screen-time-app/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/free-screen-time-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/free-screen-time-app/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/how-to-check-screen-time-iphone/</loc>
