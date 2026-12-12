@@ -62,10 +62,16 @@
   <url>
     <loc>https://screentimehistory.com/see-child-screen-time-history/</loc>
     <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/see-child-screen-time-history/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/see-child-screen-time-history/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/see-child-screen-time-history/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/see-last-week-screen-time/</loc>
     <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/see-last-week-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/see-last-week-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/see-last-week-screen-time/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/see-screen-time-from-months-ago/</loc>

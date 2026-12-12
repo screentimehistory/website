@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>スクリーンタイムの合計が合わないのはなぜ？アプリ別の時間との違い · Screen Time History</title>
+<meta name="description" content="スクリーンタイムのアプリ別時間を足しても、合計とぴったり一致するとは限りません。ブラウザとサイトの重複、複数アプリの同時表示、ホーム画面などの時間が差を生みます。同じデバイスと日付で比較する手順、合計より多い・少ない理由、不具合が疑われる場合の対処法を解説します。">
+<link rel="canonical" href="https://screentimehistory.com/ja/screen-time-not-adding-up/">
+<link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-not-adding-up/">
+<link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-not-adding-up/">
+<link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-not-adding-up/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="スクリーンタイムの合計が合わないのはなぜ？アプリ別の時間との違い · Screen Time History">
+<meta property="og:description" content="スクリーンタイムのアプリ別時間を足しても、合計とぴったり一致するとは限りません。ブラウザとサイトの重複、複数アプリの同時表示、ホーム画面などの時間が差を生みます。同じデバイスと日付で比較する手順、合計より多い・少ない理由、不具合が疑われる場合の対処法を解説します。">
+<meta property="og:url" content="https://screentimehistory.com/ja/screen-time-not-adding-up/">
+<meta property="og:image" content="https://screentimehistory.com/assets/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screen Time History">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "スクリーンタイムの合計が合わないのはなぜ？アプリ別の時間との違い",
+ "description": "スクリーンタイムのアプリ別時間を足しても、合計とぴったり一致するとは限りません。ブラウザとサイトの重複、複数アプリの同時表示、ホーム画面などの時間が差を生みます。同じデバイスと日付で比較する手順、合計より多い・少ない理由、不具合が疑われる場合の対処法を解説します。",
+ "inLanguage": "ja",
+ "url": "https://screentimehistory.com/ja/screen-time-not-adding-up/",
+ "mainEntityOfPage": "https://screentimehistory.com/ja/screen-time-not-adding-up/",
+ "dateModified": "2026-12-06",
+ "datePublished": "2026-12-06",
+ "about": "スクリーンタイムのアプリ別時間と合計が合わないのはなぜ？",
+ "image": "https://screentimehistory.com/assets/icon-512.png",
+ "author": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://screentimehistory.com/assets/icon-512.png"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "ja",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "カテゴリ別の時間を足すと合計に一致する?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "必ずしも一致しません。アプリは1つのカテゴリに属しますが、ウェブサイトやシステムの時間は扱いが違うため、カテゴリの合計とデバイスの合計が同じになるとは限りません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "週の平均が、表示されている各日の数字と合わないのはなぜ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "1日の平均は、その週の合計を、その時点までに集計された日数で割ったものです。極端に多く使った日や、データがない日があると、普段の日と比べて違和感のある数字になります。スクリーンタイムの平均 を参照してください。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "合計時間は少ないのに、持ち上げ回数が多いのはなぜ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "時刻や通知を見るだけでも、iPhoneの画面を点けて確認すると持ち上げとして数えられます。短い確認を繰り返すと、合計時間は少なくても回数は多くなります。iPhoneの持ち上げ回数 を参照してください。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "どちらの数字を信用すればいい?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "「どれくらいスマホを使ったか」にはデバイスの合計を、「何に使ったか」にはアプリ一覧を使いましょう。ただし、足し算がぴったり合うとは考えないでください。"
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Screen Time History",
+   "item": "https://screentimehistory.com/ja/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "よくある質問",
+   "item": "https://screentimehistory.com/ja/faq/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "スクリーンタイムの合計が合わないのはなぜ？アプリ別の時間との違い",
+   "item": "https://screentimehistory.com/ja/screen-time-not-adding-up/"
+  }
+ ]
+}
+</script>
+<style>
+/* layout only; everything else is the browser's own look */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { max-width: 860px; margin: 0 auto; padding: 8px 16px; line-height: 1.45; }
+hr { margin: 6px 0; }
+h1 { font-size: 1.5em; margin: 12px 0 2px; }
+h2 { font-size: 1.2em; margin: 20px 0 4px; }
+h3 { font-size: 1.05em; margin: 14px 0 2px; }
+p { margin: 6px 0; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 3px 8px; text-align: start; vertical-align: top; }
+pre { overflow-x: auto; }
+nav.crumbs { font-size: small; }
+.box { border: 1px solid #ccc; padding: 4px 14px 8px; margin: 22px 0 8px; }
+.box h2 { margin-top: 6px; }
+.box img { float: left; margin: 4px 10px 0 0; }
+.cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
+.cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the landing page's story + monkey + big Download button, in a modal in the middle of the screen */
+#pop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 12px; }
+#pop[hidden] { display: none; }
+#pop .in { position: relative; box-sizing: border-box; width: 100%; max-width: 560px; max-height: 100%; overflow: auto;
+  background: Canvas; color: CanvasText; border-radius: 12px; padding: 22px 20px 20px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+#pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+#pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
+#pop .story ul { margin: 0; padding-left: 20px; }
+#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story img { width: 190px; height: auto; border-radius: 6px; }
+#pop .noline { justify-content: center; }
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #4644c0; color: #fff; white-space: nowrap;
+  font-size: clamp(1em, 4.4vw, 1.2em); font-weight: bold; padding: 20px 10px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+#pop .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
+#pop .dl .size { font-weight: normal; opacity: .9; }
+#pop .sub { margin: 6px 0 0; text-align: center; }
+@media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 4.1vw; gap: 8px; } #pop .story ul { padding-left: 4.5vw; } #pop .story img { width: 28vw; } #pop .dl { font-size: 4.4vw; } #pop .sub small { font-size: 3vw; white-space: nowrap; } }
+</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">Screen Time History</a> &rsaquo; <a href="/ja/faq/">よくある質問</a> &rsaquo; スクリーンタイムの合計が合わないのはなぜ？アプリ別の時間との違い</nav>
+<hr>
+<main>
+<article>
+<h1>スクリーンタイムの合計が合わないのはなぜ？アプリ別の時間との違い</h1>
+<p><small>更新日 <time datetime="2026-12-06">2026-12-06</time></small></p>
+<p><b>アプリ一覧と合計では数えているものが少し違うため、完全には一致しないことがほとんどです。</b> 合計は画面が使われていた時間で、アプリ一覧は各アプリが画面に表示されていた時間です。ブラウザと、その中で開いたウェブサイトが別々に並ぶこと、2つのアプリが同時に表示されること、ホーム画面・ロック画面・システム画面の時間がどのアプリにも属さないことなどが差につながります。1台分のアプリ一覧を全デバイスの合計と比べていれば、数時間違うこともあります。</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<h2>まず、同じ条件で比べているか確認する</h2>
+<ol>
+<li><b>設定 &gt; スクリーンタイム</b> を開き、<b>1日の平均</b>（iOS 26以前は <b>すべてのアプリとWebサイトのアクティビティを確認する</b>）をタップします。</li>
+<li><b>すべてのデバイス</b> のレポートか、1台分かを確認します。「デバイス間で共有」がオンなら、上部の合計にiPhone、iPad、Macが含まれることがあります。上部に <b>デバイス</b> が表示されていればタップして1台を選びます。</li>
+<li><b>週</b> ではなく <b>日</b> を選び、合計とアプリ一覧で同じ日を見ます。</li>
+<li><b>よく使われたもの</b> までスクロールし、一覧の最後まで <b>さらに表示</b> をタップします。短時間しか使っていないアプリは、最初の数行には出てきません。</li>
+</ol>
+<p>Macでは <b>システム設定 &gt; スクリーンタイム &gt; アプリとウェブサイトのアクティビティ</b> を開き、<b>デバイス</b> ポップアップメニューで1台を選んでから比べます。</p>
+<h2>アプリの時間を足すと合計より多くなる理由</h2>
+<h3>ウェブサイトの時間が一覧で重複する</h3>
+<p>Safariなどのブラウザで開いたサイトは、<i>youtube.com</i> のように独立した行で表示されることがあります。一方、ブラウザの行にもその時間が含まれます。両方を足すと、同じ時間を二重に数えてしまいます。</p>
+<h3>2つのアプリを同時に表示している</h3>
+<p>iPadのSplit View、Slide Over、ステージマネージャやMacでは、複数のアプリが同時に表示されます。各アプリには表示されていた時間が加算されますが、デバイスの合計では1回分として数えられます。iPhoneのピクチャ・イン・ピクチャでも、同じような差が生じることがあります。</p>
+<h3>別のデバイスの数字が混ざっている</h3>
+<p>全デバイスのアプリ一覧と1台だけの合計を比べていたり、その逆になっていたりすると、数字は一致しません。</p>
+<h2>アプリの時間を足しても合計より少なくなる理由</h2>
+<h3>どのアプリにも属さない時間がある</h3>
+<p>ロック解除、ホーム画面のスクロール、ロック画面の通知の確認、コントロールセンター、Spotlightなどのシステム画面もスクリーンタイムに含まれます。ただし、見覚えのあるアプリ名では表示されないため、アプリを足した時間は合計より少なくなります。</p>
+<h3>省略されているアプリがある</h3>
+<p>多数のアプリを少しずつ使った時間も、合わせると大きくなります。<b>さらに表示</b> をタップしないと、それらは表示されません。</p>
+<h3>まだ同期されていない使用状況がある</h3>
+<p>別のデバイスの使用状況は、合計とアプリ一覧が違うタイミングで更新されることがあります。少し待ってから確認してください。<a href="/ja/screen-time-not-updating/">スクリーンタイムが更新されないとき</a> も参照してください。</p>
+<h2>合計そのものがおかしい場合</h2>
+<p><b>日</b> の表示で、<b>よく使われたもの</b> から原因のアプリやウェブサイトをタップし、時間別のグラフを確認します。寝ていた時間や、デバイスから離れていた時間に使用がないか見てください。</p>
+<ul>
+<li><b>アプリを表示したままにしていた。</b> 動画、ナビ、レシピなどを開いたままだと、見ていなくても計上されることがあります。<b>設定 &gt; 画面表示と明るさ &gt; 自動ロック</b> が <b>なし</b> になっていないか確認しましょう。スリープしていないMacで手前に表示したままのアプリも、時間が増えることがあります。</li>
+<li><b>バックグラウンドの音声も確認する。</b> コミュニティの報告では、画面をロックして音楽やポッドキャストを聴いている時間は通常含まれません。ただし、バックグラウンド音声、CarPlay、位置情報を使うアプリが計上されたという報告もあります。Appleは正確な線引きを公表していません。</li>
+<li><b>別の日に時間が計上された。</b> 旅行や手動での時計の変更により、前後の日にずれることがあります。<b>設定 &gt; 一般 &gt; 日付と時刻 &gt; 自動設定</b> をオンにします。</li>
+</ul>
+<h2>実際の不具合の場合</h2>
+<p>「設定」や「その他」などのシステム項目が、夜間やアップデート後も増え続け、合計も一緒に増えることがあります。Appleのコミュニティにも同様の投稿が多数あります（<a href="https://discussions.apple.com/thread/256311937" rel="nofollow noopener">例</a>）。デバイスを再起動し、iOSやmacOSをアップデートしてください。続く場合、コミュニティでは最後の手段として <b>アプリとウェブサイトのアクティビティ</b> をオフにしてからオンにする方法が挙げられていますが、そのデバイスの履歴は削除されます。合計自体がおかしい場合のほかの例は <a href="/ja/screen-time-not-adding-up/">スクリーンタイムの数字がおかしいとき</a> を参照してください。</p>
+<h2>よくある質問</h2>
+<h3>カテゴリ別の時間を足すと合計に一致する?</h3>
+<p>必ずしも一致しません。アプリは1つのカテゴリに属しますが、ウェブサイトやシステムの時間は扱いが違うため、カテゴリの合計とデバイスの合計が同じになるとは限りません。</p>
+<h3>週の平均が、表示されている各日の数字と合わないのはなぜ?</h3>
+<p>1日の平均は、その週の合計を、その時点までに集計された日数で割ったものです。極端に多く使った日や、データがない日があると、普段の日と比べて違和感のある数字になります。<a href="/ja/average-screen-time/">スクリーンタイムの平均</a> を参照してください。</p>
+<h3>合計時間は少ないのに、持ち上げ回数が多いのはなぜ?</h3>
+<p>時刻や通知を見るだけでも、iPhoneの画面を点けて確認すると持ち上げとして数えられます。短い確認を繰り返すと、合計時間は少なくても回数は多くなります。<a href="/ja/iphone-pickups/">iPhoneの持ち上げ回数</a> を参照してください。</p>
+<h3>どちらの数字を信用すればいい?</h3>
+<p>「どれくらいスマホを使ったか」にはデバイスの合計を、「何に使ったか」にはアプリ一覧を使いましょう。ただし、足し算がぴったり合うとは考えないでください。</p>
+<h2>Screen Time Historyでできること</h2>
+<p><a href="/">Screen Time History</a> は、同じAppleのデータを別の形で表示します。iPhoneとMacを合算せず横に並べ、日ごとのアプリ別時間を確認したり、アプリ別の日次データを書き出したりできます。どのデバイスのどのアプリの数字かを把握しやすくなりますが、Appleのデータをそのまま読み取るため、集計方法を補正するものではありません。保存されるのはインストールした日からのデータです。</p>
+</article>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<div id="pop" hidden data-send="Macに送る" role="dialog" aria-modal="true" aria-label="Screen Time History">
+<div class="in">
+<button type="button" class="x" aria-label="Close">&times;</button>
+<div class="story noline">
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">
+</div>
+<a class="dl" href="/download/latest" data-dl aria-label="Mac版をダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Mac版をダウンロード</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<p class="sub"><small>macOS 14以降</small></p>
+</div>
+</div>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      var b = a.querySelector('b'); if (b) b.textContent = send;
+      var sz = a.querySelector('.size'); if (sz) sz.remove();
+      if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  function close() {
+    pop.hidden = true;
+  }
+  pop.querySelector('.x').addEventListener('click', close);
+  pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
+})();
+</script>
+<nav>
+<h2>関連する質問</h2>
+<ul>
+<li><a href="/ja/screen-time-by-app/">スクリーンタイムでアプリごとの使用時間を見る方法（iPhone・Mac）</a></li>
+<li><a href="/ja/screen-time-not-showing-apps/">スクリーンタイムにアプリが表示されない原因と対処法</a></li>
+<li><a href="/ja/average-screen-time/">スクリーンタイムの1日の平均の見方（iPhone・Mac）</a></li>
+</ul>
+</nav>
+</main>
+<p><small>他の言語: <a href="/screen-time-not-adding-up/" hreflang="en" lang="en">English</a></small></p>
+<hr>
+<small><a href="/ja/">Screen Time History</a> &middot; <a href="/privacy">プライバシー</a> &middot; Appleとは提携していません。</small>
+</body>
+</html>

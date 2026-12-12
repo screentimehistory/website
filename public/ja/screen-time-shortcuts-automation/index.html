@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>ショートカットでスクリーンタイムを取得・自動記録できる？ · Screen Time History</title>
+<meta name="description" content="Appleのショートカットには、スクリーンタイムの合計やアプリ別の時間を取得する標準アクションはありません。iPhoneで記録のリマインダーを作る方法と、数値を手入力してメモやCSVに残す手順を紹介します。Macでスクリプトを使って読み取る方法や、ウィジェット・使用制限との違いも説明します。">
+<link rel="canonical" href="https://screentimehistory.com/ja/screen-time-shortcuts-automation/">
+<link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-shortcuts-automation/">
+<link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-shortcuts-automation/">
+<link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-shortcuts-automation/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="ショートカットでスクリーンタイムを取得・自動記録できる？ · Screen Time History">
+<meta property="og:description" content="Appleのショートカットには、スクリーンタイムの合計やアプリ別の時間を取得する標準アクションはありません。iPhoneで記録のリマインダーを作る方法と、数値を手入力してメモやCSVに残す手順を紹介します。Macでスクリプトを使って読み取る方法や、ウィジェット・使用制限との違いも説明します。">
+<meta property="og:url" content="https://screentimehistory.com/ja/screen-time-shortcuts-automation/">
+<meta property="og:image" content="https://screentimehistory.com/assets/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screen Time History">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "ショートカットでスクリーンタイムを取得・自動記録できる？",
+ "description": "Appleのショートカットには、スクリーンタイムの合計やアプリ別の時間を取得する標準アクションはありません。iPhoneで記録のリマインダーを作る方法と、数値を手入力してメモやCSVに残す手順を紹介します。Macでスクリプトを使って読み取る方法や、ウィジェット・使用制限との違いも説明します。",
+ "inLanguage": "ja",
+ "url": "https://screentimehistory.com/ja/screen-time-shortcuts-automation/",
+ "mainEntityOfPage": "https://screentimehistory.com/ja/screen-time-shortcuts-automation/",
+ "dateModified": "2026-12-02",
+ "datePublished": "2026-12-02",
+ "about": "ショートカットアプリでスクリーンタイムを取得できる?",
+ "image": "https://screentimehistory.com/assets/icon-512.png",
+ "author": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://screentimehistory.com/assets/icon-512.png"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "ja",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "代わりにウィジェットでスクリーンタイムを表示できる?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "はい。Appleのスクリーンタイムウィジェットは、ホーム画面に今日の使用状況を表示します。ただし表示専用で、ショートカットにデータを渡すことはできません。iPhoneのスクリーンタイムウィジェット を参照してください。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "オートメーションで1時間後にアプリをブロックできる?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "その用途には、スクリーンタイムの「許容時間」（iOS 26以前は「アプリ使用時間の制限」）を使ってください。ショートカットでは使用時間を測れないため、利用時間に応じた制限を確実にかけることはできません。"
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Screen Time History",
+   "item": "https://screentimehistory.com/ja/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "よくある質問",
+   "item": "https://screentimehistory.com/ja/faq/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "ショートカットでスクリーンタイムを取得・自動記録できる？",
+   "item": "https://screentimehistory.com/ja/screen-time-shortcuts-automation/"
+  }
+ ]
+}
+</script>
+<style>
+/* layout only; everything else is the browser's own look */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { max-width: 860px; margin: 0 auto; padding: 8px 16px; line-height: 1.45; }
+hr { margin: 6px 0; }
+h1 { font-size: 1.5em; margin: 12px 0 2px; }
+h2 { font-size: 1.2em; margin: 20px 0 4px; }
+h3 { font-size: 1.05em; margin: 14px 0 2px; }
+p { margin: 6px 0; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 3px 8px; text-align: start; vertical-align: top; }
+pre { overflow-x: auto; }
+nav.crumbs { font-size: small; }
+.box { border: 1px solid #ccc; padding: 4px 14px 8px; margin: 22px 0 8px; }
+.box h2 { margin-top: 6px; }
+.box img { float: left; margin: 4px 10px 0 0; }
+.cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
+.cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the landing page's story + monkey + big Download button, in a modal in the middle of the screen */
+#pop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 12px; }
+#pop[hidden] { display: none; }
+#pop .in { position: relative; box-sizing: border-box; width: 100%; max-width: 560px; max-height: 100%; overflow: auto;
+  background: Canvas; color: CanvasText; border-radius: 12px; padding: 22px 20px 20px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+#pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+#pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
+#pop .story ul { margin: 0; padding-left: 20px; }
+#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story img { width: 190px; height: auto; border-radius: 6px; }
+#pop .noline { justify-content: center; }
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #4644c0; color: #fff; white-space: nowrap;
+  font-size: clamp(1em, 4.4vw, 1.2em); font-weight: bold; padding: 20px 10px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+#pop .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
+#pop .dl .size { font-weight: normal; opacity: .9; }
+#pop .sub { margin: 6px 0 0; text-align: center; }
+@media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 4.1vw; gap: 8px; } #pop .story ul { padding-left: 4.5vw; } #pop .story img { width: 28vw; } #pop .dl { font-size: 4.4vw; } #pop .sub small { font-size: 3vw; white-space: nowrap; } }
+</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">Screen Time History</a> &rsaquo; <a href="/ja/faq/">よくある質問</a> &rsaquo; ショートカットでスクリーンタイムを取得・自動記録できる？</nav>
+<hr>
+<main>
+<article>
+<h1>ショートカットでスクリーンタイムを取得・自動記録できる？</h1>
+<p><small>更新日 <time datetime="2026-12-02">2026-12-02</time></small></p>
+<p><b>直接は取得できません。</b> Appleのショートカットアプリには、iPhoneでもMacでも、スクリーンタイムの合計やアプリ別の使用時間を返すアクションがありません。アプリがスクリーンタイムのデータを表示するには、プライバシー上の制約があるAppleの開発者向けフレームワークを使う必要があります。レポートをアプリ内に表示できますが、その数値をショートカットへ渡すことはできません。自動化できるのは、使用時間を記録するためのリマインダー、集中モードや設定の切り替え、そしてMacでデータを読み取るスクリプトの実行です。</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<h2>ショートカットでできること・できないこと</h2>
+<p><b>できないこと：</b></p>
+<ul>
+<li>今日の合計、1日の平均、アプリ内で使った時間を読み取る。</li>
+<li>スクリーンタイムレポートをファイル、メモ、スプレッドシートに書き出す。</li>
+<li>スクリーンタイムが一定時間を超えたことをきっかけに、オートメーションを実行する。（制限は、スクリーンタイム内の「許容時間」、iOS 26以前では「アプリ使用時間の制限」で行います。）</li>
+</ul>
+<p><b>できること：</b></p>
+<ul>
+<li><b>時刻</b> のパーソナルオートメーションで、決まった時間に使用時間の記録を促す。</li>
+<li>特定のアプリを開いたときに動く <b>アプリ</b> のオートメーションで、メッセージを表示したり集中モードをオンにしたりする。</li>
+<li>数値の入力を求め、日付とともにメモやファイルの末尾へ追記する。</li>
+</ul>
+<p>Appleの開発者フォーラムでも、同じ制約が開発者側の質問から確認できます。ユーザーの合計使用時間を読み取る方法を尋ねた開発者には、生の数値を返すのではなく、自分のアプリ内に表示するレポート拡張が案内されています（<a href="https://developer.apple.com/forums/thread/797162" rel="nofollow noopener">スレッド</a>）。独自の使用時間取得アクションを提供する他社製アプリもありますが、数値がAppleのレポートと必ずしも一致しないという報告があります（<a href="https://forum.beeminder.com/t/how-i-track-ios-screentime-automatically/12555" rel="nofollow noopener">ディスカッション</a>）。</p>
+<h2>簡単な記録用オートメーション（iPhone）</h2>
+<p>次の設定で、少しの手間で記録を続けられます。</p>
+<ol>
+<li><b>ショートカット</b> を開き、新しいショートカットを作ります。</li>
+<li><b>入力を要求</b> を追加し、質問文を「昨日のスクリーンタイム（分）」にします。</li>
+<li><b>現在の日付</b> と <b>日付をフォーマット</b> を追加し、日付を短い形式にします。</li>
+<li><b>テキスト</b> を追加し、日付と数値をカンマで区切って組み合わせます。</li>
+<li><b>メモに追加</b>（またはiCloud Driveの <b>テキストファイルに追加</b>）で、その行を保存します。</li>
+<li><b>オートメーション</b> タブで、毎朝このショートカットを実行する <b>時刻</b> のオートメーションを作ります。iOSのバージョンが対応していれば、すぐに実行する設定にします。</li>
+</ol>
+<p>毎朝 <b>設定</b> &gt; <b>スクリーンタイム</b> で昨日を確認し（<b>日</b> に切り替えて1日戻る）、分数を入力すると、1行の記録が保存されます。テキストファイルはCSVとして <a href="/screen-time-spreadsheet/">スプレッドシート</a> で開けます。</p>
+<h2>Macではスクリプトでデータを読み取れる</h2>
+<p>macOSのスクリーンタイムのデータはシステムデータベースにあり、ターミナルにフルディスクアクセスを許可すると読み取れます。<code>sqlite3</code> を使ったシェルスクリプトでアプリ別・日別の使用時間を書き出し、定期実行したり、ショートカットの <b>シェルスクリプトを実行</b> アクションから呼び出したりできます。クエリは <a href="/ja/screen-time-csv-export/">スクリーンタイムのCSV書き出し</a> にあります。ただし、データ形式は非公開でmacOSのバージョンによって変わり、最近のバージョンでは多くのデータが <a href="/screen-time-database-biome/">Biome</a> に移っています。</p>
+<h2>スクリーンタイムを取得するアクションがない理由</h2>
+<p>Appleは使用状況を機密性の高いデータとして扱っています。スクリーンタイムのデータはエンドツーエンド暗号化してデバイス間で同期され、他社製アプリには、生の数値をサンドボックス内のレポートにとどめるフレームワーク経由でのみ提供されます。任意のショートカットへ数値を渡すアクションは、その設計を迂回することになります。<a href="/ja/screen-time-privacy-who-can-see/">スクリーンタイムを見ることができる人</a> を参照してください。</p>
+<h2>よくある質問</h2>
+<h3>代わりにウィジェットでスクリーンタイムを表示できる?</h3>
+<p>はい。Appleのスクリーンタイムウィジェットは、ホーム画面に今日の使用状況を表示します。ただし表示専用で、ショートカットにデータを渡すことはできません。<a href="/screen-time-widget-iphone/">iPhoneのスクリーンタイムウィジェット</a> を参照してください。</p>
+<h3>オートメーションで1時間後にアプリをブロックできる?</h3>
+<p>その用途には、スクリーンタイムの「許容時間」（iOS 26以前は「アプリ使用時間の制限」）を使ってください。ショートカットでは使用時間を測れないため、利用時間に応じた制限を確実にかけることはできません。</p>
+<h2>Screen Time Historyで補えること</h2>
+<p><a href="/">Screen Time History</a> は、インストールした日から毎日のスクリーンタイムを自動保存するMacアプリです。「デバイス間で共有」がオンならiPhoneも含まれ、アプリ別・日別のデータを書き出せるため、手入力やスクリプトは必要ありません。</p>
+</article>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<div id="pop" hidden data-send="Macに送る" role="dialog" aria-modal="true" aria-label="Screen Time History">
+<div class="in">
+<button type="button" class="x" aria-label="Close">&times;</button>
+<div class="story noline">
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">
+</div>
+<a class="dl" href="/download/latest" data-dl aria-label="Mac版をダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Mac版をダウンロード</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<p class="sub"><small>macOS 14以降</small></p>
+</div>
+</div>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      var b = a.querySelector('b'); if (b) b.textContent = send;
+      var sz = a.querySelector('.size'); if (sz) sz.remove();
+      if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  function close() {
+    pop.hidden = true;
+  }
+  pop.querySelector('.x').addEventListener('click', close);
+  pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
+})();
+</script>
+<nav>
+<h2>関連する質問</h2>
+<ul>
+<li><a href="/ja/export-screen-time-data-iphone/">iPhoneのスクリーンタイムのデータを書き出す方法</a></li>
+<li><a href="/ja/screen-time-csv-export/">スクリーンタイムをCSVで書き出す方法はある？</a></li>
+<li><a href="/ja/keep-screen-time-history-forever/">スクリーンタイムの履歴をずっと残す方法（消える前に保存）</a></li>
+</ul>
+</nav>
+</main>
+<p><small>他の言語: <a href="/screen-time-shortcuts-automation/" hreflang="en" lang="en">English</a></small></p>
+<hr>
+<small><a href="/ja/">Screen Time History</a> &middot; <a href="/privacy">プライバシー</a> &middot; Appleとは提携していません。</small>
+</body>
+</html>
