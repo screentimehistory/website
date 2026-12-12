@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Macのフルディスクアクセスは安全？許可する前の確認点 · Screen Time History</title>
+<meta name="description" content="フルディスクアクセスを許可すると、Macアプリはメール、メッセージ、Safariの履歴、スクリーンタイムなどの保護されたデータを読み取れます。必要な理由が明確で、信頼できるアプリにだけ許可しましょう。権限の範囲、求められることがあるアプリの種類、許可前の確認方法、解除する手順を解説します。">
+<link rel="canonical" href="https://screentimehistory.com/ja/is-full-disk-access-safe-mac/">
+<link rel="alternate" hreflang="en" href="https://screentimehistory.com/is-full-disk-access-safe-mac/">
+<link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/is-full-disk-access-safe-mac/">
+<link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/is-full-disk-access-safe-mac/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Macのフルディスクアクセスは安全？許可する前の確認点 · Screen Time History">
+<meta property="og:description" content="フルディスクアクセスを許可すると、Macアプリはメール、メッセージ、Safariの履歴、スクリーンタイムなどの保護されたデータを読み取れます。必要な理由が明確で、信頼できるアプリにだけ許可しましょう。権限の範囲、求められることがあるアプリの種類、許可前の確認方法、解除する手順を解説します。">
+<meta property="og:url" content="https://screentimehistory.com/ja/is-full-disk-access-safe-mac/">
+<meta property="og:image" content="https://screentimehistory.com/assets/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screen Time History">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "Macのフルディスクアクセスは安全？許可する前の確認点",
+ "description": "フルディスクアクセスを許可すると、Macアプリはメール、メッセージ、Safariの履歴、スクリーンタイムなどの保護されたデータを読み取れます。必要な理由が明確で、信頼できるアプリにだけ許可しましょう。権限の範囲、求められることがあるアプリの種類、許可前の確認方法、解除する手順を解説します。",
+ "inLanguage": "ja",
+ "url": "https://screentimehistory.com/ja/is-full-disk-access-safe-mac/",
+ "mainEntityOfPage": "https://screentimehistory.com/ja/is-full-disk-access-safe-mac/",
+ "dateModified": "2026-12-04",
+ "datePublished": "2026-12-04",
+ "about": "Macアプリにフルディスクアクセスを許可しても安全？",
+ "image": "https://screentimehistory.com/assets/icon-512.png",
+ "author": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://screentimehistory.com/assets/icon-512.png"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "ja",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "フルディスクアクセスがあるアプリはパスワードも見られる?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "キーチェーンのパスワードは別に暗号化・保護されているため、見られません。ただし、メッセージやブラウザ履歴など、ほかの保護されたファイルは読み取れます。信頼できるアプリにだけ許可するべきなのはそのためです。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "スクリーンタイム用アプリに、もっと範囲の狭い権限を使えないのはなぜ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "macOSには、スクリーンタイムデータだけを対象にした権限がありません。iPhoneではAppleのスクリーンタイムAPIを通じて限定的にアクセスできますが、履歴は公開されません。Macでスクリーンタイムのデータベースを読み取るには、フルディスクアクセスが必要です。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "オフにすると何か削除される?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "いいえ。その時点からアプリが保護されたデータを読み取れなくなるだけです。アプリが保存済みのものも、Appleのスクリーンタイム内のデータも削除されません。"
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Screen Time History",
+   "item": "https://screentimehistory.com/ja/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "よくある質問",
+   "item": "https://screentimehistory.com/ja/faq/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Macのフルディスクアクセスは安全？許可する前の確認点",
+   "item": "https://screentimehistory.com/ja/is-full-disk-access-safe-mac/"
+  }
+ ]
+}
+</script>
+<style>
+/* layout only; everything else is the browser's own look */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { max-width: 860px; margin: 0 auto; padding: 8px 16px; line-height: 1.45; }
+hr { margin: 6px 0; }
+h1 { font-size: 1.5em; margin: 12px 0 2px; }
+h2 { font-size: 1.2em; margin: 20px 0 4px; }
+h3 { font-size: 1.05em; margin: 14px 0 2px; }
+p { margin: 6px 0; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 3px 8px; text-align: start; vertical-align: top; }
+pre { overflow-x: auto; }
+nav.crumbs { font-size: small; }
+.box { border: 1px solid #ccc; padding: 4px 14px 8px; margin: 22px 0 8px; }
+.box h2 { margin-top: 6px; }
+.box img { float: left; margin: 4px 10px 0 0; }
+.cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
+.cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the landing page's story + monkey + big Download button, in a modal in the middle of the screen */
+#pop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 12px; }
+#pop[hidden] { display: none; }
+#pop .in { position: relative; box-sizing: border-box; width: 100%; max-width: 560px; max-height: 100%; overflow: auto;
+  background: Canvas; color: CanvasText; border-radius: 12px; padding: 22px 20px 20px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+#pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+#pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
+#pop .story ul { margin: 0; padding-left: 20px; }
+#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story img { width: 190px; height: auto; border-radius: 6px; }
+#pop .noline { justify-content: center; }
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #4644c0; color: #fff; white-space: nowrap;
+  font-size: clamp(1em, 4.4vw, 1.2em); font-weight: bold; padding: 20px 10px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+#pop .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
+#pop .dl .size { font-weight: normal; opacity: .9; }
+#pop .sub { margin: 6px 0 0; text-align: center; }
+@media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 4.1vw; gap: 8px; } #pop .story ul { padding-left: 4.5vw; } #pop .story img { width: 28vw; } #pop .dl { font-size: 4.4vw; } #pop .sub small { font-size: 3vw; white-space: nowrap; } }
+</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">Screen Time History</a> &rsaquo; <a href="/ja/faq/">よくある質問</a> &rsaquo; Macのフルディスクアクセスは安全？許可する前の確認点</nav>
+<hr>
+<main>
+<article>
+<h1>Macのフルディスクアクセスは安全？許可する前の確認点</h1>
+<p><small>更新日 <time datetime="2026-12-04">2026-12-04</time></small></p>
+<p><b>必要な理由が明確で、信頼できるアプリなら許可して使えますが、それ以外のアプリに与えるのは危険です。</b> フルディスクアクセスは、通常macOSが保護している「メール」「メッセージ」、Safariの履歴、スクリーンタイムデータなどを読み取れるようにする権限です。判断すべきなのは権限そのものよりも、そのアプリを誰が作り、なぜアクセスが必要で、読み取った情報をどう扱うかです。</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<h2>フルディスクアクセスで何ができるか</h2>
+<p>macOSは、インストール済みのアプリに対しても、一部のフォルダやデータベースを保護しています。フルディスクアクセスがあるアプリは、次のようなものを読み取れます。</p>
+<ul>
+<li>「メール」や「メッセージ」のデータ。</li>
+<li>Safariの履歴などのブラウザデータ。</li>
+<li>スクリーンタイムが記録されるシステムデータベース。</li>
+<li>Time Machineのバックアップ設定や、一部のシステムファイル。</li>
+</ul>
+<p>この権限だけで、管理者権限を得たり、システム設定を変更したり、ログインパスワードを回避したりすることは <b>できません</b>。保護されたデータを読むための権限だからこそ、慎重に扱う必要があります。</p>
+<h2>求められても不自然ではないアプリ</h2>
+<p>macOSにもっと範囲を絞った権限がないため、これがないと役割を果たせない種類のアプリもあります。</p>
+<ul>
+<li>すべてのデータをコピーする必要がある <b>バックアップ・同期ツール</b>。</li>
+<li>すべてを検査する必要がある <b>セキュリティ・ウイルス対策アプリ</b>。</li>
+<li><b>スクリーンタイムを読み取るアプリ</b>。データが保護されたシステムデータベースにあり、Macにはアプリ向けのスクリーンタイム専用権限がないためです（<a href="/ja/screen-time-database-biome/">スクリーンタイムの保存場所</a> を参照）。</li>
+<li>自分で <code>sqlite3</code> を使ってデータベースを調べる場合の <b>ターミナル</b>。</li>
+</ul>
+<p>メモアプリ、ゲーム、簡単なユーティリティがフルディスクアクセスを求める場合は、警戒が必要です。</p>
+<h2>許可する前にアプリを確認する</h2>
+<ol>
+<li><b>理由に納得できるか。</b> なぜ必要なのか、アプリ側がはっきり説明しているべきです。「スクリーンタイムを読み取るため」は具体的な理由ですが、曖昧な説明では不十分です。</li>
+<li><b>Appleの公証を受けているか。</b> App Store以外から入手するアプリは、Appleが既知のマルウェアを検査する公証を受けているべきです。受けていない場合、macOSが警告します。</li>
+<li><b>データを外部に送るか。</b> アカウント作成の要否、解析機能、データを受け取るサーバーがないか確認します。すべてMacに保存するアプリは、アップロードするものよりリスクが低くなります。</li>
+<li><b>どこからダウンロードしたか。</b> ミラーサイトではなく、開発元の公式サイトかApp Storeを使います。</li>
+</ol>
+<h2>許可・解除する方法</h2>
+<ol>
+<li><b>アップルメニュー &gt; システム設定 &gt; プライバシーとセキュリティ &gt; フルディスクアクセス</b> を開きます。</li>
+<li>対象アプリのスイッチをオンにするか、<b>＋</b> をクリックして追加します。Macのパスワードが必要です。</li>
+<li>解除するには、スイッチをオフにするか、アプリを選んで <b>−</b> をクリックします。変更はすぐに適用されますが、アプリによっては終了して開き直す必要があります。</li>
+</ol>
+<p>ときどき一覧を開き、使わなくなったアプリの権限をオフにしておくと安心です。</p>
+<h2>よくある質問</h2>
+<h3>フルディスクアクセスがあるアプリはパスワードも見られる?</h3>
+<p>キーチェーンのパスワードは別に暗号化・保護されているため、見られません。ただし、メッセージやブラウザ履歴など、ほかの保護されたファイルは読み取れます。信頼できるアプリにだけ許可するべきなのはそのためです。</p>
+<h3>スクリーンタイム用アプリに、もっと範囲の狭い権限を使えないのはなぜ?</h3>
+<p>macOSには、スクリーンタイムデータだけを対象にした権限がありません。iPhoneではAppleのスクリーンタイムAPIを通じて限定的にアクセスできますが、履歴は公開されません。Macでスクリーンタイムのデータベースを読み取るには、フルディスクアクセスが必要です。</p>
+<h3>オフにすると何か削除される?</h3>
+<p>いいえ。その時点からアプリが保護されたデータを読み取れなくなるだけです。アプリが保存済みのものも、Appleのスクリーンタイム内のデータも削除されません。</p>
+<h2>Screen Time Historyでの使い道</h2>
+<p><a href="/">Screen Time History</a> がフルディスクアクセスを必要とする理由は、macOSがすでに記録しているスクリーンタイムデータを読み取り、Appleの約4週間を超えて保存するためです。Appleの公証を受けており、アカウント作成や解析機能はなく、履歴のバックアップ先は自分のiCloudだけです。読み取る内容と保存先は、<a href="/ja/screen-time-history-privacy-local/">Screen Time Historyのプライバシー</a> で説明しています。</p>
+</article>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<div id="pop" hidden data-send="Macに送る" role="dialog" aria-modal="true" aria-label="Screen Time History">
+<div class="in">
+<button type="button" class="x" aria-label="Close">&times;</button>
+<div class="story noline">
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">
+</div>
+<a class="dl" href="/download/latest" data-dl aria-label="Mac版をダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Mac版をダウンロード</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<p class="sub"><small>macOS 14以降</small></p>
+</div>
+</div>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      var b = a.querySelector('b'); if (b) b.textContent = send;
+      var sz = a.querySelector('.size'); if (sz) sz.remove();
+      if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  function close() {
+    pop.hidden = true;
+  }
+  pop.querySelector('.x').addEventListener('click', close);
+  pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
+})();
+</script>
+<nav>
+<h2>関連する質問</h2>
+<ul>
+<li><a href="/ja/screen-time-history-privacy-local/">Screen Time Historyのプライバシー：データの保存場所と権限</a></li>
+<li><a href="/ja/screen-time-database-biome/">Macのスクリーンタイムのデータはどこ？BiomeとknowledgeC.dbの保存場所</a></li>
+<li><a href="/ja/export-screen-time-data-mac/">Macのスクリーンタイムのデータを書き出す方法</a></li>
+<li><a href="/ja/knowledgec-db-screen-time/">knowledgeC.dbとは？Macのスクリーンタイムのデータベースを解説</a></li>
+<li><a href="/ja/screen-time-privacy-who-can-see/">スクリーンタイムは誰に見られる？家族共有とプライバシーの仕組み</a></li>
+</ul>
+</nav>
+</main>
+<p><small>他の言語: <a href="/is-full-disk-access-safe-mac/" hreflang="en" lang="en">English</a></small></p>
+<hr>
+<small><a href="/ja/">Screen Time History</a> &middot; <a href="/privacy">プライバシー</a> &middot; Appleとは提携していません。</small>
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>AppleのスクリーンタイムAPIとは？アプリができること・できないこと · Screen Time History</title>
+<meta name="description" content="AppleのスクリーンタイムAPIは、iPhoneやiPadでアプリを制限し、使用状況を表示するための仕組みです。ただし、生の使用履歴を読み取って書き出す機能はありません。Family Controlsなど3つのフレームワークの役割と、データを保護する制約、Macとの違いを解説します。">
+<link rel="canonical" href="https://screentimehistory.com/ja/apple-screen-time-api/">
+<link rel="alternate" hreflang="en" href="https://screentimehistory.com/apple-screen-time-api/">
+<link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/apple-screen-time-api/">
+<link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/apple-screen-time-api/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="AppleのスクリーンタイムAPIとは？アプリができること・できないこと · Screen Time History">
+<meta property="og:description" content="AppleのスクリーンタイムAPIは、iPhoneやiPadでアプリを制限し、使用状況を表示するための仕組みです。ただし、生の使用履歴を読み取って書き出す機能はありません。Family Controlsなど3つのフレームワークの役割と、データを保護する制約、Macとの違いを解説します。">
+<meta property="og:url" content="https://screentimehistory.com/ja/apple-screen-time-api/">
+<meta property="og:image" content="https://screentimehistory.com/assets/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screen Time History">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "AppleのスクリーンタイムAPIとは？アプリができること・できないこと",
+ "description": "AppleのスクリーンタイムAPIは、iPhoneやiPadでアプリを制限し、使用状況を表示するための仕組みです。ただし、生の使用履歴を読み取って書き出す機能はありません。Family Controlsなど3つのフレームワークの役割と、データを保護する制約、Macとの違いを解説します。",
+ "inLanguage": "ja",
+ "url": "https://screentimehistory.com/ja/apple-screen-time-api/",
+ "mainEntityOfPage": "https://screentimehistory.com/ja/apple-screen-time-api/",
+ "dateModified": "2026-12-10",
+ "datePublished": "2026-12-10",
+ "about": "AppleのスクリーンタイムAPIとは？",
+ "image": "https://screentimehistory.com/assets/icon-512.png",
+ "author": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://screentimehistory.com/assets/icon-512.png"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "ja",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "ウェブサイトやショートカットからスクリーンタイムを読み取れる?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "できません。ショートカットにはスクリーンタイムの合計を取得するアクションがなく、ウェブサイトにもアクセス権がありません。代わりにできることは スクリーンタイムとショートカット で説明しています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "スクリーンタイムAPIを使うアプリはデータをサーバーに送信する?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "サンドボックス化された機能拡張から、レポートのデータを送信することはできません。ただし、アカウント情報や設定など、自分で渡したほかの情報は収集される場合があります。各アプリのプライバシー情報を確認してください。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "AndroidでもこのAPIを使える?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "使えません。Apple専用です。Androidには別の仕組みとして使用状況へのアクセス権限があります。Androidのスクリーンタイム を参照してください。"
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Screen Time History",
+   "item": "https://screentimehistory.com/ja/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "よくある質問",
+   "item": "https://screentimehistory.com/ja/faq/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "AppleのスクリーンタイムAPIとは？アプリができること・できないこと",
+   "item": "https://screentimehistory.com/ja/apple-screen-time-api/"
+  }
+ ]
+}
+</script>
+<style>
+/* layout only; everything else is the browser's own look */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { max-width: 860px; margin: 0 auto; padding: 8px 16px; line-height: 1.45; }
+hr { margin: 6px 0; }
+h1 { font-size: 1.5em; margin: 12px 0 2px; }
+h2 { font-size: 1.2em; margin: 20px 0 4px; }
+h3 { font-size: 1.05em; margin: 14px 0 2px; }
+p { margin: 6px 0; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 3px 8px; text-align: start; vertical-align: top; }
+pre { overflow-x: auto; }
+nav.crumbs { font-size: small; }
+.box { border: 1px solid #ccc; padding: 4px 14px 8px; margin: 22px 0 8px; }
+.box h2 { margin-top: 6px; }
+.box img { float: left; margin: 4px 10px 0 0; }
+.cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
+.cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the landing page's story + monkey + big Download button, in a modal in the middle of the screen */
+#pop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 12px; }
+#pop[hidden] { display: none; }
+#pop .in { position: relative; box-sizing: border-box; width: 100%; max-width: 560px; max-height: 100%; overflow: auto;
+  background: Canvas; color: CanvasText; border-radius: 12px; padding: 22px 20px 20px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+#pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+#pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
+#pop .story ul { margin: 0; padding-left: 20px; }
+#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story img { width: 190px; height: auto; border-radius: 6px; }
+#pop .noline { justify-content: center; }
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #4644c0; color: #fff; white-space: nowrap;
+  font-size: clamp(1em, 4.4vw, 1.2em); font-weight: bold; padding: 20px 10px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+#pop .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
+#pop .dl .size { font-weight: normal; opacity: .9; }
+#pop .sub { margin: 6px 0 0; text-align: center; }
+@media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 4.1vw; gap: 8px; } #pop .story ul { padding-left: 4.5vw; } #pop .story img { width: 28vw; } #pop .dl { font-size: 4.4vw; } #pop .sub small { font-size: 3vw; white-space: nowrap; } }
+</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">Screen Time History</a> &rsaquo; <a href="/ja/faq/">よくある質問</a> &rsaquo; AppleのスクリーンタイムAPIとは？アプリができること・できないこと</nav>
+<hr>
+<main>
+<article>
+<h1>AppleのスクリーンタイムAPIとは？アプリができること・できないこと</h1>
+<p><small>更新日 <time datetime="2026-12-10">2026-12-10</time></small></p>
+<p><b>AppleのスクリーンタイムAPIは、Family Controls、Managed Settings、Device ActivityというiOSのフレームワーク群です。承認されたサードパーティ製アプリが、iPhone・iPadでアプリをブロック・制限したり、使用状況のレポートを表示したりできます。</b> iOS 15でペアレンタルコントロール用に導入され、iOS 16では自分のデバイスで使うための「個人」の認証も加わりました。ただし、使用時間の数字そのものをアプリに渡す仕組みではありません。レポートのデータは、外部に送信できないサンドボックス化された機能拡張内にとどまるため、iPhoneアプリはこのAPI経由でスクリーンタイムの履歴を書き出せません。</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<h2>3つのフレームワーク</h2>
+<table>
+<tr><th>フレームワーク</th><th>役割</th></tr>
+<tr><td><b>Family Controls</b></td><td>子どものデバイスなら保護者、自分のデバイスなら本人に許可を求め、対象アプリを選ぶ画面を提供します。この認証がなければ、ほかの機能も動きません。</td></tr>
+<tr><td><b>Managed Settings</b></td><td>選んだアプリ、カテゴリ、ウェブサイトをシールドでブロックする、アプリの削除を禁止する、といった制限を適用します。</td></tr>
+<tr><td><b>Device Activity</b></td><td>スケジュールの開始・終了時や、使用時間がしきい値を超えたときにコードを実行し、ブロックを適用・解除できるようにします。レポート用の機能拡張で使用状況のグラフも描画します。</td></tr>
+</table>
+<p>これらを使うアプリを配布するには、AppleからFamily Controlsの特別なエンタイトルメントを取得する必要があります。</p>
+<h2>アプリに見えるもの・見えないもの</h2>
+<ul>
+<li><b>使用状況は表示するもので、アプリに渡すものではありません。</b> Device Activityのレポート機能拡張は、アプリの画面内にアプリ別の使用時間を表示できます。Appleの <a href="https://developer.apple.com/documentation/deviceactivity/deviceactivityreport" rel="nofollow noopener">DeviceActivityReportのドキュメント</a> では、機能拡張はネットワークリクエストや機密情報の外部への持ち出しを防ぐサンドボックスで動作すると説明されています。Appleのフォーラムでも、機能拡張から共有ストレージへの書き込みがブロックされると開発者が報告しています。</li>
+<li><b>アプリ名ではなくトークンを扱います。</b> ブロック対象を選ぶと、開発者にはアプリ名の一覧ではなく、中身を読み取れないトークンが渡されます。</li>
+<li><b>履歴のダウンロードはできません。</b> 過去の日々のスクリーンタイムを数値で返すAPI呼び出しも、Appleが提供するスクリーンタイム用のWeb APIもありません。</li>
+<li><b>参照できる期間も同じ約4週間です。</b> レポートはAppleのスクリーンタイムと同じデータを使うため、デバイスに残っている期間より前は表示できません。</li>
+</ul>
+<p>このため、iPhoneのスクリーンタイム関連アプリの多くは、Managed Settingsでアプリをブロックするか、独自の画面内にグラフを表示しますが、使用状況をCSVとして渡すことはできません。</p>
+<h2>Appleがこの仕組みにした理由</h2>
+<p>スクリーンタイムには、使うアプリ、寝る時間、訪れたサイトなど、多くの情報が表れます。データを閉じた機能拡張内に置けば、アプリは生活習慣を知ることなく、使用時間を制限する手助けができます。その代わり、自分のデータでも簡単には持ち出せません。Appleの「設定」アプリにも書き出し機能はありません。<a href="/ja/export-screen-time-data-iphone/">iPhoneのスクリーンタイムを書き出す方法</a> を参照してください。</p>
+<h2>Macではどうなる？</h2>
+<p>Macの <b>システム設定 &gt; スクリーンタイム &gt; アプリとウェブサイトのアクティビティ</b> に表示される使用状況は、そのMacのローカルデータベースに保存されています。macOSが保存場所を保護しているため、アプリが読み取るには、ユーザーが <b>システム設定 &gt; プライバシーとセキュリティ</b> で <b>フルディスクアクセス</b> を許可する必要があります。これはユーザーが与える権限であり、スクリーンタイムAPIの機能ではありません。詳しくは <a href="/ja/screen-time-database-biome/">スクリーンタイムのデータベース</a> と <a href="/ja/is-full-disk-access-safe-mac/">フルディスクアクセスは安全か</a> を参照してください。</p>
+<h2>よくある質問</h2>
+<h3>ウェブサイトやショートカットからスクリーンタイムを読み取れる?</h3>
+<p>できません。ショートカットにはスクリーンタイムの合計を取得するアクションがなく、ウェブサイトにもアクセス権がありません。代わりにできることは <a href="/ja/screen-time-shortcuts-automation/">スクリーンタイムとショートカット</a> で説明しています。</p>
+<h3>スクリーンタイムAPIを使うアプリはデータをサーバーに送信する?</h3>
+<p>サンドボックス化された機能拡張から、レポートのデータを送信することはできません。ただし、アカウント情報や設定など、自分で渡したほかの情報は収集される場合があります。各アプリのプライバシー情報を確認してください。</p>
+<h3>AndroidでもこのAPIを使える?</h3>
+<p>使えません。Apple専用です。Androidには別の仕組みとして使用状況へのアクセス権限があります。<a href="/screen-time-android/">Androidのスクリーンタイム</a> を参照してください。</p>
+<h2>Screen Time Historyでできること</h2>
+<p>iPhoneアプリからスクリーンタイムを書き出せないため、<a href="/">Screen Time History</a> はMac上で動作します。macOS 14以降に対応した無料のMacアプリで、フルディスクアクセスを使い、Macに保存されているスクリーンタイムのデータを読み取ります。「デバイス間で共有」がオンならiPhoneの分も含め、インストールした日から毎日保存し、アプリ別・日別の合計を書き出せます。アカウントもアクセス解析もなく、履歴は自分のiCloudにバックアップされます。</p>
+</article>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<div id="pop" hidden data-send="Macに送る" role="dialog" aria-modal="true" aria-label="Screen Time History">
+<div class="in">
+<button type="button" class="x" aria-label="Close">&times;</button>
+<div class="story noline">
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">
+</div>
+<a class="dl" href="/download/latest" data-dl aria-label="Mac版をダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Mac版をダウンロード</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<p class="sub"><small>macOS 14以降</small></p>
+</div>
+</div>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      var b = a.querySelector('b'); if (b) b.textContent = send;
+      var sz = a.querySelector('.size'); if (sz) sz.remove();
+      if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  function close() {
+    pop.hidden = true;
+  }
+  pop.querySelector('.x').addEventListener('click', close);
+  pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
+})();
+</script>
+<nav>
+<h2>関連する質問</h2>
+<ul>
+<li><a href="/ja/export-screen-time-data-iphone/">iPhoneのスクリーンタイムのデータを書き出す方法</a></li>
+<li><a href="/ja/screen-time-database-biome/">Macのスクリーンタイムのデータはどこ？BiomeとknowledgeC.dbの保存場所</a></li>
+<li><a href="/ja/knowledgec-db-screen-time/">knowledgeC.dbとは？Macのスクリーンタイムのデータベースを解説</a></li>
+<li><a href="/ja/is-full-disk-access-safe-mac/">Macのフルディスクアクセスは安全？許可する前の確認点</a></li>
+<li><a href="/ja/best-screen-time-app-iphone/">iPhoneのスクリーンタイムアプリおすすめ比較：制限・使いすぎ対策・履歴保存</a></li>
+<li><a href="/ja/screen-time-privacy-who-can-see/">スクリーンタイムは誰に見られる？家族共有とプライバシーの仕組み</a></li>
+</ul>
+</nav>
+</main>
+<p><small>他の言語: <a href="/apple-screen-time-api/" hreflang="en" lang="en">English</a></small></p>
+<hr>
+<small><a href="/ja/">Screen Time History</a> &middot; <a href="/privacy">プライバシー</a> &middot; Appleとは提携していません。</small>
+</body>
+</html>

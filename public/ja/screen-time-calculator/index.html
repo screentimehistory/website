@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>スクリーンタイムの計算方法｜1日平均から年間・生涯の時間を出す · Screen Time History</title>
+<meta name="description" content="1日の平均使用時間に365を掛けると年間の時間、24で割ると丸何日分かが分かります。週・月・生涯の使用時間の計算式と早見表、1日30分減らした場合の例を紹介します。正確な平均の調べ方や、複数デバイスの分け方、計算結果が実測値ではなく見積もりになる理由も説明します。">
+<link rel="canonical" href="https://screentimehistory.com/ja/screen-time-calculator/">
+<link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-calculator/">
+<link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-calculator/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="スクリーンタイムの計算方法｜1日平均から年間・生涯の時間を出す · Screen Time History">
+<meta property="og:description" content="1日の平均使用時間に365を掛けると年間の時間、24で割ると丸何日分かが分かります。週・月・生涯の使用時間の計算式と早見表、1日30分減らした場合の例を紹介します。正確な平均の調べ方や、複数デバイスの分け方、計算結果が実測値ではなく見積もりになる理由も説明します。">
+<meta property="og:url" content="https://screentimehistory.com/ja/screen-time-calculator/">
+<meta property="og:image" content="https://screentimehistory.com/assets/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screen Time History">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "スクリーンタイムの計算方法｜1日平均から年間・生涯の時間を出す",
+ "description": "1日の平均使用時間に365を掛けると年間の時間、24で割ると丸何日分かが分かります。週・月・生涯の使用時間の計算式と早見表、1日30分減らした場合の例を紹介します。正確な平均の調べ方や、複数デバイスの分け方、計算結果が実測値ではなく見積もりになる理由も説明します。",
+ "inLanguage": "ja",
+ "url": "https://screentimehistory.com/ja/screen-time-calculator/",
+ "mainEntityOfPage": "https://screentimehistory.com/ja/screen-time-calculator/",
+ "dateModified": "2026-12-02",
+ "datePublished": "2026-12-02",
+ "about": "スマホを1年に何時間使っているか計算するには？",
+ "image": "https://screentimehistory.com/assets/icon-512.png",
+ "author": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://screentimehistory.com/assets/icon-512.png"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "ja",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "自分のスクリーンタイムは普通?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "調査の対象者や測り方によって数字は大きく違うため、共通の「普通」はありません。平均との比較より、自分の時間がどう変わっているかを見るほうが役立ちます。スクリーンタイムの平均 を参照してください。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "生涯のスクリーンタイムはどう計算する?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "年間の使用時間に、今の使い方が続くと見込む年数を掛けます。大まかな予測なので、実際の1年分のデータを元にするほうが確かです。"
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Screen Time History",
+   "item": "https://screentimehistory.com/ja/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "よくある質問",
+   "item": "https://screentimehistory.com/ja/faq/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "スクリーンタイムの計算方法｜1日平均から年間・生涯の時間を出す",
+   "item": "https://screentimehistory.com/ja/screen-time-calculator/"
+  }
+ ]
+}
+</script>
+<style>
+/* layout only; everything else is the browser's own look */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { max-width: 860px; margin: 0 auto; padding: 8px 16px; line-height: 1.45; }
+hr { margin: 6px 0; }
+h1 { font-size: 1.5em; margin: 12px 0 2px; }
+h2 { font-size: 1.2em; margin: 20px 0 4px; }
+h3 { font-size: 1.05em; margin: 14px 0 2px; }
+p { margin: 6px 0; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 3px 8px; text-align: start; vertical-align: top; }
+pre { overflow-x: auto; }
+nav.crumbs { font-size: small; }
+.box { border: 1px solid #ccc; padding: 4px 14px 8px; margin: 22px 0 8px; }
+.box h2 { margin-top: 6px; }
+.box img { float: left; margin: 4px 10px 0 0; }
+.cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
+.cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the landing page's story + monkey + big Download button, in a modal in the middle of the screen */
+#pop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 12px; }
+#pop[hidden] { display: none; }
+#pop .in { position: relative; box-sizing: border-box; width: 100%; max-width: 560px; max-height: 100%; overflow: auto;
+  background: Canvas; color: CanvasText; border-radius: 12px; padding: 22px 20px 20px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+#pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+#pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
+#pop .story ul { margin: 0; padding-left: 20px; }
+#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story img { width: 190px; height: auto; border-radius: 6px; }
+#pop .noline { justify-content: center; }
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #4644c0; color: #fff; white-space: nowrap;
+  font-size: clamp(1em, 4.4vw, 1.2em); font-weight: bold; padding: 20px 10px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+#pop .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
+#pop .dl .size { font-weight: normal; opacity: .9; }
+#pop .sub { margin: 6px 0 0; text-align: center; }
+@media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 4.1vw; gap: 8px; } #pop .story ul { padding-left: 4.5vw; } #pop .story img { width: 28vw; } #pop .dl { font-size: 4.4vw; } #pop .sub small { font-size: 3vw; white-space: nowrap; } }
+</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">Screen Time History</a> &rsaquo; <a href="/ja/faq/">よくある質問</a> &rsaquo; スクリーンタイムの計算方法｜1日平均から年間・生涯の時間を出す</nav>
+<hr>
+<main>
+<article>
+<h1>スクリーンタイムの計算方法｜1日平均から年間・生涯の時間を出す</h1>
+<p><small>更新日 <time datetime="2026-12-02">2026-12-02</time></small></p>
+<p><b>1日の平均使用時間に365を掛けると年間の時間、さらに24で割ると丸何日分になるかが分かります。</b> 1日4時間なら年間1,460時間で、約61日分、つまり6日に1日ほどに当たります。難しいのは計算より、普段の使い方を表す平均を得ることです。iPhoneやMacのスクリーンタイムで確認できます。</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<h2>手順1：実際の1日の平均を調べる</h2>
+<ul>
+<li><b>iPhone・iPad：</b> <b>設定</b> &gt; <b>スクリーンタイム</b> &gt; <b>1日の平均</b>（iOS 26以前は <b>すべてのアプリとWebサイトのアクティビティを確認する</b>）&gt; <b>週</b> を開きます。大きく出る数字が、その週の1日平均です。</li>
+<li><b>Mac：</b> <b>システム設定 &gt; スクリーンタイム &gt; アプリとウェブサイトのアクティビティ</b> で、週を選びます。</li>
+</ul>
+<p>今日だけでなく、終わった1週間を使いましょう。できれば、スクリーンタイムに残る最大の期間である直近3〜4週間の平均を出します。特別な週が1つあるだけでも、結果は偏ります。1台だけか <b>すべてのデバイス</b> かも確認してください。詳しくは <a href="/ja/daily-average-screen-time-explained/">スクリーンタイムの1日の平均とは</a> を参照してください。</p>
+<h2>手順2：計算する</h2>
+<p>1日の平均を時間単位にします（2時間30分なら2.5です）。</p>
+<ul>
+<li><b>1週間：</b> 1日の平均 × 7</li>
+<li><b>1ヶ月：</b> 1日の平均 × 30.4</li>
+<li><b>1年間：</b> 1日の平均 × 365</li>
+<li><b>起きている時間に占める割合：</b> 1日の平均 ÷ 16（睡眠を約8時間とした場合）</li>
+<li><b>年間で丸何日分か：</b> 1日の平均 × 365 ÷ 24</li>
+<li><b>今後N年間：</b> 1日の平均 × 365 × N</li>
+</ul>
+<h2>早見表</h2>
+<table>
+<tr><th>1日の平均</th><th>1週間</th><th>1年間</th><th>年間で丸何日分か</th><th>起きている16時間に占める割合</th></tr>
+<tr><td>1時間</td><td>7時間</td><td>365時間</td><td>15日</td><td>6%</td></tr>
+<tr><td>2時間</td><td>14時間</td><td>730時間</td><td>30日</td><td>13%</td></tr>
+<tr><td>3時間</td><td>21時間</td><td>1,095時間</td><td>46日</td><td>19%</td></tr>
+<tr><td>4時間</td><td>28時間</td><td>1,460時間</td><td>61日</td><td>25%</td></tr>
+<tr><td>5時間</td><td>35時間</td><td>1,825時間</td><td>76日</td><td>31%</td></tr>
+<tr><td>6時間</td><td>42時間</td><td>2,190時間</td><td>91日</td><td>38%</td></tr>
+<tr><td>8時間</td><td>56時間</td><td>2,920時間</td><td>122日</td><td>50%</td></tr>
+</table>
+<h2>計算例</h2>
+<p><b>1日30分減らした場合：</b> 0.5 × 365 = 年間182.5時間で、丸約7.6日分です。フルタイムで1ヶ月働く時間（約160時間）に近い長さになります。</p>
+<p><b>iPhoneとMacを合わせる場合：</b> iPhoneの平均が3時間、Macが6時間なら、1日9時間画面を使っています。ただし、すべてが同じ種類の時間ではありません。Macでの仕事とスマホのスクロールは、分けて計算する価値があります。<b>デバイス</b> の選択で、それぞれの時間を確認します。</p>
+<p><b>1つのアプリの場合：</b> 「よく使われたもの」の一覧でアプリをタップし、1日の平均を確認します。SNSアプリを1日40分使うと、年間で約243時間です。</p>
+<h2>計算した合計があくまで見積もりである理由</h2>
+<ul>
+<li>スクリーンタイムが測るのは、画面がオンでアプリが手前に表示されている時間です。画面を消して流す音楽やポッドキャストは含まれません。</li>
+<li>休暇、試験期間、転職などで、平均は1年の中でも変わります。数週間のデータだけでは、その変化を捉えられません。</li>
+<li>時間は分単位に丸められ、カテゴリの合計が全体とぴったり一致しない場合もあります。<a href="/ja/screen-time-not-adding-up/">スクリーンタイムの数字が合わない理由</a> を参照してください。</li>
+</ul>
+<p>そのため、数週間からの推計より、実際の1年分のデータのほうが確かです。スクリーンタイムに残るのは約4週間分だけなので、本当の年間合計を出すには、<a href="/ja/screen-time-spreadsheet/">スプレッドシート</a> やアプリで自分で履歴を残す必要があります。</p>
+<h2>よくある質問</h2>
+<h3>自分のスクリーンタイムは普通?</h3>
+<p>調査の対象者や測り方によって数字は大きく違うため、共通の「普通」はありません。平均との比較より、自分の時間がどう変わっているかを見るほうが役立ちます。<a href="/ja/average-screen-time/">スクリーンタイムの平均</a> を参照してください。</p>
+<h3>生涯のスクリーンタイムはどう計算する?</h3>
+<p>年間の使用時間に、今の使い方が続くと見込む年数を掛けます。大まかな予測なので、実際の1年分のデータを元にするほうが確かです。</p>
+<h2>Screen Time Historyでできること</h2>
+<p><a href="/">Screen Time History</a> は、インストールした日からスクリーンタイムを毎日保存するMacアプリです。Macと、「デバイス間で共有」がオンのiPhoneについて、週・月・年の実際の合計や平均を表示します。数ヶ月続ければ、見積もりではなく自分の実測値で確認できるようになります。</p>
+</article>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<div id="pop" hidden data-send="Macに送る" role="dialog" aria-modal="true" aria-label="Screen Time History">
+<div class="in">
+<button type="button" class="x" aria-label="Close">&times;</button>
+<div class="story noline">
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">
+</div>
+<a class="dl" href="/download/latest" data-dl aria-label="Mac版をダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Mac版をダウンロード</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<p class="sub"><small>macOS 14以降</small></p>
+</div>
+</div>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      var b = a.querySelector('b'); if (b) b.textContent = send;
+      var sz = a.querySelector('.size'); if (sz) sz.remove();
+      if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  function close() {
+    pop.hidden = true;
+  }
+  pop.querySelector('.x').addEventListener('click', close);
+  pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
+})();
+</script>
+<nav>
+<h2>関連する質問</h2>
+<ul>
+<li><a href="/ja/average-screen-time/">スクリーンタイムの1日の平均の見方（iPhone・Mac）</a></li>
+<li><a href="/ja/daily-average-screen-time-explained/">スクリーンタイムの「1日の平均」とは？計算方法と数字が変わる理由</a></li>
+<li><a href="/ja/yearly-screen-time/">スクリーンタイムを年間で見るには？iPhone・Macで1年分を確認する方法</a></li>
+<li><a href="/ja/total-screen-time-all-time/">これまでのスクリーンタイムの累計を見る方法</a></li>
+<li><a href="/ja/screen-time-spreadsheet/">スクリーンタイムをExcel・Googleスプレッドシートに記録する方法</a></li>
+</ul>
+</nav>
+</main>
+<p><small>他の言語: <a href="/screen-time-calculator/" hreflang="en" lang="en">English</a></small></p>
+<hr>
+<small><a href="/ja/">Screen Time History</a> &middot; <a href="/privacy">プライバシー</a> &middot; Appleとは提携していません。</small>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>スクリーンタイムをExcel・Googleスプレッドシートに記録する方法 · Screen Time History</title>
+<meta name="description" content="スクリーンタイムをExcel、Numbers、Googleスプレッドシートに記録するための表の作り方と数式を紹介します。Appleの画面に書き出しボタンはありませんが、毎週の手入力やMacからの日別データの書き出しで、週・月・年の合計や平均を残せます。約4週間で消える前に保存しましょう。">
+<link rel="canonical" href="https://screentimehistory.com/ja/screen-time-spreadsheet/">
+<link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-spreadsheet/">
+<link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-spreadsheet/">
+<link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-spreadsheet/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="スクリーンタイムをExcel・Googleスプレッドシートに記録する方法 · Screen Time History">
+<meta property="og:description" content="スクリーンタイムをExcel、Numbers、Googleスプレッドシートに記録するための表の作り方と数式を紹介します。Appleの画面に書き出しボタンはありませんが、毎週の手入力やMacからの日別データの書き出しで、週・月・年の合計や平均を残せます。約4週間で消える前に保存しましょう。">
+<meta property="og:url" content="https://screentimehistory.com/ja/screen-time-spreadsheet/">
+<meta property="og:image" content="https://screentimehistory.com/assets/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screen Time History">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "スクリーンタイムをExcel・Googleスプレッドシートに記録する方法",
+ "description": "スクリーンタイムをExcel、Numbers、Googleスプレッドシートに記録するための表の作り方と数式を紹介します。Appleの画面に書き出しボタンはありませんが、毎週の手入力やMacからの日別データの書き出しで、週・月・年の合計や平均を残せます。約4週間で消える前に保存しましょう。",
+ "inLanguage": "ja",
+ "url": "https://screentimehistory.com/ja/screen-time-spreadsheet/",
+ "mainEntityOfPage": "https://screentimehistory.com/ja/screen-time-spreadsheet/",
+ "dateModified": "2026-12-02",
+ "datePublished": "2026-12-02",
+ "about": "スクリーンタイムをスプレッドシートで記録するには？",
+ "image": "https://screentimehistory.com/assets/icon-512.png",
+ "author": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://screentimehistory.com/assets/icon-512.png"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "ja",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "iPhoneからスクリーンタイムを直接Excelに書き出せる?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "できません。iOSのスクリーンタイムに書き出し機能はありません。数字を手入力する、スクリーンショットを保存する、Macに同期されたデータを読み取る、という方法があります。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "スクリーンタイム用の表のテンプレートはある?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "上の表にある日付、デバイス、分単位の時間、持ち上げ/再開、最も使ったアプリ、メモがあれば十分です。どの表計算アプリでも数式が使えるよう、シンプルに作りましょう。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "どのくらいの頻度で更新すればいい?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "週1回です。約4週間の保存期限でデータを失わず、無理なく続けやすい頻度です。"
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Screen Time History",
+   "item": "https://screentimehistory.com/ja/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "よくある質問",
+   "item": "https://screentimehistory.com/ja/faq/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "スクリーンタイムをExcel・Googleスプレッドシートに記録する方法",
+   "item": "https://screentimehistory.com/ja/screen-time-spreadsheet/"
+  }
+ ]
+}
+</script>
+<style>
+/* layout only; everything else is the browser's own look */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { max-width: 860px; margin: 0 auto; padding: 8px 16px; line-height: 1.45; }
+hr { margin: 6px 0; }
+h1 { font-size: 1.5em; margin: 12px 0 2px; }
+h2 { font-size: 1.2em; margin: 20px 0 4px; }
+h3 { font-size: 1.05em; margin: 14px 0 2px; }
+p { margin: 6px 0; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 3px 8px; text-align: start; vertical-align: top; }
+pre { overflow-x: auto; }
+nav.crumbs { font-size: small; }
+.box { border: 1px solid #ccc; padding: 4px 14px 8px; margin: 22px 0 8px; }
+.box h2 { margin-top: 6px; }
+.box img { float: left; margin: 4px 10px 0 0; }
+.cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
+.cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the landing page's story + monkey + big Download button, in a modal in the middle of the screen */
+#pop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 12px; }
+#pop[hidden] { display: none; }
+#pop .in { position: relative; box-sizing: border-box; width: 100%; max-width: 560px; max-height: 100%; overflow: auto;
+  background: Canvas; color: CanvasText; border-radius: 12px; padding: 22px 20px 20px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+#pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+#pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
+#pop .story ul { margin: 0; padding-left: 20px; }
+#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story img { width: 190px; height: auto; border-radius: 6px; }
+#pop .noline { justify-content: center; }
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #4644c0; color: #fff; white-space: nowrap;
+  font-size: clamp(1em, 4.4vw, 1.2em); font-weight: bold; padding: 20px 10px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+#pop .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
+#pop .dl .size { font-weight: normal; opacity: .9; }
+#pop .sub { margin: 6px 0 0; text-align: center; }
+@media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 4.1vw; gap: 8px; } #pop .story ul { padding-left: 4.5vw; } #pop .story img { width: 28vw; } #pop .dl { font-size: 4.4vw; } #pop .sub small { font-size: 3vw; white-space: nowrap; } }
+</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">Screen Time History</a> &rsaquo; <a href="/ja/faq/">よくある質問</a> &rsaquo; スクリーンタイムをExcel・Googleスプレッドシートに記録する方法</nav>
+<hr>
+<main>
+<article>
+<h1>スクリーンタイムをExcel・Googleスプレッドシートに記録する方法</h1>
+<p><small>更新日 <time datetime="2026-12-02">2026-12-02</time></small></p>
+<p><b>Appleのスクリーンタイムには書き出しボタンがないため、表には手入力するか、Macからデータを取り込みます。</b> 手軽なのは、データが消える前に週1回スクリーンタイムを開き、各日の合計とよく使ったアプリをいくつか記録する方法です。簡単な数式で、スクリーンタイム自体にはない週・月・年の平均も出せます。Macなら、入力する代わりに日別のデータを書き出すこともできます。</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<h2>使いやすい表の作り方</h2>
+<p>1日分を1行にすると、あとから集計しやすくなります。</p>
+<table>
+<tr><th>日付</th><th>デバイス</th><th>合計（分）</th><th>持ち上げ/再開</th><th>最も使ったアプリ</th><th>そのアプリの時間（分）</th><th>メモ</th></tr>
+<tr><td>2026-11-30</td><td>iPhone</td><td>212</td><td>87</td><td>Safari</td><td>48</td><td>移動日</td></tr>
+<tr><td>2026-11-30</td><td>Mac</td><td>395</td><td></td><td>Xcode</td><td>160</td><td></td></tr>
+</table>
+<p>入力のコツは次のとおりです。</p>
+<ul>
+<li><b>「3時間32分」ではなく、分単位の数字で保存します。</b> 合計や平均を計算しやすくなります。時間単位で表示したいときは、あとから <code>=A2/60</code> で変換できます。</li>
+<li><b>1台につき、1日1行にします。</b> 全デバイスを合計したり、1台だけに絞ったりできます。</li>
+<li><b>メモ欄を作ります。</b> 「体調不良」「休暇」「試験期間」などと残しておくと、数ヶ月後にも時間が増えた理由が分かります。</li>
+</ul>
+<h2>iPhone・iPadのスクリーンタイムから入力する</h2>
+<ol>
+<li><b>設定</b> &gt; <b>スクリーンタイム</b> &gt; <b>1日の平均</b>（iOS 26以前は <b>すべてのアプリとWebサイトのアクティビティを確認する</b>）を開きます。</li>
+<li><b>日</b> をタップし、まだ記録していない最も古い日まで戻ります。</li>
+<li>合計時間、持ち上げ/再開、よく使ったアプリを表に入力し、次の日へ進みます。</li>
+</ol>
+<p>毎週、少なくとも3週間に1回は記録しましょう。スクリーンタイムに残るのは約4週間分だけなので、記録しそびれた日は取り戻せません。毎週レポートのスクリーンショットも残しておくと安心です。ほかの方法は <a href="/ja/export-screen-time-data-iphone/">iPhoneのスクリーンタイムを書き出す方法</a> で説明しています。</p>
+<h2>Macからデータを取り込む</h2>
+<p>Macでは、フルディスクアクセスを許可すると、システムのデータベースからスクリーンタイムのデータを読み取れます。<a href="/ja/screen-time-csv-export/">スクリーンタイムのCSV書き出し</a> に、アプリごと・日ごとに1行を出力するクエリを載せています。出力ファイルはExcel、Numbers、Googleスプレッドシートでそのまま開けます。「デバイス間で共有」がオンなら、macOSのバージョンによってはiPhoneの使用状況も含まれます。</p>
+<h2>便利な数式</h2>
+<p>A列が日付、C列が分単位の時間の場合です（Excel・Googleスプレッドシート）。</p>
+<ul>
+<li><b>週の合計：</b> <code>=SUMIFS(C:C, A:A, "&gt;="&amp;F1, A:A, "&lt;"&amp;F1+7)</code>。F1には週の開始日を入れます。</li>
+<li><b>月の1日平均：</b> <code>=AVERAGEIFS(C:C, A:A, "&gt;="&amp;DATE(2026,11,1), A:A, "&lt;"&amp;DATE(2026,12,1))</code></li>
+<li><b>直近28日間の平均：</b> <code>=AVERAGEIFS(C:C, A:A, "&gt;="&amp;TODAY()-28)</code></li>
+<li><b>分ではなく時間で表示：</b> 計算結果を <code>/60</code> で割ります。</li>
+<li><b>1台だけ集計：</b> SUMIFSやAVERAGEIFSの条件に <code>, B:B, "iPhone"</code> を追加します。</li>
+</ul>
+<p>1日に複数台を記録している場合は、先に日ごとに集計します。日付を行、合計時間のSUMを値にしたピボットテーブルを使えば、2台使った日を2日分として平均してしまうのを防げます。</p>
+<p>グラフを作るには、日付と合計時間の列を選び、折れ線グラフを挿入します。7日移動平均（<code>=AVERAGE(C2:C8)</code> を下へコピー）を加えると傾向をつかみやすくなります。何を見るとよいかは <a href="/ja/screen-time-trends/">スクリーンタイムの推移</a> を参照してください。</p>
+<h2>よくある質問</h2>
+<h3>iPhoneからスクリーンタイムを直接Excelに書き出せる?</h3>
+<p>できません。iOSのスクリーンタイムに書き出し機能はありません。数字を手入力する、スクリーンショットを保存する、Macに同期されたデータを読み取る、という方法があります。</p>
+<h3>スクリーンタイム用の表のテンプレートはある?</h3>
+<p>上の表にある日付、デバイス、分単位の時間、持ち上げ/再開、最も使ったアプリ、メモがあれば十分です。どの表計算アプリでも数式が使えるよう、シンプルに作りましょう。</p>
+<h3>どのくらいの頻度で更新すればいい?</h3>
+<p>週1回です。約4週間の保存期限でデータを失わず、無理なく続けやすい頻度です。</p>
+<h2>Screen Time Historyでできること</h2>
+<p><a href="/">Screen Time History</a> は、記録を自動で残すMacアプリです。インストールした日から毎日のスクリーンタイムを保存し、「デバイス間で共有」がオンならiPhoneも含めます。表計算で使いたくなったときに、アプリ別・日別のデータを書き出せます。</p>
+</article>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<div id="pop" hidden data-send="Macに送る" role="dialog" aria-modal="true" aria-label="Screen Time History">
+<div class="in">
+<button type="button" class="x" aria-label="Close">&times;</button>
+<div class="story noline">
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">
+</div>
+<a class="dl" href="/download/latest" data-dl aria-label="Mac版をダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Mac版をダウンロード</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<p class="sub"><small>macOS 14以降</small></p>
+</div>
+</div>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      var b = a.querySelector('b'); if (b) b.textContent = send;
+      var sz = a.querySelector('.size'); if (sz) sz.remove();
+      if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  function close() {
+    pop.hidden = true;
+  }
+  pop.querySelector('.x').addEventListener('click', close);
+  pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
+})();
+</script>
+<nav>
+<h2>関連する質問</h2>
+<ul>
+<li><a href="/ja/screen-time-csv-export/">スクリーンタイムをCSVで書き出す方法はある？</a></li>
+<li><a href="/ja/export-screen-time-data-iphone/">iPhoneのスクリーンタイムのデータを書き出す方法</a></li>
+<li><a href="/ja/export-screen-time-data-mac/">Macのスクリーンタイムのデータを書き出す方法</a></li>
+<li><a href="/ja/keep-screen-time-history-forever/">スクリーンタイムの履歴をずっと残す方法｜消える前に保存</a></li>
+<li><a href="/ja/screen-time-calculator/">スクリーンタイムの計算方法｜1日平均から年間・生涯の時間を出す</a></li>
+<li><a href="/ja/screen-time-trends/">スクリーンタイムの推移を長期間で見る方法</a></li>
+</ul>
+</nav>
+</main>
+<p><small>他の言語: <a href="/screen-time-spreadsheet/" hreflang="en" lang="en">English</a></small></p>
+<hr>
+<small><a href="/ja/">Screen Time History</a> &middot; <a href="/privacy">プライバシー</a> &middot; Appleとは提携していません。</small>
+</body>
+</html>

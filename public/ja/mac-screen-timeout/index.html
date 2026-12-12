@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Macの画面が消えるまでの時間を変更する方法：スクリーンセーバとスリープ · Screen Time History</title>
+<meta name="description" content="Macの画面が消えるまでの時間やスクリーンセーバの開始時間は、「システム設定 &gt; ロック画面」で変更できます。MacBookではバッテリー駆動時と電源接続時を別々に設定します。画面をつけたままにする方法、一時的にスリープを防ぐコマンド、設定より早く消える・消えないときの確認点も紹介します。">
+<link rel="canonical" href="https://screentimehistory.com/ja/mac-screen-timeout/">
+<link rel="alternate" hreflang="en" href="https://screentimehistory.com/mac-screen-timeout/">
+<link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/mac-screen-timeout/">
+<link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/mac-screen-timeout/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Macの画面が消えるまでの時間を変更する方法：スクリーンセーバとスリープ · Screen Time History">
+<meta property="og:description" content="Macの画面が消えるまでの時間やスクリーンセーバの開始時間は、「システム設定 &gt; ロック画面」で変更できます。MacBookではバッテリー駆動時と電源接続時を別々に設定します。画面をつけたままにする方法、一時的にスリープを防ぐコマンド、設定より早く消える・消えないときの確認点も紹介します。">
+<meta property="og:url" content="https://screentimehistory.com/ja/mac-screen-timeout/">
+<meta property="og:image" content="https://screentimehistory.com/assets/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screen Time History">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "HowTo",
+ "name": "Macの画面が消えるまでの時間を変更する方法：スクリーンセーバとスリープ",
+ "description": "Macの画面が消えるまでの時間やスクリーンセーバの開始時間は、「システム設定 > ロック画面」で変更できます。MacBookではバッテリー駆動時と電源接続時を別々に設定します。画面をつけたままにする方法、一時的にスリープを防ぐコマンド、設定より早く消える・消えないときの確認点も紹介します。",
+ "inLanguage": "ja",
+ "url": "https://screentimehistory.com/ja/mac-screen-timeout/",
+ "dateModified": "2026-12-03",
+ "step": [
+  {
+   "@type": "HowToStep",
+   "position": 1,
+   "text": "アップルメニュー > システム設定 を開きます。"
+  },
+  {
+   "@type": "HowToStep",
+   "position": 2,
+   "text": "サイドバーの ロック画面 をクリックします。見つからない場合は下へスクロールしてください。"
+  },
+  {
+   "@type": "HowToStep",
+   "position": 3,
+   "text": "使用していない場合はスクリーンセーバを開始 で、操作しなくなってからの時間、または しない を選びます。"
+  },
+  {
+   "@type": "HowToStep",
+   "position": 4,
+   "text": "バッテリー駆動時に使用していない場合はディスプレイをオフにする と 電源アダプタ接続時に使用していない場合はディスプレイをオフにする を設定します。MacBookでは別々なので、バッテリー使用時は短く、電源接続時は長くできます。"
+  },
+  {
+   "@type": "HowToStep",
+   "position": 5,
+   "text": "スクリーンセーバの開始後またはディスプレイがオフになったあとにパスワードを要求 を設定します。「すぐに」が最も安全ですが、自宅では数分後にすると使いやすいこともあります。"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Screen Time History",
+   "item": "https://screentimehistory.com/ja/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "よくある質問",
+   "item": "https://screentimehistory.com/ja/faq/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Macの画面が消えるまでの時間を変更する方法：スクリーンセーバとスリープ",
+   "item": "https://screentimehistory.com/ja/mac-screen-timeout/"
+  }
+ ]
+}
+</script>
+<style>
+/* layout only; everything else is the browser's own look */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { max-width: 860px; margin: 0 auto; padding: 8px 16px; line-height: 1.45; }
+hr { margin: 6px 0; }
+h1 { font-size: 1.5em; margin: 12px 0 2px; }
+h2 { font-size: 1.2em; margin: 20px 0 4px; }
+h3 { font-size: 1.05em; margin: 14px 0 2px; }
+p { margin: 6px 0; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 3px 8px; text-align: start; vertical-align: top; }
+pre { overflow-x: auto; }
+nav.crumbs { font-size: small; }
+.box { border: 1px solid #ccc; padding: 4px 14px 8px; margin: 22px 0 8px; }
+.box h2 { margin-top: 6px; }
+.box img { float: left; margin: 4px 10px 0 0; }
+.cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
+.cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the landing page's story + monkey + big Download button, in a modal in the middle of the screen */
+#pop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 12px; }
+#pop[hidden] { display: none; }
+#pop .in { position: relative; box-sizing: border-box; width: 100%; max-width: 560px; max-height: 100%; overflow: auto;
+  background: Canvas; color: CanvasText; border-radius: 12px; padding: 22px 20px 20px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+#pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+#pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
+#pop .story ul { margin: 0; padding-left: 20px; }
+#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story img { width: 190px; height: auto; border-radius: 6px; }
+#pop .noline { justify-content: center; }
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #4644c0; color: #fff; white-space: nowrap;
+  font-size: clamp(1em, 4.4vw, 1.2em); font-weight: bold; padding: 20px 10px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+#pop .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
+#pop .dl .size { font-weight: normal; opacity: .9; }
+#pop .sub { margin: 6px 0 0; text-align: center; }
+@media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 4.1vw; gap: 8px; } #pop .story ul { padding-left: 4.5vw; } #pop .story img { width: 28vw; } #pop .dl { font-size: 4.4vw; } #pop .sub small { font-size: 3vw; white-space: nowrap; } }
+</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">Screen Time History</a> &rsaquo; <a href="/ja/faq/">よくある質問</a> &rsaquo; Macの画面が消えるまでの時間を変更する方法：スクリーンセーバとスリープ</nav>
+<hr>
+<main>
+<article>
+<h1>Macの画面が消えるまでの時間を変更する方法：スクリーンセーバとスリープ</h1>
+<p><small>更新日 <time datetime="2026-12-03">2026-12-03</time></small></p>
+<p><b>システム設定 &gt; ロック画面を開くと、「使用していない場合はスクリーンセーバを開始」「バッテリー駆動時に使用していない場合はディスプレイをオフにする」「電源アダプタ接続時に使用していない場合はディスプレイをオフにする」の3つの時間を設定できます。</b> 画面をつけたままにしたい場合は、長い時間か「しない」を選びます。同じ画面の <b>スクリーンセーバの開始後またはディスプレイがオフになったあとにパスワードを要求</b> では、再びロック解除が必要になるまでの時間を決めます。バッテリーのないデスクトップMacでは、ディスプレイの時間設定は1つだけです。</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<h2>画面が消えるまでの時間を変更する</h2>
+<ol>
+<li><b>アップルメニュー</b> &gt; <b>システム設定</b> を開きます。</li>
+<li>サイドバーの <b>ロック画面</b> をクリックします。見つからない場合は下へスクロールしてください。</li>
+<li><b>使用していない場合はスクリーンセーバを開始</b> で、操作しなくなってからの時間、または <b>しない</b> を選びます。</li>
+<li><b>バッテリー駆動時に使用していない場合はディスプレイをオフにする</b> と <b>電源アダプタ接続時に使用していない場合はディスプレイをオフにする</b> を設定します。MacBookでは別々なので、バッテリー使用時は短く、電源接続時は長くできます。</li>
+<li><b>スクリーンセーバの開始後またはディスプレイがオフになったあとにパスワードを要求</b> を設定します。「すぐに」が最も安全ですが、自宅では数分後にすると使いやすいこともあります。</li>
+</ol>
+<p>表示するスクリーンセーバの種類は、<b>システム設定 &gt; スクリーンセーバ</b> で選びます。</p>
+<p>スクリーンセーバの時間設定の横に小さな警告マークが出る場合は、スクリーンセーバが始まる前にディスプレイがオフになる設定になっています。そのままではスクリーンセーバは表示されません。ディスプレイをオフにするまでの時間を長くするか、スクリーンセーバが不要ならそのままで構いません。</p>
+<h2>Macの画面をつけたままにする</h2>
+<ul>
+<li><b>常に消えないようにする：</b> ディスプレイの時間設定を <b>しない</b> にします。バッテリー使用時はMacBookの電池が早く減ります。</li>
+<li><b>画面は消し、Mac本体は起動したままにする：</b> MacBookで <b>システム設定 &gt; バッテリー &gt; オプション</b> を開き、<b>電源アダプタ使用時はディスプレイがオフのときに自動でスリープさせない</b> をオンにします。画面がスリープしても、ダウンロードやバックアップを続けられます。</li>
+<li><b>一時的に消えないようにする：</b> ターミナルを開き、<code>caffeinate -d</code> と入力します。ウィンドウを閉じるかControl-Cを押すまで画面がついたままになります。<code>caffeinate -d -t 3600</code> なら1時間です。</li>
+<li><b>マウスで切り替える：</b> <b>システム設定 &gt; デスクトップとDock &gt; ホットコーナー</b> で、画面の隅に <b>スクリーンセーバを無効にする</b> を割り当てます。すぐに画面を消したいなら <b>ディスプレイをスリープさせる</b> を割り当てます。</li>
+</ul>
+<p>動画再生アプリやプレゼンテーションアプリは、通常、再生中のディスプレイスリープを防ぎます。</p>
+<h2>時間設定が効かない・すぐ消えるとき</h2>
+<ul>
+<li><b>設定より早く消える：</b> 正しい方の時間を変更したか確認します。電源アダプタ接続時を「しない」にしても、バッテリー使用中にはバッテリー用の時間が適用されます。</li>
+<li><b>まったく消えない：</b> アプリが画面のスリープを防いでいる可能性があります。<b>アクティビティモニタ</b> の <b>エネルギー</b> タブを開き、<b>スリープを妨げる</b> 列で「はい」になっているものを探してください。動画を再生しているブラウザのタブは、よくある原因です。</li>
+<li><b>何度もパスワードを求められる：</b> <b>パスワードを要求</b> の時間は、スクリーンセーバの開始時、または画面が消えた時点から数えます。画面のタイマーが短く、「すぐに」にしていると、頻繁にロック解除が必要になります。</li>
+<li><b>管理対象のMac：</b> 会社のMacでは、構成プロファイルでこれらの設定が固定され、変更できないことがあります。</li>
+</ul>
+<h2>画面が消えるまでの時間とスクリーンタイムの違い</h2>
+<p>名前は似ていますが、役割は違います。画面のタイマーは、ディスプレイが暗くなるまでの時間を決めます。<b>スクリーンタイム</b>（<b>システム設定 &gt; スクリーンタイム &gt; アプリとWebサイトのアクティビティ</b>）は、アプリごとの使用時間を数える機能です。画面が消えるまでの時間を長くすると、アプリを開いたまま離席した間も画面がつき続け、その時間がアプリの合計に入ることがあります。1日の数字が多すぎると感じる理由の1つです。ほかの原因は <a href="/ja/screen-time-not-adding-up/">スクリーンタイムの数字が合わない理由</a> を参照してください。</p>
+<p>iPhoneで同じ役割をする設定は「自動ロック」です。<a href="/iphone-auto-lock-time/">iPhoneの画面がロックされるまでの時間を変更する方法</a> を参照してください。</p>
+<h2>よくある質問</h2>
+<h3>Macの画面が消えるまでの時間はどのくらいがいい?</h3>
+<p>ノート型Macでは、バッテリー使用時は2〜5分、電源接続時は10〜15分がよく選ばれます。短くすると電池を節約でき、離席中の安全性も高まります。</p>
+<h3>スクリーンセーバとスリープは同じ?</h3>
+<p>違います。スクリーンセーバは、起動中のMacにアニメーションを表示するものです。ディスプレイスリープは画面を消し、システムスリープはMac全体の動作を一時停止します。</p>
+<h3>スクリーンセーバはディスプレイを保護する?</h3>
+<p>最近のディスプレイでは、焼き付きを防ぐために必要なものではありません。今では主にロック画面の見た目のためのもので、ディスプレイをオフにするほうが省エネルギーになります。</p>
+<h2>Screen Time Historyでできること</h2>
+<p>画面のタイマーを変えた後、不自然に長い使用時間が出なくなったか確認したい場合、<a href="/">Screen Time History</a> はインストールした日からMacのスクリーンタイムを毎日保存し、時間帯別のヒートマップを表示します。Appleの約4週間という範囲を超えて、変更前後の週を比較できます。</p>
+</article>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<div id="pop" hidden data-send="Macに送る" role="dialog" aria-modal="true" aria-label="Screen Time History">
+<div class="in">
+<button type="button" class="x" aria-label="Close">&times;</button>
+<div class="story noline">
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">
+</div>
+<a class="dl" href="/download/latest" data-dl aria-label="Mac版をダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Mac版をダウンロード</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<p class="sub"><small>macOS 14以降</small></p>
+</div>
+</div>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      var b = a.querySelector('b'); if (b) b.textContent = send;
+      var sz = a.querySelector('.size'); if (sz) sz.remove();
+      if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  function close() {
+    pop.hidden = true;
+  }
+  pop.querySelector('.x').addEventListener('click', close);
+  pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
+})();
+</script>
+<nav>
+<h2>関連する質問</h2>
+<ul>
+<li><a href="/ja/screen-time-on-mac/">Macでスクリーンタイムをオンにする方法と見方</a></li>
+<li><a href="/ja/screen-time-not-adding-up/">スクリーンタイムの合計が合わないのはなぜ？アプリ別の時間との違い</a></li>
+<li><a href="/ja/screen-time-for-work-mac/">Macのスクリーンタイムで仕事中の時間の使い方を確認する</a></li>
+<li><a href="/ja/where-is-screen-time-on-mac/">Macのスクリーンタイムはどこ？設定の場所と開き方</a></li>
+</ul>
+</nav>
+</main>
+<p><small>他の言語: <a href="/mac-screen-timeout/" hreflang="en" lang="en">English</a></small></p>
+<hr>
+<small><a href="/ja/">Screen Time History</a> &middot; <a href="/privacy">プライバシー</a> &middot; Appleとは提携していません。</small>
+</body>
+</html>

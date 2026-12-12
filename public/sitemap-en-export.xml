@@ -3,6 +3,9 @@
   <url>
     <loc>https://screentimehistory.com/apple-screen-time-api/</loc>
     <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/apple-screen-time-api/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/apple-screen-time-api/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/apple-screen-time-api/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/export-screen-time-data-iphone/</loc>
@@ -131,10 +134,16 @@
   <url>
     <loc>https://screentimehistory.com/screen-time-database-biome/</loc>
     <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-database-biome/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-database-biome/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-database-biome/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/screen-time-screenshot/</loc>
     <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-screenshot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-screenshot/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/screen-time-shortcuts-automation/</loc>
@@ -146,5 +155,8 @@
   <url>
     <loc>https://screentimehistory.com/screen-time-spreadsheet/</loc>
     <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-spreadsheet/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-spreadsheet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-spreadsheet/"/>
   </url>
 </urlset>

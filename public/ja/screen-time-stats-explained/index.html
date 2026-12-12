@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>スクリーンタイムの数字の見方：注目したい統計と計算方法 · Screen Time History</title>
+<meta name="description" content="スクリーンタイムで特に役立つのは、週表示の1日平均、上位3つのアプリ、持ち上げ回数です。合計、カテゴリ、通知など各数値の意味と信頼性を整理し、持ち上げ1回あたりの時間や上位アプリの割合を計算する方法を説明します。1日や週初めの前週比に振り回されず、同じ条件で変化を追うコツも紹介します。">
+<link rel="canonical" href="https://screentimehistory.com/ja/screen-time-stats-explained/">
+<link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-stats-explained/">
+<link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-stats-explained/">
+<link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-stats-explained/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="スクリーンタイムの数字の見方：注目したい統計と計算方法 · Screen Time History">
+<meta property="og:description" content="スクリーンタイムで特に役立つのは、週表示の1日平均、上位3つのアプリ、持ち上げ回数です。合計、カテゴリ、通知など各数値の意味と信頼性を整理し、持ち上げ1回あたりの時間や上位アプリの割合を計算する方法を説明します。1日や週初めの前週比に振り回されず、同じ条件で変化を追うコツも紹介します。">
+<meta property="og:url" content="https://screentimehistory.com/ja/screen-time-stats-explained/">
+<meta property="og:image" content="https://screentimehistory.com/assets/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screen Time History">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "スクリーンタイムの数字の見方：注目したい統計と計算方法",
+ "description": "スクリーンタイムで特に役立つのは、週表示の1日平均、上位3つのアプリ、持ち上げ回数です。合計、カテゴリ、通知など各数値の意味と信頼性を整理し、持ち上げ1回あたりの時間や上位アプリの割合を計算する方法を説明します。1日や週初めの前週比に振り回されず、同じ条件で変化を追うコツも紹介します。",
+ "inLanguage": "ja",
+ "url": "https://screentimehistory.com/ja/screen-time-stats-explained/",
+ "mainEntityOfPage": "https://screentimehistory.com/ja/screen-time-stats-explained/",
+ "dateModified": "2026-12-02",
+ "datePublished": "2026-12-02",
+ "about": "スクリーンタイムではどの数字に注目すればいい？",
+ "image": "https://screentimehistory.com/assets/icon-512.png",
+ "author": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Screen Time History",
+  "url": "https://screentimehistory.com/",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://screentimehistory.com/assets/icon-512.png"
+  }
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "inLanguage": "ja",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "スクリーンタイムはアプリを開いていた時間と同じ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "いいえ。デバイスを使っていて、アプリが画面に表示されていた時間です。バックグラウンドにあるアプリや、画面を消して再生する音声は、通常は含まれません。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "iPhoneとMacの統計が違うのはなぜ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "各デバイスが自分の使用状況を記録し、「デバイス間で共有」による同期には遅れがあります。同じデバイス選択で比べているか確認してください。スクリーンタイムの合計が合わない理由も参照してください。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "「よい」数値はどれくらい?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "大人向けの公的な目標値はありません。1日のスクリーンタイムは何時間が理想かでは、指針や研究の内容を紹介しています。"
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "統計をエクスポートできる?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Appleにはエクスポートボタンがありません。代わりの方法はMacでスクリーンタイムのデータをエクスポートする方法を参照してください。"
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Screen Time History",
+   "item": "https://screentimehistory.com/ja/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "よくある質問",
+   "item": "https://screentimehistory.com/ja/faq/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "スクリーンタイムの数字の見方：注目したい統計と計算方法",
+   "item": "https://screentimehistory.com/ja/screen-time-stats-explained/"
+  }
+ ]
+}
+</script>
+<style>
+/* layout only; everything else is the browser's own look */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { max-width: 860px; margin: 0 auto; padding: 8px 16px; line-height: 1.45; }
+hr { margin: 6px 0; }
+h1 { font-size: 1.5em; margin: 12px 0 2px; }
+h2 { font-size: 1.2em; margin: 20px 0 4px; }
+h3 { font-size: 1.05em; margin: 14px 0 2px; }
+p { margin: 6px 0; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 3px 8px; text-align: start; vertical-align: top; }
+pre { overflow-x: auto; }
+nav.crumbs { font-size: small; }
+.box { border: 1px solid #ccc; padding: 4px 14px 8px; margin: 22px 0 8px; }
+.box h2 { margin-top: 6px; }
+.box img { float: left; margin: 4px 10px 0 0; }
+.cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
+.cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the landing page's story + monkey + big Download button, in a modal in the middle of the screen */
+#pop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 12px; }
+#pop[hidden] { display: none; }
+#pop .in { position: relative; box-sizing: border-box; width: 100%; max-width: 560px; max-height: 100%; overflow: auto;
+  background: Canvas; color: CanvasText; border-radius: 12px; padding: 22px 20px 20px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+#pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+#pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
+#pop .story ul { margin: 0; padding-left: 20px; }
+#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story img { width: 190px; height: auto; border-radius: 6px; }
+#pop .noline { justify-content: center; }
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #4644c0; color: #fff; white-space: nowrap;
+  font-size: clamp(1em, 4.4vw, 1.2em); font-weight: bold; padding: 20px 10px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+#pop .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
+#pop .dl .size { font-weight: normal; opacity: .9; }
+#pop .sub { margin: 6px 0 0; text-align: center; }
+@media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 4.1vw; gap: 8px; } #pop .story ul { padding-left: 4.5vw; } #pop .story img { width: 28vw; } #pop .dl { font-size: 4.4vw; } #pop .sub small { font-size: 3vw; white-space: nowrap; } }
+</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">Screen Time History</a> &rsaquo; <a href="/ja/faq/">よくある質問</a> &rsaquo; スクリーンタイムの数字の見方：注目したい統計と計算方法</nav>
+<hr>
+<main>
+<article>
+<h1>スクリーンタイムの数字の見方：注目したい統計と計算方法</h1>
+<p><small>更新日 <time datetime="2026-12-02">2026-12-02</time></small></p>
+<p><b>特に役立つスクリーンタイムの数字は、週表示の1日平均、上位3つのアプリ、持ち上げ回数です。ほかの数字の多くは、その内訳を知るためのものです。</b> Appleは元の数値を表示しますが、持ち上げ1回あたりの分数、最も使うアプリの割合、平日と週末の違いなど、簡単な計算をするだけで、合計時間だけを見るよりも習慣がよく分かります。どの数字も、1日だけより数週間で見るほうが意味を持ちます。</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<h2>Appleが表示する統計</h2>
+<p>iPhoneでは <b>設定</b> &gt; <b>スクリーンタイム</b> &gt; <b>1日の平均</b>（iOS 26以前は <b>すべてのアプリとWebサイトのアクティビティを確認する</b>）、Macでは <b>システム設定 &gt; スクリーンタイム &gt; アプリとウェブサイトのアクティビティ</b> を開きます。</p>
+<table>
+<tr><th>数字・項目</th><th>意味</th><th>信頼性</th></tr>
+<tr><td>スクリーンタイムの合計</td><td>1日または1週間に、画面をオンにして使った時間</td><td>おおむね信頼できるが、デバイス間で少し違うことがある</td></tr>
+<tr><td>1日の平均</td><td>その週の合計÷その時点までの集計日数</td><td>週末には参考になる。週初めは変動が大きい</td></tr>
+<tr><td>先週からの増減</td><td>今週と先週の平均の差を割合で示したもの</td><td>1週間が終わって初めて意味を持つ</td></tr>
+<tr><td>よく使われたもの</td><td>アプリ・ウェブサイト別の使用時間</td><td>おおむね信頼できる。ウェブサイトはブラウザと別に表示</td></tr>
+<tr><td>カテゴリ</td><td>App Storeのカテゴリでまとめた使用時間</td><td>目安。カテゴリは開発元が設定する</td></tr>
+<tr><td>持ち上げ/再開</td><td>持ち上げて画面をオンにした回数</td><td>正確な回数より、傾向を見るのに向いている</td></tr>
+<tr><td>持ち上げ/再開後の最初の使用</td><td>持ち上げた後、最初に開いたアプリ</td><td>習慣を知る手がかりになる</td></tr>
+<tr><td>通知</td><td>アプリごとの通知数</td><td>開いた数ではなく、届いた数</td></tr>
+</table>
+<p>各項目の表示については、<a href="/ja/screen-time-report-meaning/">スクリーンタイムのレポートの見方</a>を参照してください。</p>
+<h2>自分で計算すると役立つ4つの数字</h2>
+<p>どれも直接は表示されませんが、上の数値があればすぐに計算できます。</p>
+<ol>
+<li><b>最も使うアプリの割合。</b> そのアプリの週間使用時間を、1週間の合計時間で割ります。1つのアプリが40%以上を占めているなら、ほかの何よりも、そのアプリの使い方を変えることが重要です。</li>
+<li><b>持ち上げ1回あたりの分数。</b> 1日の合計時間÷1日の持ち上げ回数です。少ない数値（1〜2分）なら短い確認を頻繁にしていて、大きければ1回の利用が長いと考えられます。短い確認には通知や持ち上げ回数を減らす方法（<a href="/ja/reduce-pickups/">持ち上げ回数を減らす</a>）、長い利用には使う時間帯や許容時間の設定が向いています。</li>
+<li><b>平日と週末。</b> 週のグラフで月〜金と土〜日の棒を比べます。「問題」が2日間に集中していることも、その逆もあります。</li>
+<li><b>夜の割合。</b> 日表示で、たとえば午後9時以降の時間ごとの棒を足します。1日の多くが夜遅くに集中しているなら、変えるべきは合計ではなく使う時間帯です。<a href="/ja/screen-time-by-hour/">スクリーンタイムを時間帯別に見る方法</a>を参照してください。</li>
+</ol>
+<h2>気にしすぎなくてよい数字</h2>
+<ul>
+<li><b>1日だけの数値。</b> 旅行、体調不良、長い映画などで1日長くなっても、それだけではあまり分かりません。</li>
+<li><b>月曜や火曜の前週比。</b> まだ1〜2日分だけの比較です。</li>
+<li><b>いろいろな用途のアプリのカテゴリ合計。</b> ブラウザやメッセージアプリには、仕事、ニュース、娯楽が同じ分類の中に入ります。</li>
+<li><b>「平均的な人」との比較。</b> 公表された平均は、スマホだけ、全画面、自己申告など、測る対象が異なります。アンケートによる差も大きくなります。出典付きの数値は<a href="/ja/average-screen-time/">スクリーンタイムの平均</a>を参照してください。</li>
+</ul>
+<h2>時間の変化を同じ条件で比べる</h2>
+<p>統計は、同じもの同士を比べると役に立ちます。</p>
+<ol>
+<li>月曜〜日曜など、自分の週の始まりに合わせて、<b>終わった1週間全体</b> を使います。</li>
+<li>毎回 <b>同じデバイス選択</b> にします（1台、またはすべてのデバイス）。</li>
+<li>毎週 <b>同じ少数の数字</b> を書き留めます。1日の平均、最も使うアプリとその時間、1日平均の持ち上げ回数です。</li>
+<li>日ではなく <b>月</b> を比べます。月平均の低下は実際の変化ですが、たまたま静かな火曜日だけでは判断できません。<a href="/ja/compare-screen-time-months/">スクリーンタイムを月ごとに比較する方法</a>を参照してください。</li>
+</ol>
+<p>ただし、Appleが残すのは約4週間分なので、保存しなければ比べられる期間は短くなります。<a href="/ja/screen-time-trends/">スクリーンタイムの推移</a>を参照してください。</p>
+<h2>よくある質問</h2>
+<h3>スクリーンタイムはアプリを開いていた時間と同じ?</h3>
+<p>いいえ。デバイスを使っていて、アプリが画面に表示されていた時間です。バックグラウンドにあるアプリや、画面を消して再生する音声は、通常は含まれません。</p>
+<h3>iPhoneとMacの統計が違うのはなぜ?</h3>
+<p>各デバイスが自分の使用状況を記録し、「デバイス間で共有」による同期には遅れがあります。同じデバイス選択で比べているか確認してください。<a href="/ja/screen-time-not-adding-up/">スクリーンタイムの合計が合わない理由</a>も参照してください。</p>
+<h3>「よい」数値はどれくらい?</h3>
+<p>大人向けの公的な目標値はありません。<a href="/ja/good-daily-screen-time/">1日のスクリーンタイムは何時間が理想か</a>では、指針や研究の内容を紹介しています。</p>
+<h3>統計をエクスポートできる?</h3>
+<p>Appleにはエクスポートボタンがありません。代わりの方法は<a href="/ja/export-screen-time-data-mac/">Macでスクリーンタイムのデータをエクスポートする方法</a>を参照してください。</p>
+<h2>Screen Time Historyでできること</h2>
+<p><a href="/">Screen Time History</a> は、インストールした日からこれらの統計を毎日保存するMacアプリです。「デバイス間で共有」がオンならiPhoneの分も含みます。日・週・月・年の合計と平均、上位アプリ、カテゴリ、時間帯のヒートマップ、持ち上げ回数と最初に開いたアプリを表示するので、上の比較を4週間より先も続けられます。</p>
+</article>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<div id="pop" hidden data-send="Macに送る" role="dialog" aria-modal="true" aria-label="Screen Time History">
+<div class="in">
+<button type="button" class="x" aria-label="Close">&times;</button>
+<div class="story noline">
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">
+</div>
+<a class="dl" href="/download/latest" data-dl aria-label="Mac版をダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Mac版をダウンロード</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<p class="sub"><small>macOS 14以降</small></p>
+</div>
+</div>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      var b = a.querySelector('b'); if (b) b.textContent = send;
+      var sz = a.querySelector('.size'); if (sz) sz.remove();
+      if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  function close() {
+    pop.hidden = true;
+  }
+  pop.querySelector('.x').addEventListener('click', close);
+  pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
+})();
+</script>
+<nav>
+<h2>関連する質問</h2>
+<ul>
+<li><a href="/ja/screen-time-report-meaning/">スクリーンタイムのレポートの見方：各項目の数字は何を表す？</a></li>
+<li><a href="/ja/daily-average-screen-time-explained/">スクリーンタイムの「1日の平均」とは？計算方法と数字が変わる理由</a></li>
+<li><a href="/ja/screen-time-by-app/">スクリーンタイムでアプリごとの使用時間を見る方法｜iPhone・Mac</a></li>
+<li><a href="/ja/iphone-pickups/">スクリーンタイムの「持ち上げ/再開」とは？回数の意味と見方</a></li>
+<li><a href="/ja/screen-time-trends/">スクリーンタイムの推移を長期間で見る方法</a></li>
+<li><a href="/ja/compare-screen-time-months/">スクリーンタイムを先月と比較する方法（月ごとの比較）</a></li>
+</ul>
+</nav>
+</main>
+<p><small>他の言語: <a href="/screen-time-stats-explained/" hreflang="en" lang="en">English</a></small></p>
+<hr>
+<small><a href="/ja/">Screen Time History</a> &middot; <a href="/privacy">プライバシー</a> &middot; Appleとは提携していません。</small>
+</body>
+</html>
