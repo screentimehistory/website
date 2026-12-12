@@ -54,13 +54,14 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 @media (max-width: 600px) {
   body { padding: 6px 12px; }
   hr { margin: 8px 0; }
-  header { flex-wrap: wrap; gap: 2px 8px; }
+  /* icon | title | coffee on one row whatever the font, tagline under them */
+  header { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 2px 8px; }
   header .title { display: contents; }
   header .title img { float: none; width: 38px; height: 38px; margin: 0; }
   header .title br { display: none; }
-  header h1 { display: block; flex: 1; font-size: 5.4vw; white-space: nowrap; }
-  header .title small { order: 3; flex-basis: 100%; font-size: 3.1vw; white-space: nowrap; }
-  header .coffee { font-size: 3vw; gap: 6px; }
+  header h1 { display: block; font-family: "Times New Roman", Times, serif; font-size: 5.1vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  header .title small { grid-row: 2; grid-column: 1 / -1; font-size: 3.1vw; white-space: nowrap; }
+  header .coffee { grid-row: 1; grid-column: 3; font-size: 3vw; gap: 6px; }
   header .coffee img { width: 40px; height: 40px; }
   .top .story { font-size: 4.3vw; padding: 0; }
   .top .story li { margin: 4px 0; white-space: nowrap; }
