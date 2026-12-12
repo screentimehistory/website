@@ -90,6 +90,10 @@ def hub_path(lang):
     return page_path(lang, "faq")
 
 
+def home_path(lang):
+    return "/" if lang == "en" else "/%s/" % lang
+
+
 def out_file(path):
     return os.path.join(PUBLIC, path.strip("/"), "index.html")
 
@@ -466,9 +470,9 @@ def header(ui, lang, crumbs):
     return '<nav class="crumbs" aria-label="Breadcrumb">%s</nav>\n<hr>\n' % " &rsaquo; ".join(parts)
 
 
-def footer(ui):
-    return ('<hr>\n<small><a href="/">Screen Time History</a> &middot; <a href="/privacy">%s</a> &middot; %s</small>\n'
-            '</body>\n</html>\n' % (html.escape(ui["privacy"]), html.escape(ui["not_affiliated"])))
+def footer(ui, lang="en"):
+    return ('<hr>\n<small><a href="%s">Screen Time History</a> &middot; <a href="/privacy">%s</a> &middot; %s</small>\n'
+            '</body>\n</html>\n' % (home_link(lang), html.escape(ui["privacy"]), html.escape(ui["not_affiliated"])))
 
 
 def breadcrumb_ld(items):
@@ -529,7 +533,7 @@ def render_page(page, pages, ui, dl):
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": LANG[lang]["hreflang"],
                    "mainEntity": [{"@type": "Question", "name": plain(x["q"]),
                                    "acceptedAnswer": {"@type": "Answer", "text": " ".join(x["a"])}} for x in qa]})
-    crumbs = [(ui["home"], "/"), (ui["faq"], hub_path(lang)), (meta["title"], path)]
+    crumbs = [(ui["home"], home_link(lang)), (ui["faq"], hub_path(lang)), (meta["title"], path)]
     ld.append(breadcrumb_ld(crumbs))
 
     related = []
@@ -556,13 +560,13 @@ def render_page(page, pages, ui, dl):
     else:  # languages without cta_short yet keep the longer box
         parts.append(
             '<aside class="box">\n<h2>%s</h2>\n<p><img src="/assets/icon-256.png" width="40" height="40" alt="">%s</p>\n'
-            '<p><a href="/"><b>%s</b></a> &middot; <a href="%s">%s</a> <small>(%s)</small></p>\n</aside>\n' % (
-                e(ui["box_title"]), e(ui["box_text"]), e(ui["box_more"]), dl[0], e(ui["box_download"]), e(ui["box_requires"])))
+            '<p><a href="%s"><b>%s</b></a> &middot; <a href="%s">%s</a> <small>(%s)</small></p>\n</aside>\n' % (
+                e(ui["box_title"]), e(ui["box_text"]), home_link(lang), e(ui["box_more"]), dl[0], e(ui["box_download"]), e(ui["box_requires"])))
     if related:
         parts.append("<nav>\n<h2>%s</h2>\n<ul>\n%s\n</ul>\n</nav>\n" % (e(ui["related"]), "\n".join(related)))
     parts.append("</main>\n")
     parts.append(lang_links(ui, lang, alternates))
-    parts.append(footer(ui))
+    parts.append(footer(ui, lang))
     return path, "".join(parts)
 
 
@@ -587,9 +591,9 @@ def render_hub(lang, pages, ui, themes):
            "description": ui["faq_description"], "inLanguage": LANG[lang]["hreflang"], "url": SITE + path,
            "hasPart": [{"@type": "Article", "headline": mine[s]["meta"]["title"], "url": SITE + page_path(lang, s)}
                        for _, slugs in grouped for s in slugs]},
-          breadcrumb_ld([(ui["home"], "/"), (ui["faq"], path)])]
+          breadcrumb_ld([(ui["home"], home_link(lang)), (ui["faq"], path)])]
     parts = [head(lang, ui["faq_title"] + " · Screen Time History", ui["faq_description"], path, alternates, ld, "website"),
-             header(ui, lang, [(ui["home"], "/"), (ui["faq"], None)]),
+             header(ui, lang, [(ui["home"], home_link(lang)), (ui["faq"], None)]),
              "<main>\n<h1>%s</h1>\n<p>%s</p>\n" % (e(ui["faq_title"]), e(ui["faq_intro"]))]
     for tid, slugs in grouped:
         parts.append("<h2>%s</h2>\n<ul>\n" % e(ui["themes"].get(tid, tid)))
@@ -598,9 +602,92 @@ def render_hub(lang, pages, ui, themes):
         parts.append("</ul>\n")
     parts.append("</main>\n")
     parts.append(lang_links(ui, lang, alternates))
-    parts.append(footer(ui))
+    parts.append(footer(ui, lang))
     lastmod = max(p["meta"]["updated"] for p in mine.values())
     return path, "".join(parts), lastmod
+
+
+# ---------------------------------------------------------------- localized homepages
+
+HOME_TEMPLATE = os.path.join(ROOT, "scripts", "home_template.html")
+HOME_KEYS = None  # every home_* key in content/en/_ui.json; a language gets /<lang>/ once all are translated
+# the sample week on the landing page: per day the bar widths (Social, Entertainment, Productivity, Other) and the total
+SAMPLE_WEEK = [((75, 37, 20, 13), 3, 17), ((55, 58, 32, 12), 3, 31), ((43, 26, 43, 9), 2, 44), ((63, 32, 17, 14), 2, 52),
+               ((37, 29, 37, 9), 2, 32), ((86, 75, 12, 17), 4, 18), ((69, 49, 9, 13), 3, 9)]
+SAMPLE_AVG = (3, 12)
+CAT_COLORS = ("#2a78d6", "#eb6834", "#1baf7a", "#b9b8b2")
+
+
+def home_keys():
+    global HOME_KEYS
+    if HOME_KEYS is None:
+        with open(os.path.join(CONTENT, "en", "_ui.json"), encoding="utf-8") as f:
+            HOME_KEYS = {k for k in json.load(f) if k.startswith("home_")}
+    return HOME_KEYS
+
+
+def has_home(lang):
+    """English always; another language once its _ui.json translates every home_* key (load_ui(lang) must have run)."""
+    return lang == "en" or home_keys() <= LOCAL_UI_KEYS.get(lang, set())
+
+
+def home_link(lang):
+    """Where Home / the logo goes from a page in this language."""
+    return home_path(lang) if has_home(lang) else "/"
+
+
+def render_home(lang, ui, homes):
+    """The landing page in one language, from scripts/home_template.html (English is public/index.html)."""
+    L, e = LANG[lang], html.escape
+    t = lambda k: e(ui[k], quote=False)
+    hm = lambda h, m: e(ui["home_hm"].format(h=h, m=m), quote=False)
+    rows = []
+    for day, (widths, h, m) in zip(ui["home_days"], SAMPLE_WEEK):
+        cells = "".join('<td bgcolor="%s" width="%d"%s></td>' % (c, w, ' height="10"' if n == 0 else "")
+                        for n, (c, w) in enumerate(zip(CAT_COLORS, widths)))
+        rows.append('<tr><td nowrap><small>%s&nbsp;</small></td><td><table cellspacing="0" cellpadding="0"><tr>%s</tr></table></td>'
+                    '<td nowrap><small>&nbsp;%s</small></td></tr>' % (e(day), cells, hm(h, m)))
+    legend = " ".join('<font color="%s">&#9632;</font> %s' % (c, e(n)) for c, n in zip(CAT_COLORS, ui["home_categories"]))
+    chart = ('<h3 class="first">%s <small>&middot; %s %s</small></h3>\n<table cellspacing="0" cellpadding="1">\n%s\n</table>\n'
+             '<small>%s</small>' % (t("home_sample_week"), t("home_daily_average"), hm(*SAMPLE_AVG), "\n".join(rows), legend))
+    qa = []
+    for n in (1, 2, 3):
+        ps = ["<p>%s</p>" % e(x, quote=False) for x in ui["home_a%d" % n]]
+        if n == 3:
+            ps[-1] = ps[-1][:-4] + ' <a href="#feedback" data-kind="other">%s</a></p>' % t("home_share_idea")
+        qa.append("<h3>%s</h3>\n%s" % (t("home_q%d" % n), "\n".join(ps)))
+    alts = [(c, home_path(c)) for c in LANG if c in homes]
+    alternates = ""
+    if len(alts) > 1:
+        alternates = "".join('\n<link rel="alternate" hreflang="%s" href="%s">' % (LANG[c]["hreflang"], SITE + p) for c, p in alts)
+        alternates += '\n<link rel="alternate" hreflang="x-default" href="%s/">' % SITE
+    canonical = SITE + home_path(lang)
+    ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Screen Time History", "url": canonical,
+          "description": ui["home_ld_description"], "inLanguage": L["hreflang"], "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "macOS 14 or later", "softwareVersion": "1.0.27", "downloadUrl": SITE + "/download/latest",
+          "image": SITE + "/assets/icon-512.png", "screenshot": SITE + "/assets/shot-week-light.webp"}
+    vals = {
+        "html_lang": L["hreflang"], "dir": ' dir="rtl"' if L["dir"] == "rtl" else "", "canonical": canonical,
+        "alternates": alternates, "og_locale": L["hreflang"].replace("-", "_"),
+        "ld_json": json.dumps(ld, ensure_ascii=False, indent=2),
+        "story_items": "\n".join("<li>%s</li>" % e(x, quote=False) for x in ui["home_story"]),
+        "chart": chart, "qa": "\n\n".join(qa), "faq_path": hub_path(lang),
+        "lang_links": ("\n" + lang_links(ui, lang, alts).rstrip("\n")) if len(alts) > 1 else "",
+        "home_coffee": "<br>".join(e(x, quote=False) for x in ui["home_coffee"].split("\n")),
+    }
+    with open(HOME_TEMPLATE, encoding="utf-8") as f:
+        tpl = f.read()
+
+    def sub(m):
+        k = m.group(1)
+        if k in vals:
+            return vals[k]
+        if k.startswith("@"):
+            return e(ui[k[1:]], quote=True)
+        if k.startswith("js:"):
+            return json.dumps(ui[k[3:]], ensure_ascii=False).replace("</", "<\\/")
+        return t(k)
+    return re.sub(r"\{\{([^}]+)\}\}", sub, tpl)
 
 
 # ---------------------------------------------------------------- sitemaps and llms.txt
@@ -627,7 +714,7 @@ def _urlset(urls):
     return "\n".join(out)
 
 
-def sitemaps(pages, hubs):
+def sitemaps(pages, hubs, homes):
     """English is split by theme (sitemap-en-<theme>.xml + sitemap-en-core.xml) so Search Console
     shows indexing per theme; other languages get one sitemap each."""
     today = date.today().isoformat()
@@ -638,8 +725,11 @@ def sitemaps(pages, hubs):
     for lang in langs:
         groups = {}
         core = [(hub_path(lang), hubs[lang], [(c, hub_path(c)) for c in langs])]
+        home_alts = [(c, home_path(c)) for c in LANG if c in homes]
         if lang == "en":
-            core = [("/", today, []), ("/privacy", today, [])] + core
+            core = [("/", today, home_alts), ("/privacy", today, [])] + core
+        elif lang in homes:
+            core = [(home_path(lang), today, home_alts)] + core
         groups["core" if lang == "en" else lang] = core
         for slug, p in sorted(pages[lang].items()):
             entry = (page_path(lang, slug), p["meta"]["updated"],
@@ -711,6 +801,8 @@ def main():
             for slug in sorted(pages[lang]):
                 render_page(pages[lang][slug], pages, ui, dl)
             render_hub(lang, pages, ui, themes)
+            if has_home(lang):
+                render_home(lang, ui, [lang])
         print("check ok: %d pages" % sum(len(v) for v in pages.values()))
         return
 
@@ -727,10 +819,19 @@ def main():
                         d = os.path.dirname(d)
 
     generated, hubs = [], {}
+    uis = {lang: load_ui(lang) for lang in LANG if pages.get(lang)}
+    homes = [lang for lang in uis if has_home(lang)]
+    for lang in homes:
+        doc = render_home(lang, uis[lang], homes)
+        if lang == "en":
+            write(os.path.join(PUBLIC, "index.html"), doc)  # '/' is published only with publish_pages.py --with-home
+        else:
+            write(out_file(home_path(lang)), doc)
+            generated.append(out_file(home_path(lang)))
     for lang in LANG:
         if not pages.get(lang):
             continue
-        ui = load_ui(lang)
+        ui = uis[lang]
         for slug in sorted(pages[lang]):
             path, doc = render_page(pages[lang][slug], pages, ui, dl)
             write(out_file(path), doc)
@@ -739,7 +840,7 @@ def main():
         write(out_file(path), doc)
         generated.append(out_file(path))
         hubs[lang] = lastmod
-    maps = sitemaps(pages, hubs)
+    maps = sitemaps(pages, hubs, homes)
     generated += [os.path.join(PUBLIC, m) for m in maps]
     update_llms(pages, themes, load_ui("en"))
     with open(MANIFEST, "w", encoding="utf-8") as f:
@@ -747,6 +848,7 @@ def main():
 
     n_pages = sum(len(v) for v in pages.values())
     print("languages: %d (%s)" % (len(hubs), " ".join(hubs)))
+    print("homepages: %d (%s)" % (len(homes), " ".join(homes)))
     print("question pages: %d, faq hubs: %d, sitemaps: %d + index" % (n_pages, len(hubs), len(maps)))
     print("URLs in sitemaps: %d" % (n_pages + len(hubs) + 2))
 

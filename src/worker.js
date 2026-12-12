@@ -55,7 +55,8 @@ export default {
     let res = null;
     if ((request.method === "GET" || request.method === "HEAD") && !url.pathname.startsWith("/download/")) res = await fromD1(env, url, request);
     if (!res) res = await env.ASSETS.fetch(request);
-    if (url.pathname === "/" || url.pathname === "/index.html") res = await withVersion(res, ctx);
+    // the landing page and its translations (/ja/, /pt-br/ ...) name the latest version
+    if (url.pathname === "/" || url.pathname === "/index.html" || /^\/[a-z]{2,3}(-[a-z]+)?\/$/.test(url.pathname)) res = await withVersion(res, ctx);
     else res = await withSize(res, ctx);
     const type = res.headers.get("Content-Type") || "";
     if (res.status === 200 && type.includes("text/html")) res = withSeen(res);

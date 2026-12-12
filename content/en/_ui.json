@@ -26,5 +26,64 @@
     "wellbeing": "Digital wellbeing"
   },
   "cta_short": "keeps your Screen Time past Apple's 4 weeks",
-  "send_to_mac": "Send it to your Mac"
+  "send_to_mac": "Send it to your Mac",
+  "home_title": "Screen Time History: keep iPhone & Mac Screen Time beyond 4 weeks",
+  "home_description": "Apple shows only the last four weeks of Screen Time. Screen Time History keeps every day after that, for iPhone and Mac: weeks, months, years, per app, with export. No account.",
+  "home_ld_description": "Keeps your iPhone and Mac Screen Time history beyond the four weeks Apple shows: daily, weekly, monthly and yearly totals, per app and per category, with export.",
+  "home_tagline": "iPhone deletes your Screen Time after four weeks. This keeps it.",
+  "home_coffee": "Buy me\na coffee",
+  "home_coffee_alt": "QR code: buy me a coffee",
+  "home_story": [
+    "Too much screen time?",
+    "Me too. 😢",
+    "How do I cut it down? →",
+    "Gotta measure it first.",
+    "So here we are."
+  ],
+  "home_monkey_alt": "A thinking monkey",
+  "home_download": "Download for Mac",
+  "home_sub": "FREE / no account / no subscription / macOS 14+ / version",
+  "home_iphone": "iPhone app: waiting for Apple review 😢 / it'll be FREE too",
+  "home_sample_week": "Sample week",
+  "home_daily_average": "daily average",
+  "home_days": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "home_hm": "{h}h {m}m",
+  "home_categories": [
+    "Social",
+    "Entertainment",
+    "Productivity",
+    "Other"
+  ],
+  "home_feedback": "Feedback",
+  "home_feedback_placeholder": "Idea or problem? Add your email for a reply",
+  "home_send": "Send",
+  "home_sending": "Sending...",
+  "home_sent": "Thanks, got it.",
+  "home_send_failed": "Could not send. Please try again in a minute.",
+  "home_shot_week_alt": "Week view: daily average with a stacked bar per day by category",
+  "home_shot_apps_alt": "Most used apps for the day, each with its icon, category and time",
+  "home_shot_pickups_alt": "Pickups: how often the iPhone was picked up each hour, and the first app opened after",
+  "home_q1": "Why not Apple's Screen Time?",
+  "home_a1": [
+    "It only shows the last four weeks, then the older days are gone."
+  ],
+  "home_q2": "Why does it need Full Disk Access? Is there another way?",
+  "home_a2": [
+    "Fair question. Your iPhone's Screen Time data syncs to your Mac, but macOS keeps it locked away, and Full Disk Access is the only way an app can read it. Apple doesn't offer any other way to get this data out, not from the iPhone and not from the Mac. If Apple ever makes this easier, I'll drop the Full Disk Access requirement."
+  ],
+  "home_q3": "Do you send my data anywhere?",
+  "home_a3": [
+    "No. Your history is backed up to your own iCloud, in the app's own folder, so you don't lose it down the line. Nothing comes to me.",
+    "But let's be honest: you shouldn't take any app's word for it when it says it doesn't share your data, this one included. Apart from the legal risk, nothing technical stops an app from doing it. What I can tell you is that I don't know who uses the app or even how many people do. Nobody sees your data but you, me included.",
+    "If you have a better idea for how I could earn your trust beyond just saying so (I'm already planning to open source it), I'd really like to hear it. Honestly, I haven't come up with one."
+  ],
+  "home_share_idea": "Share your idea"
 }

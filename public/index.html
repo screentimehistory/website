@@ -14,6 +14,7 @@
 <meta property="og:url" content="https://screentimehistory.com/">
 <meta property="og:image" content="https://screentimehistory.com/assets/icon-512.png">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -21,6 +22,7 @@
   "name": "Screen Time History",
   "url": "https://screentimehistory.com/",
   "description": "Keeps your iPhone and Mac Screen Time history beyond the four weeks Apple shows: daily, weekly, monthly and yearly totals, per app and per category, with export.",
+  "inLanguage": "en",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "macOS 14 or later",
   "softwareVersion": "1.0.27",
@@ -118,15 +120,15 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 <div class="story">
 <ul>
 <li>Too much screen time?</li>
-<li>Me too. &#128546;</li>
-<li>How do I cut it down? &#8594;</li>
+<li>Me too. 😢</li>
+<li>How do I cut it down? →</li>
 <li>Gotta measure it first.</li>
 <li>So here we are.</li>
 </ul>
 <img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="A thinking monkey">
 </div>
 <a class="dl" id="dl" href="/download/latest" aria-label="Download for Mac"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Download for Mac</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
-<p class="sub"><small>FREE / no account / no subscription / macOS 14+ / version <span data-mac-version>1.0.27</span></small><br><small>iPhone app: waiting for Apple review &#128546; / it'll be FREE too</small></p>
+<p class="sub"><small>FREE / no account / no subscription / macOS 14+ / version <span data-mac-version>1.0.27</span></small><br><small>iPhone app: waiting for Apple review 😢 / it'll be FREE too</small></p>
 </div>
 
 <div class="right">
@@ -188,9 +190,9 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   var a = document.getElementById('dl');
   if (!a || !(/iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent)))) return;
   var link = 'https://screentimehistory.com/?ref=send-to-mac';
-  a.querySelector('b').textContent = 'Send it to your Mac';
+  a.querySelector('b').textContent = "Send it to your Mac";
   var sz = a.querySelector('.size'); if (sz) sz.remove();
-  a.setAttribute('aria-label', 'Send it to your Mac');
+  a.setAttribute('aria-label', "Send it to your Mac");
   a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
   a.addEventListener('click', function (e) {
     if (!navigator.share) return;
@@ -205,10 +207,10 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   });
   f.addEventListener('submit', function (e) {
     e.preventDefault();
-    var b = f.querySelector('button'); b.disabled = true; st.textContent = 'Sending...';
+    var b = f.querySelector('button'); b.disabled = true; st.textContent = "Sending...";
     fetch('/api/feedback', { method: 'POST', body: new FormData(f), headers: { 'Accept': 'application/json' } })
-      .then(function (r) { if (!r.ok) throw 0; f.reset(); st.textContent = 'Thanks, got it.'; })
-      .catch(function () { st.textContent = 'Could not send. Please try again in a minute.'; })
+      .then(function (r) { if (!r.ok) throw 0; f.reset(); st.textContent = "Thanks, got it."; })
+      .catch(function () { st.textContent = "Could not send. Please try again in a minute."; })
       .finally(function () { b.disabled = false; });
   });
 })();
