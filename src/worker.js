@@ -16,7 +16,8 @@
 //    device='bot': bot User-Agent, no Accept-Language (every real browser sends one) on a view or download,
 //    a Referer with no path (forged; browsers always send at least "/"), a download from a client already tagged bot, 3+ hits from one
 //    client in the same second (link previews), or 8+ referer-less views from one client within a
-//    minute or 15+ within six hours (crawls); then that client's rows from the last six hours are re-tagged too.
+//    minute or 15+ within six hours (crawls), or 5+ different referer-less pages within a day and no click from one of our pages
+//    (slow crawls that run JS); then that client's rows from the last day are re-tagged too.
 //    js=1: the page's script called POST /api/_seen, so a real browser rendered it. Rotating-proxy
 //    crawlers (a new IP and User-Agent per request, one page each) never do; count humans as js=1.
 //    js is NULL on rows from before 2026-12-10, 0 until the beacon arrives.
@@ -212,13 +213,17 @@ async function track(env, request, url, kind, status) {
       .bind(kind, source.slice(0, 200), url.pathname.slice(0, 200), refHost.slice(0, 100), refTag.slice(0, 100),
             country, device, lang, refererRaw.slice(0, 300), status, uah).run();
     if (device === "bot" || kind !== "view") return;
-    // bursts from one client: link previews (same second) or crawls (many referer-less pages in a minute)
+    // bursts from one client: link previews (same second), crawls (many referer-less pages in a minute or six hours),
+    // and slow crawls that run JS: 5+ different pages opened directly within a day without ever clicking a link on the site
     const b = await env.DB.prepare(
       "SELECT sum(ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now')) AS same_sec, " +
-      "sum(referer = '' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-60 seconds')) AS no_ref_min, sum(referer = '') AS no_ref_6h " +
-      "FROM visits WHERE uah = ? AND kind = 'view' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-6 hours')").bind(uah).first();
-    if ((b?.same_sec || 0) >= 3 || (b?.no_ref_min || 0) >= 8 || (b?.no_ref_6h || 0) >= 15)
-      await env.DB.prepare("UPDATE visits SET device = 'bot' WHERE uah = ? AND device != 'bot' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-6 hours')").bind(uah).run();
+      "sum(referer = '' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-60 seconds')) AS no_ref_min, " +
+      "sum(referer = '' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-6 hours')) AS no_ref_6h, " +
+      "count(DISTINCT CASE WHEN referer = '' THEN path END) AS no_ref_paths, " +
+      "sum(referer LIKE 'http%://screentimehistory.com/%' OR referer LIKE 'http%://www.screentimehistory.com/%') AS self_ref " +
+      "FROM visits WHERE uah = ? AND kind = 'view' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-24 hours')").bind(uah).first();
+    if ((b?.same_sec || 0) >= 3 || (b?.no_ref_min || 0) >= 8 || (b?.no_ref_6h || 0) >= 15 || ((b?.no_ref_paths || 0) >= 5 && !(b?.self_ref)))
+      await env.DB.prepare("UPDATE visits SET device = 'bot' WHERE uah = ? AND device != 'bot' AND ts >= strftime('%Y-%m-%dT%H:%M:%SZ','now','-24 hours')").bind(uah).run();
   } catch {}
 }
 
