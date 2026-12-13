@@ -665,7 +665,8 @@ def render_home(lang, ui, homes):
     ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Screen Time History", "url": canonical,
           "description": ui["home_ld_description"], "inLanguage": L["hreflang"], "applicationCategory": "UtilitiesApplication",
           "operatingSystem": "macOS 14 or later", "softwareVersion": "1.0.27", "downloadUrl": SITE + "/download/latest",
-          "image": SITE + "/assets/icon-512.png", "screenshot": SITE + "/assets/shot-week-light.webp"}
+          "image": SITE + "/assets/icon-512.png", "screenshot": SITE + "/assets/shot-week-light.webp",
+          "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
     vals = {
         "html_lang": L["hreflang"], "dir": ' dir="rtl"' if L["dir"] == "rtl" else "", "canonical": canonical,
         "alternates": alternates, "og_locale": L["hreflang"].replace("-", "_"),
