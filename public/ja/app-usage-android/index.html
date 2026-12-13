@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Androidでアプリごとの使用時間を確認する方法 · Screen Time History</title>
+<meta name="description" content="Androidのアプリ使用時間は、設定のDigital Wellbeingで確認できます。アプリごとの利用時間、起動した回数、受信した通知数の見方を、PixelとGalaxyに分けて紹介します。バッテリー使用量との違い、数字がおかしい場合の確認点、古い記録を残す方法も解説します。">
+<link rel="canonical" href="https://screentimehistory.com/ja/app-usage-android/">
+<link rel="alternate" hreflang="en" href="https://screentimehistory.com/app-usage-android/">
+<link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/app-usage-android/">
+<link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/app-usage-android/">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Androidでアプリごとの使用時間を確認する方法 · Screen Time History">
+<meta property="og:description" content="Androidのアプリ使用時間は、設定のDigital Wellbeingで確認できます。アプリごとの利用時間、起動した回数、受信した通知数の見方を、PixelとGalaxyに分けて紹介します。バッテリー使用量との違い、数字がおかしい場合の確認点、古い記録を残す方法も解説します。">
+<meta property="og:url" content="https://screentimehistory.com/ja/app-usage-android/">
+<meta property="og:image" content="https://screentimehistory.com/assets/icon-512.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Screen Time History">
+<meta property="og:locale" content="ja">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "HowTo",
+ "name": "Androidでアプリごとの使用時間を確認する方法",
+ "description": "Androidのアプリ使用時間は、設定のDigital Wellbeingで確認できます。アプリごとの利用時間、起動した回数、受信した通知数の見方を、PixelとGalaxyに分けて紹介します。バッテリー使用量との違い、数字がおかしい場合の確認点、古い記録を残す方法も解説します。",
+ "inLanguage": "ja",
+ "url": "https://screentimehistory.com/ja/app-usage-android/",
+ "dateModified": "2026-12-03",
+ "step": [
+  {
+   "@type": "HowToStep",
+   "position": 1,
+   "text": "設定 > Digital Wellbeing と保護者による使用制限 を開きます。"
+  },
+  {
+   "@type": "HowToStep",
+   "position": 2,
+   "text": "円グラフ、または ダッシュボード をタップします。"
+  },
+  {
+   "@type": "HowToStep",
+   "position": 3,
+   "text": "スクロールして、各アプリの今日の使用時間を確認します。"
+  },
+  {
+   "@type": "HowToStep",
+   "position": 4,
+   "text": "上部のメニューで 利用時間、受信した通知数、起動した回数 を切り替えます。"
+  },
+  {
+   "@type": "HowToStep",
+   "position": 5,
+   "text": "アプリをタップすると、日ごとの使用状況が棒グラフで表示されます。矢印で日付を切り替えられます。"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Screen Time History",
+   "item": "https://screentimehistory.com/ja/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "よくある質問",
+   "item": "https://screentimehistory.com/ja/faq/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Androidでアプリごとの使用時間を確認する方法",
+   "item": "https://screentimehistory.com/ja/app-usage-android/"
+  }
+ ]
+}
+</script>
+<style>
+/* layout only; everything else is the browser's own look */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { max-width: 860px; margin: 0 auto; padding: 8px 16px; line-height: 1.45; }
+hr { margin: 6px 0; }
+h1 { font-size: 1.5em; margin: 12px 0 2px; }
+h2 { font-size: 1.2em; margin: 20px 0 4px; }
+h3 { font-size: 1.05em; margin: 14px 0 2px; }
+p { margin: 6px 0; }
+li { margin: 2px 0; }
+table { border-collapse: collapse; }
+th, td { border: 1px solid #ccc; padding: 3px 8px; text-align: start; vertical-align: top; }
+pre { overflow-x: auto; }
+nav.crumbs { font-size: small; }
+.box { border: 1px solid #ccc; padding: 4px 14px 8px; margin: 22px 0 8px; }
+.box h2 { margin-top: 6px; }
+.box img { float: left; margin: 4px 10px 0 0; }
+.cta { border: 1px solid #ccc; padding: 6px 12px; margin: 12px 0; }
+.cta img { vertical-align: middle; margin-inline-end: 8px; }
+/* the landing page's story + monkey + big Download button, in a modal in the middle of the screen */
+#pop { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,.55); padding: 12px; }
+#pop[hidden] { display: none; }
+#pop .in { position: relative; box-sizing: border-box; width: 100%; max-width: 560px; max-height: 100%; overflow: auto;
+  background: Canvas; color: CanvasText; border-radius: 12px; padding: 22px 20px 20px; box-shadow: 0 8px 40px rgba(0,0,0,.5); }
+#pop .x { position: absolute; top: 6px; right: 10px; border: 0; background: none; color: inherit; font-size: 26px; line-height: 1; cursor: pointer; }
+#pop .story { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 1.1em; }
+#pop .story ul { margin: 0; padding-left: 20px; }
+#pop .story li { margin: 7px 0; white-space: nowrap; }
+#pop .story img { width: 190px; height: auto; border-radius: 6px; }
+#pop .noline { justify-content: center; }
+#pop .dl { display: flex; align-items: center; justify-content: center; gap: 10px; margin-top: 16px; background: #4644c0; color: #fff; white-space: nowrap;
+  font-size: clamp(1em, 4.4vw, 1.2em); font-weight: bold; padding: 20px 10px; border-radius: 10px; text-decoration: none; box-shadow: 0 2px 6px rgba(0,0,0,.2); }
+#pop .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
+#pop .dl .size { font-weight: normal; opacity: .9; }
+#pop .sub { margin: 6px 0 0; text-align: center; }
+@media (max-width: 600px) { #pop .in { padding: 30px 14px 14px; } #pop .story { font-size: 4.1vw; gap: 8px; } #pop .story ul { padding-left: 4.5vw; } #pop .story img { width: 28vw; } #pop .dl { font-size: 4.4vw; } #pop .sub small { font-size: 3vw; white-space: nowrap; } }
+</style>
+</head>
+<body>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">Screen Time History</a> &rsaquo; <a href="/ja/faq/">よくある質問</a> &rsaquo; Androidでアプリごとの使用時間を確認する方法</nav>
+<hr>
+<main>
+<article>
+<h1>Androidでアプリごとの使用時間を確認する方法</h1>
+<p><small>更新日 <time datetime="2026-12-03">2026-12-03</time></small></p>
+<p><b>設定 &gt; Digital Wellbeing と保護者による使用制限で、グラフ（またはダッシュボード）をタップします。今日のアプリ使用時間が長い順に表示され、起動回数や通知数の表示にも切り替えられます。</b> アプリをタップすると、過去の日ごとの使用状況を確認したり、アプリタイマーを設定したりできます。Samsung Galaxyでは <b>設定 &gt; Digital Wellbeing</b> にあり、使用時間のグラフの下にアプリの一覧が表示されます。Android全体の使用時間を見る手順は <a href="/ja/screen-time-android/">Androidのスクリーンタイムの見方</a> を参照してください。このページではアプリごとの表示を説明します。</p>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<h2>アプリごとの使用時間を見る（Pixelなど多くの機種）</h2>
+<ol>
+<li><b>設定</b> &gt; <b>Digital Wellbeing と保護者による使用制限</b> を開きます。</li>
+<li>円グラフ、または <b>ダッシュボード</b> をタップします。</li>
+<li>スクロールして、各アプリの今日の使用時間を確認します。</li>
+<li>上部のメニューで <b>利用時間</b>、<b>受信した通知数</b>、<b>起動した回数</b> を切り替えます。</li>
+<li>アプリをタップすると、日ごとの使用状況が棒グラフで表示されます。矢印で日付を切り替えられます。</li>
+</ol>
+<h2>Samsung Galaxyで確認する</h2>
+<ol>
+<li><b>設定</b> &gt; <b>Digital Wellbeing</b> を開きます。</li>
+<li>上部のグラフが今日の合計です。タップすると、アプリごとの一覧を確認できます。</li>
+<li>週表示やウィークリーレポート（多くの機種ではメニューアイコン内）で、日ごとの違いを比較します。</li>
+<li>アプリをタップすると日ごとの履歴が表示され、<b>アプリタイマー</b> も追加できます。</li>
+</ol>
+<h2>3つの数字が表すもの</h2>
+<ul>
+<li><b>利用時間：</b> アプリが画面に表示され、使われていた時間です。ピクチャ・イン・ピクチャでの動画再生や、バックグラウンドでの音楽再生は、同じように計上されない場合があります。</li>
+<li><b>起動した回数（ロック解除）：</b> アプリを開いた回数です。使用時間は短いのに回数が多いなら、こまめに確認する習慣があり、短い利用を繰り返していると考えられます。</li>
+<li><b>通知：</b> アプリが通知を送った回数です。通知も起動も多いアプリは、まず通知を止める候補になります。</li>
+</ul>
+<h2>アプリ使用時間とバッテリー使用量の違い</h2>
+<p><b>設定 &gt; バッテリー &gt; バッテリー使用量</b> にもアプリが並びますが、測っているのは消費電力で、画面に向き合った時間ではありません。ナビアプリはバックグラウンドで動くだけでもバッテリーを多く使い、画面の使用時間は増えないことがあります。反対に、メッセージアプリは何時間も使っていても消費電力が少ない場合があります。何に時間を使っているかを知りたいなら、Digital Wellbeingを見ましょう。詳しくは <a href="/ja/battery-usage-vs-screen-time/">バッテリー使用量とスクリーンタイムの違い</a> で説明しています。</p>
+<h2>数字がおかしいと感じたら</h2>
+<ul>
+<li><b>実際より長く使ったことになっている：</b> 動画、地図、ゲームなど、画面を点灯させ続けるアプリは、操作していなくても画面に表示されている間は計上されます。</li>
+<li><b>日付やアプリが抜けている：</b> 記録するにはDigital Wellbeingがオンになっている必要があります。使用状況の記録をオフにしたり、スマホを初期化したりした場合、それ以前のデータは失われます。</li>
+<li><b>別の記録アプリと数字が違う：</b> サードパーティ製アプリはAndroidの使用状況データを読み取るタイミングが異なり、バックグラウンドや分割画面の扱いも違う場合があります。</li>
+<li><b>仕事用プロファイルのアプリ：</b> 別の仕事用プロファイルにあるアプリは、別枠で表示されるか、表示されないことがあります。</li>
+</ul>
+<h2>データを使い方の見直しに役立てる</h2>
+<ul>
+<li><b>上位3つを確認する：</b> 使用時間の大部分は、上位の数個のアプリが占めていることが多いものです。まずそれらにアプリタイマーを設定する価値があります。</li>
+<li><b>使う時間帯を見る：</b> 夜に増えるアプリなら、1日の上限より <a href="/ja/digital-wellbeing-android/">おやすみ時間モード</a> のほうが役立つかもしれません。</li>
+<li><b>削除せずに一時停止する：</b> <a href="/ja/focus-mode-android/">フォーカスモード</a> なら、仕事の間だけ選んだアプリを止められます。</li>
+</ul>
+<h2>Androidに残らない記録</h2>
+<p>Digital Wellbeingは最近の日々の確認を中心にしたもので、月別・年別の表示やエクスポートボタンはありません。長期間残したい場合は、週表示を定期的にスクリーンショットで保存するか、合計を <a href="/ja/screen-time-spreadsheet/">スクリーンタイムのスプレッドシート</a> に記録してください。</p>
+<h2>よくある質問</h2>
+<h3>子どものAndroidのアプリ使用時間も見られる?</h3>
+<p>はい。Google ファミリー リンクを使うと、保護者側のアプリから子どもの毎日のアプリ使用状況を確認し、制限も設定できます。</p>
+<h3>Chromeのタブごとの時間も分かる?</h3>
+<p>基本的にはChromeが1つのアプリとして表示されます。機種、バージョン、設定によっては、Digital WellbeingでChromeのサイトごとの使用時間も確認できます。</p>
+<h3>iPhoneでもアプリ使用時間を記録できる?</h3>
+<p>はい。スクリーンタイムで確認できます。<a href="/ja/app-usage-iphone/">iPhoneのアプリ使用時間</a> を参照してください。</p>
+</article>
+<p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
+<div id="pop" hidden data-send="Macに送る" role="dialog" aria-modal="true" aria-label="Screen Time History">
+<div class="in">
+<button type="button" class="x" aria-label="Close">&times;</button>
+<div class="story noline">
+<img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="" loading="lazy">
+</div>
+<a class="dl" href="/download/latest" data-dl aria-label="Mac版をダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Mac版をダウンロード</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<p class="sub"><small>macOS 14以降</small></p>
+</div>
+</div>
+<script>
+(function () {
+  var pop = document.getElementById('pop');
+  if (!pop) return;
+  var mobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Macintosh/.test(navigator.userAgent));
+  var send = pop.getAttribute('data-send');
+  if (mobile && send) {
+    var link = 'https://screentimehistory.com/?ref=send-to-mac';
+    document.querySelectorAll('a[data-dl]').forEach(function (a) {
+      var b = a.querySelector('b'); if (b) b.textContent = send;
+      var sz = a.querySelector('.size'); if (sz) sz.remove();
+      if (a.hasAttribute('aria-label')) a.setAttribute('aria-label', send);
+      a.href = 'mailto:?subject=' + encodeURIComponent('Screen Time History for Mac') + '&body=' + encodeURIComponent(link);
+      a.addEventListener('click', function (e) {
+        if (!navigator.share) return;
+        e.preventDefault();
+        navigator.share({ title: 'Screen Time History for Mac', url: link }).catch(function () {});
+      });
+    });
+  }
+  function check() {
+    var d = document.documentElement;
+    if (window.scrollY + window.innerHeight >= 0.6 * d.scrollHeight) { pop.hidden = false; window.removeEventListener('scroll', check); }
+  }
+  window.addEventListener('scroll', check, { passive: true });
+  function close() {
+    pop.hidden = true;
+  }
+  pop.querySelector('.x').addEventListener('click', close);
+  pop.addEventListener('click', function (e) { if (e.target === pop) close(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) close(); });
+})();
+</script>
+<nav>
+<h2>関連する質問</h2>
+<ul>
+<li><a href="/ja/screen-time-android/">Androidのスクリーンタイムの見方｜Pixel・Galaxyで使用時間を確認</a></li>
+<li><a href="/ja/digital-wellbeing-android/">AndroidのDigital Wellbeingとは？アプリタイマー・おやすみ時間モードの使い方</a></li>
+<li><a href="/ja/focus-mode-android/">Android・Galaxyのフォーカスモードとは？設定方法と使い方</a></li>
+<li><a href="/ja/battery-usage-vs-screen-time/">バッテリーとスクリーンタイムの時間が違う理由：どちらを見るべき？</a></li>
+<li><a href="/ja/screen-time-by-app/">スクリーンタイムでアプリごとの使用時間を見る方法｜iPhone・Mac</a></li>
+<li><a href="/ja/app-usage-iphone/">iPhoneのアプリ使用状況を確認する方法：4つの記録の見方</a></li>
+</ul>
+</nav>
+</main>
+<p><small>他の言語: <a href="/app-usage-android/" hreflang="en" lang="en">English</a></small></p>
+<hr>
+<small><a href="/ja/">Screen Time History</a> &middot; <a href="/privacy">プライバシー</a> &middot; Appleとは提携していません。</small>
+</body>
+</html>

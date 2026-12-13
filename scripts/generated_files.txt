@@ -435,6 +435,7 @@ ja/active-vs-passive-screen-time/index.html
 ja/activitywatch-alternative-mac/index.html
 ja/always-allowed-apps-screen-time/index.html
 ja/app-limits-iphone/index.html
+ja/app-usage-android/index.html
 ja/app-usage-iphone/index.html
 ja/apple-screen-time-api/index.html
 ja/apple-watch-screen-time/index.html
@@ -453,6 +454,7 @@ ja/battery-usage-vs-screen-time/index.html
 ja/best-screen-time-app-iphone/index.html
 ja/best-screen-time-app-mac/index.html
 ja/brick-app/index.html
+ja/carplay-screen-time/index.html
 ja/change-app-time-limit-iphone/index.html
 ja/change-screen-time-passcode/index.html
 ja/change-screen-time-settings-mac/index.html
@@ -467,16 +469,24 @@ ja/content-privacy-restrictions-iphone/index.html
 ja/daily-average-screen-time-explained/index.html
 ja/delete-screen-time-history/index.html
 ja/delete-screen-time-one-app/index.html
+ja/digital-detox/index.html
 ja/digital-wellbeing-android/index.html
 ja/digital-wellbeing-iphone/index.html
 ja/discord-screen-time/index.html
+ja/does-facetime-count-as-screen-time/index.html
+ja/does-kindle-count-as-screen-time/index.html
+ja/does-music-count-as-screen-time/index.html
 ja/does-screen-time-count-when-locked/index.html
 ja/does-screen-time-show-deleted-apps/index.html
+ja/doomscrolling/index.html
+ja/dopamine-detox/index.html
+ja/dumbphone/index.html
 ja/export-screen-time-data-iphone/index.html
 ja/export-screen-time-data-mac/index.html
 ja/facebook-screen-time/index.html
 ja/faq/index.html
 ja/first-app-after-pickup/index.html
+ja/focus-mode-android/index.html
 ja/focus-mode-mac/index.html
 ja/forgot-passcode-option-missing/index.html
 ja/forgot-screen-time-passcode/index.html
@@ -488,6 +498,7 @@ ja/how-much-time-on-my-phone/index.html
 ja/how-to-check-screen-time-iphone/index.html
 ja/how-to-check-screen-time-on-mac/index.html
 ja/how-to-pause-screen-time/index.html
+ja/how-to-reduce-screen-time/index.html
 ja/imasdk-googleapis-screen-time/index.html
 ja/index.html
 ja/instagram-screen-time/index.html
@@ -502,6 +513,7 @@ ja/is-screen-time-down/index.html
 ja/keep-screen-time-history-forever/index.html
 ja/knowledgec-db-screen-time/index.html
 ja/late-night-screen-time/index.html
+ja/light-phone/index.html
 ja/limit-social-media-time/index.html
 ja/limit-total-screen-time-iphone/index.html
 ja/lock-apps-iphone/index.html
@@ -514,6 +526,8 @@ ja/netflix-screen-time/index.html
 ja/night-shift-iphone/index.html
 ja/opal-vs-screen-time-tracking/index.html
 ja/personal-focus-iphone/index.html
+ja/phone-addiction-test/index.html
+ja/phone-addiction/index.html
 ja/private-browsing-screen-time/index.html
 ja/reddit-screen-time/index.html
 ja/reduce-pickups/index.html
@@ -524,6 +538,7 @@ ja/safari-screen-time/index.html
 ja/samsung-screen-time/index.html
 ja/screen-time-24-hours/index.html
 ja/screen-time-30-day-challenge/index.html
+ja/screen-time-and-sleep/index.html
 ja/screen-time-android/index.html
 ja/screen-time-app-android/index.html
 ja/screen-time-backup/index.html
@@ -534,6 +549,8 @@ ja/screen-time-calculator/index.html
 ja/screen-time-categories/index.html
 ja/screen-time-csv-export/index.html
 ja/screen-time-database-biome/index.html
+ja/screen-time-downtime/index.html
+ja/screen-time-family-sharing/index.html
 ja/screen-time-for-work-mac/index.html
 ja/screen-time-goals-tracking/index.html
 ja/screen-time-graph-explained/index.html
@@ -572,6 +589,7 @@ ja/screen-time-spreadsheet/index.html
 ja/screen-time-stats-explained/index.html
 ja/screen-time-students/index.html
 ja/screen-time-time-zone-travel/index.html
+ja/screen-time-to-cash/index.html
 ja/screen-time-tracker-app/index.html
 ja/screen-time-tracker-mac-no-subscription/index.html
 ja/screen-time-trends/index.html
@@ -605,11 +623,13 @@ ja/track-mac-app-usage/index.html
 ja/turn-off-screen-time-mac/index.html
 ja/turn-off-screen-time-passcode/index.html
 ja/turn-off-screen-time/index.html
+ja/turn-off-tiktok-screen-time/index.html
 ja/turn-off-weekly-screen-time-report/index.html
 ja/user-authentication-screen-time/index.html
 ja/weekend-vs-weekday-screen-time/index.html
 ja/weekly-screen-time-report/index.html
 ja/what-is-screen-time/index.html
+ja/whatsapp-focus-mode/index.html
 ja/when-did-screen-time-come-out/index.html
 ja/where-is-screen-time-on-mac/index.html
 ja/why-focus-mode-keeps-turning-on/index.html
