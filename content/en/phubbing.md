@@ -36,7 +36,7 @@ faq: true
 2. **Silence the noise.** Turn on a Focus when you're with people so only a few contacts can reach you ([Focus mode on iPhone](/focus-mode-iphone/)). Bundle the rest with [Scheduled Summary](/scheduled-summary-iphone/).
 3. **Agree on rules together.** Couples and families often settle on simple ones: no phones at dinner, none in bed for the first ten minutes. Ideas: [phone-free time](/phone-free-time/).
 4. **Say what you're doing.** If you must check something, say "I'm checking the train time" and put it away. It turns a snub into a shared task.
-5. **Check your pickup count.** If you pick up your phone 100+ times a day, phubbing is a symptom of that habit. Start with [reduce pickups](/reduce-pickups/).
+5. **Check your pickup count.** If you pick up your phone very often all day, phubbing may simply be part of that habit. Start with [reduce pickups](/reduce-pickups/).
 
 ## If someone keeps phubbing you
 

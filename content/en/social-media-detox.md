@@ -12,8 +12,8 @@ faq: true
 
 | Study | What people did | What changed |
 |---|---|---|
-| [Lambert et al., 2022](https://pubmed.ncbi.nlm.nih.gov/35512731/), *Cyberpsychology, Behavior, and Social Networking* | 154 adults stopped all social media for one week | Better well-being, lower depression and anxiety scores than the control group |
-| [Hunt et al., 2018](https://doi.org/10.1521/jscp.2018.37.10.751), *Journal of Social and Clinical Psychology* | 143 students limited Facebook, Instagram and Snapchat to 10 minutes each per day for three weeks | Less loneliness and depression than the control group, especially for those more depressed at the start |
+| [Lambert et al., 2022](https://pubmed.ncbi.nlm.nih.gov/35512731/), *Cyberpsychology, Behavior, and Social Networking* | 154 adults, randomly split: stop Facebook, Instagram, Twitter and TikTok for one week, or carry on as usual | Better well-being, lower depression and anxiety scores than the control group |
+| [Hunt et al., 2018](https://doi.org/10.1521/jscp.2018.37.10.751), *Journal of Social and Clinical Psychology* | 143 students, randomly split: limit Facebook, Instagram and Snapchat to 10 minutes each per day for three weeks, or carry on as usual | Less loneliness and depression than the control group, especially for those more depressed at the start |
 | [Allcott et al., 2020](https://doi.org/10.1257/aer.20190658), *American Economic Review* | 2,844 US Facebook users; some deactivated Facebook for four weeks | About 60 minutes a day freed, more time offline, small improvement in well-being, and lower Facebook use afterwards |
 
 A few more details matter:

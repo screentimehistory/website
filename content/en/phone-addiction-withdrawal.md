@@ -6,7 +6,7 @@ updated: 2026-12-03
 related: nomophobia, phantom-vibration-syndrome, signs-of-phone-addiction, how-to-break-phone-addiction, phone-addiction-help, digital-detox-plan
 faq: true
 ---
-**When people cut back on their phone, the most commonly reported "withdrawal" feelings are restlessness, irritability, anxiety, boredom, a strong urge to check, and reaching for or "feeling" a phone that isn't there.** These are psychological, not physical, and studies suggest they're strongest at the start and ease with time. Phone addiction isn't a formal diagnosis (researchers say "problematic smartphone use"), so think of these as signs of a strong habit, not a medical condition. This page isn't medical advice.
+**When people cut back on their phone, the most commonly reported "withdrawal" feelings are restlessness, irritability, anxiety, boredom, a strong urge to check, and reaching for or "feeling" a phone that isn't there.** These are mainly psychological, and studies suggest they're strongest at the start and ease with time. Phone addiction isn't a formal diagnosis (researchers say "problematic smartphone use"), so think of these as signs of a strong habit, not a medical condition. This page isn't medical advice.
 
 ## What studies have actually measured
 

@@ -48,7 +48,7 @@ None of these surveys measure how many *minutes* people spend doomscrolling. Pho
 
 ### What age group doomscrolls the most?
 
-Surveys consistently find younger adults most affected. In the AASM survey, 18–24-year-olds were the most likely to say late-night news hurt their sleep.
+The AASM survey points to younger adults: 18–24-year-olds were the most likely to say late-night news hurt their sleep. That measures the effect on sleep, not how much each age group doomscrolls.
 
 ### Is doomscrolling getting worse?
 

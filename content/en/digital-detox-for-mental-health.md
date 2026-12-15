@@ -43,7 +43,7 @@ So a detox is reasonable to try, but the evidence doesn't support promises like 
 
 ## When a detox isn't enough
 
-If you've had low mood, anxiety, trouble sleeping or thoughts of self-harm for more than a couple of weeks, talk to a doctor or a mental health professional. Phone use can be a way of coping with something else, and cutting it may not touch the cause. If you're in crisis, contact local emergency services or a crisis line.
+If you're having thoughts of harming yourself, don't wait: contact local emergency services or a crisis line now. If low mood, anxiety or trouble sleeping has lasted more than a couple of weeks, talk to a doctor or a mental health professional. Phone use can be a way of coping with something else, and cutting it may not touch the cause.
 
 ## Common questions
 

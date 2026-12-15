@@ -39,7 +39,7 @@ Positive content doesn't change how feeds are built: no end, autoplay, a reason 
 2. **Feed it on purpose.** Follow accounts about things you want more of in your life: a hobby you're learning, nature, art, practical skills, local community. Like and save those posts; the algorithm learns from it.
 3. **Change the app, not only the content.** If one app always pulls you into bad news, keep it for specific uses and do your relaxed scrolling somewhere calmer.
 4. **Put a time box on it.** Set a daily limit on the app; on iPhone, use **Settings > Screen Time > Time Allowances** (on iOS 26 and earlier: **App Limits**). See [how to limit social media time](/limit-social-media-time/).
-5. **Keep the bed and the first hour phone-free.** Those are the hours scrolling does most harm, whatever the content.
+5. **Keep the bed and the first hour phone-free.** Pleasant scrolling can still eat into sleep and the start of your day.
 6. **Turn some of it offline.** If a post inspires you to cook, walk or draw, close the app and do it. [What to do instead of doomscrolling](/what-to-do-instead-of-doomscrolling/) has more swaps.
 
 ## Check whether it's working

@@ -84,8 +84,8 @@ Not formally. Researchers usually call it problematic smartphone use. See [phone
 
 ### Is there a book specifically for a digital detox?
 
-*How to Break Up with Your Phone* and *Digital Minimalism* are both built around a 30-day break. If you'd rather start today, our [digital detox plan](/digital-detox-plan/) covers the same ground.
+*How to Break Up with Your Phone* and *Digital Minimalism* both set out a 30-day plan. If you'd rather start today, our [digital detox plan](/digital-detox-plan/) covers the same ground.
 
 ## Where Screen Time History helps
 
-Every plan in these books starts with knowing your real numbers and checking them later. [Screen Time History](/) is a Mac app that keeps every day of Screen Time from install, including iPhone with Share Across Devices on, so a month or a year after you finish the book you can still see whether your daily time and pickups actually changed.
+Whichever plan you follow, it helps to know your real numbers first and check them again later. [Screen Time History](/) is a Mac app that keeps every day of Screen Time from install, including iPhone with Share Across Devices on, so a month or a year after you finish the book you can still see whether your daily time and pickups actually changed.
