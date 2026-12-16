@@ -14,7 +14,7 @@ These steps follow Apple's [Use Driving Focus on your iPhone](https://support.ap
 
 1. Open **Settings** > **Focus**.
 2. If Driving isn't listed, tap **+** (Add) and choose **Driving**, then **Customize Focus**.
-3. Under **Allowed Notifications**, choose **People** and **Apps** that may still alert you (for example, one family member and your navigation app).
+3. Under **Allowed Notifications**, tap **People** and choose who may still alert you (for example, one family member).
 4. Set how it turns on (next section) and the auto-reply.
 
 ## Choose how it turns on

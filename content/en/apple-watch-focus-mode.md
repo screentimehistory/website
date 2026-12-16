@@ -27,7 +27,7 @@ The Focus icon appears at the top of the watch face, and next to the time in app
 
 ## Sleep Focus on Apple Watch
 
-Sleep Focus follows the sleep schedule you set in the **Sleep** app on the watch (or **Health** on iPhone). Apple says that by default it starts at your **wind down** time, turns off the watch display and limits distractions before bedtime; the watch is then in a dimmed state until you turn the Digital Crown to unlock it. Your watch can also track your sleep while it's on.
+Sleep Focus follows the sleep schedule you set in the **Sleep** app on the watch (or **Health** on iPhone). Apple says that by default it starts at your **wind down** time, turns off the watch display and limits distractions before bedtime; the watch is then in a dimmed state until you unlock it with the Digital Crown. Your watch can also track your sleep while it's on.
 
 - To stop Sleep Focus starting automatically, change or turn off the sleep schedule, or turn off the option to use the schedule for Sleep Focus.
 - To change who can reach you at night, edit **Sleep** in **Settings > Focus** on iPhone.

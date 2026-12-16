@@ -73,4 +73,4 @@ No. iPhone doesn't show who saw that you had notifications silenced.
 
 ## Where Screen Time History helps
 
-Focus status is about other people; your own numbers are in Screen Time. If you use Focus to cut interruptions, the **notifications** and **pickups** counts show whether it worked. [Screen Time History](/) keeps those daily on your Mac from install, including iPhone with Share Across Devices on, so you can compare months with and without a Focus routine.
+Focus status is about other people; your own numbers are in Screen Time. If you use Focus to cut interruptions, the **notifications** and **pickups** counts show whether it worked. [Screen Time History](/) keeps your daily screen time and pickups on your Mac from install, including iPhone with Share Across Devices on, so you can compare months with and without a Focus routine.

@@ -69,7 +69,7 @@ Not with App timers, which work per app or, on Samsung, per category. Samsung's 
 
 ### Can I limit my child's apps?
 
-Yes, through Google Family Link (or Samsung's parental controls), which let a parent set limits from their own phone. Digital Wellbeing's App timers on the child's phone can be changed by whoever holds the phone, so they're better suited to adults.
+Yes, through Google Family Link (or Samsung's parental controls), which let a parent set limits from their own phone. Digital Wellbeing's App timers on the child's phone can be changed by whoever holds the unlocked phone unless an [App limits PIN](/digital-wellbeing-android/) is set, so they're better suited to adults.
 
 ### How is this different from iPhone?
 

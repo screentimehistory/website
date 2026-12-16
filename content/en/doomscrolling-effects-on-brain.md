@@ -6,7 +6,7 @@ updated: 2026-12-02
 related: doomscrolling, what-to-do-instead-of-doomscrolling, attention-span-and-phones, how-to-stop-scrolling, screen-time-and-anxiety, is-screen-time-bad
 faq: true
 ---
-**There's no evidence that doomscrolling damages your brain, but it does keep it in a stressed, alert state.** Studies link doomscrolling with more anxiety, psychological distress and pessimism, and compulsive scrolling of short videos with poorer attention and self-control. Late-night scrolling also cuts into sleep, which affects mood and focus the next day. Almost all of this research shows associations, not proof that scrolling causes the changes, but the pattern is consistent enough to take seriously.
+**There's no evidence that doomscrolling damages your brain, but it can leave you feeling stressed and on alert.** Studies link doomscrolling with more anxiety, psychological distress and pessimism, and compulsive scrolling of short videos with poorer attention and self-control. Late-night scrolling also cuts into sleep, which affects mood and focus the next day. Almost all of this research shows associations, not proof that scrolling causes the changes, but the pattern is consistent enough to take seriously.
 
 ## Why your brain keeps you scrolling
 
@@ -67,7 +67,7 @@ Studies consistently find more doomscrolling goes with more anxiety and distress
 
 ### How long does it take to recover from doomscrolling?
 
-There's no fixed timeline. Sleep usually improves within days of stopping late-night scrolling; attention habits take longer. Measuring your usage over several weeks shows whether the change is sticking.
+There's no fixed timeline. Some people notice better sleep soon after they stop late-night scrolling; attention habits may take longer. Measuring your usage over several weeks shows whether the change is sticking.
 
 ## Where Screen Time History helps
 
