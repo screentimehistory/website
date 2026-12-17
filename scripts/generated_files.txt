@@ -444,6 +444,7 @@ ja/apple-watch-focus-mode/index.html
 ja/apple-watch-screen-time/index.html
 ja/apps-to-manage-screen-time/index.html
 ja/ask-to-buy/index.html
+ja/attention-economy/index.html
 ja/attention-span-and-phones/index.html
 ja/authkituiservice-screen-time/index.html
 ja/average-phone-screen-time/index.html
@@ -455,8 +456,11 @@ ja/average-screen-time-us/index.html
 ja/average-screen-time/index.html
 ja/average-social-media-screen-time/index.html
 ja/battery-usage-vs-screen-time/index.html
+ja/benefits-of-screen-time/index.html
 ja/best-screen-time-app-iphone/index.html
 ja/best-screen-time-app-mac/index.html
+ja/bloomscrolling/index.html
+ja/books-about-phone-addiction/index.html
 ja/brick-app/index.html
 ja/carplay-screen-time/index.html
 ja/causes-of-phone-addiction/index.html
@@ -476,7 +480,11 @@ ja/delete-screen-time-history/index.html
 ja/delete-screen-time-one-app/index.html
 ja/digital-detox-apps/index.html
 ja/digital-detox-benefits/index.html
+ja/digital-detox-day/index.html
+ja/digital-detox-for-mental-health/index.html
+ja/digital-detox-for-teens/index.html
 ja/digital-detox-plan/index.html
+ja/digital-detox-retreat/index.html
 ja/digital-detox/index.html
 ja/digital-minimalism/index.html
 ja/digital-wellbeing-android/index.html
@@ -489,11 +497,13 @@ ja/does-music-count-as-screen-time/index.html
 ja/does-screen-time-count-when-locked/index.html
 ja/does-screen-time-show-deleted-apps/index.html
 ja/doomscrolling-effects-on-brain/index.html
+ja/doomscrolling-statistics/index.html
 ja/doomscrolling/index.html
 ja/dopamine-detox/index.html
 ja/driving-focus-iphone/index.html
 ja/dumbphone/index.html
 ja/effects-of-screen-time-on-adults/index.html
+ja/email-apnea/index.html
 ja/export-screen-time-data-iphone/index.html
 ja/export-screen-time-data-mac/index.html
 ja/facebook-screen-time/index.html
@@ -530,6 +540,7 @@ ja/iphone-auto-lock-time/index.html
 ja/iphone-pickups/index.html
 ja/iphone-vs-mac-screen-time/index.html
 ja/is-full-disk-access-safe-mac/index.html
+ja/is-gaming-better-than-doomscrolling/index.html
 ja/is-screen-time-accurate/index.html
 ja/is-screen-time-bad/index.html
 ja/is-screen-time-down/index.html
@@ -561,6 +572,7 @@ ja/phone-addiction-test/index.html
 ja/phone-addiction-withdrawal/index.html
 ja/phone-addiction/index.html
 ja/phone-free-time/index.html
+ja/phubbing/index.html
 ja/popcorn-brain/index.html
 ja/private-browsing-screen-time/index.html
 ja/psychological-effects-of-phone-addiction/index.html
@@ -569,11 +581,14 @@ ja/reduce-interruptions-focus/index.html
 ja/reduce-pickups/index.html
 ja/reduce-screen-time-measure-first/index.html
 ja/rescuetime-alternative-mac/index.html
+ja/revenge-bedtime-procrastination/index.html
 ja/roblox-screen-time/index.html
 ja/safari-screen-time/index.html
 ja/samsung-screen-time/index.html
 ja/scheduled-summary-iphone/index.html
+ja/screen-breaks/index.html
 ja/screen-distance-iphone/index.html
+ja/screen-free-activities-for-adults/index.html
 ja/screen-time-24-hours/index.html
 ja/screen-time-30-day-challenge/index.html
 ja/screen-time-and-adhd/index.html
@@ -628,6 +643,7 @@ ja/screen-time-privacy-who-can-see/index.html
 ja/screen-time-recommendations-by-age/index.html
 ja/screen-time-remote-work/index.html
 ja/screen-time-report-meaning/index.html
+ja/screen-time-research/index.html
 ja/screen-time-reset-after-ios-update/index.html
 ja/screen-time-reset/index.html
 ja/screen-time-rules/index.html
@@ -637,6 +653,7 @@ ja/screen-time-shortcuts-automation/index.html
 ja/screen-time-spreadsheet/index.html
 ja/screen-time-stats-explained/index.html
 ja/screen-time-students/index.html
+ja/screen-time-ted-talks/index.html
 ja/screen-time-time-zone-travel/index.html
 ja/screen-time-to-cash/index.html
 ja/screen-time-tracker-app/index.html

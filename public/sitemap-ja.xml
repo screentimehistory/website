@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://screentimehistory.com/ja/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/"/>
@@ -152,6 +152,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/ask-to-buy/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/attention-economy/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/attention-economy/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/attention-economy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/attention-economy/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/attention-span-and-phones/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/attention-span-and-phones/"/>
@@ -258,6 +265,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/battery-usage-vs-screen-time/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/benefits-of-screen-time/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/benefits-of-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/benefits-of-screen-time/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/benefits-of-screen-time/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/best-screen-time-app-iphone/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/best-screen-time-app-iphone/"/>
@@ -270,6 +284,20 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/best-screen-time-app-mac/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/best-screen-time-app-mac/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/best-screen-time-app-mac/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/bloomscrolling/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/bloomscrolling/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/bloomscrolling/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/bloomscrolling/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/books-about-phone-addiction/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/books-about-phone-addiction/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/books-about-phone-addiction/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/books-about-phone-addiction/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/brick-app/</loc>
@@ -446,11 +474,39 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/digital-detox-benefits/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/digital-detox-day/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/digital-detox-day/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/digital-detox-day/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/digital-detox-day/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/digital-detox-for-mental-health/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/digital-detox-for-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/digital-detox-for-mental-health/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/digital-detox-for-mental-health/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/digital-detox-for-teens/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/digital-detox-for-teens/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/digital-detox-for-teens/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/digital-detox-for-teens/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/digital-detox-plan/</loc>
     <lastmod>2026-12-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/digital-detox-plan/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/digital-detox-plan/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/digital-detox-plan/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/digital-detox-retreat/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/digital-detox-retreat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/digital-detox-retreat/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/digital-detox-retreat/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/digital-minimalism/</loc>
@@ -542,6 +598,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/doomscrolling-effects-on-brain/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/doomscrolling-statistics/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/doomscrolling-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/doomscrolling-statistics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/doomscrolling-statistics/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/dopamine-detox/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/dopamine-detox/"/>
@@ -568,6 +631,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/effects-of-screen-time-on-adults/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/effects-of-screen-time-on-adults/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/effects-of-screen-time-on-adults/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/email-apnea/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/email-apnea/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/email-apnea/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/email-apnea/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/export-screen-time-data-iphone/</loc>
@@ -909,6 +979,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/is-full-disk-access-safe-mac/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/is-gaming-better-than-doomscrolling/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/is-gaming-better-than-doomscrolling/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/is-gaming-better-than-doomscrolling/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/is-gaming-better-than-doomscrolling/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/is-screen-time-accurate/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/is-screen-time-accurate/"/>
@@ -1227,6 +1304,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/phone-free-time/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/phubbing/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/phubbing/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/phubbing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/phubbing/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/popcorn-brain/</loc>
     <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/popcorn-brain/"/>
@@ -1283,6 +1367,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/rescuetime-alternative-mac/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/revenge-bedtime-procrastination/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/revenge-bedtime-procrastination/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/revenge-bedtime-procrastination/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/revenge-bedtime-procrastination/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/roblox-screen-time/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/roblox-screen-time/"/>
@@ -1316,11 +1407,25 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/scheduled-summary-iphone/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/screen-breaks/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-breaks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-breaks/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/screen-distance-iphone/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-distance-iphone/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-distance-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-distance-iphone/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/screen-free-activities-for-adults/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-free-activities-for-adults/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-free-activities-for-adults/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-free-activities-for-adults/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/screen-time-24-hours/</loc>
@@ -1884,6 +1989,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-report-meaning/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/screen-time-research/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-research/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-research/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-research/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/screen-time-reset/</loc>
     <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-reset/"/>
@@ -1969,6 +2081,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-students/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-students/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-students/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/screen-time-ted-talks/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-ted-talks/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-ted-talks/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-ted-talks/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/screen-time-time-zone-travel/</loc>
