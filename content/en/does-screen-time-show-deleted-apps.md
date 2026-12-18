@@ -18,7 +18,7 @@ Based on user reports in Apple Community and how the report is organised:
 - **Nothing,** on some versions and in some reports, especially after the app is gone for a while.
 - **Websites it loaded.** In-app web content can stay listed by domain, for example ad domains like [imasdk.googleapis.com](/imasdk-googleapis-screen-time/).
 
-The day's **total** doesn't drop when you delete an app. The time was screen time either way.
+The day's **total** normally doesn't drop when you delete an app, since the time was screen time either way. If the app's entry disappears, as some users report, the total may change too.
 
 ## How to check for a deleted app
 

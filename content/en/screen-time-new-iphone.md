@@ -51,7 +51,7 @@ For more ways to keep data, see [exporting Screen Time from iPhone](/export-scre
 
 ### Will restoring an old backup bring back my old Screen Time report?
 
-No. Restoring a backup restores settings, not the usage history. See [why Screen Time history disappears](/keep-screen-time-history-forever/).
+Usually not. Restoring a backup generally brings back settings, not the usage history. See [why Screen Time history disappears](/keep-screen-time-history-forever/).
 
 ### Is my history lost if I set up the new iPhone as new?
 

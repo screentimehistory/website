@@ -50,7 +50,7 @@ The notification is mainly an iPhone and iPad feature. On a Mac, open **System S
 
 ### Can I change the day or time of the weekly report?
 
-No. There's no setting for when it's delivered. Only the start of the week follows your region and calendar settings.
+No. There's no setting for when it's delivered. Only the start of the week seems to follow your region and calendar settings.
 
 ### How do I stop the weekly report?
 

@@ -15,7 +15,7 @@ faq: true
 3. Look at the **Day** view for yesterday and the update day.
 
 - **Older weeks are still there, only today looks empty or wrong:** a display or catch-up issue. Wait, then follow the steps below.
-- **Everything before the update is blank:** the history on this device was cleared. Check whether another device still has it (see below).
+- **Everything before the update is blank:** if it stays that way for more than a day, the history on this device was probably cleared. Check whether another device still has it (see below).
 - **Totals look impossibly high,** such as a full hour logged every hour: a known kind of post-update reporting bug that users report on Apple's forums. It usually stops on its own or after a later update.
 
 ## What to try
@@ -24,7 +24,7 @@ faq: true
 2. **Keep it on Wi-Fi and charging for a while,** with Low Power Mode off, so it can finish post-update tasks and iCloud sync.
 3. **Check the date and time.** In **Settings > General > Date & Time**, **Set Automatically** should be on. A wrong clock or time zone moves usage to the wrong day.
 4. **Check the Apple Account.** If the update asked you to sign in again or accept new terms, finish that in **Settings > [your name]**. An incomplete sign-in can stall Screen Time sync.
-5. **Install the next minor update** when it arrives. Post-update Screen Time bugs are often fixed in the .1 or .2 release.
+5. **Install the next minor update** when it arrives. If the problem is a bug in the new version, that's where a fix would arrive.
 
 Avoid turning App & Website Activity off and on as a "fix": that deletes whatever history remains on the device. See [Screen Time reset](/screen-time-reset/) for what that does.
 

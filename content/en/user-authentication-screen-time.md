@@ -6,7 +6,7 @@ updated: 2026-12-08
 related: screen-time-24-hours, is-screen-time-accurate, screen-time-not-adding-up, screen-time-categories, screen-time-not-showing-apps
 faq: true
 ---
-**"User Authentication" in Screen Time is a system item, not an app you installed.** Apple doesn't document it, but users who see it link it to the moments the iPhone asks you to prove it's you: Face ID, Touch ID or passcode prompts, password sheets and similar confirmation screens. A few seconds or minutes a day is normal. Hours of User Authentication aren't real use; they point to a counting glitch, the same kind that makes [Settings show 24 hours](/screen-time-24-hours/).
+**"User Authentication" in Screen Time is a system item, not an app you installed.** Apple doesn't document it, but users who see it link it to the moments the iPhone asks you to prove it's you: Face ID, Touch ID or passcode prompts, password sheets and similar confirmation screens. A few seconds or minutes a day is normal. Hours of User Authentication are very unlikely to be real use; they point to a counting glitch, the same kind that makes [Settings show 24 hours](/screen-time-24-hours/).
 
 ## Where you'll see it
 
@@ -29,7 +29,7 @@ Apple hasn't confirmed this list. Treat it as the likely explanation, not an off
 
 If the row shows an hour or more on a day you only unlocked things a few times:
 
-1. Tap the row and check the hourly chart. Steady bars, especially at night, mean the item is stuck in the background rather than on screen.
+1. Tap the row and check the hourly chart. Steady bars, especially at night, suggest the item is stuck in the background rather than on screen.
 2. Restart the iPhone.
 3. Install the latest iOS update in **Settings > General > Software Update**.
 4. If it keeps growing every day, the last resort is turning **App & Website Activity** off and on in **Settings > Screen Time**. This deletes that device's Screen Time history.

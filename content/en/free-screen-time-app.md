@@ -52,7 +52,7 @@ Yes. It's part of iOS, iPadOS and macOS, with no subscription or account beyond 
 
 ### Can a free iPhone app see my screen time from before I installed it?
 
-No. iOS doesn't let third-party apps read past Screen Time history; they can only track from when you grant them access.
+Don't count on it. Apple removes detailed history after about four weeks, and no app can bring those days back. Most apps build their own record only from the day you grant them access.
 
 ### Are free screen time apps safe?
 

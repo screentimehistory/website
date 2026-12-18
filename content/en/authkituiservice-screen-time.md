@@ -54,7 +54,7 @@ No sign of that. It's a built-in process name, and seeing it doesn't mean anyone
 
 ### Does AuthKitUIService count toward my total Screen Time?
 
-Yes, it adds to the day's total like any other entry. If it shows hours, your total is inflated by the same amount. See [why Screen Time doesn't add up](/screen-time-not-adding-up/).
+Yes, it adds to the day's total like any other entry. If it shows hours, your total is probably inflated too. See [why Screen Time doesn't add up](/screen-time-not-adding-up/).
 
 ### Why does it appear on my Mac too?
 

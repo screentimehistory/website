@@ -26,7 +26,7 @@ Apple's [iCloud data security overview](https://support.apple.com/102651) lists 
 
 ### Apps
 
-Third-party apps can't read your Screen Time report. Apps that use Apple's Screen Time framework, with your permission, can set limits and show usage reports inside the app, but the framework is designed so the raw numbers don't leave that report. That's also why [Shortcuts can't read Screen Time](/screen-time-shortcuts-automation/).
+On iPhone and iPad, third-party apps can't read your Screen Time report. Apps that use Apple's Screen Time framework, with your permission, can set limits and show usage reports inside the app, but the framework is designed so the raw numbers don't leave that report. That's also why [Shortcuts can't read Screen Time](/screen-time-shortcuts-automation/).
 
 On a Mac, the underlying databases can be read by apps you give **Full Disk Access**, which is a broad permission. Grant it only to apps you trust, and check the list in **System Settings > Privacy & Security > Full Disk Access** from time to time. See [where Screen Time data is stored on a Mac](/screen-time-database-biome/).
 

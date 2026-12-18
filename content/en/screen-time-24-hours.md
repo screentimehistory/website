@@ -13,7 +13,7 @@ faq: true
 1. Open **Settings > Screen Time** and tap **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**).
 2. Choose **Day** and tap the **Settings** (or **Other**) row in **Most Used**.
 3. Look at the hourly chart for that row. Even bars through the night, or hours when the phone was off, mean the row is stuck.
-4. Cross-check **Settings > Battery**. If Settings barely appears there, Screen Time's figure is wrong.
+4. Cross-check **Settings > Battery**. If Settings barely appears there, Screen Time's figure is probably wrong.
 
 Also check you're not looking at a combined report: with **Share Across Devices** on, a stuck row on your iPad or Mac shows up in an all-devices view.
 

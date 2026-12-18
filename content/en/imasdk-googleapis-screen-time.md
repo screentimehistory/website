@@ -36,7 +36,7 @@ People often see one of these domains with an hour or more, sometimes while they
 1. Open **Settings > Screen Time** and tap **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**).
 2. Choose **Day** and pick a day when the domain appears.
 3. Tap the domain in **Most Used** to see the hours it was used.
-4. Compare those hours with the apps used at the same time. The game or free app you had open then is almost always the source.
+4. Compare those hours with the apps used at the same time. The game or free app you had open then is the most likely source.
 5. If you want to confirm, avoid that app for a day and check whether the domain disappears.
 
 ## Can you remove it or stop it?

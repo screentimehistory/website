@@ -52,7 +52,7 @@ If websites don't appear at all, check that **App & Website Activity** is on and
 |---|---|---|
 | Shows | Domains + minutes | Every page visited |
 | Time spent | Yes | No |
-| How far back | ~4 weeks | Longer, until cleared |
+| How far back | ~4 weeks | Often longer, until cleared or removed automatically |
 | Clearing it | Turn off App & Website Activity | Clear History in Safari |
 
 Clearing Safari History doesn't remove websites from the Screen Time report, and the other way around. They're separate records.

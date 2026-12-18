@@ -25,7 +25,7 @@ A website you visit in Safari or another browser can show up as its own row (for
 
 ### Two apps on screen at once
 
-On iPad (Split View, Slide Over, Stage Manager) and on Mac, several apps are visible together. Each one gets time for being on screen, but the device total counts that time once. Picture in Picture on iPhone can have a similar effect.
+On iPad (Split View, Slide Over, Stage Manager) and on Mac, several apps are visible together. Each one gets time for being on screen, but the device total appears to count that time only once. Picture in Picture on iPhone can have a similar effect.
 
 ### Different devices mixed together
 
@@ -69,7 +69,7 @@ The daily average is the week's total divided by the days of that week counted s
 
 ### Why are my pickups high when my total is low?
 
-A pickup counts when you wake and look at the phone, even just to check the time or a notification. Many short checks can mean high pickups with little total time. See [iPhone pickups](/iphone-pickups/).
+A pickup counts when you pick up the phone and use it, even briefly. Just glancing at the time on the Lock Screen often doesn't count. Many short checks can mean high pickups with little total time. See [iPhone pickups](/iphone-pickups/).
 
 ### Which number should I trust?
 

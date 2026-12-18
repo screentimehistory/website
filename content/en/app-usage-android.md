@@ -26,7 +26,7 @@ schema: howto
 ## What the three numbers mean
 
 - **Screen time:** minutes the app was on screen and in use. A video playing in picture-in-picture or music in the background may not be counted the same way.
-- **Times opened (unlocks):** how often you started the app. A high number with low minutes means a checking habit: lots of short visits.
+- **Times opened:** how often you started the app. A high number with low minutes means a checking habit: lots of short visits.
 - **Notifications:** how many alerts the app sent. Apps with many notifications and many opens are often worth muting first.
 
 ## App usage vs battery usage

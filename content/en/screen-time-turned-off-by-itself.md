@@ -66,4 +66,4 @@ Usually updates or Family Sharing changes. Check the child's settings from your 
 
 ## Where Screen Time History helps
 
-Every time Screen Time is switched off, the history on that device is wiped. [Screen Time History](/) is a FREE Mac app that copies each day of Screen Time from your Mac, and your iPhone with Share Across Devices on, and keeps it from the day you install it, so a later reset doesn't erase days it already saved. It needs macOS 14 or later and Full Disk Access, and it can't recover days from before it was installed or while tracking was off.
+Every time App & Website Activity is switched off, the history on that device is wiped. [Screen Time History](/) is a FREE Mac app that copies each day of Screen Time from your Mac, and your iPhone with Share Across Devices on, and keeps it from the day you install it, so a later reset doesn't erase days it already saved. It needs macOS 14 or later and Full Disk Access, and it can't recover days from before it was installed or while tracking was off.

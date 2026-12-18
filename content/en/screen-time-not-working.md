@@ -6,17 +6,17 @@ updated: 2026-12-02
 related: screen-time-not-showing-apps, screen-time-not-updating, screen-time-not-syncing, screen-time-not-adding-up, ipad-screen-time-not-working, screen-time-not-working-mac
 schema: howto
 ---
-**"Screen Time not working" can mean three different problems, and each has its own fix.** The report may be empty or frozen. The limits may not block anything (Screen Time Schedule and Time Allowances; on iOS 26 and earlier, Downtime and App Limits). Or one device's usage may not reach another. On a single device, restarting it and updating iOS fixes most cases. Usage that doesn't reach another device is nearly always an iCloud sync problem, not a problem with the device itself.
+**"Screen Time not working" can mean three different problems, and each has its own fix.** The report may be empty or frozen. The limits may not block anything (Screen Time Schedule and Time Allowances; on iOS 26 and earlier, Downtime and App Limits). Or one device's usage may not reach another. On a single device, start by restarting it and updating iOS. Usage that doesn't reach another device usually points to iCloud sync, not to the device itself.
 
-## Quick fixes that solve most cases
+## Quick fixes to try first
 
 Try these in order and check Screen Time after each one:
 
-1. **Restart the device.** Turn it fully off and on again. This clears most stuck reports and limits that don't kick in.
+1. **Restart the device.** Turn it fully off and on again. This often clears stuck reports and limits that don't kick in.
 2. **Update iOS.** Go to **Settings > General > Software Update**. Screen Time bugs are often fixed in point releases.
 3. **Check that App & Website Activity is on.** Go to **Settings > Screen Time**. If it offers **Turn On App & Website Activity**, reporting was off and nothing was recorded.
 4. **Check the date and time.** Go to **Settings > General > Date & Time** and turn on **Set Automatically**. A wrong clock files usage under the wrong day.
-5. **Turn off Low Power Mode** for a while. Background work, including Screen Time sync, is held back while it's on.
+5. **Turn off Low Power Mode** for a while. It holds back background work, which can delay Screen Time sync.
 
 ## Work out what isn't working
 
@@ -33,7 +33,7 @@ A total that seems too high often comes from several devices added together, or 
 This is the most common complaint from parents.
 
 - **Check the time allowance on the right device.** Limits apply to the account that set them. A limit set on your iPhone also applies to your iPad only when Share Across Devices is on on both.
-- **"Ignore Limit" was tapped.** Without a Screen Time passcode, the user can tap **Ignore Limit** and keep going. Set a passcode under **Settings > Screen Time > Lock Screen Time Settings** (the wording can vary by iOS version). Use a code the child doesn't know.
+- **"Ignore Limit" was tapped.** Without a Screen Time passcode, the user can tap **Ignore Limit** and keep going. Set a passcode under **Settings > Screen Time > Lock Screen Time Settings** (the wording and place can vary by iOS version). Use a code the child doesn't know.
 - **The app is Always Allowed.** Apps on the Always Allowed list ignore Screen Time Schedule (Downtime on iOS 26 and earlier).
 - **The app opens web content.** Some apps load websites inside the app. Use **Content & Privacy Restrictions** for web limits.
 - **A known bug.** Apple has acknowledged Screen Time bugs that broke parental controls in some releases ([TechRadar report](https://www.techradar.com/phones/ios/apple-admits-bug-is-breaking-screen-time-parental-controls-on-ios-devices-but-a-fix-is-coming)). Update both the parent's and the child's device.

@@ -11,7 +11,7 @@ faq: true
 ## What the passcode does
 
 - **Locks Screen Time settings.** Screen Time Schedule, Time Allowances, Content & Privacy Restrictions and Apps & Websites can't be changed without it (on iOS 26 and earlier: Downtime, App Limits, Content & Privacy Restrictions).
-- **Guards the "one more minute" button.** When a limit runs out, the passcode is what's needed to approve more time. Without a passcode, anyone using the phone can tap to ignore the limit.
+- **Guards extra time.** When a limit runs out, the passcode is what's needed to approve more time. Without a passcode, anyone using the phone can tap to ignore the limit.
 - **Protects turning Screen Time off.** Turning off App & Website Activity also asks for it.
 
 It doesn't lock the phone itself, hide your usage report, or stop the device from working outside your limits.

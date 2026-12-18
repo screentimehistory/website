@@ -12,7 +12,7 @@ schema: howto
 
 - **Your own devices don't combine.** For example, your Mac doesn't list your iPhone, or your iPad total ignores your phone. That's Share Across Devices.
 - **A child's usage doesn't show on the parent's device.** That's Family Sharing. If you see "has not been available for 7 days", read [that message explained](/screen-time-not-available-7-days/).
-- **The other device appears, but with old numbers.** That's a sync delay, not a broken setting. Look at when it last updated before changing anything.
+- **The other device appears, but with old numbers.** That's usually a sync delay rather than a broken setting. Look at when it last updated before changing anything.
 
 ## Step 2: Fix your own devices
 

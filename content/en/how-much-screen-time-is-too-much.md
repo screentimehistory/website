@@ -16,7 +16,7 @@ None of these are safe/unsafe lines. They're the levels where studies start to s
 
 - **Teens, 4+ hours a day.** In CDC survey data from 2021–2023, US teens reporting 4 or more hours of daily screen time (excluding schoolwork) were more likely to report anxiety symptoms (27.1% vs 12.3%) and depression symptoms (25.9% vs 9.5%) than those with less ([NCHS Data Brief 513, 2024](https://www.cdc.gov/nchs/products/databriefs/db513.htm)). Half of teens were above that level.
 - **Teens, 3+ hours of social media.** A study of about 6,600 US adolescents found that more than 3 hours a day was linked to a higher risk of later internalizing problems such as anxiety and depression ([Riehm et al., JAMA Psychiatry, 2019](https://doi.org/10.1001/jamapsychiatry.2019.2325)). The US Surgeon General's [2023 advisory](https://www.hhs.gov/surgeongeneral/reports-and-publications/youth-mental-health/social-media/index.html) cites this finding.
-- **Young children, over 1 hour a day.** WHO, the Canadian Paediatric Society and the UK government advise 1 hour or less for ages 2–5.
+- **Young children, over 1 hour a day.** WHO, the Canadian Paediatric Society and the UK government advise 1 hour or less a day from age 2 up to about 5 (WHO's guideline covers under-5s).
 - **Adults, over 3 hours of leisure screens.** Canada's movement guidelines suggest 3 hours or less of recreational screen time for adults, mainly to limit sitting.
 
 These are associations. People who are already struggling may also use screens more, so the hours alone don't prove harm. The UK's RCPCH concluded in 2019 that it couldn't recommend an overall cut-off and that the main risk is screens displacing healthier activities.
@@ -41,7 +41,7 @@ For a longer self-check focused on compulsive use, see the [phone addiction test
 - **When.** An hour at 11 pm costs more than an hour at 4 pm, because it comes out of sleep.
 - **Work vs leisure.** Eight hours of spreadsheets at a desk isn't what screen-time guidance is about, though sitting still for that long has its own advice.
 
-A large Oxford analysis of more than 355,000 adolescents found the average link between digital technology use and well-being was negative but small, explaining at most 0.4% of the variation ([Orben & Przybylski, Nature Human Behaviour, 2019](https://doi.org/10.1038/s41562-018-0506-1)). In other words, how screens are used, and what they replace, matters more than the raw total.
+A large Oxford analysis of more than 355,000 adolescents found the average link between digital technology use and well-being was negative but small, explaining at most 0.4% of the variation ([Orben & Przybylski, Nature Human Behaviour, 2019](https://doi.org/10.1038/s41562-018-0506-1)). So the raw total on its own says little; it helps to look at how screens are used and what they replace.
 
 ## Test your own number
 

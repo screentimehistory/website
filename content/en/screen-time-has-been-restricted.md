@@ -25,7 +25,7 @@ Details on each: [Time Allowances and App Limits](/app-limits-iphone/), [Screen 
 ## Step 1: Find out who set it
 
 1. Open **Settings** > **Screen Time**.
-2. If the Apple Account on this device is a child account in a Family Sharing group, the restrictions come from the parent or organizer and must be changed on the **parent's** device. You can check the family group under **Settings > Family** (or your name > **Family Sharing**).
+2. If the Apple Account on this device is a child account in a Family Sharing group, the restrictions come from the parent or organizer and a **parent** has to change them, normally from their own device. You can check the family group under **Settings > Family** (or your name > **Family Sharing**).
 3. If it's your own device, check **Passcode & Management** (iOS 27) or scroll down (iOS 26 and earlier). If a passcode is set and you didn't set it, someone with access to your phone did, or it came from another device.
 4. Check **Share Across Devices** in Settings > Screen Time. When it's on, limits and restrictions set on your iPad or Mac apply to your iPhone too. Apple Community users report finding restrictions on an adult account that were turned on from another device this way.
 

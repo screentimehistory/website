@@ -7,7 +7,7 @@ related: clear-screen-time-ipad, delete-screen-time-history, content-privacy-res
 schema: howto
 faq: true
 ---
-**Safari's Clear History button is greyed out whenever a Screen Time website restriction is on, so remove the restriction, clear the history, then put it back.** Apple ties the two together on purpose: while adult websites are limited or only approved sites are allowed, Safari won't let you erase its history or open Private Browsing. Changing the restriction needs the Screen Time passcode if one is set, and on a child's iPhone in Family Sharing only the parent can do it.
+**Safari's Clear History button is greyed out whenever a Screen Time website restriction is on, so remove the restriction, clear the history, then put it back.** The two are tied together: while adult websites are limited or only approved sites are allowed, Safari won't let you erase its history or open Private Browsing. Changing the restriction needs the Screen Time passcode if one is set, and on a child's iPhone in Family Sharing only the parent can do it.
 
 ## Clear Safari history on your own iPhone
 

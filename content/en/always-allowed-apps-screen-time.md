@@ -56,7 +56,7 @@ Good candidates:
 
 Keep out:
 
-- **Any app you set a limit for.** Always Allowed overrides it, so the limit never fires. This is the most common reason [limits don't block apps](/screen-time-not-blocking-apps/).
+- **Any app you set a limit for.** Always Allowed overrides it, so the limit never fires. This is a common reason [limits don't block apps](/screen-time-not-blocking-apps/).
 - **Browsers**, if you're trying to limit social media or video. The same sites are a tab away.
 - **Messaging apps with feeds or short videos**, if those are where your time goes.
 

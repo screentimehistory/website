@@ -6,7 +6,7 @@ updated: 2026-12-09
 related: screen-time-website-history, safari-screen-time, clear-safari-history-screen-time, content-privacy-restrictions-iphone, screen-time-privacy-who-can-see
 faq: true
 ---
-**Yes, at least partly: time in Safari's Private Browsing still counts toward Safari in Screen Time, and users report that private sites can show up in the website list too.** Private Browsing keeps pages out of Safari's History and closes them when you're done, but Screen Time is a separate record of how long you used each app and site. Apple doesn't document how Screen Time treats private tabs, and reports differ by iOS version, so don't assume private sites are hidden. Separately, if Private Browsing is missing in Safari, a Screen Time website restriction is the usual reason.
+**Yes, at least partly: time in Safari's Private Browsing still counts toward Safari in Screen Time, and users report that private sites can show up in the website list too.** Private Browsing keeps pages out of Safari's History, but Screen Time is a separate record of how long you used each app and site. Apple doesn't document how Screen Time treats private tabs, and reports differ by iOS version, so don't assume private sites are hidden. Separately, if Private Browsing is missing in Safari, a Screen Time website restriction is the usual reason.
 
 ## What Screen Time records from private tabs
 

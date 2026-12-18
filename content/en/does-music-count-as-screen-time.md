@@ -41,7 +41,7 @@ That depends on what you're trying to change. If your goal is less time looking 
 
 ### Does Apple Music count as screen time?
 
-Only while it's on screen. Playing in the background or on a locked phone generally doesn't count.
+Mostly only while it's on screen. Playing in the background or on a locked phone generally doesn't count.
 
 ### Do podcasts count as screen time?
 

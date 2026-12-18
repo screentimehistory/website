@@ -56,7 +56,7 @@ For a longer record, people screenshot the weekly report or use a third-party ap
 
 ## Screen time numbers look wrong?
 
-- **Screen time vs battery screen-on time:** the battery page counts time the screen was on since the last charge, not per app; the two rarely match.
+- **Screen time vs battery screen-on time:** the battery page covers a different period, often since the last charge, and what it lists varies by phone, so the two rarely match.
 - **Background audio** (music, podcasts with the screen off) doesn't count as screen time.
 - **Today vs yesterday:** the dashboard resets at midnight, so early in the day the total is small.
 

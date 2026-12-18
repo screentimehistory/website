@@ -62,7 +62,7 @@ Samsung's Digital Wellbeing includes parental controls that let a parent set usa
 ## Screen time looks wrong?
 
 - **Higher than you expected:** Digital Wellbeing counts time an app is on screen, including videos you leave playing. Check the per-app list for the culprit.
-- **Different from battery usage:** the battery page counts screen-on time since the last charge, not per app per day; see [battery usage vs screen time](/battery-usage-vs-screen-time/).
+- **Different from battery usage:** the battery page covers a different period, often since the last charge; see [battery usage vs screen time](/battery-usage-vs-screen-time/).
 - **Zero or missing apps:** update Digital Wellbeing (Galaxy Store or Play Store) and restart the phone.
 - **Reset at midnight:** the dashboard starts a new day at midnight; yesterday is in the weekly report.
 

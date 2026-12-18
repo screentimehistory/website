@@ -51,4 +51,4 @@ Yes. Locking only asks for Face ID before the app opens; the app still shows on 
 
 ### Does a deleted app still show in Screen Time?
 
-Its past time stays in the report for the days it was used, often without its icon. See [Screen Time not showing apps](/screen-time-not-showing-apps/).
+Its past time usually stays in the report for the days it was used, often without its icon. See [Screen Time not showing apps](/screen-time-not-showing-apps/).

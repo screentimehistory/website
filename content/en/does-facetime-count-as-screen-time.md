@@ -13,7 +13,7 @@ faq: true
 - **Screen on, FaceTime in front:** the screen is in use, so the time can count toward the day's total.
 - **In the app list:** FaceTime is frequently reported as missing or undercounted in **Most Used**, even after long calls ([Apple Community example](https://discussions.apple.com/thread/253662410)). That's one reason the app list can add up to less than the total; see [why Screen Time doesn't add up](/screen-time-not-adding-up/).
 - **Calls in other apps** (WhatsApp, Messenger, Zoom, Google Meet) are logged under that app while it's on screen, like any other app.
-- **Picture in Picture:** a call shrunk to a small window while you use another app can make both look busy. The total counts the screen time once.
+- **Picture in Picture:** a call shrunk to a small window while you use another app can make both look busy. The total should count that time only once.
 
 ## Voice calls
 
