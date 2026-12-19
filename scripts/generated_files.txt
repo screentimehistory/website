@@ -1077,6 +1077,7 @@ share-across-devices-greyed-out/index.html
 share-across-devices-screen-time/index.html
 signs-of-phone-addiction/index.html
 sitemap-ar.xml
+sitemap-closed.xml
 sitemap-cs.xml
 sitemap-de-ch.xml
 sitemap-de.xml
