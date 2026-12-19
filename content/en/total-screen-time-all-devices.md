@@ -53,7 +53,7 @@ Step-by-step fixes: [Share Across Devices not working](/screen-time-not-syncing/
 ## What you won't get
 
 - **More than about four weeks.** The combined report has the same short window as each device.
-- **A monthly or yearly combined total.** The largest period is a week. For bigger numbers, see [total Screen Time of all time](/total-screen-time-all-time/).
+- **A monthly or yearly combined total.** The largest period is a week. For bigger numbers, see [total Screen Time of all time](/see-screen-time-from-months-ago/).
 - **A per-device breakdown side by side.** You switch the menu between devices and compare yourself; [iPhone vs Mac screen time](/iphone-vs-mac-screen-time/) explains how.
 
 ## Common questions

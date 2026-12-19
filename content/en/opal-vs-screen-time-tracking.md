@@ -42,7 +42,7 @@ Running two blockers, such as Opal plus Apple's Time Allowances on the same apps
 
 ## How to tell whether a blocker is working
 
-The honest test is your numbers over weeks, not the app's own score. Compare your weekly Screen Time total and pickups before and after you start. The catch: Apple keeps only about four weeks, so your "before" may be deleted by the time you check. Write the baseline down, or keep the history automatically. [Comparing months](/compare-screen-time-months/) shows how.
+The honest test is your numbers over weeks, not the app's own score. Compare your weekly Screen Time total and pickups before and after you start. The catch: Apple keeps only about four weeks, so your "before" may be deleted by the time you check. Write the baseline down, or keep the history automatically. [Comparing months](/see-screen-time-from-months-ago/) shows how.
 
 ## Common questions
 

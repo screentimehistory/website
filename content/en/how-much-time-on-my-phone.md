@@ -67,7 +67,7 @@ Apple's Screen Time keeps only about four weeks, so you can't answer "how much t
 
 ### Can I see how much time I've spent on my phone in total, ever?
 
-No. Screen Time only keeps about four weeks. To build an all-time number you have to keep the history yourself; see [total screen time all time](/total-screen-time-all-time/).
+No. Screen Time only keeps about four weeks. To build an all-time number you have to keep the history yourself; see [total screen time all time](/see-screen-time-from-months-ago/).
 
 ### Does screen time count when my phone is locked?
 

@@ -40,7 +40,7 @@ If Screen Time notifications are on, your iPhone sends a weekly report notificat
 
 ## Going further back
 
-You can keep swiping (or using the left arrow on Mac) to see earlier weeks, but only about four weeks back in total. Older weeks are deleted automatically, and there's no setting to keep them. See [how far back Screen Time goes](/see-screen-time-from-months-ago/) and [comparing months](/compare-screen-time-months/).
+You can keep swiping (or using the left arrow on Mac) to see earlier weeks, but only about four weeks back in total. Older weeks are deleted automatically, and there's no setting to keep them. See [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## If last week looks empty or wrong
 

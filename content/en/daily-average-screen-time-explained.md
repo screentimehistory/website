@@ -51,7 +51,7 @@ Yes. In the current week, today counts as one of the days, even though it isn't 
 
 ### Can I see last month's daily average?
 
-Not directly. Apple keeps about four weeks, each with its own average. Adding those weekly averages and dividing by the number of weeks gives a rough monthly figure, but only while the weeks still exist. See [compare Screen Time between months](/compare-screen-time-months/).
+Not directly. Apple keeps about four weeks, each with its own average. Adding those weekly averages and dividing by the number of weeks gives a rough monthly figure, but only while the weeks still exist. See [compare Screen Time between months](/see-screen-time-from-months-ago/).
 
 ### Why does the average change after the week ends?
 

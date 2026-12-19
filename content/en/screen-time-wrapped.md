@@ -43,7 +43,7 @@ Open the data on iPhone at **Settings** > **Screen Time** > **Daily Average** (o
 
 ## Why Apple doesn't have one
 
-Screen Time is designed around today and this week, and older days are deleted after about four weeks. With no long-term data, there's nothing for a yearly recap to summarize. For the details, see [how far back Screen Time goes](/see-screen-time-from-months-ago/) and [yearly Screen Time](/yearly-screen-time/).
+Screen Time is designed around today and this week, and older days are deleted after about four weeks. With no long-term data, there's nothing for a yearly recap to summarize. For the details, see [how far back Screen Time goes](/see-screen-time-from-months-ago/).
 
 ## Common questions
 

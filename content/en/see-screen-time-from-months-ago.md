@@ -1,72 +1,79 @@
 ---
 title: Can you see Screen Time from months ago?
-description: No. Apple's Screen Time keeps only about four weeks, so days from two, three or six months ago are gone. Here is what you can still find and how to keep it.
+description: No. Apple's Screen Time keeps only about four weeks. How to open any day or week you still have, work out last month or a year, and stop losing the rest.
 question: How do I see my Screen Time from months ago?
-updated: 2026-12-06
-related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
-faq: true
+updated: 2026-12-19
+related: keep-screen-time-history-forever, monthly-screen-time-report, see-last-week-screen-time
 ---
-**You can't, at least not in Apple's Screen Time.** iPhone, iPad and Mac keep roughly the last four weeks of usage, and older days are deleted automatically. There is no setting, iCloud option or hidden menu that brings back data from months ago. What you can do is check how far back your device still goes, look for records you made yourself, and start keeping a history from today.
+**You can't, at least not in Apple's Screen Time.** iPhone, iPad and Mac keep roughly the last four weeks, and older days are deleted automatically. No setting, iCloud option or app can bring them back. You can still open any day inside that window, rebuild most of last month by hand, and start keeping a history from today.
 
-## Check the oldest data you still have
+| What you want | Can Apple's Screen Time show it? |
+|---|---|
+| A specific day in the last four weeks or so | Yes, in the Day or Week view |
+| Last month | Only by adding up the weeks, if they're still there |
+| This month compared with last month | No. It only compares this week with last week |
+| Three or six months ago | No, deleted |
+| A whole year, or all time | No, only an estimate |
+
+## Open a specific day, or find the oldest one you have
 
 ### On iPhone or iPad
 
 1. Open **Settings** and tap **Screen Time**.
 2. Tap **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**).
-3. Tap **Week** at the top.
-4. Swipe right on the chart, or tap the back arrow, until you can't go further.
+3. Tap **Week**, then swipe right on the chart until you reach the week you want.
+4. Tap that day's bar to switch to the single day.
 
-The earliest week you reach is the limit. Anything before it is no longer stored on the device. Switch to **Day** to see individual days within that range.
+When the swipe stops working, you've reached the oldest data on the device. There is no date picker and no search.
 
 ### On Mac
 
 1. Choose **Apple menu > System Settings**, then click **Screen Time**.
 2. Click **App & Website Activity**.
-3. Use the left arrow next to the date to step back through days or weeks.
-4. If you have other devices, pick one from the **Device** pop-up menu (or **All Devices**).
+3. Use the left arrow next to the date to step back, or pick a week from the date pop-up menu.
+4. Pick a device, or **All Devices**, from the **Device** pop-up menu.
 
-Apple's own help page describes these controls: [View App & Website Activity in Screen Time on Mac](https://support.apple.com/guide/mac-help/view-app-website-activity-settings-screen-mchle37ec855/mac).
+Apple describes these controls in [View App & Website Activity in Screen Time on Mac](https://support.apple.com/guide/mac-help/view-app-website-activity-settings-screen-mchle37ec855/mac).
+
+## Work out last month before it's gone
+
+There is no month view, so you add up the weeks:
+
+1. In the **Week** view, note the total for each week that falls in the month.
+2. For weeks that cross the start or end of the month, switch to **Day** and count only the days that belong to it.
+3. Add everything up and divide by the number of days. That daily average is the number to keep.
+
+Two things spoil the result. The oldest week you can open is often missing its first days, so check it in the **Day** view. And an iPhone total added to a Mac **All Devices** total counts the iPhone twice.
+
+To compare two months, compare their daily averages, not their totals: a 31-day month is longer than February even if nothing changed. Going from 3 h 30 min to 3 h a day is a drop of about 14 percent.
+
+## Estimate a year, or all time
+
+Nobody can measure this after the fact, but you can get a ballpark. Take the daily average of the weeks you still have and multiply it by the days you want to cover:
+
+- 3.5 hours a day is about 1,280 hours a year, or 53 full days.
+- Over five years that is about 6,400 hours, or 266 full days.
+
+It assumes your last few weeks look like all the others, which is rarely true. School, work, a new phone or a holiday can move the number a lot.
 
 ## Places older numbers might still exist
 
-Screen Time itself won't have them, but you may have left a trail elsewhere:
+- **Screenshots.** Search Photos for "Screen Time". People often save the weekly report and forget about it.
+- **Messages.** A screenshot you once sent to a friend or partner is still in that chat.
+- **Your own notes.** A habit app, journal or spreadsheet with weekly totals.
 
-- **Screenshots.** Search your Photos library for "Screen Time" or browse Screenshots around the dates you care about. Many people screenshot their weekly report without remembering it.
-- **Messages and notes.** If you ever sent a Screen Time screenshot to a friend, partner or parent, it is still in that conversation.
-- **Your own tracking.** A habit app, journal or spreadsheet where you wrote down daily or weekly totals.
-- **A parent's or child's device.** With Family Sharing, the parent sees the child's report, but it follows the same short window, so it only helps for recent weeks.
+A parent's view of a child's device follows the same short window, so it doesn't help with older months. The database behind Screen Time on a Mac is cleaned out as well; see [knowledgeC.db](/knowledgec-db-screen-time/).
 
-What won't work: restoring an old iPhone backup does not restore old Screen Time reports, and Apple Support can't retrieve deleted usage data. The underlying system database on a Mac (see [knowledgeC.db](/knowledgec-db-screen-time/)) is cleaned out on roughly the same schedule, so it doesn't hold months of history either.
+## If you have less than four weeks
 
-## Why it works this way
+- **App & Website Activity was turned off.** That clears the history on the device.
+- **It's a new phone** that was set up without your old data.
+- **The Apple Account changed.** Signing out or switching accounts can reset the report.
 
-Screen Time is built to answer "how am I doing this week compared with last week", not "what did I do in March". The data is stored locally on each device and pruned as it ages. Apple doesn't publish an exact retention period, but in practice it is about four weeks on every device. Share Across Devices syncs that same window between your devices; it is not an archive. For the details, see [how far back Screen Time goes](/see-screen-time-from-months-ago/).
+## Keep the months from now on
 
-## Why your history might be shorter than four weeks
-
-- **Turning off App & Website Activity** clears usage history on that device. On iOS 27, the control is in **Settings > Screen Time > Manage Screen Time > Turn Off App & Website Activity**; on iOS 26 and earlier, it is directly in **Settings > Screen Time**.
-- **Setting up a new phone** without restoring the same data usually starts Screen Time from zero.
-- **Signing out of your Apple Account**, or changing the account Screen Time uses, can reset the report.
-
-## Common questions
-
-### Is there a way to recover Screen Time from three months ago?
-
-No. Once Apple deletes a day, it is gone for good. No setting, backup restore or third-party tool can bring it back, because the records no longer exist on the device or in iCloud.
-
-### Why do I remember seeing older data before?
-
-You may be thinking of the weekly average or the comparison with last week, which make the report feel longer than it is. Or you saw data on another device that had a slightly different window. Either way, the report never kept months of detail.
-
-### Can I at least see my average from a few months ago?
-
-Only if you recorded it at the time. Screen Time calculates averages from the days it still has, so today's averages only reflect the last few weeks.
-
-### How do I make sure this doesn't happen again?
-
-Save each week before it disappears: a weekly screenshot, a simple log, or an app that stores the data automatically. [Keeping Screen Time history forever](/keep-screen-time-history-forever/) compares the options.
+The only way to have March's numbers in June is to save them while Apple still has them. Once a week, write down the week's total, its daily average and your top three apps, or take a screenshot of the **Week** view. If you forget a week you have about three more to catch it. [Keeping Screen Time history forever](/keep-screen-time-history-forever/) compares the manual and automatic options.
 
 ## Where Screen Time History helps
 
-[Screen Time History](/) can't recover months that Apple already deleted; its history begins on the day you install it. From then on, the Mac app keeps every day of Screen Time data, including your iPhone when Share Across Devices is on, so a few months from now you'll be able to open any of those months and see totals, daily averages and per-app time.
+[Screen Time History](/) is our free Mac app, and this gap is the reason it exists. It saves every day of Screen Time from the day you install it, including your iPhone when **Share Across Devices** is on, and shows months and years with their daily averages. It can't recover anything Apple deleted before that day.

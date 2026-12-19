@@ -6,7 +6,7 @@ updated: 2026-12-06
 related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
 schema: howto
 ---
-**Most of the time the apps are there but hidden by how the list is shown.** Screen Time lists only the top apps until you tap **Show More**, can be filtered to a single device, and groups some time under websites or system items instead of an app name. If the report shows a total but the app list is completely empty, reporting is usually stuck, and a restart and software update fix it. If the whole report is blank, start with [Screen Time not showing](/screen-time-not-showing-apps/) instead.
+**Most of the time the apps are there but hidden by how the list is shown.** Screen Time lists only the top apps until you tap **Show More**, can be filtered to a single device, and groups some time under websites or system items instead of an app name. If the report shows a total but the app list is completely empty, reporting is usually stuck, and a restart and software update fix it. If the whole report is blank, start with Screen Time not showing instead.
 
 ## Find apps that seem to be missing
 

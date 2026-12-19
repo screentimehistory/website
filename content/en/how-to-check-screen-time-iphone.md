@@ -26,7 +26,7 @@ Below the chart, Screen Time lists your most-used apps and websites. Tap **Show 
 
 ## See one specific day
 
-Use **Day** and swipe back, or tap a bar in the **Week** chart to jump to that day. Screen Time keeps roughly the last four weeks, so you can't go further back than that. See [Screen Time for a specific day](/see-screen-time-specific-day/) and [yesterday's Screen Time](/see-screen-time-yesterday/).
+Use **Day** and swipe back, or tap a bar in the **Week** chart to jump to that day. Screen Time keeps roughly the last four weeks, so you can't go further back than that. See [Screen Time for a specific day](/see-screen-time-from-months-ago/) and [yesterday's Screen Time](/see-screen-time-yesterday/).
 
 ## Set up Screen Time before checking it
 
@@ -60,7 +60,7 @@ Parents in Family Sharing see their child's report on their own iPhone. On iOS 2
 
 ## If there's no report
 
-- **"Turn On App & Website Activity" appears**: reporting is off, so nothing was recorded. Turn it on; data starts from that moment. See [set up Screen Time on iPhone](/how-to-check-screen-time-iphone/).
+- **"Turn On App & Website Activity" appears**: reporting is off, so nothing was recorded. Turn it on; data starts from that moment. See set up Screen Time on iPhone.
 - **The report is empty or zero**: see [Screen Time not showing](/screen-time-not-showing-apps/).
 - **Numbers stopped changing**: see [Screen Time not updating](/screen-time-not-updating/).
 - **Some apps are missing**: see [Screen Time not showing apps](/screen-time-not-showing-apps/).
@@ -73,7 +73,7 @@ In iOS 27 the report opens from **Daily Average** at the top of the Screen Time 
 
 ### Can I see my Screen Time for last month?
 
-Only the parts still inside Apple's roughly four-week window. Screen Time has no Month view. See [Screen Time last month](/see-screen-time-last-month/).
+Only the parts still inside Apple's roughly four-week window. Screen Time has no Month view. See [Screen Time last month](/see-screen-time-from-months-ago/).
 
 ### Does a new iPhone keep my old Screen Time?
 

@@ -66,7 +66,7 @@ One page per question, answer first (English; other languages under /<lang>/faq/
 
 ### How far back Screen Time goes
 
-- [Can you see Screen Time from months ago?](https://screentimehistory.com/see-screen-time-from-months-ago/): No. Apple's Screen Time keeps only about four weeks, so days from two, three or six months ago are gone. Here is what you can still find and how to keep it.
+- [Can you see Screen Time from months ago?](https://screentimehistory.com/see-screen-time-from-months-ago/): No. Apple's Screen Time keeps only about four weeks. How to open any day or week you still have, work out last month or a year, and stop losing the rest.
 - [How to see your Screen Time for last month](https://screentimehistory.com/see-screen-time-last-month/): Screen Time has no month view, but it still holds about four weeks. Add up the weekly totals on iPhone or Mac to get last month, as long as it isn't too old.
 - [How to see your total Screen Time of all time](https://screentimehistory.com/total-screen-time-all-time/): Apple's Screen Time has no all-time total; it covers about four weeks. Estimate a lifetime figure from your daily average, or start a running total today.
 - [How to keep your Screen Time history forever](https://screentimehistory.com/keep-screen-time-history-forever/): Screen Time deletes days after about four weeks. To keep it forever, save each week before it goes: a screenshot, a simple log, or an app that stores it daily.

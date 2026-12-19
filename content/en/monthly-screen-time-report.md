@@ -30,17 +30,17 @@ Apple keeps roughly four weeks of Screen Time. Doing the sum at the end of a 31-
 - Write the total and the daily average into a note or spreadsheet, along with the dates.
 - At month end, add up the weeks (or the days) that belong to that month.
 
-Screenshots of the Week view work too, but they are harder to add up later. A short spreadsheet with one row per week, or one row per day, makes monthly and later [yearly totals](/yearly-screen-time/) easy.
+Screenshots of the Week view work too, but they are harder to add up later. A short spreadsheet with one row per week, or one row per day, makes monthly and later [yearly totals](/see-screen-time-from-months-ago/) easy.
 
 ## What a monthly figure can and can't tell you
 
-- **Total vs. average.** Months have different lengths, so compare daily averages, not totals, when you put months side by side. See [compare Screen Time months](/compare-screen-time-months/).
+- **Total vs. average.** Months have different lengths, so compare daily averages, not totals, when you put months side by side. See [compare Screen Time months](/see-screen-time-from-months-ago/).
 - **All devices or one.** With **Share Across Devices** on, the default view can combine iPhone, iPad and Mac. Pick one device under **Devices** if you only want the phone, and stay consistent from week to week.
 - **Missing days.** If Screen Time was turned off, reset, or the phone was replaced during the month, those days are simply absent. Note them so your total isn't misleading.
 
 ## If the month you want is already gone
 
-If you're looking for a month that ended more than about four weeks ago, Apple no longer has it, and there is no setting or iCloud restore that brings it back. See [how to see Screen Time from last month](/see-screen-time-last-month/) for what is still possible.
+If you're looking for a month that ended more than about four weeks ago, Apple no longer has it, and there is no setting or iCloud restore that brings it back. See [how to see Screen Time from last month](/see-screen-time-from-months-ago/) for what is still possible.
 
 ## Where Screen Time History helps
 

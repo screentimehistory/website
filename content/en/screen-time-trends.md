@@ -39,7 +39,7 @@ A single "up 12 percent from last week" moves with whatever happened that week: 
 4. After a few months, make a line chart of the daily average by week.
 5. Add a four-week rolling average to smooth out one-off spikes.
 
-Recording pickups as well as time helps: time can stay flat while pickups drop, which usually means fewer quick checks. See [iPhone pickups](/iphone-pickups/). For month-by-month numbers, see [compare Screen Time months](/compare-screen-time-months/).
+Recording pickups as well as time helps: time can stay flat while pickups drop, which usually means fewer quick checks. See [iPhone pickups](/iphone-pickups/). For month-by-month numbers, see [compare Screen Time months](/see-screen-time-from-months-ago/).
 
 ## What can distort a trend
 

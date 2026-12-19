@@ -15,7 +15,7 @@ Open the most recent weeks:
 - **iPhone:** **Settings** > **Screen Time** > **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**), then **Week**, and swipe back.
 - **Mac:** **System Settings > Screen Time > App & Website Activity**, with the date arrows and the **Device** menu.
 
-From these weeks, note your daily average, top apps, pickups and the hours with the most use. That's your end-of-year snapshot. For a rough yearly total from these numbers, see [yearly Screen Time](/yearly-screen-time/).
+From these weeks, note your daily average, top apps, pickups and the hours with the most use. That's your end-of-year snapshot. For a rough yearly total from these numbers, see [yearly Screen Time](/see-screen-time-from-months-ago/).
 
 ## Where older numbers might be
 
@@ -49,7 +49,7 @@ The reason the review is hard is that the data disappears. Pick one way to keep 
 - **A monthly screenshot** of the last week of each month, as a lighter option.
 - **An app that saves the data automatically.** [Keep Screen Time history forever](/keep-screen-time-history-forever/) compares the options.
 
-Whatever you choose, keep the device selection consistent (one device or All Devices), so months can be compared. See [compare Screen Time months](/compare-screen-time-months/).
+Whatever you choose, keep the device selection consistent (one device or All Devices), so months can be compared. See [compare Screen Time months](/see-screen-time-from-months-ago/).
 
 ## Common questions
 

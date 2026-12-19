@@ -55,7 +55,7 @@ In **Day** view, tap the app or website responsible in **Most Used**, then check
 
 ## When it's a real bug
 
-Sometimes one row grows without stopping, often a system item such as Settings or "Other", and the total grows with it, even overnight or after an update. Apple Community has many threads like this ([example](https://discussions.apple.com/thread/256311937)). Restart the device and update iOS or macOS. If it keeps happening, a community-suggested last resort is turning **App & Website Activity** off and on, but this deletes the history on that device. [Is Screen Time wrong?](/screen-time-not-adding-up/) covers more cases where the total itself looks off.
+Sometimes one row grows without stopping, often a system item such as Settings or "Other", and the total grows with it, even overnight or after an update. Apple Community has many threads like this ([example](https://discussions.apple.com/thread/256311937)). Restart the device and update iOS or macOS. If it keeps happening, a community-suggested last resort is turning **App & Website Activity** off and on, but this deletes the history on that device. Is Screen Time wrong? covers more cases where the total itself looks off.
 
 ## Common questions
 

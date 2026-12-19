@@ -48,7 +48,7 @@ Stats become useful when you compare like with like:
 1. Use **complete weeks**, Monday to Sunday or whatever your week start is.
 2. Keep the **same device selection** each time (one device, or All Devices).
 3. Write down the **same few numbers** each week: daily average, top app and its time, average daily pickups.
-4. Compare **months**, not days. A lower monthly average is a real change; one quiet Tuesday isn't. See [compare Screen Time months](/compare-screen-time-months/).
+4. Compare **months**, not days. A lower monthly average is a real change; one quiet Tuesday isn't. See [compare Screen Time months](/see-screen-time-from-months-ago/).
 
 The catch: Apple keeps only about four weeks, so the comparison window is short unless you save the numbers. See [Screen Time trends](/screen-time-trends/).
 

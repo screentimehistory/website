@@ -40,7 +40,7 @@ No. The Screen Time widget on iPhone and Mac shows today only. Tapping it opens 
 
 ## Going back further
 
-The same back gesture or arrow takes you to earlier days, up to about four weeks back. For a particular date, see [how to see Screen Time for a specific day](/see-screen-time-specific-day/); for the previous week, see [last week's Screen Time](/see-last-week-screen-time/).
+The same back gesture or arrow takes you to earlier days, up to about four weeks back. For a particular date, see [how to see Screen Time for a specific day](/see-screen-time-from-months-ago/); for the previous week, see [last week's Screen Time](/see-last-week-screen-time/).
 
 ## Common questions
 

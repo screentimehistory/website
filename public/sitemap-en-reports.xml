@@ -86,13 +86,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/change-app-time-limit-iphone/"/>
   </url>
   <url>
-    <loc>https://screentimehistory.com/compare-screen-time-months/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/compare-screen-time-months/"/>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/compare-screen-time-months/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/compare-screen-time-months/"/>
-  </url>
-  <url>
     <loc>https://screentimehistory.com/daily-average-screen-time-explained/</loc>
     <lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/daily-average-screen-time-explained/"/>
@@ -330,9 +323,5 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/what-is-screen-time/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/what-is-screen-time/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/what-is-screen-time/"/>
-  </url>
-  <url>
-    <loc>https://screentimehistory.com/yearly-screen-time/</loc>
-    <lastmod>2026-12-06</lastmod>
   </url>
 </urlset>

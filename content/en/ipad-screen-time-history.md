@@ -16,7 +16,7 @@ faq: true
 4. Swipe right on the chart, or tap the back arrow, to move to earlier weeks or days.
 5. Scroll down for **Most Used** apps and websites, **Pickups** and **Notifications**.
 
-To check one particular date, switch to **Day** and step back until you reach it. [See Screen Time for a specific day](/see-screen-time-specific-day/) has more on navigating the chart.
+To check one particular date, switch to **Day** and step back until you reach it. [See Screen Time for a specific day](/see-screen-time-from-months-ago/) has more on navigating the chart.
 
 ## See the iPad's usage from another device
 

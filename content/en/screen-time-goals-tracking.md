@@ -50,7 +50,7 @@ Weekly is the right rhythm: daily numbers swing too much, and the weekly percent
 
 After four weeks, compare the monthly average of your weekly numbers with the baseline. If a goal is met three or four weeks out of four, keep it or tighten it a little. If it's missed most weeks, make it smaller or change the method (for example, move the app off your home screen instead of relying on a limit).
 
-The practical problem: Apple keeps only about four weeks, so your baseline weeks disappear about when you'd want to compare them. Save your weekly numbers somewhere: a note, a [spreadsheet](/screen-time-spreadsheet/) or a screenshot. See [comparing Screen Time across months](/compare-screen-time-months/).
+The practical problem: Apple keeps only about four weeks, so your baseline weeks disappear about when you'd want to compare them. Save your weekly numbers somewhere: a note, a [spreadsheet](/screen-time-spreadsheet/) or a screenshot. See [comparing Screen Time across months](/see-screen-time-from-months-ago/).
 
 ## Troubleshooting
 

@@ -36,7 +36,7 @@ For yourself, limits are reminders: when the time is up you can tap **Ignore Lim
 
 **Use limits** when you know the problem and want friction: a bedtime schedule, a cap on one app. Limits work best when they're specific; a blanket limit on everything tends to be ignored.
 
-**Keep tracking afterwards.** A limit only helps if your numbers change. Compare your daily average before and after, across weeks, not days. One quiet day says little; a lower monthly average does. [Screen Time trends](/screen-time-trends/) and [comparing months](/compare-screen-time-months/) show how.
+**Keep tracking afterwards.** A limit only helps if your numbers change. Compare your daily average before and after, across weeks, not days. One quiet day says little; a lower monthly average does. [Screen Time trends](/screen-time-trends/) and [comparing months](/see-screen-time-from-months-ago/) show how.
 
 **For children**, both matter: limits for structure, the report to talk about what they actually do. See [your child's Screen Time history](/see-child-screen-time-history/).
 

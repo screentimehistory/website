@@ -23,7 +23,7 @@ On a MacBook and an iMac the steps are identical. On macOS Monterey and earlier,
 - Click the **date pop-up menu** to jump to **This Week** or **Last Week**, or back to **Today**.
 - In a week view, the total is for the whole week, and each bar is one day.
 
-The report goes back about four weeks; older days are deleted automatically. For the details, see [Screen Time history on Mac](/mac-screen-time-history/) and [how to see a specific day](/see-screen-time-specific-day/).
+The report goes back about four weeks; older days are deleted automatically. For the details, see [Screen Time history on Mac](/mac-screen-time-history/) and [how to see a specific day](/see-screen-time-from-months-ago/).
 
 ## Check time per app, category or website
 

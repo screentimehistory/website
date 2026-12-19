@@ -165,6 +165,7 @@
    "brick-app",
    "causes-of-phone-addiction",
    "check-screen-time-windows",
+   "compare-screen-time-months",
    "digital-detox",
    "digital-detox-apps",
    "digital-detox-benefits",
@@ -260,6 +261,8 @@
    "screen-time-to-cash",
    "screen-time-vs-digital-wellbeing",
    "screenzen",
+   "see-screen-time-last-month",
+   "see-screen-time-specific-day",
    "signs-of-phone-addiction",
    "sleep-focus-iphone",
    "snapchat-screen-time",
@@ -269,6 +272,7 @@
    "teen-phone-addiction",
    "tiktok-screen-time",
    "timing-app-alternative",
+   "total-screen-time-all-time",
    "turn-off-do-not-disturb-iphone",
    "turn-off-tiktok-screen-time",
    "what-is-brain-rot",
@@ -276,7 +280,8 @@
    "what-to-do-instead-of-doomscrolling",
    "whatsapp-focus-mode",
    "why-focus-mode-keeps-turning-on",
-   "work-focus-iphone"
+   "work-focus-iphone",
+   "yearly-screen-time"
   ],
   "es": [
    "app-usage-iphone",
@@ -1074,5 +1079,12 @@
    "weekly-screen-time-report",
    "yearly-screen-time"
   ]
+ },
+ "closed_on": {
+  "en/see-screen-time-last-month": "2026-12-19",
+  "en/see-screen-time-specific-day": "2026-12-19",
+  "en/compare-screen-time-months": "2026-12-19",
+  "en/total-screen-time-all-time": "2026-12-19",
+  "en/yearly-screen-time": "2026-12-19"
  }
 }
