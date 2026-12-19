@@ -63,3 +63,5 @@ schema: howto
 ## Screen Time Historyでできること
 
 [Screen Time History](/) は、インストールした日からスクリーンタイムを毎日保存するMacアプリです。任意の日・週・月・年によく使ったアプリを表示し、「デバイス間で共有」がオンならiPhoneも含めます。保存した全期間のアプリ別・日別の時間を書き出すこともできます。インストールした日より前には遡れません。
+
+![Screen Time Historyの「よく使ったアプリ」。YouTube 41分、Telegram 39分、Reddit 19分とカテゴリを表示](/assets/shot-apps-light.webp "1日の使用時間が長いアプリの一覧。カテゴリと時間も表示されます（画面は英語表示）。")

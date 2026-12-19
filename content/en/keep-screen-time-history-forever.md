@@ -67,3 +67,5 @@ You can't add days from before you started saving. If you need older numbers, ch
 ## Where Screen Time History helps
 
 [Screen Time History](/) is a Mac app (macOS 14 or later) that reads the same Screen Time data and keeps every day from the day you install it, including your iPhone when Share Across Devices is on. The history is backed up to your own iCloud, and you can export daily per-app time for the whole period. It needs Full Disk Access, and it can't recover days deleted before installation.
+
+![Screen Time History showing every saved day across October and November, with a day count of 45 and a total of 246h 3m](/assets/shot-all-light.webp "Every saved day in one view: 45 days so far, with the daily average and total.")

@@ -63,3 +63,5 @@ See [Screen Time wrong](/screen-time-not-adding-up/) for more fixes. To see when
 ## Where Screen Time History helps
 
 [Screen Time History](/) is a Mac app that keeps every day of Screen Time from the day you install it and shows the most-used apps for any day, week, month or year, including your iPhone when Share Across Devices is on. It can also export daily per-app time for the whole history it has saved. It doesn't go back further than install day.
+
+![Most Used list for one day in Screen Time History: YouTube 41m, Telegram 39m, Reddit 19m, each with its category](/assets/shot-apps-light.webp "The most-used apps for one day, each with its category and time.")

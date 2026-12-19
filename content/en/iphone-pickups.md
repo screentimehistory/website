@@ -65,3 +65,5 @@ The same as the rest of Screen Time: about four weeks. Older pickup counts are d
 ## Where Screen Time History helps
 
 [Screen Time History](/) is a Mac app that keeps every day of Screen Time from the day you install it, including pickups and the first app used after each pickup, so you can see whether your pickups go down over months. It covers your iPhone when Share Across Devices is on. It can't recover pickups from before install.
+
+![Pickups for one day in Screen Time History: 60 pickups, a bar for each hour, busiest hour 10:00, and the first apps used after a pickup](/assets/shot-pickups-light.webp "One day of pickups: 60 in total, the busiest hour, the longest break, and the app opened first.")

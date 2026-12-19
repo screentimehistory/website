@@ -77,3 +77,5 @@ The only way to have March's numbers in June is to save them while Apple still h
 ## Where Screen Time History helps
 
 [Screen Time History](/) is our free Mac app, and this gap is the reason it exists. It saves every day of Screen Time from the day you install it, including your iPhone when **Share Across Devices** is on, and shows months and years with their daily averages. It can't recover anything Apple deleted before that day.
+
+![Screen Time History chart covering October and November: 45 days, 5h 28m daily average, one bar per day split by category](/assets/shot-all-light.webp "45 days in one chart, more than Apple's Screen Time keeps. The history starts on the day the app was installed.")

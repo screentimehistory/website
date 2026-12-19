@@ -45,3 +45,5 @@ If you're looking for a month that ended more than about four weeks ago, Apple n
 ## Where Screen Time History helps
 
 [Screen Time History](/) is a Mac app that keeps every day of Screen Time from the day you install it and shows month totals and daily averages with the change from the previous month, for the Mac and, with Share Across Devices on, your iPhone. It saves you the weekly copying. It can't fill in months from before it was installed.
+
+![Month view in Screen Time History: 6h 23m daily average, 51% more than last month, 159h 28m total, one bar per day](/assets/shot-month-light.webp "The month view: daily average, change from last month, total, and a bar for each day.")

@@ -52,3 +52,5 @@ To see which apps add up over the whole day rather than per hour, use [Screen Ti
 ## Where Screen Time History helps
 
 [Screen Time History](/) is a Mac app that keeps every day of Screen Time from the day you install it and shows a time-of-day heat map with night, morning, afternoon and evening totals for any week, month or year, which Apple's Day view can't do. It includes your iPhone when Share Across Devices is on, and covers days from install onward.
+
+![Time of Day heat map in Screen Time History: one row per app, one column per hour, with each app's total and peak hour](/assets/shot-hours-light.webp "A month by hour of day. Each row is an app; the last column is the hour it was used most.")
