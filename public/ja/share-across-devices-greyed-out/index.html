@@ -29,8 +29,8 @@
  "inLanguage": "ja",
  "url": "https://screentimehistory.com/ja/share-across-devices-greyed-out/",
  "mainEntityOfPage": "https://screentimehistory.com/ja/share-across-devices-greyed-out/",
- "dateModified": "2026-12-12",
- "datePublished": "2026-12-12",
+ "dateModified": "2026-12-19",
+ "datePublished": "2026-12-19",
  "about": "スクリーンタイムの「デバイス間で共有」がグレーアウトして変更できないのはなぜ？",
  "image": "https://screentimehistory.com/assets/icon-512.png",
  "author": {
@@ -57,7 +57,7 @@
  "mainEntity": [
   {
    "@type": "Question",
-   "name": "「デバイス間で共有」をオフにするとデータは消える?",
+   "name": "「デバイス間で共有」をオフにするとデータは消える？",
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "オフにすると共有が止まりますが、各デバイスのレポートは残ります。履歴が削除されるのは「アプリとウェブサイトのアクティビティ」をオフにした場合です。"
@@ -65,18 +65,10 @@
   },
   {
    "@type": "Question",
-   "name": "「デバイス間で共有」自体が見当たらないのはなぜ?",
+   "name": "「デバイス間で共有」自体が見当たらないのはなぜ？",
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "スクリーンタイムと「アプリとウェブサイトのアクティビティ」がオンか確認してください。スイッチはその設定の中にあります。ファミリー共有で管理されている子どものデバイスでは、保護者が管理します。"
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "「デバイス間で共有」には同じApple Accountが必要?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "はい。スクリーンタイムを共有できるのは、同じApple Accountでサインインしているデバイス同士だけです。"
    }
   }
  ]
@@ -152,7 +144,7 @@ nav.crumbs { font-size: small; }
 <main>
 <article>
 <h1>スクリーンタイムの「デバイス間で共有」がグレーアウトする原因と対処法</h1>
-<p><small>更新日 <time datetime="2026-12-12">2026-12-12</time></small></p>
+<p><small>更新日 <time datetime="2026-12-19">2026-12-19</time></small></p>
 <p><b>「デバイス間で共有」がグレーアウトする主な原因は、Apple AccountでiCloudにサインインしていない、コンテンツとプライバシーの制限でアカウントの変更が許可されていない、ファミリー共有で保護者が管理している、学校や職場のプロファイルでデバイスが管理されている、のいずれかです。</b> Appleはこのスイッチの「グレーアウト」について説明していないため、以下は機能の仕組みと利用者の報告に基づく確認方法です。上から順に試してください。多くの場合は最初の2つで解決します。オンにした直後にオフに戻る場合は、後半の項目を参照してください。</p>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
 <h2>1. iCloudにサインインしているか確認する</h2>
@@ -186,7 +178,15 @@ nav.crumbs { font-size: small; }
 <li>iCloudからサインアウトし、サインインし直します。</li>
 <li>最後の手段として、スクリーンタイムをオフにしてからオンにします。<b>アプリとウェブサイトのアクティビティ</b> をオフにすると、そのデバイスにある履歴が削除されます。残したい数値は先に控えてください（<a href="/ja/turn-off-screen-time/">スクリーンタイムをオフにすると消えるもの</a>）。</li>
 </ol>
-<p>共有はオンなのにデバイス間の数値が合わない場合は、スイッチのロックではなく同期の問題です。<a href="/ja/screen-time-not-syncing/">スクリーンタイムが同期されない場合</a> を参照してください。</p>
+<h2>オンなのにデータが届かない場合</h2>
+<p>各デバイスで個別に <b>デバイス間で共有</b> と <b>アプリとウェブサイトのアクティビティ</b> をオンにします。iPhoneだけでオンにしても、Macは自動でオンになりません。iPadを含める場合も同じです。</p>
+<ol>
+<li>両方のデバイスをWi-Fiにつなぎ、ロックを解除してしばらく待ちます。</li>
+<li>Macで <b>スクリーンタイム &gt; アプリとウェブサイトのアクティビティ</b> を開き、<b>デバイス</b> ポップアップメニューにiPhoneがあるか確認します。</li>
+<li>iPhoneはあるのに数字が古いなら、設定を変える前に待ちます。スリープ中やオフラインでは数時間遅れることがあります。低電力モード中の遅れも利用者から報告されていますが、Appleの説明ではありません。</li>
+<li>設定・システム設定の自分の名前の下に、サインイン確認や利用規約への同意の通知がないか確認します。iCloud側の確認が保留だと同期も止まる場合があります。</li>
+</ol>
+<p>子どもが別のApple Accountを使う場合は、デバイス間で共有ではなくファミリー共有を使います。同期されたデータも約4週間で消えるため、共有は長期のバックアップにはなりません。詳しくは <a href="/ja/screen-time-not-syncing/">スクリーンタイムが同期されない場合</a> を参照してください。</p>
 <h2>スイッチの場所</h2>
 <ul>
 <li><b>iOS 27：</b> <b>設定 &gt; スクリーンタイム &gt; スクリーンタイムを管理 &gt; デバイス間で共有</b></li>
@@ -194,12 +194,10 @@ nav.crumbs { font-size: small; }
 <li><b>Mac：</b> <b>システム設定 &gt; スクリーンタイム</b> の <b>デバイス間で共有</b></li>
 </ul>
 <h2>よくある質問</h2>
-<h3>「デバイス間で共有」をオフにするとデータは消える?</h3>
+<h3>「デバイス間で共有」をオフにするとデータは消える？</h3>
 <p>オフにすると共有が止まりますが、各デバイスのレポートは残ります。履歴が削除されるのは「アプリとウェブサイトのアクティビティ」をオフにした場合です。</p>
-<h3>「デバイス間で共有」自体が見当たらないのはなぜ?</h3>
+<h3>「デバイス間で共有」自体が見当たらないのはなぜ？</h3>
 <p>スクリーンタイムと「アプリとウェブサイトのアクティビティ」がオンか確認してください。スイッチはその設定の中にあります。ファミリー共有で管理されている子どものデバイスでは、保護者が管理します。</p>
-<h3>「デバイス間で共有」には同じApple Accountが必要?</h3>
-<p>はい。スクリーンタイムを共有できるのは、同じApple Accountでサインインしているデバイス同士だけです。</p>
 <h2>Screen Time Historyでできること</h2>
 <p>「デバイス間で共有」は、iPhoneの使用状況をMacに届ける仕組みでもあります。<a href="/">Screen Time History</a> はMacのスクリーンタイムを読み取る無料のMacアプリで、共有が正常に動けばiPhoneのデータも保存できます。Appleの約4週間を超えて毎日の記録を保存するため、後でリセットしても保存済みの履歴は失われません。macOS 14以降とフルディスクアクセスが必要で、インストール前の日の記録は復元できません。</p>
 </article>
@@ -252,7 +250,6 @@ nav.crumbs { font-size: small; }
 <ul>
 <li><a href="/ja/share-across-devices-screen-time/">スクリーンタイムの「デバイス間で共有」とは？オフにするとどうなる？</a></li>
 <li><a href="/ja/screen-time-not-syncing/">スクリーンタイムがデバイス間で共有・同期されないときの対処法</a></li>
-<li><a href="/ja/total-screen-time-all-devices/">全デバイスのスクリーンタイムの合計を見る方法：iPhone・iPad・Mac</a></li>
 <li><a href="/ja/content-privacy-restrictions-iphone/">iPhoneの「コンテンツとプライバシーの制限」の設定方法（iOS 27・26）</a></li>
 <li><a href="/ja/screen-time-has-been-restricted/">iPhoneのスクリーンタイムで「制限されています」と出る原因と解除できる人</a></li>
 </ul>

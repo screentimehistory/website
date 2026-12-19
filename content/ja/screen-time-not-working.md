@@ -3,7 +3,7 @@ title: iPhoneのスクリーンタイムが機能しない？原因別の確認�
 description: スクリーンタイムが機能しないときは、レポートが空・更新されないのか、アプリが制限されないのか、デバイス間で同期されないのかを切り分けます。まず再起動とiOSの更新を試し、記録の設定や日時を確認しましょう。症状別の確認先と、履歴が消える対処を行う前の注意点をまとめました。
 question: スクリーンタイムが機能しないのはなぜ？
 updated: 2026-12-02
-related: screen-time-not-showing-apps, screen-time-not-updating, screen-time-not-syncing, screen-time-not-adding-up, ipad-screen-time-not-working, screen-time-not-working-mac
+related: screen-time-not-showing-apps, screen-time-not-updating, screen-time-not-syncing, screen-time-not-adding-up, screen-time-ipad, screen-time-not-working-mac
 schema: howto
 ---
 **「スクリーンタイムが機能しない」には、大きく3つの症状があり、それぞれ対処法が違います。** レポートが空になったり更新されなくなったりする場合、制限してもアプリを使えてしまう場合、別のデバイスの使用状況が届かない場合です。制限に使うのはスクリーンタイムのスケジュールと許容時間で、iOS 26以前では休止時間とアプリ使用時間の制限と呼ばれます。1台のデバイス内の問題なら、まず再起動とiOSの更新を試します。別のデバイスの使用状況が届かない場合は、デバイス本体ではなくiCloudの同期が原因のことが多いです。
@@ -44,7 +44,7 @@ iPhoneの使用状況をMacやiPadで見る場合も、子どものiPhoneの状�
 
 ### 特定のデバイスで機能しない
 
-- iPad：[iPadのスクリーンタイムが機能しない場合](/ipad-screen-time-not-working/)
+- iPad：[iPadのスクリーンタイムが機能しない場合](/screen-time-ipad/)
 - Mac：[Macのスクリーンタイムが機能しない場合](/screen-time-not-working-mac/)
 
 ## それでも直らない場合
@@ -54,7 +54,7 @@ iPhoneの使用状況をMacやiPadで見る場合も、子どものiPhoneの状�
 - **「デバイス間で共有」をオフにして再起動し、再びオンにします。**
 - **Apple Accountからサインアウトして、サインインし直します。** そのデバイスのスクリーンタイムがリセットされることがあります。
 - **すべての設定をリセット** します（**設定 > 一般 > 転送またはiPhoneをリセット > リセット > すべての設定をリセット**）。アプリやファイルは残りますが、Wi-Fiのパスワードなどの設定は初期状態に戻ります。
-- **「アプリとウェブサイトのアクティビティ」をオフにして、再びオンにします。** そのデバイスのスクリーンタイム履歴が消え、制限もオフになります。先にスクリーンショットを撮ってください。[スクリーンタイムがリセットされたのはなぜ？](/screen-time-reset/) で、消える内容を説明しています。
+- **「アプリとウェブサイトのアクティビティ」をオフにして、再びオンにします。** そのデバイスのスクリーンタイム履歴が消え、制限もオフになります。先にスクリーンショットを撮ってください。[スクリーンタイムがリセットされたのはなぜ？](/screen-time-reset-after-ios-update/) で、消える内容を説明しています。
 
 どの方法でも直らなければ、Appleサポートに相談してください。iOSのバージョンと、どの部分が機能しないのかを具体的に伝えましょう。
 

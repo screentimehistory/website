@@ -3,7 +3,7 @@ title: Apple TVにスクリーンタイムはある？tvOSでできる視聴制�
 description: Apple TVにはスクリーンタイムの使用状況レポート、スケジュール、時間制限はありません。tvOS 27で使えるのは、パスコードによる購入や年齢制限、プロフィールごとの許可設定などです。承認と購入のリクエストや、テレビを見る時間を管理する別の方法も紹介します。
 question: Apple TVでスクリーンタイムは使える？
 updated: 2026-12-02
-related: what-is-screen-time, content-privacy-restrictions-iphone, ask-to-buy, netflix-screen-time, youtube-screen-time, total-screen-time-all-devices
+related: how-to-check-screen-time-iphone, content-privacy-restrictions-iphone, ask-to-buy, youtube-screen-time, share-across-devices-screen-time
 faq: true
 ---
 **いいえ。Apple TVにはスクリーンタイムがありません。** tvOSには使用状況レポートも、スクリーンタイムのスケジュールも、許容時間もなく、iPhoneやMacのスクリーンタイムのレポートにApple TVがデバイスとして表示されることもありません。代わりにあるのは **制限** です。4桁のパスコードで購入やレンタル、年齢制限に応じたコンテンツへのアクセスを管理し、Game Centerや設定の変更も制限できます。iOS 27で新しくなった保護者による制限も、tvOSには導入されていません。

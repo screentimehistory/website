@@ -3,7 +3,7 @@ title: Does Apple TV have Screen Time? What tvOS offers instead
 description: Apple TV doesn't have Screen Time reports, schedules or time limits. What tvOS 27 offers instead: Restrictions with a passcode, profiles and Ask to Buy, and how to track TV time.
 question: Does Apple TV have Screen Time?
 updated: 2026-12-02
-related: what-is-screen-time, content-privacy-restrictions-iphone, ask-to-buy, netflix-screen-time, youtube-screen-time, total-screen-time-all-devices
+related: how-to-check-screen-time-iphone, content-privacy-restrictions-iphone, ask-to-buy, youtube-screen-time, share-across-devices-screen-time
 faq: true
 ---
 **No. Apple TV doesn't have Screen Time.** tvOS has no usage report, no Screen Time Schedule and no Time Allowances, and Apple TV doesn't appear as a device in your iPhone or Mac Screen Time report. What it does have is **Restrictions**: a four-digit passcode that limits purchases, rentals and access to content by rating, plus Game Center and settings locks. Apple's new iOS 27 parental controls didn't extend to tvOS.

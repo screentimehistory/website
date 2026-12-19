@@ -3,7 +3,7 @@ title: スクリーンタイムの制限でSafariの履歴が消せないとき�
 description: Safariの履歴消去がグレーアウトする場合、スクリーンタイムのウェブサイト制限が原因のことがあります。ウェブコンテンツを無制限に変更し、履歴を消してから制限を戻しましょう。自分と子どものiPhoneでの手順、管理プロファイルの確認、Safariを消してもスクリーンタイムに記録が残る理由を解説します。
 question: スクリーンタイムの制限でSafariの履歴が消せないときは？
 updated: 2026-12-09
-related: clear-screen-time-ipad, delete-screen-time-history, content-privacy-restrictions-iphone, screen-time-website-history, private-browsing-screen-time, safari-screen-time
+related: screen-time-ipad, delete-screen-time-history, content-privacy-restrictions-iphone, screen-time-website-history, private-browsing-screen-time, safari-screen-time
 schema: howto
 faq: true
 ---

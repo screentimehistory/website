@@ -2,8 +2,8 @@
 title: Why doesn't my Screen Time add up? App times vs. the total
 description: Screen Time's app times rarely add up to the total. Websites are listed next to Safari, two apps can be on screen at once, and some time belongs to no app at all.
 question: Why does my Screen Time not add up?
-updated: 2026-12-06
-related: screen-time-by-app, screen-time-not-showing-apps, average-screen-time, screen-time-not-working
+updated: 2026-12-19
+related: screen-time-by-app, screen-time-not-showing-apps, average-screen-time, screen-time-not-updating
 faq: true
 ---
 **The app list and the total measure slightly different things, so they almost never match exactly.** The total is how long the screen was in use. The app list adds up how long each app was on screen. Several things push the two apart: websites are listed as separate rows next to the browser they ran in, two apps can be on screen at the same time, and time on the Home Screen, Lock Screen or system screens doesn't belong to any app. If you are comparing a single device with a total for all devices, the gap can be hours.
@@ -53,6 +53,14 @@ In **Day** view, tap the app or website responsible in **Most Used**, then check
 - **Background audio is an exception to check.** Music or podcasts with the screen locked generally aren't counted, according to community reports. Some people still see background audio, CarPlay or location-using apps counted. Apple doesn't document the exact boundaries.
 - **Usage landed on the wrong day.** Travel or a manually changed clock can shift usage into a neighboring day. Turn on **Settings > General > Date & Time > Set Automatically**.
 
+## Check accuracy, then the reason for a high total
+
+Cross-check the suspicious hours in **Settings > Battery**. Little activity there can point to a Screen Time counting error, though the reports measure different things; see [Battery vs Screen Time](/battery-usage-vs-screen-time/).
+
+A Mac can also add hours while locked or asleep with apps open, according to user reports. See [high Mac Screen Time](/mac-screen-time-too-high/). Phone and FaceTime calls are sometimes undercounted or absent, so a low app number isn't proof of little use.
+
+If the hourly bars look plausible, check whether one app dominates or many short pickups add up. Kids using your phone, reading, video calls and navigation can all explain extra time. Aim the change at the cause: an [app allowance](/app-limits-iphone/) for one app, fewer notifications for frequent checks, or a shorter Auto-Lock for a screen left on. Compare your own weeks rather than a survey average.
+
 ## When it's a real bug
 
 Sometimes one row grows without stopping, often a system item such as Settings or "Other", and the total grows with it, even overnight or after an update. Apple Community has many threads like this ([example](https://discussions.apple.com/thread/256311937)). Restart the device and update iOS or macOS. If it keeps happening, a community-suggested last resort is turning **App & Website Activity** off and on, but this deletes the history on that device.
@@ -60,20 +68,10 @@ Sometimes one row grows without stopping, often a system item such as Settings o
 ## Common questions
 
 ### Do category totals add up to the total?
-
 Not always. An app sits in one category, but websites and system time are handled differently, so the categories don't have to sum to the device total.
 
 ### Why does my weekly average not match the days I see?
-
 The daily average is the week's total divided by the days of that week counted so far. A week with a very heavy day or a missing day will look off compared with "normal" days. See [average Screen Time](/average-screen-time/).
-
-### Why are my pickups high when my total is low?
-
-A pickup counts when you pick up the phone and use it, even briefly. Just glancing at the time on the Lock Screen often doesn't count. Many short checks can mean high pickups with little total time. See [iPhone pickups](/iphone-pickups/).
-
-### Which number should I trust?
-
-Use the device total for "how long was I on my phone" and the app list for "where did it go". Just don't expect them to sum exactly.
 
 ## Where Screen Time History helps
 

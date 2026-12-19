@@ -3,7 +3,7 @@ title: How to see your child's Screen Time history
 description: Parents can see a child's Screen Time on their own iPhone, iPad or Mac through Family Sharing. Where to find it, how far back it goes, and why it may be empty.
 question: How do I see my child's Screen Time history?
 updated: 2026-12-02
-related: see-screen-time-from-months-ago, ipad-screen-time-history, screen-time-not-syncing, screen-time-limits-vs-tracking, see-last-week-screen-time, keep-screen-time-history-forever
+related: see-screen-time-from-months-ago, screen-time-ipad, screen-time-not-syncing, screen-time-history-vs-apple-screen-time, see-last-week-screen-time, keep-screen-time-history-forever
 faq: true
 ---
 **If your child is in your Family Sharing group, you can see their Screen Time on your own device.** On your iPhone, open their settings from the Family section, tap Screen Time and open the activity report. You'll see the same report your child sees on their device: today, this week, and roughly the previous few weeks. Anything older than about four weeks has already been deleted by Apple and isn't available to parents either.
@@ -71,7 +71,7 @@ Screen Time shows websites visited and time spent on them, not a full page-by-pa
 
 ### Is a report the same as a limit?
 
-No. The report only shows usage; limits are set separately. [Screen Time limits vs tracking](/screen-time-limits-vs-tracking/) explains the difference.
+No. The report only shows usage; limits are set separately. [Screen Time limits vs tracking](/screen-time-history-vs-apple-screen-time/) explains the difference.
 
 ## Where Screen Time History helps
 

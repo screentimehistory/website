@@ -2,8 +2,8 @@
 title: How to see last week's Screen Time on iPhone and Mac
 description: Open the Week view in Screen Time and swipe back one week (iPhone) or choose Last Week in the date menu (Mac). You get last week's total, daily average and top apps.
 question: How do I see last week's Screen Time?
-updated: 2026-12-02
-related: screen-time-weekly-report-notification, see-screen-time-yesterday, see-screen-time-specific-day, average-screen-time, see-screen-time-from-months-ago
+updated: 2026-12-19
+related: screen-time-weekly-report-notification, see-screen-time-from-months-ago, average-screen-time
 schema: howto
 ---
 **Switch Screen Time to the Week view and go back one week.** On iPhone, open **Settings** > **Screen Time** > **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**), tap **Week**, then swipe right on the chart. On Mac, open **System Settings** > **Screen Time** > **App & Website Activity** and choose **Last Week** from the date pop-up menu. You'll see last week's total, its daily average, and the apps and categories that used the most time.
@@ -28,6 +28,14 @@ Tap a single bar to see one day of last week. Tap an app in **Most Used** to see
 
 Apple describes these controls in [View App & Website Activity on Mac](https://support.apple.com/guide/mac-help/view-app-website-activity-settings-screen-mchle37ec855/mac).
 
+## See yesterday instead
+
+On iPhone or iPad, open the same report, tap **Day**, then swipe right once or tap the back arrow. The header changes from **Today** to **Yesterday**. Or tap yesterday's bar in **Week**. The chart now shows hours; tap an app in **Most Used** to see its hourly bars.
+
+On Mac, start at **Today** and click the left date arrow once. Click **Today** to return, and keep the same **Device** selection when comparing.
+
+Midnight resets today's counter, not yesterday's history. Use after midnight belongs to the new day, and travel across time zones can make a day look unusually long or short. The widget only shows today; tap it to open the report and step back.
+
 ## From the weekly report notification
 
 If Screen Time notifications are on, your iPhone sends a weekly report notification at the start of each week, which summarizes the week that just ended. Tapping it opens the same Week view. Missed or swiped it away? Nothing is lost; the steps above show the same data. More: [weekly Screen Time report](/screen-time-weekly-report-notification/).
@@ -47,16 +55,6 @@ You can keep swiping (or using the left arrow on Mac) to see earlier weeks, but 
 - **No bars at all:** Screen Time may have been off for part of the week, or the device was reset or replaced. See [Screen Time history disappeared](/keep-screen-time-history-forever/).
 - **Last week is missing on the Mac but present on the iPhone:** iPhone data reaches the Mac through iCloud and can lag; see [Share Across Devices not working](/screen-time-not-syncing/).
 - **Numbers seem too high:** a screen left on, video, or navigation all count. See [why Screen Time can be wrong](/screen-time-not-adding-up/).
-
-## Common questions
-
-### Can I compare last week with this week?
-
-Yes, roughly. The Week view shows a percent change versus the previous week next to the daily average. For a day-by-day comparison, flip between the two weeks and compare the bars.
-
-### Can I see last week's Screen Time for one app only?
-
-Yes. In the Week view for last week, tap the app under **Most Used** (iPhone), or choose it from the **Show Apps** list (Mac).
 
 ## Where Screen Time History helps
 

@@ -3,7 +3,7 @@ title: "The hourglass in Screen Time: what the icon means on iPhone"
 description: An hourglass next to an app means its Screen Time limit has run out; on a contact it means Communication Limits apply. What each hourglass means and how to remove it.
 question: What does the hourglass mean on iPhone Screen Time?
 updated: 2026-12-11
-related: app-limits-iphone, change-app-time-limit-iphone, screen-time-has-been-restricted, communication-limits, screen-time-downtime, screen-time-not-blocking-apps
+related: app-limits-iphone, screen-time-has-been-restricted, communication-limits, screen-time-downtime
 faq: true
 ---
 **The hourglass is Screen Time's symbol. When it appears next to an app name on your Home Screen, and the app icon is dimmed, that app's time limit has run out for today (a Time Allowance on iOS 27, an App Limit on iOS 26 and earlier) or the app is blocked by Screen Time Schedule (Downtime).** On a contact, the hourglass means Communication Limits are blocking calls or messages with that person. The Screen Time icon itself, in Settings and on Mac, is a purple tile with a white hourglass.
@@ -28,17 +28,17 @@ A third-party guide describes the same behaviour: when a limit is reached the ap
 4. Raise the time, turn the limit off, or tap **Delete Limit**.
 5. If no limit is listed, check **Screen Time Schedule** (Downtime on iOS 26 and earlier). During the schedule, every app that isn't always allowed gets the hourglass.
 
-If a Screen Time passcode is set, you'll need it. Step-by-step changes: [change an app time limit](/change-app-time-limit-iphone/).
+If a Screen Time passcode is set, you'll need it. Step-by-step changes: [change an app time limit](/app-limits-iphone/).
 
 ## Hourglass on every app at once
 
 If all your apps show the hourglass together, it's almost always one of these:
 
 - **Screen Time Schedule (Downtime) has started.** Apps return when it ends.
-- **A limit on All Apps & Categories** has run out. See [limit total screen time](/limit-total-screen-time-iphone/).
+- **A limit on All Apps & Categories** has run out. See [limit total screen time](/app-limits-iphone/).
 - **A glitch after a restart or update.** One Apple Community user saw hourglasses on every app after rebooting; the suggested first check was the list of active limits under App Limits ([Apple Community](https://discussions.apple.com/thread/255949302)). If none is active, restart again and install the latest update.
 
-If the hourglass shows but the app still opens, see [Screen Time not blocking apps](/screen-time-not-blocking-apps/). If you see "Screen Time has been restricted" instead, see [that message explained](/screen-time-has-been-restricted/).
+If the hourglass shows but the app still opens, see [Screen Time not blocking apps](/app-limits-iphone/). If you see "Screen Time has been restricted" instead, see [that message explained](/screen-time-has-been-restricted/).
 
 ## Common questions
 

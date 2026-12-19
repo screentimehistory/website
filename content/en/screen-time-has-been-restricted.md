@@ -3,7 +3,7 @@ title: "\"Screen Time has been restricted\": what it means and who can change it
 description: Seeing "restricted" on an iPhone means a Screen Time limit or Content & Privacy Restriction is on. How to tell who set it and how the owner or parent changes it in iOS 27.
 question: What does "Screen Time has been restricted" mean on iPhone?
 updated: 2026-12-02
-related: screen-time-passcode, content-privacy-restrictions-iphone, screen-time-family-sharing, forgot-screen-time-passcode, app-limits-iphone, screen-time-not-blocking-apps
+related: screen-time-passcode, content-privacy-restrictions-iphone, screen-time-family-sharing, forgot-screen-time-passcode, app-limits-iphone
 faq: true
 ---
 **It means a Screen Time setting is limiting what you can do on this device: a time limit has run out, a Screen Time Schedule is active, or a Content & Privacy Restriction blocks an app, a feature or a setting.** It was set either by you (or someone with your phone) on this device, by another of your devices through Share Across Devices, or by a parent or guardian through Family Sharing. Only the person who holds the Screen Time passcode, or the parent, can lift it, and they do it in Settings > Screen Time or Settings > Family.
@@ -51,7 +51,7 @@ To give extra time for one occasion, approve the child's **Ask For More Time** r
 
 - **Recently set up or updated the iPhone:** some restrictions come from a setup step or from a device that was restored from a backup with Screen Time settings. Check each section above.
 - **Work or school iPhone:** a management profile (Settings > General > VPN & Device Management) can restrict apps and settings outside Screen Time. Only that organisation can change those.
-- **Limits look wrong after an update:** users on Apple Community have reported limits showing as used up or applying with no limit set after iOS updates. Restart the device, update to the latest iOS, and check [Screen Time not working](/screen-time-not-working/).
+- **Limits look wrong after an update:** users on Apple Community have reported limits showing as used up or applying with no limit set after iOS updates. Restart the device, update to the latest iOS, and check [Screen Time not working](/screen-time-not-updating/).
 
 ## Common questions
 

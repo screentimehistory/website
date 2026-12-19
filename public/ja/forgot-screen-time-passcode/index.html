@@ -28,7 +28,7 @@
  "description": "スクリーンタイムパスコードを忘れた場合は、設定時に使ったApple Accountでリセットできます。iPhone・iPad・MacでのApple公式の手順、保護者が子どものパスコードを変更する方法、復旧できないときの確認点を紹介します。パスコード変更とデバイス消去では履歴への影響も異なります。",
  "inLanguage": "ja",
  "url": "https://screentimehistory.com/ja/forgot-screen-time-passcode/",
- "dateModified": "2026-12-02",
+ "dateModified": "2026-12-19",
  "step": [
   {
    "@type": "HowToStep",
@@ -128,7 +128,7 @@ nav.crumbs { font-size: small; }
 <main>
 <article>
 <h1>スクリーンタイムパスコードを忘れたら？Apple Accountでリセットする方法</h1>
-<p><small>更新日 <time datetime="2026-12-02">2026-12-02</time></small></p>
+<p><small>更新日 <time datetime="2026-12-19">2026-12-19</time></small></p>
 <p><b>自分で設定したスクリーンタイムパスコードなら、「設定 &gt; スクリーンタイム &gt; パスコードと管理 &gt; スクリーンタイムパスコードを変更」から、設定時に使ったApple Accountのメールアドレスとパスワードでサインインしてリセットします</b>（iOS 26以前は「スクリーンタイム」内の「スクリーンタイムパスコードを変更」）。ファミリー共有の子どものデバイスでは、保護者や管理者が自分のデバイスから変更します。この記事で扱うのは、パスコードを設定した本人向けのApple公式のリセット方法だけです。保護者のパスコードを回避する方法ではありません。</p>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
 <h2>iPhone・iPadでリセットする（iOS 27／iPadOS 27）</h2>
@@ -160,13 +160,19 @@ nav.crumbs { font-size: small; }
 </ol>
 <p>子どもの名前がない場合は、それぞれ自分のApple Accountでサインインしているか、子どもがファミリー共有グループに入っているかを確認してください。保護者が子どものパスコードを忘れた場合について、Appleの記事にはApple Accountによる復旧以外の別手順はありません。うまくいかなければAppleサポートに相談してください。</p>
 <p>子ども本人の場合、変更できるのはパスコードを設定した保護者だけです。保護者に頼んでください。</p>
+<h2>「パスコードをお忘れですか」がない場合</h2>
+<p>iOS 27では独立したボタンがなく、上の <b>パスコードと管理</b> から進みます。iOS 26以前では <b>スクリーンタイムパスコードを変更</b> を開き、古いコードを求める画面を確認してください。iOS 13.4より前にはApple Accountでの復旧がないため、可能なら更新します。</p>
+<p><b>スクリーンタイム設定をロック</b> と表示されるなら、パスコードは未設定です。学校や職場の管理が疑われる場合は <b>設定 &gt; 一般 &gt; VPNとデバイス管理</b> を確認し、組織のIT担当者に相談します。</p>
 <h2>リセットできない場合</h2>
 <ul>
 <li><b>Apple Accountが違う。</b> Appleによると、リセットに使えるのは最初にパスコードを設定したときのApple Accountだけです。デバイスにサインイン中のアカウントとは限らず、家族の場合は保護者、パートナー、子どものアカウントの可能性もあります。</li>
 <li><b>復旧の選択肢がない。</b> スクリーンタイムパスコードの復旧は、設定時に省略できる機能です。省略していた場合は、Apple Accountでの復旧が表示されないことがあります。大がかりな操作をする前に、<a href="https://support.apple.com/contact" rel="nofollow noopener">Appleサポート</a> へ相談してください。</li>
 <li><b>消去は最終手段。</b> デバイスを消去して新しいデバイスとして設定すると、パスコードとともに、スクリーンタイムの履歴を含むすべてのデータが消えます。先にバックアップを取り、自分が所有するデバイスでのみ行ってください。</li>
-<li><b>何度も間違えた。</b> 入力を繰り返し間違えると待機時間が発生するという報告があります。推測で入力し続けず、Apple Accountでのリセットを使ってください。</li>
 </ul>
+<h2>何度も間違えて待ち時間が出た場合</h2>
+<p>推測で入力し続けず、Apple Accountでリセットします。ユーザー報告では、入力を間違えると待ち時間が延び、10回間違えた場合も約1時間待つとされています。ただしAppleはスクリーンタイム専用の回数表を公開していません。</p>
+<p>「10回失敗するとデータを消去」は、iPhoneをロック解除する別のパスコードの設定です。<a href="https://support.apple.com/guide/security/sec20230a10d/web" rel="nofollow noopener">Appleのセキュリティガイド</a> にあるデバイス用の遅延表を、スクリーンタイムの表として使わないでください。</p>
+<p>保護者は <b>設定 &gt; ファミリー &gt;</b> 子どもの名前 <b>&gt; パスコードと管理 &gt; 最後に使用</b> で、正しく使われた日時を確認できます（<a href="https://support.apple.com/guide/child-safety/ty3v2rlzjie5/web" rel="nofollow noopener">Apple</a>）。iOS 27では子どもがコードを使うと保護者に通知されます（<a href="https://support.apple.com/126533" rel="nofollow noopener">Apple</a>）。失敗した入力についてはAppleは説明していません。</p>
 <h2>次に忘れたときに困らないために</h2>
 <ul>
 <li>スクリーンタイムパスコードを作るときは、<b>スクリーンタイムパスコードの復旧</b> を省略しないでください。</li>
@@ -174,11 +180,9 @@ nav.crumbs { font-size: small; }
 <li>自分用の制限を簡単に解除できないようにしたいなら、友人にパスコードを決めてもらう方法もあります。ただし、復旧用のアカウントは自分のものにしてください。<a href="/ja/app-limits-iphone/">iPhoneのアプリ使用時間の制限</a> を参照してください。</li>
 </ul>
 <h2>よくある質問</h2>
-<h3>パスコードをリセットするとスクリーンタイムの履歴は消える?</h3>
-<p>いいえ。パスコードを変えても使用状況のデータは消えません。「アプリとウェブサイトのアクティビティ」をオフにすると消えます。<a href="/ja/screen-time-reset/">スクリーンタイムがリセットされる理由</a> を参照してください。</p>
-<h3>スクリーンタイムパスコードはiPhoneのパスコードと同じ?</h3>
+<h3>スクリーンタイムパスコードはiPhoneのパスコードと同じ？</h3>
 <p>いいえ。スクリーンタイムの設定を守る別の4桁のコードです。デバイスのパスコードとは違うものを選ぶとよいでしょう。</p>
-<h3>Appleに元のパスコードを教えてもらえる?</h3>
+<h3>Appleに元のパスコードを教えてもらえる？</h3>
 <p>いいえ。Appleの手順でできるのは新しいパスコードの設定で、元のコードを確認することはできません。</p>
 <h2>Screen Time Historyで補えること</h2>
 <p>パスコードのリセットでは履歴は消えませんが、デバイスを消去すると消えます。<a href="/">Screen Time History</a> は、インストールした日から毎日のスクリーンタイムを保存するMacアプリです。「デバイス間で共有」がオンならiPhoneも含まれ、自分のiCloudにバックアップされるため、後からデバイスを消去しても、保存済みの日の記録は残ります。</p>
@@ -232,7 +236,7 @@ nav.crumbs { font-size: small; }
 <ul>
 <li><a href="/ja/app-limits-iphone/">iPhoneでアプリの使用時間を制限する方法（iOS 27の許容時間・iOS 26以前）</a></li>
 <li><a href="/ja/screen-time-ipad/">iPadのスクリーンタイム設定方法｜自分用・子ども用の始め方</a></li>
-<li><a href="/ja/screen-time-reset/">スクリーンタイムがリセットされた原因は？リセットする方法も解説</a></li>
+<li><a href="/ja/screen-time-reset-after-ios-update/">iOSアップデート後にスクリーンタイムがリセットされたときの対処法</a></li>
 <li><a href="/ja/see-child-screen-time-history/">子どものスクリーンタイム履歴を見る方法｜iPhone・iPad・Mac</a></li>
 <li><a href="/ja/screen-time-privacy-who-can-see/">スクリーンタイムは誰に見られる？家族共有とプライバシーの仕組み</a></li>
 </ul>

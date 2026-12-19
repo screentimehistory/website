@@ -3,7 +3,7 @@ title: スクリーンタイムのcom.apple.finderとは？iPhoneにも表示さ
 description: スクリーンタイムのFinderやcom.apple.finderは、Macのファイル管理アプリです。iPhoneに表示されるのは、デバイス間で共有によってMacの使用状況が含まれているためと考えられます。iPhoneだけの表示に切り替える方法、Macで長時間になる理由、異常に多いときの確認点を紹介します。
 question: スクリーンタイムに表示されるcom.apple.finderとは？
 updated: 2026-12-11
-related: iphone-vs-mac-screen-time, share-across-devices-screen-time, mac-screen-time-too-high, total-screen-time-all-devices, mac-screen-time-by-app, screen-time-not-adding-up
+related: share-across-devices-screen-time, screen-time-not-adding-up
 faq: true
 ---
 **com.apple.finderは、Macのファイル管理やデスクトップを担当するFinderです。iPhoneのスクリーンタイムに表示されるなら、その時間はほぼ確実にMacから来たものです。「デバイス間で共有」がオンだと、同じApple Accountでサインインした各デバイスの使用状況が合算され、Macアプリが通常の名前ではなくバンドル名（com.apple.finder）で表示されることがあります。** iPhone上で動いているものではありません。Macでは、デスクトップを見ているだけの場合も含め、Finderがアクティブなアプリになっている間は時間が加算されます。

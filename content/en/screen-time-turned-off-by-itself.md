@@ -3,7 +3,7 @@ title: Screen Time turned off by itself? Why it happens and how to stop it
 description: Screen Time can switch itself off after an iOS update, an Apple Account sign-out or a Family Sharing change. How to turn it back on and keep it on.
 question: Why does my Screen Time keep turning off?
 updated: 2026-12-09
-related: how-to-check-screen-time-iphone, screen-time-reset-after-ios-update, screen-time-not-working, screen-time-not-showing-apps, screen-time-passcode, screen-time-not-syncing
+related: how-to-check-screen-time-iphone, screen-time-reset-after-ios-update, screen-time-not-updating, screen-time-not-showing-apps, screen-time-passcode, screen-time-not-syncing
 faq: true
 ---
 **Screen Time usually switches itself off after a software update, after you sign out of or change your Apple Account, or when Family Sharing or device-management settings change.** Apple doesn't document any of these as causes, but Apple Community has many reports of App & Website Activity or limits being off after an update. Turn it back on in **Settings > Screen Time**, install the latest update, and set a Screen Time passcode if you want the settings locked. Any usage from while it was off isn't recorded and can't be recovered.

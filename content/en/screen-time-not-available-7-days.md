@@ -3,7 +3,7 @@ title: "Screen Time has not been available for 7 days": what it means
 description: The parent's device hasn't received any Screen Time data from the child's iPhone for a week. Check that it's online, signed in to iCloud and updated, then reconnect it.
 question: Why does it say Screen Time has not been available for 7 days?
 updated: 2026-12-02
-related: screen-time-not-syncing, screen-time-not-updating, screen-time-not-working, ipad-screen-time-not-working
+related: screen-time-not-syncing, screen-time-not-updating, screen-time-ipad
 schema: howto
 ---
 **The message means the device you're viewing from hasn't received Screen Time data from the other device for about a week.** It appears most often on a parent's iPhone, for a child's device in Family Sharing. Apple's own wording asks you to make sure the other device is connected to the internet and signed in to iCloud with its Apple Account. Usually the child's device is fine and still records usage locally, but the data isn't reaching iCloud. In some cases the sync has broken after a device change or an update.

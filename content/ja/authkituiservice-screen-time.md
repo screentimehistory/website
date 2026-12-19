@@ -3,7 +3,7 @@ title: スクリーンタイムのAuthKitUIServiceとは？何時間も表示さ
 description: AuthKitUIServiceは、Apple Accountへのサインイン画面を表示するiPhoneのシステムプロセスです。自分で入れたアプリではなく、表示されるだけで不正ログインを意味するものでもありません。スクリーンタイムで何時間も記録される原因や、iOSの更新・再起動などの対処法を解説します。
 question: iPhoneのスクリーンタイムに出るAuthKitUIServiceとは？
 updated: 2026-12-11
-related: user-authentication-screen-time, screen-time-24-hours, is-screen-time-accurate, why-is-my-screen-time-so-high, screen-time-not-adding-up, imasdk-googleapis-screen-time
+related: user-authentication-screen-time, screen-time-by-hour, screen-time-not-adding-up, imasdk-googleapis-screen-time
 faq: true
 ---
 **AuthKitUIServiceはiOSの一部で、誰かがインストールしたアプリではありません。名前が示すのはAppleのサインインの仕組みで、Apple Accountのパスワード入力や確認などの画面を表示します。** スクリーンタイムに出る理由をAppleは説明していませんが、iOS 18以降、数分から数時間の使用時間が表示されるという報告が多数あります（[Apple Community](https://discussions.apple.com/thread/255827083)）。数分なら正常です。何時間も表示される場合は、スクリーンタイムが別の使用時間を誤って計上していることが多く、通常はiOSの更新や再起動で対処します。
@@ -44,7 +44,7 @@ Appleが一覧を公開しているわけではありません。この表は、
 4. **ほかのアプリの時間と比べます。** AuthKitUIServiceと同じ時間のアプリがあれば、本来はそのアプリの使用時間である可能性があります。
 5. **更新後も何時間も表示される場合は、** **デバイス間で共有** を一度オフにしてからオンにすると改善したという報告があります。ただし、全員に効果が続いたわけではありません。
 
-この項目だけを非表示にしたり削除したりすることはできません。スクリーンタイムにはアプリ単位の削除機能がありません。[特定のアプリだけスクリーンタイムから削除できるか](/delete-screen-time-one-app/) を参照してください。
+この項目だけを非表示にしたり削除したりすることはできません。スクリーンタイムにはアプリ単位の削除機能がありません。[特定のアプリだけスクリーンタイムから削除できるか](/does-screen-time-show-deleted-apps/) を参照してください。
 
 ## ウイルスや他人のログインではないのか
 

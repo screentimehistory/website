@@ -2,9 +2,8 @@
 title: How to export Screen Time data from your iPhone
 description: iPhone has no Screen Time export. You can screenshot or log the report by hand, or sync it to a Mac with Share Across Devices and save the data from there.
 question: How do I export Screen Time data from my iPhone?
-updated: 2026-12-01
-related: export-screen-time-data-mac, screen-time-csv-export, screen-time-not-syncing, keep-screen-time-history-forever, knowledgec-db-screen-time
-faq: true
+updated: 2026-12-19
+related: export-screen-time-data-mac, screen-time-not-syncing, keep-screen-time-history-forever, knowledgec-db-screen-time
 ---
 **There is no export option on iPhone.** Apple's Screen Time on iOS has no export, share or download button, and apps can't read its raw data on the phone. You have two practical routes: copy the report by hand (screenshots or a log), or turn on **Share Across Devices** so the iPhone's usage syncs to a Mac, and get the data out on the Mac. Either way you only get the last four weeks or so, because that's all Apple keeps.
 
@@ -19,6 +18,16 @@ faq: true
 
 This works on any iPhone, needs no computer, and you can share the screenshots straight from Photos. It's slow if you want per-app detail for many days.
 
+## Capture a readable screenshot
+
+On a Face ID iPhone, press the side button and volume up together. With a Home button, press side/top and Home together ([Apple](https://support.apple.com/102616)). Choose your iPhone in **Devices** first if you don't want combined totals. Tap a day's bar for that day.
+
+Tap the screenshot thumbnail to crop or mark it up. Settings usually doesn't offer **Full Page**, so scroll for extra captures. For dark screenshots, use **Settings > Display & Brightness > Dark**, or hold Control Center's brightness slider and tap **Dark Mode**.
+
+Before sharing, cover private app names, websites, notification counts and device names. A screenshot can be edited, so it is weak proof of usage; a live Settings view or short scrolling recording is harder to fake. See [who can see Screen Time](/screen-time-privacy-who-can-see/).
+
+On Mac, select the device and period in **System Settings > Screen Time > App & Website Activity**, then press **Shift-Command-4**, **Space**, and click the window. **Shift-Command-5** offers a timer; **System Settings > Appearance > Dark** changes its appearance.
+
 ## Route 2: sync to a Mac and export there
 
 If you have a Mac signed in to the same Apple Account, your iPhone's Screen Time can appear on it:
@@ -27,7 +36,7 @@ If you have a Mac signed in to the same Apple Account, your iPhone's Screen Time
 2. On the Mac, open **Apple menu > System Settings > Screen Time** and turn on **Share Across Devices** in the lower part of the pane.
 3. Give it some time to sync, then on the Mac open **App & Website Activity** and pick your iPhone from the **Device** pop-up menu.
 
-Once the iPhone's data is on the Mac, you have more options: read it from the system database with `sqlite3`, or use a Mac app that reads Screen Time data. See [export Screen Time data on Mac](/export-screen-time-data-mac/) and the step-by-step [Screen Time CSV export](/screen-time-csv-export/).
+Once the iPhone's data is on the Mac, you have more options: read it from the system database with `sqlite3`, or use a Mac app that reads Screen Time data. See [export Screen Time data on Mac](/export-screen-time-data-mac/) with its CSV query.
 
 If the iPhone never shows up in the Devices menu, see [Share Across Devices not working](/screen-time-not-syncing/).
 
@@ -37,18 +46,6 @@ If the iPhone never shows up in the Devices menu, see [Share Across Devices not 
 - **Apps from the App Store.** Apple's Screen Time APIs let apps set limits and show some usage inside their own screens, but they don't hand raw usage history to the app for export.
 
 ## Common questions
-
-### Can I export Screen Time to a CSV file from iPhone?
-
-No. There's no CSV or any other file export in iOS Screen Time. The closest you can get on the phone is typing the numbers into a spreadsheet from screenshots.
-
-### How far back can I export?
-
-Only as far back as Screen Time still shows, which is about four weeks. Older days are deleted and no method can export them.
-
-### Do I need a Mac?
-
-Only for route 2. Screenshots and a manual log work on the iPhone alone.
 
 ### Will my child's iPhone data sync to my Mac?
 

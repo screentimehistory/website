@@ -3,7 +3,7 @@ title: Screen Time not showing apps? Why apps are missing and how to fix it
 description: When Screen Time shows a total but no apps, or leaves some apps out, the list is usually cut off, filtered to another device or stuck. How to find the missing apps.
 question: Why is my Screen Time not showing apps?
 updated: 2026-12-06
-related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
+related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating
 schema: howto
 ---
 **Most of the time the apps are there but hidden by how the list is shown.** Screen Time lists only the top apps until you tap **Show More**, can be filtered to a single device, and groups some time under websites or system items instead of an app name. If the report shows a total but the app list is completely empty, reporting is usually stuck, and a restart and software update fix it. If the whole report is blank, check that **App & Website Activity** is on in **Settings > Screen Time**, then restart the device.
@@ -54,7 +54,7 @@ This is a reporting glitch reported in Apple's forums, often after an update. Tr
 2. **Update** via **Settings > General > Software Update** (Mac: **System Settings > General > Software Update**).
 3. **Check that App & Website Activity is on** in **Settings > Screen Time**.
 4. **Turn Share Across Devices off and on** if the missing apps are from another device.
-5. As a last resort, **turn App & Website Activity off and on**. That deletes the device's Screen Time history and limits, so save screenshots first; see [Why did my Screen Time reset?](/screen-time-reset/) before doing it.
+5. As a last resort, **turn App & Website Activity off and on**. That deletes the device's Screen Time history and limits, so save screenshots first; see [Why did my Screen Time reset?](/screen-time-reset-after-ios-update/) before doing it.
 
 For a permanently blank report, other community suggestions include signing out of and back into the Apple Account, then **Settings > General > Transfer or Reset iPhone > Reset > Reset All Settings** as a final step. This resets settings, not your data. If the report stays empty, contact Apple Support.
 

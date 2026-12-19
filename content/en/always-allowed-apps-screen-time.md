@@ -3,7 +3,7 @@ title: "Exclude an app from Screen Time: Always Allowed explained"
 description: You can exempt an app from Screen Time limits and schedules by adding it to Always Allowed, but you can't stop Screen Time counting or showing it. How to add or remove Always Allowed apps on iPhone and Mac, and what it does and doesn't hide.
 question: How do I exclude an app from Screen Time?
 updated: 2026-12-03
-related: delete-screen-time-one-app, app-limits-iphone, limit-total-screen-time-iphone, screen-time-downtime, screen-time-not-blocking-apps, change-screen-time-settings-mac
+related: does-screen-time-show-deleted-apps, app-limits-iphone, screen-time-downtime, screen-time-on-mac
 schema: howto
 ---
 **To exclude an app from Screen Time limits, add it to Always Allowed: Settings > Screen Time > Always Allowed, then tap Add Apps (on iOS 26 and earlier, tap the add button next to the app under Choose Apps).** An Always Allowed app keeps working during your Screen Time Schedule and isn't blocked by Time Allowances (on iOS 26 and earlier: Downtime and App Limits). What Always Allowed can't do is hide the app: its time is still recorded and shown in your Screen Time report. There's no setting to stop Screen Time tracking a single app.
@@ -14,7 +14,7 @@ schema: howto
 |---|---|---|
 | Keep an app usable when limits or the schedule kick in | Yes | Always Allowed (below) |
 | Stop an app's time counting toward your total | No | Every app's time is counted, Always Allowed or not |
-| Remove an app from the report or history | No | Only a full reset deletes history; see [delete Screen Time for one app](/delete-screen-time-one-app/) |
+| Remove an app from the report or history | No | Only a full reset deletes history; see [delete Screen Time for one app](/does-screen-time-show-deleted-apps/) |
 | Hide an app from a parent's view of a child's report | No | Not possible, and not something we'd help with |
 
 ## Add or remove Always Allowed apps on iOS 27
@@ -37,7 +37,7 @@ From Apple's [iOS 26 guide](https://support.apple.com/guide/iphone/iphb0c7313c9/
 
 ## On a Mac
 
-Open **Apple menu > System Settings > Screen Time**, click **Always Allowed**, and turn apps on or off. These apps stay usable during your Screen Time Schedule and aren't blocked by limits. More Mac settings: [change Screen Time settings on Mac](/change-screen-time-settings-mac/).
+Open **Apple menu > System Settings > Screen Time**, click **Always Allowed**, and turn apps on or off. These apps stay usable during your Screen Time Schedule and aren't blocked by limits. More Mac settings: [change Screen Time settings on Mac](/screen-time-on-mac/).
 
 Apps installed only on your Mac appear only in the Mac's list, so check it separately even if you use Share Across Devices.
 
@@ -56,7 +56,7 @@ Good candidates:
 
 Keep out:
 
-- **Any app you set a limit for.** Always Allowed overrides it, so the limit never fires. This is a common reason [limits don't block apps](/screen-time-not-blocking-apps/).
+- **Any app you set a limit for.** Always Allowed overrides it, so the limit never fires. This is a common reason [limits don't block apps](/app-limits-iphone/).
 - **Browsers**, if you're trying to limit social media or video. The same sites are a tab away.
 - **Messaging apps with feeds or short videos**, if those are where your time goes.
 

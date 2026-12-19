@@ -1,9 +1,9 @@
 ---
-title: How to add the Screen Time widget on iPhone
-description: Touch and hold the Home Screen, tap Edit > Add Widget, search for Screen Time and pick a size. The widget shows today's total and top apps; tap it for the full report.
+title: How to add the Screen Time widget on iPhone and Mac
+description: Add Screen Time through Edit > Add Widget on iPhone or Edit Widgets on Mac. See today's total and top apps, use the Mac desktop widget, and fix missing data.
 question: How do I add a Screen Time widget to my iPhone?
-updated: 2026-12-02
-related: average-screen-time, screen-time-by-app, screen-time-not-updating, screen-time-not-showing-apps, see-screen-time-yesterday
+updated: 2026-12-19
+related: average-screen-time, screen-time-by-app, screen-time-not-updating, screen-time-not-showing-apps, see-last-week-screen-time
 schema: howto
 ---
 **Screen Time has its own Home Screen widget, and you add it like any other widget.** Touch and hold an empty spot on the Home Screen, tap **Edit** > **Add Widget**, search for **Screen Time**, choose a size and tap **Add Widget**. It shows how much you've used your iPhone today and which apps or categories took the most time, and tapping it opens the full Screen Time report in Settings.
@@ -28,7 +28,7 @@ Apple keeps the widget simple, and a larger widget shows more of the same summar
 - **Medium**: today's total plus your most-used apps.
 - **Large**: today's total, a bar chart of the day, and more top apps and categories.
 
-The widget always reflects **today** on this iPhone (or the device you picked, see below). It does not show your daily average, last week, or history. For that, tap the widget to jump into Settings, or see [how to see yesterday's Screen Time](/see-screen-time-yesterday/) and [your average Screen Time](/average-screen-time/).
+The widget always reflects **today** on this iPhone (or the device you picked, see below). It does not show your daily average, last week, or history. For that, tap the widget to jump into Settings, or see [how to see yesterday's Screen Time](/see-last-week-screen-time/) and [your average Screen Time](/average-screen-time/).
 
 ## Pick whose screen time the widget shows
 
@@ -44,23 +44,26 @@ You can add more than one Screen Time widget, and stack them in a Smart Stack to
 - **Screen Time isn't in the widget list.** Restart the iPhone and try again. If it's still missing, make sure Screen Time isn't restricted by a Mobile Device Management profile from work or school.
 - **It disappeared after an update.** Widgets are sometimes reset by major iOS updates. Add it again with the steps above.
 
+## Add Screen Time on a Mac
+
+Turn on **System Settings > Screen Time > App & Website Activity** first. For iPhone usage, enable **Share Across Devices** on both devices with the same Apple Account.
+
+1. Click the date and time in the menu bar to open Notification Center.
+2. Click **Edit Widgets**, search for **Screen Time**, choose a size and click the widget or **Add**.
+3. Drag it into position and click **Done**.
+
+On macOS Sonoma (14) and later, Control-click the desktop, choose **Edit Widgets**, then drag Screen Time onto it. You can also drag it from Notification Center. Apple's [Mac guide](https://support.apple.com/en-hk/guide/mac-help/mchl4caa1f5a/12.0/mac/12.0) describes multiple widgets with different sizes and family members.
+
+The Mac widget also shows today only. Click it for the full report, where the **Device** menu separates devices. If empty, check activity is on for your user account; if stale, open Screen Time once. There is no built-in Screen Time menu bar item.
+
 ## Lock Screen and StandBy
 
 Apple's Screen Time widget is built for the Home Screen and Today View. There is no built-in Screen Time widget for the Lock Screen's small widget row, so if you see one on someone else's phone, it comes from a third-party app.
 
 ## Common questions
 
-### Can the widget show my weekly total?
-
-No. It shows today only. Your week is in **Settings** > **Screen Time** > **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) > **Week**.
-
 ### Does the widget use battery?
-
 Very little. It reads data Screen Time already collects and refreshes occasionally, like other system widgets.
-
-### Can I see my iPhone Screen Time widget on my Mac?
-
-On a Mac, you can add Apple's own Screen Time widget, which can show your iPhone when Share Across Devices is on. See [Screen Time widget on Mac](/screen-time-widget-mac/).
 
 ## Where Screen Time History helps
 

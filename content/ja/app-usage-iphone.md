@@ -3,7 +3,7 @@ title: iPhoneのアプリ使用状況を確認する方法：4つの記録の見
 description: iPhoneのアプリ使用時間はスクリーンタイムで確認できます。ほかにも、バッテリーは電力消費、iPhoneストレージは最後に使った日、アプリプライバシーレポートはデータへのアクセスを記録します。4つの確認場所と手順、目的別の使い分け、数字が違う理由を紹介します。
 question: iPhoneでアプリの使用状況を確認するには?
 updated: 2026-12-02
-related: screen-time-by-app, battery-usage-vs-screen-time, screen-time-categories, how-much-time-on-my-phone
+related: screen-time-by-app, battery-usage-vs-screen-time, screen-time-categories
 schema: howto
 ---
 **各アプリを何時間使ったかは、「設定 > スクリーンタイム > 1日の平均」（iOS 26以前は「すべてのアプリとWebサイトのアクティビティを確認する」）を開き、「よく使われたもの」までスクロールするとわかります。** これがiPhoneの主なアプリ使用状況レポートです。iOSにはほかにも、違う疑問に答える3つの記録があります。**バッテリー** はバックグラウンドも含めたアプリの電力消費、**iPhoneストレージ** は最後にアプリを開いた日、**アプリプライバシーレポート** は位置情報・カメラ・連絡先・ネットワークへのアクセスを示します。それぞれ何がわかり、いつ使うとよいかを紹介します。

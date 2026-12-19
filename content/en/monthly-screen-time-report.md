@@ -2,8 +2,8 @@
 title: Is there a monthly Screen Time report on iPhone?
 description: No. Apple's Screen Time only has Day and Week views, no monthly report. You can add up four or five weekly totals before they expire, or keep a log.
 question: How do I see my monthly Screen Time on iPhone?
-updated: 2026-12-01
-related: see-screen-time-last-month, screen-time-weekly-report-notification, compare-screen-time-months, yearly-screen-time, keep-screen-time-history-forever
+updated: 2026-12-19
+related: screen-time-weekly-report-notification, keep-screen-time-history-forever
 schema: howto
 ---
 **No, Apple doesn't make a monthly report.** Screen Time on iPhone, iPad and Mac only has **Day** and **Week** views, and it keeps about four weeks. To get a monthly number you have to build it yourself from the weekly or daily totals, and you have to do it before the oldest weeks drop off.
@@ -41,6 +41,24 @@ Screenshots of the Week view work too, but they are harder to add up later. A sh
 ## If the month you want is already gone
 
 If you're looking for a month that ended more than about four weeks ago, Apple no longer has it, and there is no setting or iCloud restore that brings it back. See [how to see Screen Time from last month](/see-screen-time-from-months-ago/) for what is still possible.
+
+## Make a Wrapped-style recap or year in review
+
+Apple has no official Screen Time Wrapped or annual recap. A real full-year report needs data saved throughout the year; otherwise label it “My last four weeks”. December alone may be unusual because of holidays and deadlines.
+
+| Recap item | Where to find it |
+|---|---|
+| Total and daily average | **Week** chart; add totals for your saved period |
+| Top apps and category | **Most Used**, then **Show Categories** |
+| Checks and first app opened | **Pickups** and **First Used After Pickup** |
+| Busiest hour | Tallest hourly bar in **Day** |
+| Most notifications | **Notifications** section |
+
+Choose five to seven items and put one per card in Keynote or screenshots of notes. For perspective, 120 hours equals five full days. Before sharing, cover private app names such as health, dating, banking or work tools; see [who can see Screen Time](/screen-time-privacy-who-can-see/).
+
+For earlier points in a year, search Photos and Messages for Screen Time screenshots and check old notes or spreadsheets. Individual apps may have their own usage history, but that covers only that app. Put records in date order and leave gaps visible.
+
+Review what changed in your top three apps, which weeks felt heaviest, whether pickups or long sessions dominated, and which uses you valued. Add one change to try next, then keep a weekly log for next year's review. [Keeping Screen Time history](/keep-screen-time-history-forever/) covers that routine.
 
 ## Where Screen Time History helps
 

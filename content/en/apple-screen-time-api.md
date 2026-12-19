@@ -3,7 +3,7 @@ title: "Apple's Screen Time API explained: what apps can and can't do"
 description: Apple's Screen Time API (Family Controls, Managed Settings, Device Activity) lets apps block apps and show usage on iPhone, but not read or export your raw Screen Time history. What it allows, what it doesn't, and why.
 question: What is Apple's Screen Time API?
 updated: 2026-12-10
-related: export-screen-time-data-iphone, screen-time-database-biome, knowledgec-db-screen-time, is-full-disk-access-safe-mac, best-screen-time-app-iphone, screen-time-privacy-who-can-see
+related: export-screen-time-data-iphone, knowledgec-db-screen-time, screen-time-history-privacy-local, screen-time-privacy-who-can-see
 faq: true
 ---
 **Apple's Screen Time API is a set of iOS frameworks, Family Controls, Managed Settings and Device Activity, that lets approved third-party apps block or limit apps and show usage reports on iPhone and iPad.** It was introduced with iOS 15 for parental-control apps, and iOS 16 added "individual" authorization so people can use these apps on their own device. What it does not do is hand your usage numbers to the app: report data stays inside a sandboxed extension that can't send it anywhere, so no iPhone app can export your Screen Time history through it.
@@ -33,7 +33,7 @@ Screen Time data reveals a lot: which apps you use, when you sleep, which sites 
 
 ## What about the Mac?
 
-On a Mac, the usage report you see in **System Settings > Screen Time > App & Website Activity** is stored in a local database on the Mac. macOS protects that location, so an app can read it only after you grant **Full Disk Access** in **System Settings > Privacy & Security**. That's a user permission, not part of the Screen Time API. Details: [the Screen Time database](/screen-time-database-biome/) and [is Full Disk Access safe?](/is-full-disk-access-safe-mac/)
+On a Mac, the usage report you see in **System Settings > Screen Time > App & Website Activity** is stored in a local database on the Mac. macOS protects that location, so an app can read it only after you grant **Full Disk Access** in **System Settings > Privacy & Security**. That's a user permission, not part of the Screen Time API. Details: [the Screen Time database](/knowledgec-db-screen-time/) and [is Full Disk Access safe?](/screen-time-history-privacy-local/)
 
 ## Common questions
 

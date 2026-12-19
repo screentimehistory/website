@@ -3,7 +3,7 @@ title: How to see your YouTube screen time on iPhone and Mac
 description: See YouTube watch time in YouTube's Time watched page or in Apple's Screen Time, set a break or bedtime reminder or a daily limit, and why Shorts and the browser skew it.
 question: How do I see how much time I spend on YouTube?
 updated: 2026-12-02
-related: screen-time-by-app, screen-time-website-history, mac-screen-time-by-app, screen-time-limits-vs-tracking, iphone-vs-mac-screen-time, safari-screen-time
+related: screen-time-by-app, screen-time-website-history, screen-time-on-mac, screen-time-history-vs-apple-screen-time, mac-screen-time-too-high, safari-screen-time
 schema: howto
 ---
 **In the YouTube app, tap your profile picture, then Time watched.** It shows your daily average and today's time for the last seven days. Apple's Screen Time shows the same app from the device's side: **Settings** > **Screen Time** > **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**), then tap **YouTube**. On a Mac, YouTube is usually `youtube.com` under **Websites** in **System Settings** > **Screen Time** > **App & Website Activity**.
@@ -41,7 +41,7 @@ If you also watch in Safari, `youtube.com` appears as a separate line. Add the t
 2. Click **Websites** and look for `youtube.com`. Use **Apps** instead if you use a YouTube wrapper app.
 3. Choose a day or week with the arrows.
 
-Website time on a Mac is most reliable in Safari; in Chrome or other browsers you may only see the browser's total. See [Chrome screen time](/chrome-screen-time/) and [Safari screen time](/safari-screen-time/).
+Website time on a Mac is most reliable in Safari; in Chrome or other browsers you may only see the browser's total. See [Chrome screen time](/safari-screen-time/) and [Safari screen time](/safari-screen-time/).
 
 ## Set a YouTube limit with Screen Time
 

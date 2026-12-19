@@ -2,8 +2,8 @@
 title: Safari screen time: see time per website on iPhone and Mac
 description: Screen Time shows Safari as one app and each site you visit by domain. How to see which websites take your time, limit a single site, and why the totals differ.
 question: How do I see how much time I spend on each website in Safari?
-updated: 2026-12-02
-related: screen-time-website-history, chrome-screen-time, mac-screen-time-by-app, screen-time-by-app, screen-time-limits-vs-tracking, screen-time-not-showing-apps
+updated: 2026-12-19
+related: screen-time-website-history, screen-time-by-app, screen-time-not-showing-apps
 schema: howto
 ---
 **Screen Time records Safari twice: once as the Safari app, and once per website you visited, listed by domain.** On iPhone, open **Settings** > **Screen Time** > **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) and scroll **Most Used**: sites like `youtube.com` or `nytimes.com` appear alongside apps. On Mac, open **System Settings** > **Screen Time** > **App & Website Activity** and click **Websites** for a site-only list.
@@ -55,18 +55,24 @@ Under **Content & Privacy Restrictions** > **App Store, Media, Web & Games** > *
 - **New tabs, start page and search** count as Safari but not as any website.
 - **Very short visits** may not show up as their own line, but still add to Safari.
 - **Private Browsing** may not be listed per site in a consistent way.
-- **Other browsers** are a different story: Chrome, Firefox and others appear as apps, and on a Mac their site-level time may not show at all. See [Chrome screen time](/chrome-screen-time/).
+- **Other browsers** appear as apps, and on a Mac their site-level time may not show at all.
+
+## If you browse in Chrome
+
+| Device | What Screen Time can show |
+|---|---|
+| iPhone or iPad | **Chrome** under **Most Used**, plus some website domains. Website limits apply in Chrome too, though site reporting can be less complete than Safari. |
+| Mac | **Google Chrome** under **Apps** for total browser time; **Websites** may omit Chrome sites or show only some. |
+
+On Mac, check both lists in **System Settings > Screen Time > App & Website Activity**. Multiple Chrome profiles count as one app. A web app installed through **Install page as app** can have its own row.
+
+Chrome's **History** (Cmd-Y on Mac) lists pages and visit times, not duration. Chrome has no built-in daily time dashboard for adults. Extensions can log sites, but inspect their permissions because they see browsing activity.
+
+Mac website limits and filters are reported to work fully mainly in Safari. To limit Chrome, limit the Chrome app through **Time Allowances** (formerly **App Limits**), or use Safari for the sites you want limited. For a child's Mac, use supported browsers with the web restrictions; **Ask to Browse** works in Safari and other supported browsers ([Apple](https://support.apple.com/127512)).
+
+A history app can preserve only what Apple recorded. If Chrome's per-site time is absent, Screen Time History can't supply it.
 
 ## Website time over months
 
 Screen Time keeps roughly four weeks of the Websites list. If you're trying to see whether a news site or forum takes less of your time this quarter than last, you'll need to save it. [Screen Time History](/) is a Mac app that keeps every day of Apple's Screen Time data from installation, websites included, for your Mac and your iPhone via Share Across Devices, with per-day export. It doesn't block sites and can't recover days Apple already deleted.
 
-## Common questions
-
-### Does Screen Time show Safari history?
-
-No. It shows time per domain. Safari's History (Cmd-Y on Mac) shows the pages, but not time spent.
-
-### Why is Safari my most used app but no website is high?
-
-Your browsing is spread across many sites, or a lot of time is on the start page and search. The Safari line is the sum.

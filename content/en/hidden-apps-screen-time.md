@@ -3,7 +3,7 @@ title: Do hidden apps show up in Screen Time on iPhone?
 description: Yes. Apple says hidden apps can still appear by name in Screen Time, Battery and Settings > Apps > Hidden Apps. What hiding an app does and doesn't hide, and what parents and users should know.
 question: Do hidden apps show up in Screen Time?
 updated: 2026-12-08
-related: lock-apps-iphone, screen-time-privacy-who-can-see, screen-time-by-app, delete-screen-time-one-app, screen-time-not-showing-apps
+related: screen-time-privacy-who-can-see, screen-time-by-app, does-screen-time-show-deleted-apps, screen-time-not-showing-apps
 faq: true
 ---
 **Yes, hidden apps can still show up in Screen Time.** Hiding an app on iOS 18 and later (touch and hold the app, then **Require Face ID > Hide and Require Face ID**) removes it from the Home Screen, search and notifications, but Apple's own guide lists **Settings > Screen Time** among the places where you may still see the names of hidden apps, along with Battery and **Settings > Apps > Hidden Apps** ([Apple Personal Safety guide](https://support.apple.com/guide/personal-safety/ipsd0be4c185/web)). Time spent in a hidden app still counts toward your total.
@@ -40,7 +40,7 @@ A child hiding an app doesn't remove its usage from their Screen Time report. Hi
 If you want an app's usage to be private from someone who can open your phone:
 
 - Hiding the app isn't enough, because its name can show in Screen Time and Battery.
-- You can't remove one app from the Screen Time report; see [delete Screen Time for one app](/delete-screen-time-one-app/).
+- You can't remove one app from the Screen Time report; see [delete Screen Time for one app](/does-screen-time-show-deleted-apps/).
 - Anyone who knows your passcode can see the report. See [who can see your Screen Time](/screen-time-privacy-who-can-see/).
 
 ## Common questions

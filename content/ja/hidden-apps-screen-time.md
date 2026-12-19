@@ -3,7 +3,7 @@ title: iPhoneで非表示にしたアプリもスクリーンタイムに表示�
 description: 非表示にしたアプリもスクリーンタイムに名前が表示されることがあるとAppleは案内しています。バッテリーや「非表示のアプリ」でも確認できる場合があり、使用時間も合計に含まれます。非表示で隠れる場所と隠れない場所、使用時間の確認手順、保護者やプライバシーを守りたい人の注意点を説明します。
 question: 非表示にしたアプリもスクリーンタイムに表示される?
 updated: 2026-12-08
-related: lock-apps-iphone, screen-time-privacy-who-can-see, screen-time-by-app, delete-screen-time-one-app, screen-time-not-showing-apps
+related: screen-time-privacy-who-can-see, screen-time-by-app, does-screen-time-show-deleted-apps, screen-time-not-showing-apps
 faq: true
 ---
 **はい。非表示にしたアプリも、スクリーンタイムには表示されることがあります。** iOS 18以降では、アプリを長押しして **Face IDを必要にする > 非表示にしてFace IDを必要にする** を選ぶと、ホーム画面や検索結果、通知に表示されなくなります。ただしAppleのガイドでは、非表示のアプリの名前が確認できる場合がある場所として、バッテリーや **設定 > アプリ > 非表示のアプリ** とともに **設定 > スクリーンタイム** が挙げられています（[Appleの個人の安全性に関するガイド](https://support.apple.com/guide/personal-safety/ipsd0be4c185/web)）。非表示のアプリで使った時間も、合計に含まれます。
@@ -40,7 +40,7 @@ faq: true
 iPhoneを開ける人から、あるアプリの利用を知られたくない場合は、次の点に注意してください。
 
 - アプリを非表示にするだけでは不十分です。スクリーンタイムやバッテリーに名前が表示されることがあります。
-- スクリーンタイムレポートから1つのアプリだけを取り除くことはできません。[特定のアプリのスクリーンタイムだけを削除できるか](/delete-screen-time-one-app/) を参照してください。
+- スクリーンタイムレポートから1つのアプリだけを取り除くことはできません。[特定のアプリのスクリーンタイムだけを削除できるか](/does-screen-time-show-deleted-apps/) を参照してください。
 - パスコードを知っている人はレポートを確認できます。[スクリーンタイムを見ることができる人](/screen-time-privacy-who-can-see/) を参照してください。
 
 ## よくある質問

@@ -3,7 +3,7 @@ title: "Share Across Devices greyed out in Screen Time? Causes and fixes"
 description: If the Share Across Devices switch in Screen Time is greyed out or won't stay on, it's usually iCloud sign-in, Content & Privacy Restrictions, Family Sharing or device management. How to check each one.
 question: Why is Share Across Devices greyed out in Screen Time?
 updated: 2026-12-12
-related: share-across-devices-screen-time, screen-time-not-syncing, total-screen-time-all-devices, content-privacy-restrictions-iphone, screen-time-has-been-restricted, iphone-vs-mac-screen-time
+related: share-across-devices-screen-time, screen-time-not-syncing, content-privacy-restrictions-iphone, screen-time-has-been-restricted, mac-screen-time-too-high
 faq: true
 ---
 **Share Across Devices is usually greyed out because the device isn't signed in to iCloud with your Apple Account, because Content & Privacy Restrictions block account changes, because a parent manages Screen Time through Family Sharing, or because a school or work profile controls the device.** Apple doesn't document a "greyed out" state for this switch, so the causes below come from how the feature works and from user reports. Check them in order; the first two fix most cases. If the switch turns on and then flips back off, see the last section.

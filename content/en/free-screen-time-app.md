@@ -3,7 +3,7 @@ title: Free screen time apps: what you get without paying
 description: The most complete free screen time app is the one already on your phone. What Apple Screen Time, Digital Wellbeing, ActivityWatch, StayFree and RescueTime Lite offer at no cost.
 question: Is there a free screen time app?
 updated: 2026-12-02
-related: screen-time-tracker-app, screen-time-vs-digital-wellbeing, activitywatch-alternative-mac, stayfree-iphone-alternative, how-to-check-screen-time-on-mac, screen-time-limits-vs-tracking
+related: screen-time-history-app-mac, screen-time-on-mac, screen-time-history-vs-apple-screen-time
 faq: true
 ---
 **Yes, and you probably have one already: Apple's Screen Time on iPhone, iPad and Mac, and Google's Digital Wellbeing on most Android phones, are built in and cost nothing.** Both track time per app, pickups or unlocks and notifications, and both can set limits. Separate free apps mostly add one thing: open-source desktop tracking, website blocking, or a free tier of a paid productivity tool. Check what a free plan leaves out before you rely on it.
@@ -42,7 +42,7 @@ Features, plans and platforms change, so check each official page before decidin
 1. If you just want to see your usage: use the built-in tool. It's already the most complete tracker on the device and it can't be "uninstalled" by accident.
 2. If you want stricter blocking: try a free blocker, but expect the strongest modes to be paid.
 3. If you track work time on a computer: ActivityWatch is the free, private option; RescueTime Lite is the hosted one.
-4. If you want months or years of history: nothing built in does this. Save it yourself (screenshots, a [spreadsheet](/screen-time-spreadsheet/)) or use an app that keeps it.
+4. If you want months or years of history: nothing built in does this. Save it yourself (screenshots, a [spreadsheet](/export-screen-time-data-mac/)) or use an app that keeps it.
 
 ## Common questions
 

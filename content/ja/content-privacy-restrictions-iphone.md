@@ -3,7 +3,7 @@ title: iPhoneの「コンテンツとプライバシーの制限」の設定方�
 description: iPhoneの「コンテンツとプライバシーの制限」は、年齢制限や機能、Siri、プライバシーを管理する設定です。iOS 27では子どものアプリ・購入・ウェブサイトの制限が「アプリとウェブサイト」に分かれました。自分用・子ども用の設定場所と、iOS 26以前の手順を解説します。
 question: iPhoneの「コンテンツとプライバシーの制限」はどう設定する?
 updated: 2026-12-02
-related: screen-time-family-sharing, ask-to-buy, communication-limits, screen-time-not-blocking-apps, screen-time-privacy-who-can-see
+related: screen-time-family-sharing, ask-to-buy, communication-limits, app-limits-iphone, screen-time-privacy-who-can-see
 schema: howto
 ---
 **自分のiPhoneがiOS 27なら、「設定 > スクリーンタイム > コンテンツとプライバシーの制限」を開きます。** 年齢制限に応じてコンテンツをブロックしたり、AirDropやカメラなどの内蔵機能を無効にしたり、SiriやApple Intelligenceを管理したりできます。子ども用の設定は、iOS 27では分かれています。**設定 > ファミリー** で子どもを選び、年齢制限・Siri・プライバシーには **コンテンツとプライバシーの制限**、アプリのブロック・App Storeでの購入・ウェブサイトには **アプリとウェブサイト** を使います。iOS 26以前は、すべて **設定 > スクリーンタイム > コンテンツとプライバシーの制限** にあります。
@@ -60,11 +60,11 @@ Appleの [ペアレンタルコントロールの記事](https://support.apple.c
 
 ## この制限でできないこと
 
-- **時間の制限はできません。** 利用できる時間帯や1日の上限には、スクリーンタイムのスケジュールと許容時間を使います。[iOS 27のスクリーンタイムのスケジュール](/screen-time-schedule-ios-27/) と [アプリの使用時間制限](/app-limits-iphone/) を参照してください。
+- **時間の制限はできません。** 利用できる時間帯や1日の上限には、スクリーンタイムのスケジュールと許容時間を使います。[iOS 27のスクリーンタイムのスケジュール](/screen-time-ios-27-changes/) と [アプリの使用時間制限](/app-limits-iphone/) を参照してください。
 - **各アプリ内のコンテンツをすべて管理するわけではありません。** 年齢制限の設定はApp StoreやAppleのメディアに適用されます。アプリ内で表示される内容は、そのアプリ独自の設定によります。
-- **使用状況は記録しません。** 使用状況を見るのはスクリーンタイムのレポートです。[スクリーンタイムとは](/what-is-screen-time/) を参照してください。
+- **使用状況は記録しません。** 使用状況を見るのはスクリーンタイムのレポートです。[スクリーンタイムとは](/how-to-check-screen-time-iphone/) を参照してください。
 
-制限が効いていないようなら、パスコードと、家族全員のデバイスがバージョン27になっているかを確認します。[スクリーンタイムでアプリをブロックできないとき](/screen-time-not-blocking-apps/) も参照してください。
+制限が効いていないようなら、パスコードと、家族全員のデバイスがバージョン27になっているかを確認します。[スクリーンタイムでアプリをブロックできないとき](/app-limits-iphone/) も参照してください。
 
 ## よくある質問
 

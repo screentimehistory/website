@@ -3,7 +3,7 @@ title: Does CarPlay count as Screen Time? Why driving adds hours
 description: Many users report that apps shown on CarPlay, such as Maps, music and podcasts, add to iPhone Screen Time even with the phone locked. How to check it and keep driving time out of the way.
 question: Does CarPlay count as Screen Time?
 updated: 2026-12-08
-related: does-screen-time-count-when-locked, does-music-count-as-screen-time, driving-focus-iphone, always-allowed-apps-screen-time, is-screen-time-accurate
+related: does-screen-time-count-when-locked, does-music-count-as-screen-time, always-allowed-apps-screen-time, screen-time-not-adding-up
 faq: true
 ---
 **Often, yes: many users report that apps shown on CarPlay add time to their iPhone's Screen Time, even though the phone itself stays locked.** Maps, Waze, Apple Music, Spotify and Podcasts are the apps people mention most, and a long commute can add an hour or more a day. Apple doesn't document how CarPlay is counted, and reports differ (some see the CarPlay Home Screen not counting, or Google Maps with the phone off not counting), so check your own report before you assume your phone use went up.

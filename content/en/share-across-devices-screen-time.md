@@ -2,8 +2,8 @@
 title: What does Share Across Devices mean in Screen Time?
 description: Share Across Devices syncs your Screen Time report and limits between iPhone, iPad and Mac on one Apple Account. What it shares and what turning it off does.
 question: What does Share Across Devices mean on Screen Time?
-updated: 2026-12-09
-related: total-screen-time-all-devices, screen-time-not-syncing, iphone-vs-mac-screen-time, screen-time-privacy-who-can-see, screen-time-limit-going-off-early, what-is-screen-time
+updated: 2026-12-19
+related: screen-time-not-syncing, mac-screen-time-too-high, screen-time-privacy-who-can-see, app-limits-iphone, how-to-check-screen-time-iphone
 faq: true
 ---
 **Share Across Devices makes your iPhone, iPad and Mac share one Screen Time report and one set of limits, synced through iCloud between devices signed in to the same Apple Account.** With it on, each device can show your combined usage and you can pick a single device to see its share. Limits you set apply on all of them, and time on one device counts toward the others. With it off, each device keeps its own report and its own limits. It doesn't make Apple keep your history longer than the usual four weeks or so.
@@ -22,7 +22,18 @@ Apple says Screen Time data syncs with end-to-end encryption, so Apple can't rea
 2. **iOS 26 and earlier:** **Settings > Screen Time**, scroll down to **Share Across Devices**.
 3. **Mac:** **System Settings > Screen Time**, then turn on **Share Across Devices**.
 
-Turn it on on every device you want included. All of them must use the same Apple Account. Step-by-step for the combined view: [total Screen Time across all devices](/total-screen-time-all-devices/).
+Turn it on on every device you want included. All of them must use the same Apple Account. Leave the devices unlocked on Wi-Fi for a while so usage can sync.
+
+## Open the combined report
+
+| Device | Steps |
+|---|---|
+| iPhone or iPad | **Settings > Screen Time > Daily Average** (iOS 26 and earlier: **See All App & Website Activity**), then **Devices > All Devices**; choose Day or Week |
+| Mac | **System Settings > Screen Time > App & Website Activity**, then **Device > All Devices**; use the date menu for Today, This Week or Last Week |
+
+The Mac's Device menu appears only when more than one device shares data ([Apple Mac Help](https://support.apple.com/guide/mac-help/mchle37ec855/mac)). If All Devices is missing, check each toggle and Apple Account, then allow time for sync.
+
+The total adds device time, including simultaneous use: a video on iPhone while a document is open on Mac can count on both. An app used on both devices gets a combined entry too. Devices on other Apple Accounts, TVs and game consoles aren't included. There is no side-by-side device view or monthly total in Apple's report.
 
 ## What happens when you turn it off
 
@@ -33,21 +44,13 @@ Turn it on on every device you want included. All of them must use the same Appl
 
 ## Should you leave it on?
 
-Turn it on if you want one honest number for all your devices, or if limits should follow you from phone to iPad. Turn it off if you want each device judged separately, or if a shared limit keeps [running out early](/screen-time-limit-going-off-early/). If the combined total looks far higher than your phone, that's usually the reason; see [iPhone vs Mac Screen Time](/iphone-vs-mac-screen-time/).
+Turn it on if you want one honest number for all your devices, or if limits should follow you from phone to iPad. Turn it off if you want each device judged separately, or if a shared limit keeps [running out early](/app-limits-iphone/). If the combined total looks far higher than your phone, that's usually the reason; see [iPhone vs Mac Screen Time](/mac-screen-time-too-high/).
 
 ## Common questions
-
-### Does Share Across Devices back up my Screen Time?
-
-Not in a lasting way. It syncs the recent report between devices, but Apple still keeps only about four weeks. A new iPhone doesn't reliably get your old usage this way.
 
 ### Does Share Across Devices share my Screen Time with my family?
 
 No. It works within your own Apple Account. A parent sees a child's report through Family Sharing, which is separate. See [who can see your Screen Time](/screen-time-privacy-who-can-see/).
-
-### Why isn't my Mac showing up with Share Across Devices on?
-
-Usually a different Apple Account, the setting off on the Mac, an older macOS version, or slow sync. Fixes are on [Screen Time not syncing](/screen-time-not-syncing/).
 
 ### Is Share Across Devices the same as iCloud Screen Time?
 

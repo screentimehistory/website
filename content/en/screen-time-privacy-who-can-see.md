@@ -3,7 +3,7 @@ title: Who can see your Screen Time? Privacy explained
 description: Your Screen Time is visible on your own devices, to family organizers and parents for child accounts, and to apps only in limited ways. Apple says the sync is end-to-end encrypted.
 question: Who can see my Screen Time?
 updated: 2026-12-02
-related: see-child-screen-time-history, screen-time-not-syncing, screen-time-website-history, screen-time-database-biome, screen-time-reset
+related: see-child-screen-time-history, screen-time-not-syncing, screen-time-website-history, knowledgec-db-screen-time, screen-time-reset-after-ios-update
 faq: true
 ---
 **Mostly just you, on your own devices.** Screen Time data is stored on your devices and, with Share Across Devices on, synced between devices on your Apple Account with end-to-end encryption, so Apple says it can't read it. The main exception is Family Sharing: a parent or guardian can see a child's Screen Time. Other people can see it only if they can unlock one of your devices, and apps get very limited access.
@@ -28,7 +28,7 @@ Apple's [iCloud data security overview](https://support.apple.com/102651) lists 
 
 On iPhone and iPad, third-party apps can't read your Screen Time report. Apps that use Apple's Screen Time framework, with your permission, can set limits and show usage reports inside the app, but the framework is designed so the raw numbers don't leave that report. That's also why [Shortcuts can't read Screen Time](/screen-time-shortcuts-automation/).
 
-On a Mac, the underlying databases can be read by apps you give **Full Disk Access**, which is a broad permission. Grant it only to apps you trust, and check the list in **System Settings > Privacy & Security > Full Disk Access** from time to time. See [where Screen Time data is stored on a Mac](/screen-time-database-biome/).
+On a Mac, the underlying databases can be read by apps you give **Full Disk Access**, which is a broad permission. Grant it only to apps you trust, and check the list in **System Settings > Privacy & Security > Full Disk Access** from time to time. See [where Screen Time data is stored on a Mac](/knowledgec-db-screen-time/).
 
 ### Employers and schools
 
@@ -37,7 +37,7 @@ A managed device (through a company or school) can have its own restrictions, bu
 ## Hide or remove your Screen Time
 
 - **Stop syncing to one device:** turn off **Share Across Devices** on that device. Its report then shows only its own usage.
-- **Delete it:** turn off **App & Website Activity** in Screen Time. That clears the report on that device and turns off limits; see [Screen Time reset](/screen-time-reset/).
+- **Delete it:** turn off **App & Website Activity** in Screen Time. That clears the report on that device and turns off limits; see [Screen Time reset](/screen-time-reset-after-ios-update/).
 - **Protect settings:** a Screen Time passcode stops others changing your limits. It doesn't hide the report from someone using your unlocked device.
 
 There's no way to delete a single app or day from the report.

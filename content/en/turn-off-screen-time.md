@@ -2,15 +2,15 @@
 title: How to turn off Screen Time on iPhone and Mac (and what you lose)
 description: Turn off Screen Time in Settings > Screen Time > Manage Screen Time > Turn Off App & Website Activity. What it deletes, and how to switch off only limits instead.
 question: How do I turn off Screen Time?
-updated: 2026-12-02
-related: screen-time-reset, turn-off-weekly-screen-time-report, forgot-screen-time-passcode, keep-screen-time-history-forever, change-screen-time-settings-mac
+updated: 2026-12-19
+related: screen-time-reset-after-ios-update, screen-time-weekly-report-notification, forgot-screen-time-passcode, keep-screen-time-history-forever, screen-time-on-mac
 schema: howto
 ---
 **On iOS 27, go to Settings > Screen Time > Manage Screen Time and tap Turn Off App & Website Activity** (on iOS 26 and earlier: scroll to the bottom of Settings > Screen Time and tap the same option). This stops the usage report and switches off your Screen Time Schedule, Time Allowances and Always Allowed list. It's widely reported to erase the usage history stored on that device too, so if you only want the limits gone, turn those off one by one instead.
 
 ## Before you turn it off: save what you want to keep
 
-Apple's help pages don't spell out what happens to past data, but users consistently report that turning off App & Website Activity clears that device's usage history, and turning it back on starts from zero. Our [Screen Time reset](/screen-time-reset/) page describes the same effect. So first:
+Apple's help pages don't spell out what happens to past data, but users consistently report that turning off App & Website Activity clears that device's usage history, and turning it back on starts from zero. Our [Screen Time reset](/screen-time-reset-after-ios-update/) page describes the same effect. So first:
 
 - Take screenshots of the **Week** view and the app list for the weeks you care about. See [how to check Screen Time on iPhone](/how-to-check-screen-time-iphone/).
 - Or export what you can; see [export Screen Time data from iPhone](/export-screen-time-data-iphone/).
@@ -36,7 +36,7 @@ With **Share Across Devices** on, Screen Time settings are shared between your d
 2. Click **App & Website Activity** and turn it off (on macOS 27 the option may sit under **Manage Screen Time**, matching the iPhone).
 3. Enter the Screen Time passcode if asked.
 
-See [change Screen Time settings on Mac](/change-screen-time-settings-mac/) for the rest of the Mac options.
+See [change Screen Time settings on Mac](/screen-time-on-mac/) for the rest of the Mac options.
 
 ## Turn off only the limits, keep the report
 
@@ -45,9 +45,21 @@ If what bothers you is being blocked, not the tracking, leave App & Website Acti
 - **Schedule:** Settings > Screen Time > Screen Time Schedule, turn off **Schedule** (on iOS 26 and earlier: **Downtime**, turn off **Scheduled**).
 - **A category allowance:** Settings > Screen Time > Time Allowances > **Manage Categories**, tap the category, then **Delete [category] Category** (on iOS 26 and earlier: **App Limits**, tap the limit, **Delete Limit**).
 - **The passcode:** Settings > Screen Time > **Passcode & Management** > **Change Screen Time Passcode** > **Turn Off Screen Time Passcode** (from Apple's [passcode guide](https://support.apple.com/guide/iphone/create-change-remove-a-screen-time-passcode-iph272b4c4bd/27/ios/27)).
-- **The weekly notification:** see [turn off the weekly Screen Time report](/turn-off-weekly-screen-time-report/).
+- **The weekly notification:** see [turn off the weekly Screen Time report](/screen-time-weekly-report-notification/).
 
 Your history stays intact with any of these.
+
+## Pause limits temporarily without losing history
+
+For today only, use **Ignore Limit > Ignore Limit for Today**. With a passcode, use **Ask For More Time > Enter Screen Time Passcode > Approve All Day**. The allowance starts again at midnight.
+
+For a longer break, turn off **Schedule**; its time windows stay saved. On iOS 26 and earlier, turn off **App Limits** or an individual **App Limit** to keep its settings for later. On iOS 27, raise the overall or category allowance, or remove categories under **Manage Categories**; note the old values first. Switched-off schedules and limits stay off until you enable them again.
+
+There is no pause for tracking itself that preserves the device's history. Always Allowed exempts apps from limits, not recording.
+
+### The parent's Pause button does something different
+
+On iOS 27, **Settings > Family > child's name** has a **Pause** control that blocks the child's device apart from Always Allowed apps and contacts. It doesn't pause tracking. The parent lifts it from the same screen; see [Screen Time changes in iOS 27](/screen-time-ios-27-changes/).
 
 ## If it asks for a passcode you don't know
 
@@ -56,21 +68,8 @@ Your history stays intact with any of these.
 
 ## Common questions
 
-### Does turning off Screen Time delete my data?
-
-It's widely reported that it does, on that device: the report starts over when you turn it back on. Apple doesn't document this explicitly, so assume the history will be gone and save it first.
-
 ### Will turning it off save battery?
-
 Any difference is small. Screen Time's tracking isn't a significant battery user; see [battery usage vs Screen Time](/battery-usage-vs-screen-time/).
-
-### Can I turn it off temporarily?
-
-Not without losing history. To take a break from limits, turn off the schedule or allowances instead, which keeps your report.
-
-### Does turning it off stop parents seeing my usage?
-
-On a child account in Family Sharing, the controls belong to the parent, and the parent's passcode is needed to change them.
 
 ## Where Screen Time History helps
 

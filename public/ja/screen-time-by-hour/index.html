@@ -28,7 +28,7 @@
  "description": "時間帯別の使用時間は「スクリーンタイム」の「日」表示で確認できます。グラフの棒は1時間ごと。棒をタップすると、その時間の合計と使ったアプリがわかります。",
  "inLanguage": "ja",
  "url": "https://screentimehistory.com/ja/screen-time-by-hour/",
- "dateModified": "2026-12-01",
+ "dateModified": "2026-12-19",
  "step": [
   {
    "@type": "HowToStep",
@@ -129,7 +129,7 @@ nav.crumbs { font-size: small; }
 <main>
 <article>
 <h1>iPhoneのスクリーンタイムを時間帯別に見る方法</h1>
-<p><small>更新日 <time datetime="2026-12-01">2026-12-01</time></small></p>
+<p><small>更新日 <time datetime="2026-12-19">2026-12-19</time></small></p>
 <p><b>「日」表示を使います。棒グラフが1時間ごとに1本ずつ並んでいます。</b> iPhoneで <b>設定 &gt; スクリーンタイム &gt; 1日の平均</b>（iOS 26以前は <b>すべてのアプリとWebサイトのアクティビティを確認する</b>）を開き、<b>日</b> をタップします。1本の棒が1日のうちの1時間で、カテゴリごとに色分けされています。最近のiOSなら、棒をタップするとその時間の合計と、そのとき使っていたアプリが表示されます。</p>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
 <h2>iPhoneで1時間ごとの内訳を見る</h2>
@@ -169,6 +169,15 @@ nav.crumbs { font-size: small; }
 <li>旅行でタイムゾーンが変わると、棒の位置がずれることがあります。グラフはiPhoneの時計に従うためです。</li>
 </ul>
 <p>1時間ごとではなく1日を通してどのアプリが多いかを見たいときは、<a href="/ja/screen-time-by-app/">アプリ別のスクリーンタイム</a> を使ってください。</p>
+<h2>「設定」や「その他」が毎時間いっぱいに記録される場合</h2>
+<p>寝ていた時間や電源を切っていた時間にも、同じ項目が毎時間ほぼ1時間ずつ並ぶなら、集計の不具合が疑われます。<b>日 &gt; よく使われたもの</b> でその項目を選び、<b>設定 &gt; バッテリー</b> の記録と比べてください。<b>デバイス</b> で1台を選び、別の端末の時間が混ざっていないかも確認します。</p>
+<ol>
+<li>iPhoneを再起動します。別のデバイスにも同じ項目があれば、そちらも再起動します。</li>
+<li><b>設定 &gt; 一般 &gt; ソフトウェアアップデート</b> で更新します。</li>
+<li><b>設定 &gt; 一般 &gt; 日付と時刻 &gt; 自動設定</b> をオンにします。</li>
+</ol>
+<p>直らなければ、<a href="https://www.apple.com/feedback/" rel="nofollow noopener">Appleへのフィードバック</a> かAppleサポートに報告します。<b>アプリとウェブサイトのアクティビティ</b> のオフ・オンは最終手段です。そのデバイスの履歴が消えるため、先にスクリーンショットを撮ってください。</p>
+<p>再起動で加算が止まっても、すでに記録された時間は残ります。1項目や1日だけを削除することはできません。</p>
 <h2>Screen Time Historyでできること</h2>
 <p><a href="/">Screen Time History</a> は、インストールした日からスクリーンタイムを毎日保存するMacアプリです。どの週・月・年でも、時間帯ごとのヒートマップと、夜・朝・昼・夕方それぞれの合計を表示できます。これはAppleの「日」表示ではできないことです。「デバイス間で共有」がオンならiPhoneの分も含まれ、記録はインストールした日以降が対象です。</p>
 <figure style="margin:1em 0">
@@ -225,9 +234,7 @@ nav.crumbs { font-size: small; }
 <ul>
 <li><a href="/ja/screen-time-by-app/">スクリーンタイムでアプリごとの使用時間を見る方法｜iPhone・Mac</a></li>
 <li><a href="/ja/iphone-pickups/">スクリーンタイムの「持ち上げ/再開」とは？回数の意味と見方</a></li>
-<li><a href="/ja/first-app-after-pickup/">スクリーンタイムの「持ち上げ/再開後の最初の使用」とは？</a></li>
-<li><a href="/ja/screen-time-trends/">スクリーンタイムの推移を長期間で見る方法</a></li>
-<li><a href="/ja/average-screen-time/">スクリーンタイムの1日の平均の見方（iPhone・Mac）</a></li>
+<li><a href="/ja/average-screen-time/">スクリーンタイムの1日の平均の見方と調査データ（年齢別・英国・米国）</a></li>
 </ul>
 </nav>
 </main>

@@ -3,7 +3,7 @@ title: 「承認と購入のリクエスト」の設定と承認方法（iOS 27�
 description: 「承認と購入のリクエスト」を使うと、子どものアプリのダウンロードやアプリ内課金に保護者の承認が必要になります。iOS 27の設定場所、iPhone・Macで有効にする手順、メッセージでの承認・却下、別の保護者の追加、リクエストが届かないときの確認点を紹介します。
 question: 子どもの「承認と購入のリクエスト」を有効にするには?
 updated: 2026-12-02
-related: screen-time-family-sharing, content-privacy-restrictions-iphone, communication-limits, screen-time-not-blocking-apps, screen-time-for-teens
+related: screen-time-family-sharing, content-privacy-restrictions-iphone, communication-limits, app-limits-iphone
 schema: howto
 ---
 **iOS 27では「設定 > ファミリー」で子どもの名前をタップし、「アプリとウェブサイト > 機能制限 > 承認と購入のリクエスト」を開いて、「購入の承認を必要にする」をオンにします。** 子どもがアプリをダウンロードしたりアプリ内課金をしようとしたりすると、メッセージにリクエストが届き、承認・却下できます。この機能はファミリー共有グループ内の子ども専用で、お住まいの地域によっては最初からオンになっています。
@@ -66,7 +66,7 @@ Appleの [「承認と購入のリクエスト」が機能しない場合](https
 
 承認と購入のリクエストが管理するのは、何をインストールできるかです。アプリの利用時間や中に表示される内容は制限しません。次の機能と組み合わせて使います。
 
-- 何時間・いつ使えるかには **許容時間とスクリーンタイムのスケジュール**。[iOS 27のスクリーンタイムのスケジュール](/screen-time-schedule-ios-27/) を参照してください。
+- 何時間・いつ使えるかには **許容時間とスクリーンタイムのスケジュール**。[iOS 27のスクリーンタイムのスケジュール](/screen-time-ios-27-changes/) を参照してください。
 - 年齢制限や機能には **コンテンツとプライバシーの制限**。[コンテンツとプライバシーの制限](/content-privacy-restrictions-iphone/) を参照してください。
 - iOS 27の **閲覧のリクエスト**。アプリの購入リクエストと同じように、Safariで新しいウェブサイトを見るために承認を求める機能です。
 

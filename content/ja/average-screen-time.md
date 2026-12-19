@@ -1,10 +1,9 @@
 ---
-title: スクリーンタイムの1日の平均の見方（iPhone・Mac）
-description: スクリーンタイムの1日の平均は「週」表示のいちばん上に出ます。先週と比べた増減もパーセントで表示。iPhoneとMacでの確認方法と、月の平均の出し方をまとめました。
+title: スクリーンタイムの1日の平均の見方と調査データ（年齢別・英国・米国）
+description: iPhone・Macで1日の平均を確認する手順と、スマホ・大人・年齢別・英国・米国の調査データを紹介します。対象の画面や調査方法をそろえて比較する際の注意点も説明します。
 question: スクリーンタイムの1日の平均はどこで見られますか？
-updated: 2026-12-01
-related: weekly-screen-time-report, compare-screen-time-months, screen-time-trends, monthly-screen-time-report, screen-time-wrong
-faq: true
+updated: 2026-12-19
+related: daily-average-screen-time-explained, monthly-screen-time-report, screen-time-wrong
 ---
 **「週」表示を開けば、いちばん上の大きな数字が1日の平均です。** iPhoneなら **設定 > スクリーンタイム > 1日の平均**（iOS 26以前は **すべてのアプリとWebサイトのアクティビティを確認する**）を開いて **週** をタップします。その週の1日あたりの平均と、前の週より増えたか減ったかが表示されます。Appleが計算してくれるのは週ごとの平均だけで、月や年の平均はありません。
 
@@ -41,15 +40,24 @@ faq: true
 
 Appleは月の平均を表示しません。**日** 表示でその月の毎日の合計を足す（または **週** 表示で週の合計を足す）、その日数で割れば出せます。古い日は削除されるので、約4週間以内に計算しておきましょう。詳しくは [スクリーンタイムの月間レポート](/monthly-screen-time-report/) へ。
 
-## よくある質問
+## スマホ・大人・年齢別の調査データ
 
-### 大人のスクリーンタイムの平均はどれくらい？
+万人に当てはまる平均はありません。スマホだけかテレビも含むか、実測か自己申告かを確認して比べてください。
 
-信頼できる1つの数字はありません。国や年代、スマホだけを数えるか全部の画面を数えるか、アプリで測るかアンケートで聞くかによって、調査結果は大きく変わります。見出しの数字と比べるより、自分の過去の週と比べるほうが役に立ちます。
+| 対象 | 平均・割合 | 出典と測定範囲 |
+|---|---|---|
+| 世界のモバイル利用者 | 1日約3.6時間 | [Sensor Tower、2025年](https://sensortower.com/blog/state-of-mobile-2026)。アプリ利用 |
+| 世界のネット利用者 | 週34時間16分 | [DataReportal / GWI](https://datareportal.com/global-digital-overview)。オンラインメディアのアンケート |
+| 英国の成人 | 1日4時間30分 | [Ofcom、2025年5月](https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/from-apps-to-ai-search-how-the-uk-goes-online-in-2025)。スマホ・タブレット・パソコンのネット利用 |
+| 英国の18〜24歳／65歳以上 | 約6時間20分／約3時間20分 | 同じOfcom調査。テレビは含みません |
+| 米国の15歳以上 | テレビが1日2.6時間 | [BLS、2025年](https://www.bls.gov/news.release/atus.nr0.htm)。主な行動としての視聴 |
+| 米国の成人 | 41%が「ほぼ常時」ネットを利用 | [Pew、2025年](https://www.pewresearch.org/short-reads/2026/01/08/internet-use-smartphone-ownership-digital-divides-in-u-s/)。時間数ではなく頻度 |
+| 米国の2歳未満／2〜4歳／5〜8歳 | 約1時間3分／2時間強／約3時間半 | [Common Sense、2025年](https://www.commonsensemedia.org/research/the-2025-common-sense-census-media-use-by-kids-zero-to-eight)。保護者の回答 |
+| 米国のプレティーン／10代 | 約5時間／約8時間 | [Common Sense、2026年](https://www.commonsensemedia.org/research/the-2026-common-sense-media-census-tech-and-media-use-by-tweens-and-teens)。学校・宿題を除く娯楽利用 |
 
-### MacとiPhoneで平均が違うのはなぜ？
+英国の成人のネット利用は前年より10分増え、77%がモバイルでした。米国には全画面を合計した単一の公的な平均はありません。BLSのテレビ時間に別調査のネット時間を足すと、同時利用などを重複して数える可能性があります。
 
-それぞれ別のデバイスを表示しているのかもしれません。両方で **デバイス** で選ばれているデバイスを確認し、どちらも同じApple Accountで **デバイス間で共有** がオンになっているかを見てください。
+[2021年のメタ分析](https://www.nature.com/articles/s41562-021-01117-5)でも、自己申告と実測値の一致は中程度でした。iPhoneだけの時間をスマホの調査と比べ、全デバイスの合計と混ぜないでください。平均は安全な上限を示すものでもありません。[適切な使用時間](/good-daily-screen-time/) を考えるときは睡眠や運動への影響も見ます。
 
 ## Screen Time Historyでできること
 

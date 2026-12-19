@@ -3,7 +3,7 @@ title: iPhoneのスクリーンタイムで「制限されています」と出�
 description: iPhoneで「制限されています」と表示されるのは、スクリーンタイムの時間制限や「コンテンツとプライバシーの制限」が有効なためです。どの設定が原因か、本人・別のデバイス・保護者の誰が設定したかを確認し、所有者や保護者がiOS 27の設定から変更する手順を紹介します。パスコードを忘れた場合の対処も説明します。
 question: iPhoneのスクリーンタイムで「制限されています」と出るのはなぜ?
 updated: 2026-12-02
-related: screen-time-passcode, content-privacy-restrictions-iphone, screen-time-family-sharing, forgot-screen-time-passcode, app-limits-iphone, screen-time-not-blocking-apps
+related: screen-time-passcode, content-privacy-restrictions-iphone, screen-time-family-sharing, forgot-screen-time-passcode, app-limits-iphone
 faq: true
 ---
 **スクリーンタイムの設定で、そのデバイスの操作が制限されているという意味です。使用時間の上限に達した、スクリーンタイムのスケジュールが適用中、または「コンテンツとプライバシーの制限」でアプリ・機能・設定がブロックされている可能性があります。** 設定したのは、自分やそのiPhoneを操作した人、「デバイス間で共有」を通じてつながる自分の別のデバイス、またはファミリー共有の保護者です。解除できるのは、スクリーンタイムパスコードを知っている人か保護者だけで、「設定 > スクリーンタイム」または「設定 > ファミリー」から変更します。

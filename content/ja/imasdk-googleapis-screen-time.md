@@ -3,7 +3,7 @@ title: スクリーンタイムのimasdk.googleapis.comとは？表示される�
 description: スクリーンタイムに表示されるimasdk.googleapis.comやdoubleclick.netは、アプリやゲーム内で読み込まれるGoogleの広告ドメインです。それだけで不正アクセスを意味するものではありません。長時間表示される理由、原因のアプリを探す手順、今後の記録を減らす方法を解説します。
 question: スクリーンタイムに出てくるimasdk.googleapis.comとは？
 updated: 2026-12-09
-related: screen-time-website-history, safari-screen-time, screen-time-not-showing-apps, is-screen-time-accurate, delete-screen-time-one-app, why-is-my-screen-time-so-high
+related: screen-time-website-history, safari-screen-time, screen-time-not-showing-apps, does-screen-time-show-deleted-apps, screen-time-not-adding-up
 faq: true
 ---
 **imasdk.googleapis.comは、アプリが動画広告を読み込むために使うGoogleのドメインです。アプリやゲームが内蔵のウェブ表示機能で広告を表示すると、スクリーンタイムに現れます。** 「IMA SDK」はGoogleのInteractive Media Adsというソフトウェア開発キットの略で、多くの無料アプリやゲームが広告の再生に使っています。スクリーンタイムは広告の読み込みをウェブサイトとして扱い、アプリと並べてドメインを表示します。スマホが不正アクセスされた、自分でそのサイトを開いた、という意味ではありません。googleads.g.doubleclick.net、adx.doubleclick.net、recaptcha.netなど、ほかの広告・セキュリティ用ドメインも同じように表示されます。
@@ -29,7 +29,7 @@ AppleもGoogleも、これらの行がどう集計されるかは説明してい
 
 - **リワード広告。** 広告を見るとコインやライフがもらえるゲームでは、1日の広告視聴時間が長くなることがあります。
 - **広告を開いたままにした。** スマホを置いても広告画面が開いていれば、画面がロックされるまで加算され続けます。
-- **計測の不具合。** 画面が消えている間にも広告ドメインに時間が記録されたという報告があります。寝ていた時間帯に使用が表示される場合は、[スクリーンタイムは正確か](/is-screen-time-accurate/) で紹介しているような計測の問題として考えてください。
+- **計測の不具合。** 画面が消えている間にも広告ドメインに時間が記録されたという報告があります。寝ていた時間帯に使用が表示される場合は、[スクリーンタイムは正確か](/screen-time-not-adding-up/) で紹介しているような計測の問題として考えてください。
 
 ## 原因のアプリを探す方法
 
@@ -41,7 +41,7 @@ AppleもGoogleも、これらの行がどう集計されるかは説明してい
 
 ## 削除したり、表示を止めたりできる？
 
-スクリーンタイムからウェブサイトの行を1つだけ削除することはできません。レポートを消すには全体をリセットする必要があります（[アプリ1つだけのスクリーンタイムを削除できるか](/delete-screen-time-one-app/) を参照）。今後の記録を減らす現実的な方法は、次のとおりです。
+スクリーンタイムからウェブサイトの行を1つだけ削除することはできません。レポートを消すには全体をリセットする必要があります（[アプリ1つだけのスクリーンタイムを削除できるか](/does-screen-time-show-deleted-apps/) を参照）。今後の記録を減らす現実的な方法は、次のとおりです。
 
 - アプリを使う時間を減らすか、開発元が用意している場合は広告なし版に切り替えます。
 - オフラインで動くゲームなら、機内モードで遊びます。接続がなければ、多くの広告は読み込めません。

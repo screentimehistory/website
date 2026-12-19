@@ -2,8 +2,8 @@
 title: "What is the Screen Time passcode on iPhone? (and how it's different)"
 description: The Screen Time passcode is a separate 4-digit code that locks Screen Time settings and lets you add time past a limit. Who sets it, where it lives in iOS 27, and recovery.
 question: What is the Screen Time passcode on iPhone?
-updated: 2026-12-02
-related: change-screen-time-passcode, turn-off-screen-time-passcode, forgot-screen-time-passcode, screen-time-has-been-restricted, screen-time-family-sharing, app-limits-iphone
+updated: 2026-12-19
+related: forgot-screen-time-passcode, screen-time-has-been-restricted, screen-time-family-sharing, app-limits-iphone
 faq: true
 ---
 **The Screen Time passcode is a separate four-digit code that protects your Screen Time settings.** Once it's set, nobody can change limits, turn off Screen Time or add more time to a Time Allowance (App Limits on iOS 26 and earlier) without entering it. It isn't your iPhone's unlock passcode and it isn't your Apple Account password. On a child's device, the parent sets it from their own iPhone; on your own device, you set it in **Settings > Screen Time > Passcode & Management > Lock Screen Time Settings**.
@@ -30,11 +30,23 @@ Apple says that with Family Sharing, the organizer or parent must set the child'
 **iPhone or iPad, iOS 27:** Settings > Screen Time > **Passcode & Management**. From there you can:
 
 - **Lock Screen Time Settings** to create a passcode.
-- **Change Screen Time Passcode** to change or turn it off. See [how to change the Screen Time passcode](/change-screen-time-passcode/) and [how to turn it off](/turn-off-screen-time-passcode/).
+- **Change Screen Time Passcode** to change or turn it off, using the steps below.
 
 **iOS 26 and earlier:** Settings > Screen Time, then scroll down to **Lock Screen Time Settings** (to create one; much older versions call it **Use Screen Time Passcode**) or **Change Screen Time Passcode**.
 
 **Mac:** System Settings > Screen Time > **Passcode & Management** > **Lock Screen Time Settings** ([Apple Mac User Guide](https://support.apple.com/guide/mac-help/mchl336af525/mac)).
+
+## Change or remove the passcode you know
+
+| Device | Change it | Remove it |
+|---|---|---|
+| iPhone or iPad, iOS 27 | **Passcode & Management > Change Screen Time Passcode**, then the same option again; enter the old code and the new code twice | **Change Screen Time Passcode > Turn Off Screen Time Passcode**, then enter the code |
+| iOS 26 and earlier | Same buttons directly in **Settings > Screen Time** | Same turn-off option directly in **Settings > Screen Time** |
+| Mac | **System Settings > Screen Time > Passcode & Management > Change Passcode**; verify, then enter the new code twice | Turn off **Lock Screen Time Settings** and verify with the code, Mac password or Touch ID |
+
+For a child you manage, use **Settings** (Mac: **System Settings**) **> Family > child's name > Passcode & Management > Change Screen Time Passcode** on your own device ([Apple child safety guide](https://support.apple.com/guide/child-safety/ty3v2rlzjie5/web)). Choose change or turn off, then enter the current code.
+
+Neither action deletes history or removes limits. Without a passcode, anyone using the device can change limits or choose **Ignore Limit**. Share Across Devices carries the change to your other devices; allow time to sync. If an option is missing, check the older-version path or ask the parent or work administrator who manages it. Stop guessing a forgotten code: repeated wrong entries trigger a waiting period.
 
 ## Screen Time Passcode Recovery
 
@@ -51,25 +63,11 @@ With **Share Across Devices** on, the passcode is the same on your other devices
 
 ## Common questions
 
-### Is the Screen Time passcode the same as the iPhone passcode?
-
-No. The device passcode unlocks the iPhone. The Screen Time passcode only protects Screen Time settings and limits. They can be set to the same digits, but they shouldn't be.
-
-### How many digits is the Screen Time passcode?
-
-Four.
-
 ### What's the default Screen Time passcode?
-
 There isn't one. Screen Time has no passcode until someone creates it. If you're asked for one you never set, someone else set it, or it was set on another device signed in to the same Apple Account with Share Across Devices on.
 
 ### I'm the child. Can I get the passcode?
-
 Only from the parent or guardian who set it. Ask them to add time or adjust a limit; they can do it from their own iPhone.
-
-### Does the passcode stop Screen Time from recording?
-
-No. Usage is recorded either way. The passcode only protects the settings.
 
 ## Where Screen Time History helps
 

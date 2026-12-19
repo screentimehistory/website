@@ -2,10 +2,9 @@
 title: Screen Time History for Mac: what it does and how to set it up
 description: Screen Time History is a Mac app that keeps your Screen Time past Apple's four weeks, iPhone included via Share Across Devices. Setup takes a few minutes.
 question: Is there a Mac app that keeps Screen Time history?
-updated: 2026-12-01
-related: keep-screen-time-history-forever, screen-time-history-vs-apple-screen-time, mac-screen-time-history, screen-time-not-syncing, export-screen-time-data-mac
+updated: 2026-12-19
+related: keep-screen-time-history-forever, screen-time-history-vs-apple-screen-time, screen-time-on-mac, screen-time-not-syncing, export-screen-time-data-mac
 schema: howto
-faq: true
 ---
 **Yes: Screen Time History is a Mac app that saves your Screen Time every day so it isn't lost after Apple's roughly four-week limit.** It reads the same Screen Time data your Mac already records, and with Share Across Devices on it includes your iPhone too. It needs macOS 14 or later and Full Disk Access. It keeps history from the day you install it; it can't bring back days Apple already deleted.
 
@@ -45,20 +44,15 @@ There's no account and no analytics. Your saved history is backed up to your own
 - **It shows what Apple records.** If Screen Time miscounts something, the app shows the same number. See [why Screen Time can be wrong](/screen-time-not-adding-up/).
 - **It doesn't block apps.** There are no Time Allowances or Screen Time Schedule (Downtime and App Limits on iOS 26 and earlier) and no parental controls. Keep using Apple's Screen Time for those; this app sits alongside it. For a side-by-side comparison, see [Screen Time History vs Apple Screen Time](/screen-time-history-vs-apple-screen-time/).
 
-## Common questions
+## Choose a tracker for the gap you have
 
-### Does it work without a Mac?
+| What you need | What fits |
+|---|---|
+| Recent app usage and limits | Apple's built-in Screen Time |
+| Projects, clients or billable hours | A desktop work-time tracker |
+| Stricter blocking | A blocking app |
+| Months and years of Apple Screen Time | Screen Time History |
 
-No. It runs on the Mac and reads Screen Time data there. Your iPhone's data reaches it through Share Across Devices. An iPhone app is coming soon.
+Desktop trackers can log active windows and use idle detection, so their totals can differ from Apple's screen-on time. Screen Time History doesn't track window titles. For a manual archive, screenshot the weekly report or copy its totals before Apple deletes them; see [exporting Screen Time data on Mac](/export-screen-time-data-mac/).
 
-### Does it change my Screen Time settings?
-
-No. It reads Screen Time data; it doesn't block or limit apps and doesn't replace Apple's controls. Apple's Screen Time keeps working as before.
-
-### What happens if I reinstall macOS or get a new Mac?
-
-Your saved history is backed up to your own iCloud, in the app's folder, so it isn't stored only on one Mac's disk.
-
-## Where Screen Time History helps
-
-This page is about [Screen Time History](/) itself. In short: install it as early as you can, turn on Share Across Devices on iPhone and Mac, and from then on every day of Screen Time is kept for month and year views, comparisons and export, without depending on Apple's four-week window.
+Before installing a tracker, check its iPhone coverage, where it stores data, why it needs permissions and whether it offers export. Running two blockers on the same apps can cause overlapping prompts. A history reader can run alongside Apple's limits without changing them.

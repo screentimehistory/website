@@ -2,8 +2,8 @@
 title: Screen Time reset after an iOS update? What happened
 description: An iOS update shouldn't erase Screen Time, but people do report empty or wrong reports afterward. How to tell a display glitch from real data loss, and what to try.
 question: Why did my Screen Time reset after updating iOS?
-updated: 2026-12-02
-related: screen-time-reset, keep-screen-time-history-forever, screen-time-not-updating, screen-time-not-adding-up, screen-time-not-syncing
+updated: 2026-12-19
+related: keep-screen-time-history-forever, screen-time-not-updating, screen-time-not-adding-up, screen-time-not-syncing
 faq: true
 ---
 **An iOS update isn't supposed to clear Screen Time, but after major updates some people do find the report empty, partly missing or showing odd totals.** Often it's temporary: the report rebuilds or catches up within a day once the phone has finished its post-update work. Sometimes the earlier days really are gone. Apple doesn't document either case, so start by checking which one you have.
@@ -26,13 +26,29 @@ faq: true
 4. **Check the Apple Account.** If the update asked you to sign in again or accept new terms, finish that in **Settings > [your name]**. An incomplete sign-in can stall Screen Time sync.
 5. **Install the next minor update** when it arrives. If the problem is a bug in the new version, that's where a fix would arrive.
 
-Avoid turning App & Website Activity off and on as a "fix": that deletes whatever history remains on the device. See [Screen Time reset](/screen-time-reset/) for what that does.
+Avoid turning App & Website Activity off and on as a "fix": that deletes whatever history remains on the device and switches off schedules, allowances and Always Allowed.
 
 ## Check your other devices
 
 With **Share Across Devices** on, your iPhone's earlier usage may still be visible on a Mac or iPad that wasn't updated at the same time. On Mac: **System Settings > Screen Time > App & Website Activity**, then pick the iPhone from the **Device** pop-up menu. That copy follows the same four-week window, so screenshot anything you want to keep.
 
 If the devices are on very different versions (say, an iPhone on iOS 27 and a Mac on an older macOS), sync between them can be inconsistent until both are current. More in [Share Across Devices not working](/screen-time-not-syncing/).
+
+## Other resets that can happen around an update
+
+| What changed | What it means |
+|---|---|
+| Today's total returned to zero at midnight | Normal rollover; yesterday remains in Day view |
+| Week view started again | Normal new week, following your region's calendar |
+| Only days older than about four weeks vanished | Apple's retention limit |
+| Apple Account was signed out or changed | The device's history can reset |
+| Device was erased or replaced | Old usage generally doesn't return from a backup |
+
+### Reset deliberately only if you accept losing history
+
+Save screenshots first. On iOS 27, open **Settings > Screen Time > Manage Screen Time > Turn Off App & Website Activity**, confirm with the passcode if asked, then use **App & Website Activity > Turn On App & Website Activity** to start again. On iOS 26 and earlier, the turn-off button is directly in Screen Time. On Mac, turn activity off and on in **System Settings > Screen Time > App & Website Activity**.
+
+This clears the whole report, not one day or app. Set your limits up again afterwards and check other devices with Share Across Devices enabled.
 
 ## Why this happens
 
@@ -46,17 +62,11 @@ Apple doesn't explain it, but a few things change during a major update: the sys
 
 ## Common questions
 
-### Can I get Screen Time back after an update deleted it?
-
-No. If the data isn't on any of your devices, it can't be restored from a backup or by Apple Support.
-
 ### Does downgrading iOS bring it back?
-
 No, and downgrading normally means erasing the device, which clears Screen Time anyway.
 
 ### My limits stopped working after the update. Is that the same problem?
-
-Related but separate. Check that your Screen Time Schedule and Time Allowances (on iOS 26 and earlier: Downtime and App Limits) are still set, and see [Screen Time not working](/screen-time-not-working/).
+Related but separate. Check that your Screen Time Schedule and Time Allowances (on iOS 26 and earlier: Downtime and App Limits) are still set, and see [Screen Time not working](/screen-time-not-updating/).
 
 ## Where Screen Time History helps
 

@@ -29,8 +29,8 @@
  "inLanguage": "en",
  "url": "https://screentimehistory.com/knowledgec-db-screen-time/",
  "mainEntityOfPage": "https://screentimehistory.com/knowledgec-db-screen-time/",
- "dateModified": "2026-12-01",
- "datePublished": "2026-12-01",
+ "dateModified": "2026-12-19",
+ "datePublished": "2026-12-19",
  "about": "What is knowledgeC.db and how do I read Screen Time data from it?",
  "image": "https://screentimehistory.com/assets/icon-512.png",
  "author": {
@@ -47,47 +47,6 @@
    "url": "https://screentimehistory.com/assets/icon-512.png"
   }
  }
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "inLanguage": "en",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Can I open knowledgeC.db without Full Disk Access?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "No. macOS protects the Knowledge folder, so Terminal (or any app) gets \"Operation not permitted\" until it has Full Disk Access. That's the only way macOS allows reading Screen Time data."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Does knowledgeC.db have older Screen Time data than System Settings?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "In practice, no. It's cleaned on about the same schedule, so you'll usually see a few weeks, not months."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Is there a knowledgeC.db on iPhone?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "iOS has similar databases, but they aren't accessible on a normal iPhone. Apps and users can't open them, so the Mac is the practical place to read this data."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Can I delete or edit it?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Don't. Editing system databases can break Screen Time or other features, and there's nothing to gain. Work on copies only."
-   }
-  }
- ]
 }
 </script>
 <script type="application/ld+json">
@@ -160,7 +119,7 @@ nav.crumbs { font-size: small; }
 <main>
 <article>
 <h1>knowledgeC.db and Screen Time on Mac, explained</h1>
-<p><small>Updated <time datetime="2026-12-01">2026-12-01</time></small></p>
+<p><small>Updated <time datetime="2026-12-19">2026-12-19</time></small></p>
 <p><b>knowledgeC.db is a SQLite database where macOS records activity such as which app was in use and when.</b> The per-user copy is at <code>~/Library/Application Support/Knowledge/knowledgeC.db</code>, and it's one of the sources behind Screen Time. You can read it with the built-in <code>sqlite3</code> tool once Terminal has Full Disk Access, ideally on a copy. It is undocumented, covers only about the same four weeks as the Screen Time report, and on recent macOS versions much usage data has moved to a newer store called Biome.</p>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <h2>Where it is and what's inside</h2>
@@ -181,7 +140,20 @@ nav.crumbs { font-size: small; }
 <li>Type <code>.quit</code> when you're done, and switch Full Disk Access for Terminal off if you no longer need it.</li>
 </ol>
 <p>Why copy first: the live file is in use by the system. Reading a copy can't interfere with it, and you won't accidentally change anything. Copy the <code>-wal</code> file too, or the most recent records may be missing.</p>
-<p>For a ready-made per-app, per-day query that writes a spreadsheet file, see <a href="/screen-time-csv-export/">Screen Time CSV export</a>.</p>
+<p>For a per-app, per-day CSV query, see <a href="/export-screen-time-data-mac/">export Screen Time data on Mac</a>.</p>
+<h2>Where Biome stores newer usage</h2>
+<table>
+<tr><th>Store</th><th>Location and format</th></tr>
+<tr><td>knowledgeC.db</td><td><code>~/Library/Application Support/Knowledge/knowledgeC.db</code>, SQLite</td></tr>
+<tr><td>Biome</td><td><code>~/Library/Biome/streams/</code>, binary segment files, often called SEGB</td></tr>
+<tr><td>Biome sync information</td><td><code>~/Library/Biome/sync/</code></td></tr>
+</table>
+<p>The <code>App.InFocus</code> stream can contain <code>local</code> usage for this Mac and a <code>remote</code> folder per synced device. On recent macOS, iPhone usage may be in Biome rather than knowledgeC.db. See <a href="https://gist.github.com/0xdevalias/38cfc92278f85ae89a46f0c156208fd5" rel="nofollow noopener">research notes</a> and the <a href="https://www.magnetforensics.com/blog/event-snapshots-in-magnet-axiom/Context" rel="nofollow noopener">SEGB write-up</a>.</p>
+<p>After granting Terminal Full Disk Access, inspect locations with:</p>
+<pre><code>ls ~/Library/Biome/streams/restricted/ ~/Library/Biome/streams/public/ 2&gt;/dev/null</code></pre>
+<p>Look for <code>App.InFocus</code>. If present at this path, copy it before inspecting:</p>
+<pre><code>cp -R ~/Library/Biome/streams/restricted/App.InFocus ~/biome-copy/</code></pre>
+<p>Biome isn't SQLite; it needs a parser for the segment format. Reconstructed foreground durations can differ from Apple's report, and paths vary by OS version. Never edit the originals. Biome is local storage; Screen Time syncing is end-to-end encrypted according to <a href="https://support.apple.com/102651" rel="nofollow noopener">Apple's iCloud security overview</a>.</p>
 <h2>Limits to keep in mind</h2>
 <ul>
 <li><b>Same short window.</b> Records are pruned on roughly the same schedule as Screen Time, about four weeks. The database is not a hidden long-term archive, and deleted days can't be recovered from it.</li>
@@ -191,14 +163,8 @@ nav.crumbs { font-size: small; }
 <li><b>iPhone data.</b> iPhone usage only reaches the Mac when Share Across Devices is on, and where it's stored depends on the macOS version.</li>
 </ul>
 <h2>Common questions</h2>
-<h3>Can I open knowledgeC.db without Full Disk Access?</h3>
-<p>No. macOS protects the Knowledge folder, so Terminal (or any app) gets "Operation not permitted" until it has Full Disk Access. That's the only way macOS allows reading Screen Time data.</p>
-<h3>Does knowledgeC.db have older Screen Time data than System Settings?</h3>
-<p>In practice, no. It's cleaned on about the same schedule, so you'll usually see a few weeks, not months.</p>
 <h3>Is there a knowledgeC.db on iPhone?</h3>
 <p>iOS has similar databases, but they aren't accessible on a normal iPhone. Apps and users can't open them, so the Mac is the practical place to read this data.</p>
-<h3>Can I delete or edit it?</h3>
-<p>Don't. Editing system databases can break Screen Time or other features, and there's nothing to gain. Work on copies only.</p>
 <h2>Where Screen Time History helps</h2>
 <p><a href="/">Screen Time History</a> is a Mac app that reads Screen Time data with Full Disk Access, so you don't have to write queries or follow format changes yourself. It keeps every day from the day it's installed, including the iPhone when Share Across Devices is on, and can't bring back days the system already removed.</p>
 </article>
@@ -256,9 +222,7 @@ nav.crumbs { font-size: small; }
 <nav>
 <h2>Related questions</h2>
 <ul>
-<li><a href="/screen-time-csv-export/">Can you export Screen Time to CSV?</a></li>
 <li><a href="/export-screen-time-data-mac/">How to export Screen Time data on a Mac</a></li>
-<li><a href="/mac-screen-time-history/">How to see Screen Time history on a Mac</a></li>
 <li><a href="/see-screen-time-from-months-ago/">Can you see Screen Time from months ago?</a></li>
 <li><a href="/keep-screen-time-history-forever/">How to keep your Screen Time history forever</a></li>
 </ul>

@@ -3,7 +3,7 @@ title: Screen Time Communication Limits: how parents set them up
 description: Communication Limits (Allowed Contacts in iOS 27) let parents choose who a child can call, FaceTime and message. Apple's steps for iPhone and Mac.
 question: How do I set up Communication Limits in Screen Time for my child?
 updated: 2026-12-02
-related: screen-time-family-sharing, see-child-screen-time-history, screen-time-downtime, screen-time-privacy-who-can-see, screen-time-limits-vs-tracking
+related: screen-time-family-sharing, see-child-screen-time-history, screen-time-downtime, screen-time-privacy-who-can-see, screen-time-history-vs-apple-screen-time
 schema: howto
 ---
 **On iOS 27, open Settings > Family, tap your child's name, then Allowed Contacts > During Screen Time, and choose Contacts Only, Contacts & Groups with at Least One Contact, or Everyone.** On iOS 26 and earlier the same feature is called **Communication Limits** and sits under **Settings > Screen Time**, after you pick your child. The limits cover Phone, FaceTime and Messages, need the child's contacts to be in iCloud, and never block known emergency numbers.

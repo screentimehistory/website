@@ -3,7 +3,7 @@ title: Can you get Screen Time in Shortcuts or automations?
 description: Apple's Shortcuts app has no built-in action that reads your Screen Time total. What you can automate instead, and the reliable ways to log usage over time.
 question: Can I get my Screen Time in the Shortcuts app?
 updated: 2026-12-02
-related: screen-time-spreadsheet, export-screen-time-data-iphone, screen-time-csv-export, screen-time-widget-iphone, keep-screen-time-history-forever
+related: export-screen-time-data-mac, export-screen-time-data-iphone, screen-time-widget-iphone, keep-screen-time-history-forever
 faq: true
 ---
 **Not directly.** Apple's Shortcuts app doesn't include an action that returns your Screen Time total or per-app usage, on iPhone or Mac. Apps can only show Screen Time data through Apple's privacy-restricted developer framework, which displays reports inside the app but doesn't hand the numbers to Shortcuts. What you can automate is a reminder to log your usage, actions that change focus or settings, and on a Mac, a script that reads the data.
@@ -35,11 +35,11 @@ This gets you a running log with almost no effort:
 5. Add **Append to Note** (or **Append to Text File** in iCloud Drive) to save the line.
 6. In the **Automation** tab, create a **Time of Day** automation for each morning that runs this shortcut, set to run immediately if your iOS version allows.
 
-Each morning, check yesterday in **Settings** > **Screen Time** (switch to **Day** and step back one day), type the minutes, and the line is saved. The text file opens as a CSV in a [spreadsheet](/screen-time-spreadsheet/).
+Each morning, check yesterday in **Settings** > **Screen Time** (switch to **Day** and step back one day), type the minutes, and the line is saved. The text file opens as a CSV in a [spreadsheet](/export-screen-time-data-mac/).
 
 ## On a Mac: read the data with a script
 
-On macOS, Screen Time data lives in system databases you can read once Terminal has Full Disk Access. A shell script with `sqlite3` can export per-app, per-day usage, and you can schedule it, or run it from a Shortcuts **Run Shell Script** action. [Screen Time CSV export](/screen-time-csv-export/) has the query. Limits: the data format is undocumented and changes between macOS versions, and recent versions move much of it to [Biome](/screen-time-database-biome/).
+On macOS, Screen Time data lives in system databases you can read once Terminal has Full Disk Access. A shell script with `sqlite3` can export per-app, per-day usage, and you can schedule it, or run it from a Shortcuts **Run Shell Script** action. [Screen Time CSV export](/export-screen-time-data-mac/) has the query. Limits: the data format is undocumented and changes between macOS versions, and recent versions move much of it to [Biome](/knowledgec-db-screen-time/).
 
 ## Why there's no Screen Time action
 

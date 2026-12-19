@@ -3,7 +3,7 @@ title: Apple Watchでスクリーンタイムは見られる？記録と制限�
 description: 自分のApple Watchには、Appleが案内する使用時間レポートはありません。一方、保護者が管理する子どものApple Watchにはスクリーンタイムの制限とレポートがあります。確認できる範囲、設定場所、スクールタイム、iPhoneの使用時間との関係を解説します。
 question: Apple Watchのスクリーンタイムは確認できる?
 updated: 2026-12-02
-related: total-screen-time-all-devices, screen-time-family-sharing, screen-time-downtime, iphone-vs-mac-screen-time, screen-time-not-showing-apps
+related: share-across-devices-screen-time, screen-time-family-sharing, screen-time-downtime, screen-time-not-showing-apps
 faq: true
 ---
 **自分のWatchか、子どものWatchかによって違います。** 保護者が設定・管理する子どものApple Watch（「Apple Watchの子ども向け設定」、旧「ファミリー共有設定」）には、スクリーンタイムの制限と、保護者のiPhoneから開けるアクティビティレポートがあるとAppleは説明しています。一方、自分のiPhoneとペアリングした自分用のApple Watchについては、Appleはスクリーンタイムの使用状況レポートを案内していません。スクリーンタイムの確認方法で説明しているのはiPhone・iPad・Macで、Watchのアプリ使用状況ではありません。Watchをどれくらい使っているか、Appleのツールだけで信頼できる数字を知ることはできません。
@@ -46,7 +46,7 @@ Appleのコミュニティフォーラムには、子どもがWatchしか持っ�
 
 ## デバイス全体の合計
 
-「デバイス間で共有」がオンなら、スクリーンタイムの **すべてのデバイス** 表示には、同じApple AccountのiPhone・iPad・Macが合算されます。[全デバイスのスクリーンタイムの合計](/total-screen-time-all-devices/) で、足し合わせ方と含まれないものを説明しています。
+「デバイス間で共有」がオンなら、スクリーンタイムの **すべてのデバイス** 表示には、同じApple AccountのiPhone・iPad・Macが合算されます。[全デバイスのスクリーンタイムの合計](/share-across-devices-screen-time/) で、足し合わせ方と含まれないものを説明しています。
 
 ## Screen Time Historyでできること
 

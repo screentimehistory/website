@@ -28,8 +28,8 @@
  "inLanguage": "en",
  "url": "https://screentimehistory.com/screen-time-history-privacy-local/",
  "mainEntityOfPage": "https://screentimehistory.com/screen-time-history-privacy-local/",
- "dateModified": "2026-12-02",
- "datePublished": "2026-12-02",
+ "dateModified": "2026-12-19",
+ "datePublished": "2026-12-19",
  "about": "Is Screen Time History private, and where is my data stored?",
  "image": "https://screentimehistory.com/assets/icon-512.png",
  "author": {
@@ -46,39 +46,6 @@
    "url": "https://screentimehistory.com/assets/icon-512.png"
   }
  }
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "inLanguage": "en",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Does Screen Time History upload my Screen Time anywhere?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Only to your own iCloud, as a backup of the history it has saved. There's no developer server receiving your usage."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Does the app connect to the internet at all?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "It checks for new versions so it can update itself. Your Screen Time data isn't part of that."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "How do I stop it reading my Screen Time?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Turn off Full Disk Access for the app in System Settings > Privacy & Security > Full Disk Access, or quit and delete the app. Apple's own Screen Time data is unaffected either way; to clear that, see delete Screen Time history."
-   }
-  }
- ]
 }
 </script>
 <script type="application/ld+json">
@@ -151,11 +118,11 @@ nav.crumbs { font-size: small; }
 <main>
 <article>
 <h1>Is Screen Time History private? Where your data stays</h1>
-<p><small>Updated <time datetime="2026-12-02">2026-12-02</time></small></p>
+<p><small>Updated <time datetime="2026-12-19">2026-12-19</time></small></p>
 <p><b>Your Screen Time stays on your Mac and in your own iCloud.</b> Screen Time History reads the Screen Time data macOS already records, on the Mac itself, and saves each day locally. There's no account to create and no analytics. The saved history is backed up to your own iCloud, not to a server run by the developer.</p>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <h2>What the app reads</h2>
-<p>macOS keeps Screen Time in protected system databases (see <a href="/screen-time-database-biome/">where Screen Time is stored on a Mac</a>). The app reads from them:</p>
+<p>macOS keeps Screen Time in protected system databases (see <a href="/knowledgec-db-screen-time/">where Screen Time is stored on a Mac</a>). The app reads from them:</p>
 <ul>
 <li>time per app and per day on your Mac,</li>
 <li>your iPhone's usage, when <b>Share Across Devices</b> is on and it has synced to the Mac,</li>
@@ -168,8 +135,12 @@ nav.crumbs { font-size: small; }
 <ul>
 <li>Grant it only to apps you trust, and check that list from time to time.</li>
 <li>The app is notarized by Apple, which means Apple has scanned it for known malware before it can run normally on macOS.</li>
-<li>You can turn the permission off in the same pane at any time. The app then stops reading new Screen Time data.</li>
+<li>You can turn the permission off in the same pane at any time. The app then stops reading new Screen Time data; it does not delete anything already saved or Apple's own report.</li>
 </ul>
+<h3>Check the permission before granting it</h3>
+<p>Full Disk Access can expose Mail, Messages, Safari history and other protected files, not just Screen Time. It doesn't give an app administrator rights or access to Keychain passwords, which are protected separately.</p>
+<p>Check that the app explains its need, is notarized, and says whether it uploads data. Download it from the developer's own site or the App Store, rather than a mirror.</p>
+<p>To add it, open <b>Apple menu &gt; System Settings &gt; Privacy &amp; Security &gt; Full Disk Access</b>, click <b>+</b> and choose the app. Your Mac password is required. To revoke it, switch it off or select it and click <b>−</b>; some apps need to be quit and reopened.</p>
 <h2>Where your history is stored</h2>
 <table>
 <tr><th>What</th><th>Where</th></tr>
@@ -179,7 +150,7 @@ nav.crumbs { font-size: small; }
 <tr><td>Account with the developer</td><td>None</td></tr>
 <tr><td>Usage analytics</td><td>None</td></tr>
 </table>
-<p>Apple says Screen Time data synced between your own devices is end-to-end encrypted (<a href="https://support.apple.com/102651" rel="nofollow noopener">iCloud data security overview</a>). That covers Apple's sync of your iPhone usage to the Mac. The app's backup lives in your iCloud storage like other app data; more on how that works in <a href="/screen-time-backup/">Screen Time History backup</a>.</p>
+<p>Apple says Screen Time data synced between your own devices is end-to-end encrypted (<a href="https://support.apple.com/102651" rel="nofollow noopener">iCloud data security overview</a>). That covers Apple's sync of your iPhone usage to the Mac. The app's backup lives in your iCloud storage like other app data.</p>
 <h2>What the app doesn't do</h2>
 <ul>
 <li>It doesn't need or create an account, and it doesn't ask for your email.</li>
@@ -190,12 +161,8 @@ nav.crumbs { font-size: small; }
 <h2>Who else can see your saved history</h2>
 <p>The same people who can open your Mac user account: anyone who can log in as you can open the app, just as they could open Apple's Screen Time report. If others use your Mac, give them their own macOS user account. Screen Time is per user, and so is what the app saves. For Apple's side of the question (family organizers, Apple itself, other apps) see <a href="/screen-time-privacy-who-can-see/">who can see your Screen Time</a>.</p>
 <h2>Common questions</h2>
-<h3>Does Screen Time History upload my Screen Time anywhere?</h3>
-<p>Only to your own iCloud, as a backup of the history it has saved. There's no developer server receiving your usage.</p>
 <h3>Does the app connect to the internet at all?</h3>
 <p>It checks for new versions so it can update itself. Your Screen Time data isn't part of that.</p>
-<h3>How do I stop it reading my Screen Time?</h3>
-<p>Turn off Full Disk Access for the app in <b>System Settings &gt; Privacy &amp; Security &gt; Full Disk Access</b>, or quit and delete the app. Apple's own Screen Time data is unaffected either way; to clear that, see <a href="/delete-screen-time-history/">delete Screen Time history</a>.</p>
 <h2>Where Screen Time History helps</h2>
 <p>If you'd like a longer Screen Time history but don't want an account or a cloud service holding it, <a href="/">Screen Time History</a> is built for that: a Mac app (macOS 14 or later) that keeps every day from the day you install it, with your iPhone included through Share Across Devices, and backs it up only to your own iCloud.</p>
 </article>
@@ -253,12 +220,10 @@ nav.crumbs { font-size: small; }
 <nav>
 <h2>Related questions</h2>
 <ul>
-<li><a href="/is-full-disk-access-safe-mac/">Is it safe to give an app Full Disk Access on a Mac?</a></li>
 <li><a href="/screen-time-privacy-who-can-see/">Who can see your Screen Time? Privacy explained</a></li>
-<li><a href="/screen-time-backup/">Can you back up Screen Time history? What actually works</a></li>
-<li><a href="/screen-time-database-biome/">Where is the Screen Time database on Mac? (Biome and knowledgeC)</a></li>
-<li><a href="/screen-time-history-app-mac/">Screen Time History for Mac: what it does and how to set it up</a></li>
+<li><a href="/keep-screen-time-history-forever/">How to keep your Screen Time history forever</a></li>
 <li><a href="/knowledgec-db-screen-time/">knowledgeC.db and Screen Time on Mac, explained</a></li>
+<li><a href="/screen-time-history-app-mac/">Screen Time History for Mac: what it does and how to set it up</a></li>
 </ul>
 </nav>
 </main>

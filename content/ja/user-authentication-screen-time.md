@@ -3,10 +3,10 @@ title: スクリーンタイムの「User Authentication」とは？長時間表
 description: スクリーンタイムの「User Authentication」は、Face IDやパスコード、パスワードなどの本人確認画面に関係すると考えられるシステム項目です。Appleは対象を公開していません。表示場所、長時間になる不具合の確認と対処、合計への影響、子どものレポートを見る際の注意点を説明します。
 question: スクリーンタイムに表示される「User Authentication」とは？
 updated: 2026-12-08
-related: screen-time-24-hours, is-screen-time-accurate, screen-time-not-adding-up, screen-time-categories, screen-time-not-showing-apps
+related: screen-time-by-hour, screen-time-not-adding-up, screen-time-categories, screen-time-not-showing-apps
 faq: true
 ---
-**スクリーンタイムの「User Authentication」はシステムの項目で、自分でインストールしたアプリではありません。** Appleは説明を公開していませんが、表示されたユーザーは、Face ID、Touch ID、パスコード入力、パスワードの入力シートなど、iPhoneで本人確認を求められる場面に関係すると考えています。1日に数秒〜数分なら通常の範囲です。何時間もある場合は実際に使った時間とは考えにくく、[「設定」が24時間になる現象](/screen-time-24-hours/) と同じ種類の集計の不具合を示します。
+**スクリーンタイムの「User Authentication」はシステムの項目で、自分でインストールしたアプリではありません。** Appleは説明を公開していませんが、表示されたユーザーは、Face ID、Touch ID、パスコード入力、パスワードの入力シートなど、iPhoneで本人確認を求められる場面に関係すると考えています。1日に数秒〜数分なら通常の範囲です。何時間もある場合は実際に使った時間とは考えにくく、[「設定」が24時間になる現象](/screen-time-by-hour/) と同じ種類の集計の不具合を示します。
 
 ## 表示される場所
 
@@ -38,7 +38,7 @@ Appleコミュニティでは、主にiOS 18への更新後に気づいたとい
 
 ## 合計時間にも影響する？
 
-はい。User Authenticationの時間もほかの項目と同じように1日の合計に入るため、増え続けるとスクリーンタイムが実際より多くなります。記憶しているより合計が長く見える理由の1つです。[スクリーンタイムは正確か](/is-screen-time-accurate/) を参照してください。
+はい。User Authenticationの時間もほかの項目と同じように1日の合計に入るため、増え続けるとスクリーンタイムが実際より多くなります。記憶しているより合計が長く見える理由の1つです。[スクリーンタイムは正確か](/screen-time-not-adding-up/) を参照してください。
 
 ## よくある質問
 
@@ -48,7 +48,7 @@ Appleコミュニティでは、主にiOS 18への更新後に気づいたとい
 
 ### スクリーンタイムからUser Authenticationを非表示・削除にできる?
 
-いいえ。レポートから1項目だけを取り除くことはできません。[特定のアプリのスクリーンタイムを削除できるか](/delete-screen-time-one-app/) を参照してください。
+いいえ。レポートから1項目だけを取り除くことはできません。[特定のアプリのスクリーンタイムを削除できるか](/does-screen-time-show-deleted-apps/) を参照してください。
 
 ### スクリーンタイムパスコードの入力画面と同じもの?
 

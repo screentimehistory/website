@@ -29,8 +29,8 @@
  "inLanguage": "en",
  "url": "https://screentimehistory.com/does-screen-time-show-deleted-apps/",
  "mainEntityOfPage": "https://screentimehistory.com/does-screen-time-show-deleted-apps/",
- "dateModified": "2026-12-09",
- "datePublished": "2026-12-09",
+ "dateModified": "2026-12-19",
+ "datePublished": "2026-12-19",
  "about": "Does Screen Time show apps that have been deleted?",
  "image": "https://screentimehistory.com/assets/icon-512.png",
  "author": {
@@ -47,39 +47,6 @@
    "url": "https://screentimehistory.com/assets/icon-512.png"
   }
  }
-}
-</script>
-<script type="application/ld+json">
-{
- "@context": "https://schema.org",
- "@type": "FAQPage",
- "inLanguage": "en",
- "mainEntity": [
-  {
-   "@type": "Question",
-   "name": "Does deleting an app delete its Screen Time?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "It stops new time, but the past time usually remains until it ages out. A few users report it vanishing, so it isn't consistent."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Why is a deleted app still in my App Limits list?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Users report limits for deleted apps sometimes linger. Open the limit, remove it or delete the limit entirely; reinstalling the app first can make it easier to edit."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Do deleted apps count toward my total?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Yes, for the days you used them. Deleting the app doesn't reduce any past day's total."
-   }
-  }
- ]
 }
 </script>
 <script type="application/ld+json">
@@ -152,7 +119,7 @@ nav.crumbs { font-size: small; }
 <main>
 <article>
 <h1>Does Screen Time show deleted apps?</h1>
-<p><small>Updated <time datetime="2026-12-09">2026-12-09</time></small></p>
+<p><small>Updated <time datetime="2026-12-19">2026-12-19</time></small></p>
 <p><b>Usually yes: deleting an app stops new time being recorded, but the time it already logged tends to stay in Screen Time for the days it was used.</b> The deleted app may appear without its icon, under its bundle name, or grouped as <b>Recently Deleted Apps</b> depending on the iOS version. Apple doesn't document this, and some users report the time disappearing after deletion instead, so don't rely on either behaviour. The old entries age out with the rest of the report after about four weeks.</p>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <h2>What you'll typically see</h2>
@@ -176,16 +143,21 @@ nav.crumbs { font-size: small; }
 <h2>Does reinstalling bring the history back?</h2>
 <p>Time recorded before deletion may or may not reattach to the app after you reinstall it; reports differ. New use is recorded normally from the moment it's back.</p>
 <h2>Can you remove a deleted app's time?</h2>
-<p>Not on its own. Screen Time can't delete one app's history. The options are waiting until those days age out, or turning <b>App &amp; Website Activity</b> off and on, which deletes all Screen Time history on that device. See <a href="/delete-screen-time-one-app/">delete Screen Time for one app</a>.</p>
+<p>Not on its own. Screen Time can't delete one app's history. The options are waiting until those days age out, or turning <b>App &amp; Website Activity</b> off and on, which deletes all Screen Time history on that device. To reset on iPhone, use <b>Settings &gt; Screen Time &gt; Manage Screen Time &gt; Turn Off App &amp; Website Activity</b> (on iOS 26 and earlier, the off option is directly in Screen Time), confirm, then turn it back on. On Mac, use <b>System Settings &gt; Screen Time &gt; App &amp; Website Activity</b>. This also disables schedules and allowances; set them up again afterward. On a managed child's account, the parent's passcode is required. See <a href="/delete-screen-time-history/">delete Screen Time history</a>.</p>
+<h2>Settings that don't erase an app's history</h2>
+<table>
+<tr><th>Action</th><th>What it changes</th></tr>
+<tr><td>Add to <b>Always Allowed</b></td><td>Exempts limits and schedules; usage is still shown</td></tr>
+<tr><td>Remove from Home Screen, hide or lock with Face ID</td><td>Changes app access or visibility; doesn't remove usage</td></tr>
+<tr><td>Use Safari Private Browsing</td><td>Safari time still counts</td></tr>
+<tr><td>Turn off <b>Share Across Devices</b></td><td>Stops future sync; doesn't delete each device's existing records</td></tr>
+</table>
+<p>An app can drop out of the short <b>Most Used</b> list when others pass it without its old days being deleted. If the entry is unfamiliar, check the device filter and websites opened inside other apps. Totals themselves have no editing option.</p>
 <h2>For parents</h2>
 <p>A blank-icon entry or Recently Deleted row in a child's report means an app was used on that day and later removed. Screen Time doesn't tell you which day it was deleted or by whom. Hidden apps are a different case: they stay installed and still appear by name; see <a href="/hidden-apps-screen-time/">do hidden apps show up in Screen Time?</a></p>
 <h2>Common questions</h2>
-<h3>Does deleting an app delete its Screen Time?</h3>
-<p>It stops new time, but the past time usually remains until it ages out. A few users report it vanishing, so it isn't consistent.</p>
 <h3>Why is a deleted app still in my App Limits list?</h3>
 <p>Users report limits for deleted apps sometimes linger. Open the limit, remove it or delete the limit entirely; reinstalling the app first can make it easier to edit.</p>
-<h3>Do deleted apps count toward my total?</h3>
-<p>Yes, for the days you used them. Deleting the app doesn't reduce any past day's total.</p>
 <h2>Where Screen Time History helps</h2>
 <p><a href="/">Screen Time History</a> is a FREE Mac app that saves each day's per-app Screen Time from your Mac, and your iPhone with Share Across Devices on, from the day you install it. It needs macOS 14 or later and Full Disk Access. It reads Apple's own data, so if Apple drops an app's time, it can't add it back, and it can't recover days from before it was installed.</p>
 </article>
@@ -244,7 +216,6 @@ nav.crumbs { font-size: small; }
 <h2>Related questions</h2>
 <ul>
 <li><a href="/screen-time-not-showing-apps/">Screen Time not showing apps? Why apps are missing and how to fix it</a></li>
-<li><a href="/delete-screen-time-one-app/">Can you delete Screen Time for one app?</a></li>
 <li><a href="/hidden-apps-screen-time/">Do hidden apps show up in Screen Time on iPhone?</a></li>
 <li><a href="/screen-time-by-app/">How to see Screen Time by app on iPhone and Mac</a></li>
 <li><a href="/delete-screen-time-history/">How to delete Screen Time history on iPhone and Mac</a></li>

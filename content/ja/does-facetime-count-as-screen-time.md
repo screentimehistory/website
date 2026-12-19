@@ -3,7 +3,7 @@ title: FaceTimeはスクリーンタイムに含まれる？ビデオ通話・�
 description: FaceTimeのビデオ通話は画面を使うため、スクリーンタイムの合計に含まれることがあります。ただし、アプリ一覧に出ない、通話時間より短く表示されるという報告も多くあります。画面を消した音声通話との違い、合計と内訳の確認方法、通話を制限する場合の注意点を解説します。
 question: FaceTimeの通話時間はスクリーンタイムに含まれる？
 updated: 2026-12-08
-related: communication-limits, is-screen-time-accurate, screen-time-not-adding-up, screen-time-not-showing-apps, always-allowed-apps-screen-time
+related: communication-limits, screen-time-not-adding-up, screen-time-not-showing-apps, always-allowed-apps-screen-time
 faq: true
 ---
 **FaceTimeのビデオ通話は画面を点灯させるため、スクリーンタイムの合計に含まれることがあります。ただし、FaceTimeはほかのアプリと同じようにアプリ一覧に表示されないことがよくあります。** **よく使われたもの** に出ない、1時間通話したのに数秒しか表示されない、といった報告が多く、Appleのフォーラムでは開発者が、内訳に表示されず合計だけに加算されると指摘しています。通常の電話を耳に当て、画面が消えている間に加算される時間はごくわずかです。Appleは通話時間の数え方を公開していないため、以下はユーザーの報告をもとにしています。

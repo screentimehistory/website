@@ -3,7 +3,7 @@ title: Does Screen Time transfer to a new iPhone?
 description: Your Screen Time settings and passcode can move to a new iPhone, but past usage history generally doesn't. What carries over, what starts at zero, and how to keep it.
 question: Does Screen Time history transfer to a new iPhone?
 updated: 2026-12-02
-related: screen-time-reset, keep-screen-time-history-forever, screen-time-not-syncing, export-screen-time-data-iphone
+related: screen-time-reset-after-ios-update, keep-screen-time-history-forever, screen-time-not-syncing, export-screen-time-data-iphone
 faq: true
 ---
 **Settings usually come across; your usage history usually doesn't.** When you move to a new iPhone with Quick Start or an iCloud backup, Apple restores apps, data and settings, so Screen Time limits, restrictions and the passcode can come with them. The report of how you actually used your old phone (daily totals, Most Used, pickups) isn't part of what Apple lists as transferred, and users consistently report that the new iPhone's Screen Time starts from zero.

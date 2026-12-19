@@ -2,8 +2,8 @@
 title: How to see Screen Time by app on iPhone and Mac
 description: Go to Settings > Screen Time > See All App & Website Activity and scroll to Most Used. Tap an app to see its daily or weekly time, pickups and notifications.
 question: How do I see how much time I spend on each app?
-updated: 2026-12-06
-related: average-screen-time, screen-time-by-hour, first-app-after-pickup, export-screen-time-data-iphone, screen-time-not-adding-up
+updated: 2026-12-19
+related: average-screen-time, screen-time-by-hour, export-screen-time-data-iphone, screen-time-not-adding-up
 schema: howto
 ---
 **Look at the Most Used list in Screen Time.** On iPhone, open **Settings > Screen Time > Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**), choose **Day** or **Week**, and scroll to **Most Used**. Each app and website is listed with its time, longest first. Tap an app to see its own chart and details.
@@ -32,6 +32,19 @@ Open **Settings > Battery**, choose **Last 24 Hours** or **Last 10 Days**, then 
 
 Battery ranks apps by power use first, not time. Navigation or video can look more "used" because they consume more power, so compare the on-screen times. This view only covers up to ten days.
 
+## Other iPhone records answer different usage questions
+
+| What you need | Where to look |
+|---|---|
+| Time spent per app | Screen Time, **Most Used** |
+| Power use and background activity | **Settings > Battery** |
+| Last opened date | **Settings > General > iPhone Storage**; wait for the list to load |
+| Location, camera, microphone, contacts or network access | **Settings > Privacy & Security > App Privacy Report** |
+
+In **iPhone Storage**, tap an app to offload or delete it. **Offload Unused Apps** may appear under Recommendations. The last-used date doesn't measure duration.
+
+Turn on **App Privacy Report** to start recording from that moment. It shows the last seven days of sensor/data access and domains contacted, stored encrypted on the device ([Apple](https://support.apple.com/102188)). It doesn't show what you viewed inside an app.
+
 ## Reading the per-app numbers
 
 - **Websites appear separately.** Time in Safari can show both as Safari and as individual websites. Don't add them together.
@@ -39,13 +52,19 @@ Battery ranks apps by power use first, not time. Navigation or video can look mo
 - **Background use doesn't count.** Screen Time measures time an app is on screen. Music or a podcast playing while you do something else counts toward whatever app is visible.
 - **Uninstalled apps.** An app you deleted may still appear for the days it was used, until those days age out.
 - **Week is better for a typical ranking.** One long film or call can dominate a day. Websites are ranked by domain and can outrank apps; Home Screen, Phone and Settings can appear too.
-- **Frequent checks may rank low.** An app opened many times for a few seconds can be low in **Most Used** but high in **First Used after Pickup**. See [first app after pickup](/first-app-after-pickup/).
+- **Frequent checks may rank low.** An app opened many times for a few seconds can be low in **Most Used** but high in **First Used after Pickup**. See [iPhone pickups](/iphone-pickups/).
 
 ## How far back the per-app list goes
 
 The same limit applies as for everything else in Screen Time: about four weeks. You can step back week by week until the arrows stop. If you need per-app numbers for a longer period, you have to save them while they are still there, for example with a weekly screenshot of the **Most Used** list. Apple has no export button; see [export Screen Time data from iPhone](/export-screen-time-data-iphone/) for the options.
 
 There is no built-in monthly or yearly app ranking. For a month's top apps, add up the weekly lists yourself.
+
+## Put the phone total in perspective
+
+Choose your iPhone rather than **All Devices**, then use **Day** for today's total or **Week** for the daily average. Navigation, video calls and reading all count. For a rough annual projection, daily hours × 365 gives yearly hours: 4 hours/day becomes 28 hours/week, 1,460 hours/year, or about 61 full days. That assumes your habits stay the same; it isn't a measured year. The [Screen Time calculator](/screen-time-calculator/) handles other amounts.
+
+Use the hourly bars, pickups and notification counts alongside the app ranking to see whether time comes from long sessions or frequent checks. A [Screen Time widget](/screen-time-widget-iphone/) keeps the total visible without opening Settings.
 
 ## If an app's time looks wrong
 

@@ -3,7 +3,7 @@ title: スクリーンタイムがデバイス間で共有・同期されない�
 description: スクリーンタイムが同期されないときは、自分のデバイス間の共有と、子どもから保護者へのファミリー共有を分けて確認します。同じApple Accountか、共有設定がオンか、iCloudに問題がないかを順番にチェック。通常の同期遅延との見分け方や、履歴が消える操作の注意点も解説します。
 question: スクリーンタイムがデバイス間で共有・同期されないのはなぜ？
 updated: 2026-12-06
-related: screen-time-not-available-7-days, screen-time-not-updating, screen-time-not-working, screen-time-not-working-mac, ipad-screen-time-not-working
+related: screen-time-not-available-7-days, screen-time-not-updating, screen-time-not-working, screen-time-not-working-mac, screen-time-ipad
 schema: howto
 ---
 **スクリーンタイムには2種類の同期があり、うまくいかない原因も異なります。** 自分のiPhone、iPad、Macをまとめるのは **デバイス間で共有** です。同じApple Accountを使い、各デバイスでオンにする必要があります。子どもの使用状況を保護者に届けるのは **ファミリー共有** で、子どものデバイスがオンラインで、iCloudにサインインしている必要があります。どちらもiCloud経由で、不定期に同期します。数時間の遅れは普通ですが、いつまでも届かない場合は、アカウントや設定の不一致がよくある原因です。
@@ -50,9 +50,9 @@ Appleは同期のスケジュールを公表していません。使用状況は
 - すべてのデバイスで **デバイス間で共有** をオフにし、再起動してからオンに戻します。
 - すべてのデバイスを最新のiOS、iPadOS、macOSに更新します。バージョンが大きく離れていると、動作が不安定になることがあります。
 - 同期しないデバイスでApple Accountからサインアウトし、サインインし直します。そのデバイスのスクリーンタイムがリセットされる可能性があります。
-- 最後の手段として、**アプリとウェブサイトのアクティビティ** をオフにしてからオンにします。そのデバイスの使用履歴と制限が削除されるので、先にスクリーンショットを残してください。[スクリーンタイムがリセットされる理由](/screen-time-reset/) も参照してください。
+- 最後の手段として、**アプリとウェブサイトのアクティビティ** をオフにしてからオンにします。そのデバイスの使用履歴と制限が削除されるので、先にスクリーンショットを残してください。[スクリーンタイムがリセットされる理由](/screen-time-reset-after-ios-update/) も参照してください。
 
-1台だけに問題がある場合は、[Macのスクリーンタイムが機能しないとき](/screen-time-not-working-mac/) または [iPadのスクリーンタイムが機能しないとき](/ipad-screen-time-not-working/) を参照してください。
+1台だけに問題がある場合は、[Macのスクリーンタイムが機能しないとき](/screen-time-not-working-mac/) または [iPadのスクリーンタイムが機能しないとき](/screen-time-ipad/) を参照してください。
 
 ## よくある質問
 

@@ -3,7 +3,7 @@ title: Screen Time not syncing between devices? How to fix it
 description: Screen Time not syncing between iPhone, iPad and Mac, or from a child's device to a parent's? Find which sync is broken, then fix the account, the toggle or iCloud.
 question: Why is Screen Time not syncing across my devices?
 updated: 2026-12-06
-related: screen-time-not-available-7-days, screen-time-not-updating, screen-time-not-working, screen-time-not-working-mac, ipad-screen-time-not-working
+related: screen-time-not-available-7-days, screen-time-not-updating, screen-time-not-working-mac, screen-time-ipad
 schema: howto
 ---
 **Screen Time syncs in two separate ways, and each breaks for different reasons.** Your own iPhone, iPad and Mac are combined by **Share Across Devices**, which needs the same Apple Account and the toggle on each device. A child's usage reaches a parent through **Family Sharing**, which needs the child's device online and signed in to iCloud. Both go through iCloud with no fixed schedule, so a delay of a few hours is normal; data that never arrives usually points to an account or setting mismatch.
@@ -50,9 +50,9 @@ These come from Apple's community forums rather than Apple's official steps. Sta
 - Turn **Share Across Devices** off on all devices, restart them, then turn it on again.
 - Update every device to the latest iOS, iPadOS and macOS. Versions far apart behave inconsistently.
 - Sign out of your Apple Account on the device that doesn't sync, then sign back in. This can reset Screen Time on that device.
-- As a last resort, turn **App & Website Activity** off and on. It deletes that device's usage history and limits, so take screenshots first. See [why Screen Time resets](/screen-time-reset/).
+- As a last resort, turn **App & Website Activity** off and on. It deletes that device's usage history and limits, so take screenshots first. See [why Screen Time resets](/screen-time-reset-after-ios-update/).
 
-If the problem is on one device only, see [Screen Time not working on Mac](/screen-time-not-working-mac/) or [iPad Screen Time not working](/ipad-screen-time-not-working/).
+If the problem is on one device only, see [Screen Time not working on Mac](/screen-time-not-working-mac/) or [iPad Screen Time not working](/screen-time-ipad/).
 
 ## Common questions
 

@@ -3,7 +3,7 @@ title: CarPlayはスクリーンタイムに含まれる？運転で使用時間
 description: CarPlayに表示したマップや音楽、ポッドキャストが、iPhoneをロックしていてもスクリーンタイムに加算されるという報告は多くあります。Appleは計上方法を公開していません。運転時間との照合方法、使用制限でナビを止めない設定、運転中の通知を減らす方法を紹介します。
 question: CarPlayの使用時間はスクリーンタイムに含まれる？
 updated: 2026-12-08
-related: does-screen-time-count-when-locked, does-music-count-as-screen-time, driving-focus-iphone, always-allowed-apps-screen-time, is-screen-time-accurate
+related: does-screen-time-count-when-locked, does-music-count-as-screen-time, always-allowed-apps-screen-time
 faq: true
 ---
 **含まれることが多いようです。iPhone自体はロックしたままでも、CarPlayに表示したアプリの時間がスクリーンタイムに加算されるという報告が多くあります。** よく挙がるのはマップ、Waze、Apple Music、Spotify、ポッドキャストで、通勤時間が長いと1日1時間以上増えることもあります。AppleはCarPlayの計上方法を公開しておらず、報告にも違いがあります。CarPlayのホーム画面は計上されない、iPhoneの画面を消した状態のGoogle マップは計上されないという人もいます。スマホを使う時間が増えたと判断する前に、自分のレポートを確認しましょう。

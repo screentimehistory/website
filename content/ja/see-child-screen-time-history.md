@@ -3,7 +3,7 @@ title: 子どものスクリーンタイム履歴を見る方法｜iPhone・iPad
 description: ファミリー共有に参加している子どものスクリーンタイムは、保護者のiPhone・iPad・Macから確認できます。見られるのは約4週間分で、それより古い履歴は残りません。iOS 27と旧バージョンでの開き方、アプリ・サイトなど確認できる項目、レポートが空白・更新されない場合の原因を解説します。
 question: 子どものスクリーンタイム履歴はどうやって見る？
 updated: 2026-12-02
-related: see-screen-time-from-months-ago, ipad-screen-time-history, screen-time-not-syncing, screen-time-limits-vs-tracking, see-last-week-screen-time, keep-screen-time-history-forever
+related: see-screen-time-from-months-ago, screen-time-ipad, screen-time-not-syncing, see-last-week-screen-time, keep-screen-time-history-forever
 faq: true
 ---
 **子どもがファミリー共有グループに参加していれば、保護者のデバイスで子どものスクリーンタイムを確認できます。** 自分のiPhoneの「ファミリー」から子どもの設定を開き、スクリーンタイムをタップしてアクティビティのレポートを開きます。表示されるのは、子ども自身のデバイスと同じレポートです。今日、今週、おおむねその前の数週間を確認できます。約4週間より古いデータはAppleによって削除済みで、保護者も見ることはできません。
@@ -71,7 +71,7 @@ Macには、ファミリーグループの管理者または親・保護者で�
 
 ### レポートと制限は同じもの?
 
-別のものです。レポートは使用状況を表示するだけで、制限は別に設定します。[スクリーンタイムの制限と記録の違い](/screen-time-limits-vs-tracking/) で説明しています。
+別のものです。レポートは使用状況を表示するだけで、制限は別に設定します。[スクリーンタイムの制限と記録の違い](/screen-time-history-vs-apple-screen-time/) で説明しています。
 
 ## Screen Time Historyでできること
 

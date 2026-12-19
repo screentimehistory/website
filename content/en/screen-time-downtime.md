@@ -3,7 +3,7 @@ title: Screen Time Downtime: where it went in iOS 27 and how to set it
 description: In iOS 27, Downtime became Screen Time Schedule with time windows. How to set it up on iPhone and Mac, the iOS 26 Downtime steps, and fixes.
 question: Where is Downtime in Screen Time and how do I set it up?
 updated: 2026-12-02
-related: screen-time-before-bed, screen-time-limits-vs-tracking, screen-time-not-working, change-screen-time-settings-mac, screen-time-family-sharing
+related: screen-time-history-vs-apple-screen-time, screen-time-not-updating, screen-time-on-mac, screen-time-family-sharing
 schema: howto
 ---
 **In iOS 27, Downtime is called Screen Time Schedule.** Go to **Settings > Screen Time > Screen Time Schedule** and turn on **Schedule**, then add time windows and choose which app categories are allowed in each. On iOS 26 and earlier it's still **Settings > Screen Time > Downtime**, with one start and end time and a list of apps that stay available. Both do the same basic job: outside the apps you allow, the device is locked down during the hours you pick.
@@ -36,7 +36,7 @@ You get a reminder five minutes before Downtime begins. Phone calls and the apps
 
 ## On a Mac
 
-Open **System Settings > Screen Time** and click **Screen Time Schedule** (on macOS 26 and earlier: **Downtime**). The options match the iPhone. With **Share Across Devices** on, Apple says your schedules and limits apply to your iPhone, iPad and Mac together. For more Mac settings, see [changing Screen Time settings on Mac](/change-screen-time-settings-mac/).
+Open **System Settings > Screen Time** and click **Screen Time Schedule** (on macOS 26 and earlier: **Downtime**). The options match the iPhone. With **Share Across Devices** on, Apple says your schedules and limits apply to your iPhone, iPad and Mac together. For more Mac settings, see [changing Screen Time settings on Mac](/screen-time-on-mac/).
 
 ## For a child
 
@@ -48,11 +48,11 @@ Parents set it from their own device: **Settings > Family**, tap the child's nam
 - **App is in Always Allowed.** Check the list; Messages and Phone are often there by default.
 - **Share Across Devices mismatch.** If one device has it off, that device keeps its own settings.
 - **Mixed versions.** Apple says the iOS 27 schedule needs version 27 everywhere. An older iPad in the same account may still follow the old Downtime rules.
-- **A schedule stuck on.** Some users on iOS 26 report Downtime turning on by itself or refusing to turn off. Turning off the schedule, restarting, and setting it again is the usual first fix. More in [Screen Time not working](/screen-time-not-working/).
+- **A schedule stuck on.** Some users on iOS 26 report Downtime turning on by itself or refusing to turn off. Turning off the schedule, restarting, and setting it again is the usual first fix. More in [Screen Time not working](/screen-time-not-updating/).
 
 ## Does Downtime work?
 
-As a tool to stop yourself, it works if you treat it as a commitment, because on your own device you can always skip it. Many people get more from first seeing when they actually use the phone, then putting the schedule on those hours. [Screen Time limits vs tracking](/screen-time-limits-vs-tracking/) covers the difference, and [screen time before bed](/screen-time-before-bed/) uses an evening schedule as its main example.
+As a tool to stop yourself, it works if you treat it as a commitment, because on your own device you can always skip it. Many people get more from first seeing when they actually use the phone, then putting the schedule on those hours. [Screen Time limits vs tracking](/screen-time-history-vs-apple-screen-time/) covers the difference, and [screen time before bed](/screen-time-before-bed/) uses an evening schedule as its main example.
 
 ## Where Screen Time History helps
 

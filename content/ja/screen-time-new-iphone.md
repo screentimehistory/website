@@ -3,7 +3,7 @@ title: 機種変更でスクリーンタイムは引き継げる？新しいiPho
 description: 新しいiPhoneにはスクリーンタイムの制限やパスコードが引き継がれることがありますが、過去の使用履歴は通常引き継がれません。クイックスタートやiCloudバックアップで移るもの、ゼロから始まるもの、「デバイス間で共有」で見られる範囲と、機種変更前に記録を残す方法を解説します。
 question: 新しいiPhoneにスクリーンタイムの履歴は引き継がれる？
 updated: 2026-12-02
-related: screen-time-reset, keep-screen-time-history-forever, screen-time-not-syncing, export-screen-time-data-iphone
+related: screen-time-reset-after-ios-update, keep-screen-time-history-forever, screen-time-not-syncing
 faq: true
 ---
 **設定はたいてい引き継がれますが、使用履歴は通常引き継がれません。** クイックスタートやiCloudバックアップで新しいiPhoneに移行すると、Appleはアプリ、データ、設定を復元するため、スクリーンタイムの上限、制限、パスコードも移ることがあります。一方、以前のiPhoneでの実際の使用状況のレポート（日別の合計、よく使われたもの、持ち上げ/再開）は、Appleが移行対象として挙げているものに含まれません。新しいiPhoneのスクリーンタイムはゼロから始まるという報告が一貫して寄せられています。

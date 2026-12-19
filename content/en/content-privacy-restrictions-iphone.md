@@ -3,7 +3,7 @@ title: Content & Privacy Restrictions on iPhone (iOS 27 and iOS 26)
 description: Where Content & Privacy Restrictions are in iOS 27, what they block (ratings, features, Siri, privacy, purchases, websites), and how parents set them for a child.
 question: How do I use Content & Privacy Restrictions on iPhone?
 updated: 2026-12-02
-related: screen-time-family-sharing, ask-to-buy, communication-limits, screen-time-not-blocking-apps, screen-time-privacy-who-can-see
+related: screen-time-family-sharing, ask-to-buy, communication-limits, app-limits-iphone, screen-time-privacy-who-can-see
 schema: howto
 ---
 **On your own iPhone with iOS 27, go to Settings > Screen Time > Content & Privacy Restrictions.** There you can block content by rating, turn off built-in features such as AirDrop or Camera, and control Siri and Apple Intelligence. For a child, iOS 27 splits the controls: open **Settings > Family**, tap the child, and use **Content & Privacy Restrictions** for ratings, Siri and privacy, and **Apps & Websites** for blocking apps, App Store purchases and websites. On iOS 26 and earlier, everything is under **Settings > Screen Time > Content & Privacy Restrictions**.
@@ -60,11 +60,11 @@ Section names vary slightly between iOS versions, so use the closest match on yo
 
 ## What restrictions don't do
 
-- **They don't limit time.** For hours and daily caps, use Screen Time Schedule and Time Allowances; see [Screen Time Schedule in iOS 27](/screen-time-schedule-ios-27/) and [app limits](/app-limits-iphone/).
+- **They don't limit time.** For hours and daily caps, use Screen Time Schedule and Time Allowances; see [Screen Time Schedule in iOS 27](/screen-time-ios-27-changes/) and [app limits](/app-limits-iphone/).
 - **They don't cover every app's own content.** A rating setting applies to the App Store and Apple's media; what an app shows inside it is up to that app's own settings.
-- **They don't track usage.** Usage is the Screen Time report; see [what is Screen Time](/what-is-screen-time/).
+- **They don't track usage.** Usage is the Screen Time report; see [what is Screen Time](/how-to-check-screen-time-iphone/).
 
-If a restriction doesn't seem to apply, check the passcode and that every device in the family runs version 27; see [Screen Time not blocking apps](/screen-time-not-blocking-apps/).
+If a restriction doesn't seem to apply, check the passcode and that every device in the family runs version 27; see [Screen Time not blocking apps](/app-limits-iphone/).
 
 ## Common questions
 

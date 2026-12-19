@@ -3,7 +3,7 @@ title: Does Apple Watch have Screen Time? What it tracks and what it doesn't
 description: Apple documents Screen Time controls and a report for a child's managed Apple Watch, but no usage report for your own watch. What you can see and set.
 question: Can you see screen time on an Apple Watch?
 updated: 2026-12-02
-related: total-screen-time-all-devices, screen-time-family-sharing, screen-time-downtime, iphone-vs-mac-screen-time, screen-time-not-showing-apps
+related: share-across-devices-screen-time, screen-time-family-sharing, screen-time-downtime, mac-screen-time-too-high, screen-time-not-showing-apps
 faq: true
 ---
 **It depends whose watch it is.** For a child's Apple Watch that a parent set up and manages (Apple Watch For Your Kids, formerly Family Setup), Apple documents Screen Time controls and a Screen Time activity report the parent can open from their iPhone. For your own Apple Watch, paired to your own iPhone, Apple doesn't document a Screen Time usage report: its help pages for viewing Screen Time describe iPhone, iPad and Mac, not watch app usage. If you want to know how much you use your watch, Apple's tools don't give you a reliable number.
@@ -46,7 +46,7 @@ Without an official report, the honest answer is "you can't measure it precisely
 
 ## Your total across devices
 
-Screen Time's **All Devices** view combines the iPhone, iPad and Mac on your Apple Account when Share Across Devices is on. [Total screen time across all devices](/total-screen-time-all-devices/) explains how it adds them up and what it leaves out.
+Screen Time's **All Devices** view combines the iPhone, iPad and Mac on your Apple Account when Share Across Devices is on. [Total screen time across all devices](/share-across-devices-screen-time/) explains how it adds them up and what it leaves out.
 
 ## Where Screen Time History helps
 

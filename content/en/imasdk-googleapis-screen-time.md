@@ -3,7 +3,7 @@ title: "imasdk.googleapis.com in Screen Time: what it is and why it shows up"
 description: imasdk.googleapis.com and doubleclick.net in Screen Time are Google ad domains loaded inside apps and games. Not a hack. How to find the app behind them.
 question: What is imasdk.googleapis.com on my Screen Time?
 updated: 2026-12-09
-related: screen-time-website-history, safari-screen-time, screen-time-not-showing-apps, is-screen-time-accurate, delete-screen-time-one-app, why-is-my-screen-time-so-high
+related: screen-time-website-history, safari-screen-time, screen-time-not-showing-apps, screen-time-not-adding-up, does-screen-time-show-deleted-apps
 faq: true
 ---
 **imasdk.googleapis.com is a Google domain that apps use to load video ads, so it appears in Screen Time when an app or game shows you an ad through a built-in web view.** "IMA SDK" stands for Google's Interactive Media Ads software kit, which many free apps and games use to play ads. Screen Time sees the ad loading as a website and lists the domain next to your apps. It doesn't mean your phone was hacked or that you opened that site yourself. Other ad and security domains, such as googleads.g.doubleclick.net, adx.doubleclick.net and recaptcha.net, show up the same way.
@@ -29,7 +29,7 @@ People often see one of these domains with an hour or more, sometimes while they
 
 - **Rewarded ads.** Games that give coins or lives for watching an ad can add up to long ad time over a day.
 - **An ad left open.** An ad screen that stays open when you put the phone down keeps counting until the screen locks.
-- **Counting glitches.** Some users report ad domains logging time while the screen was off. If the hourly chart shows use while you were asleep, treat it as a counting problem, like the ones on [is Screen Time accurate?](/is-screen-time-accurate/)
+- **Counting glitches.** Some users report ad domains logging time while the screen was off. If the hourly chart shows use while you were asleep, treat it as a counting problem, like the ones on [is Screen Time accurate?](/screen-time-not-adding-up/)
 
 ## How to find the app behind it
 
@@ -41,7 +41,7 @@ People often see one of these domains with an hour or more, sometimes while they
 
 ## Can you remove it or stop it?
 
-You can't delete one website row from Screen Time; the only way to clear the report is to reset all of it (see [delete Screen Time for one app](/delete-screen-time-one-app/)). To stop new entries, the practical options are:
+You can't delete one website row from Screen Time; the only way to clear the report is to reset all of it (see [delete Screen Time for one app](/does-screen-time-show-deleted-apps/)). To stop new entries, the practical options are:
 
 - Use the app less, or switch to an ad-free version if the developer offers one.
 - If the game works offline, play it in Airplane Mode. Most ads can't load without a connection.

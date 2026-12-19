@@ -3,7 +3,7 @@ title: Battery usage vs Screen Time: why the numbers don't match
 description: Settings > Battery measures energy; Screen Time measures time in apps, by day and across devices. Why the numbers differ and which one to trust.
 question: Why is my battery screen time different from Screen Time?
 updated: 2026-12-02
-related: screen-time-not-adding-up, total-screen-time-all-devices, daily-average-screen-time-explained, how-much-time-on-my-phone
+related: screen-time-not-adding-up, share-across-devices-screen-time, daily-average-screen-time-explained, screen-time-by-app
 faq: true
 ---
 **They measure different things.** **Settings > Battery** is about energy: how much charge each app used, including time running in the background and with the screen idle. **Screen Time** is about you: how long each app was on screen and in use, grouped into days and weeks, and possibly combined across your devices. So an app can rank high in Battery and barely appear in Screen Time (a navigation or music app), and the totals rarely line up. For "how long am I on my phone", use Screen Time.
@@ -37,9 +37,9 @@ On iOS 26 Apple redesigned this screen. Older versions show **Last 24 Hours** an
 
 ### Specific reasons you'll see
 
-- **Background apps.** Spotify playing with the screen off, Maps navigating in your pocket, a fitness app tracking a run: these use battery but little or no Screen Time. See [Spotify screen time](/spotify-screen-time/) for one example.
+- **Background apps.** Spotify playing with the screen off, Maps navigating in your pocket, a fitness app tracking a run: these use battery but little or no Screen Time. See [Spotify screen time](/does-music-count-as-screen-time/) for one example.
 - **Different day boundaries.** Battery's views and Screen Time's midnight-to-midnight days don't cover exactly the same hours. If you look at Battery late at night, part of "today" may be yesterday in Screen Time.
-- **"All Devices" in Screen Time.** If the report is set to All Devices, it includes your Mac and iPad, which Battery never sees. Switch it to your iPhone to compare like with like. More in [total screen time across all devices](/total-screen-time-all-devices/).
+- **"All Devices" in Screen Time.** If the report is set to All Devices, it includes your Mac and iPad, which Battery never sees. Switch it to your iPhone to compare like with like. More in [total screen time across all devices](/share-across-devices-screen-time/).
 - **Screen idle.** Battery can show time the screen was on but not in active use, or apps working while you aren't touching them. Apple doesn't define every label in detail, and in Apple's community forums users disagree about exactly what "Screen Idle" includes, so don't treat it as precise.
 - **Percent vs time.** A game used for 20 minutes can use more battery than a reading app used for two hours. High battery share doesn't mean high usage time.
 

@@ -2,8 +2,8 @@
 title: Daily average Screen Time explained: what the number means
 description: Screen Time's daily average is a week's total divided by the days in that week so far. Why it jumps early in the week, what it includes, and why it can differ between devices.
 question: What does daily average mean in Screen Time?
-updated: 2026-12-02
-related: see-average-screen-time-iphone, average-screen-time, screen-time-not-adding-up, see-last-week-screen-time, compare-screen-time-months
+updated: 2026-12-19
+related: average-screen-time, screen-time-not-adding-up, see-last-week-screen-time
 faq: true
 ---
 **The daily average is the total screen time for the selected week divided by the number of days counted in that week.** For a finished week, that's the week's total divided by seven. For the current week, it's only the days so far, which is why the number can swing on Monday and settle by the weekend. The percentage next to it compares this average with the previous week's. You find it in **Settings** > **Screen Time** > **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity** > **Week**), and in the week view of **App & Website Activity** on a Mac.
@@ -39,6 +39,26 @@ Next to the average you'll see something like "↑ 12% from last week". It compa
 - **App totals don't add up to the daily total.** Adding the apps in Most Used rarely matches the day's total exactly. See [Screen Time not adding up](/screen-time-not-adding-up/).
 - **Midnight and time zones.** Usage after midnight belongs to the next day, and travel can stretch or shrink a day.
 
+## Weekly totals, per-app averages and weekend comparisons
+
+In **Week**, the headline is a daily average; the weekly total is below the chart. For a complete week, multiply the average by seven if no total is visible. For a partial week, use only the days counted.
+
+For one app or category, open **Most Used**, use **Show Categories** if needed, tap the row and divide its weekly total by days counted. **Pickups** and **Notifications** also show daily averages. If **Devices** is absent, the report already shows only this iPhone.
+
+Screen Time has no weekend filter. Tap each daily bar, add Monday–Friday and divide by five; add Saturday and Sunday and divide by two. Check two or three full weeks with the same device selected. Compare categories too: weekday Productivity and weekend Entertainment can have identical hours. Note holidays and use after midnight.
+
+For population context, [DataReportal](https://datareportal.com/global-digital-overview) reports 34 h 16 min/week of online media worldwide; [Ofcom](https://www.ofcom.org.uk/media-use-and-attitudes/online-habits/from-apps-to-ai-search-how-the-uk-goes-online-in-2025) puts UK adults at about 31 h 30 min/week online; [Sensor Tower](https://sensortower.com/blog/state-of-mobile-2026) implies about 25 h/week in phone apps. Those scopes differ and exclude regular TV; don't add them together.
+
+## Track a trend beyond one percentage
+
+Tap an app in **Most Used** for its daily chart. To keep longer trends, record one row per week with total, daily average, pickups and your top two or three apps. A four-week rolling average smooths one-off spikes. Leave unrecorded weeks blank rather than entering zero, and note changes such as a new job or phone. Fewer pickups can mean fewer short checks even if total hours stay flat.
+
+## “Down” as a service problem
+
+A downward arrow means less use. If you mean Screen Time isn't working, check [Apple System Status](https://www.apple.com/support/systemstatus/) for **Screen Time**, **iCloud Account & Sign In** and **Apple Account**. A reported issue mainly affects syncing and shared settings; local recording and limits keep working. Wait rather than turning **App & Website Activity** off, which deletes history.
+
+If Apple shows no issue, a frozen report points to [Screen Time not updating](/screen-time-not-updating/); different device totals point to [sync problems](/screen-time-not-syncing/). Restart, update, check automatic date and time, and confirm the same Apple Account on every device.
+
 ## Is my daily average high?
 
 There's no single answer. Published figures for phone and overall screen time vary widely between surveys, depending on country, age group, which screens are counted, and whether time is measured by software or self-reported. Treat headline numbers with caution and compare yourself with your own previous weeks. More context: [average Screen Time](/average-screen-time/).
@@ -48,10 +68,6 @@ There's no single answer. Published figures for phone and overall screen time va
 ### Does the daily average include today?
 
 Yes. In the current week, today counts as one of the days, even though it isn't over yet. That's one reason the average looks low in the morning.
-
-### Can I see last month's daily average?
-
-Not directly. Apple keeps about four weeks, each with its own average. Adding those weekly averages and dividing by the number of weeks gives a rough monthly figure, but only while the weeks still exist. See [compare Screen Time between months](/see-screen-time-from-months-ago/).
 
 ### Why does the average change after the week ends?
 

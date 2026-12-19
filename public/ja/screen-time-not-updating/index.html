@@ -28,7 +28,7 @@
  "description": "スクリーンタイムはアップデート後や低電力モード中、同期が遅いときに更新が止まることがあります。再起動、アップデート、「デバイス間で共有」の確認で直ります。",
  "inLanguage": "ja",
  "url": "https://screentimehistory.com/ja/screen-time-not-updating/",
- "dateModified": "2026-12-01",
+ "dateModified": "2026-12-19",
  "step": [
   {
    "@type": "HowToStep",
@@ -133,7 +133,7 @@ nav.crumbs { font-size: small; }
 <main>
 <article>
 <h1>スクリーンタイムが更新されない・反映されない原因と直し方</h1>
-<p><small>更新日 <time datetime="2026-12-01">2026-12-01</time></small></p>
+<p><small>更新日 <time datetime="2026-12-19">2026-12-19</time></small></p>
 <p><b>たいていは遅れているだけで、データが消えたわけではありません。</b> そのデバイス自身のスクリーンタイムは通常数分以内に更新されますが、ソフトウェアアップデートのあと、バッテリー残量が少ないとき、ほかのデバイスの使用状況がまだ同期されていないときには、レポートが止まることがあります。1台のデバイスだけの問題なら、ほとんどは再起動で直ります。止まっている数字がほかのデバイスのもの（Macで見るiPhoneの分、保護者のデバイスで見る子どものiPhoneの分）なら、原因はほぼ確実に同期で、数時間遅れることもあります。</p>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
 <h2>スクリーンタイムがまた更新されるようにする</h2>
@@ -156,6 +156,15 @@ nav.crumbs { font-size: small; }
 <p>時計が飛ぶと、スクリーンタイムが使用時間を違う日に記録してしまい、今日の数字が動いていないように見えることがあります。タイムゾーンをまたぐ移動でも、1日ほど同じことが起きます。</p>
 <h3>子どものレポートが止まっている</h3>
 <p>ファミリー共有の場合、保護者が新しい数字を見るには、子どものデバイスがオンラインで、子どものApple Accountでサインインしている必要があります。まずは子どものデバイスを再起動してみてください。</p>
+<h2>午前0時を過ぎても昨日のままの場合</h2>
+<p>スクリーンタイムは現地時刻の午前0時に新しい日に切り替わります。まず <b>日</b> 表示の日付を確認し、昨日を選んだままなら今日に戻します。午後11時から午前1時まで使った場合、最初の1時間は昨日、残りは今日です。1日の区切りを午前4時などに変更することはできません。</p>
+<table>
+<tr><th>症状</th><th>確認・対処</th></tr>
+<tr><td>朝になっても昨日の合計が変わる</td><td>別のデバイスの記録が遅れて届いている場合があります</td></tr>
+<tr><td>今日の記録は正しいのにアプリが上限に達したまま</td><td>レポートとは別に制限が止まっている場合があります。問題のデバイスを再起動します</td></tr>
+<tr><td>日付が変わってもアプリがブロックされる</td><td>スクリーンタイムのスケジュール（iOS 26以前は休止時間）が午前0時をまたいでいないか確認します</td></tr>
+</table>
+<p>制限だけが残る症状には <a href="https://discussions.apple.com/thread/255001133" rel="nofollow noopener">Appleコミュニティの報告</a> があります。関係するデバイスを更新し、直らなければ問題のアプリやカテゴリの許容時間を削除して、再起動後に追加し直します。Appleは過去にも制限の不具合を更新で修正しています（<a href="https://www.techradar.com/phones/ios/apple-admits-bug-is-breaking-screen-time-parental-controls-on-ios-devices-but-a-fix-is-coming" rel="nofollow noopener">TechRadar</a>）。子どもの問題なら、子どものデバイスで操作してください。</p>
 <h2>最後の手段</h2>
 <p>何日もレポートが動かない場合は、次の方法があります。</p>
 <ul>
@@ -215,9 +224,7 @@ nav.crumbs { font-size: small; }
 <h2>関連する質問</h2>
 <ul>
 <li><a href="/ja/screen-time-not-showing-apps/">スクリーンタイムにアプリが表示されない原因と対処法</a></li>
-<li><a href="/ja/share-across-devices-not-working/">スクリーンタイムの「デバイス間で共有」ができない・同期されないときの対処法</a></li>
 <li><a href="/ja/screen-time-wrong/">スクリーンタイムがおかしい？使用時間が多すぎる・少なすぎる原因</a></li>
-<li><a href="/ja/screen-time-reset/">スクリーンタイムがリセットされた原因は？リセットする方法も解説</a></li>
 </ul>
 </nav>
 </main>

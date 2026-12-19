@@ -1,9 +1,9 @@
 ---
-title: Macのスクリーンタイムのデータを書き出す方法
+title: Macのスクリーンタイムのデータを書き出す方法（CSV・手入力）
 description: Macのスクリーンタイムには書き出しボタンがありません。手作業で写す、フルディスクアクセスを許可してsqlite3でシステムのデータベースを読む、アプリを使う、の3つの方法があります。
 question: Macでスクリーンタイムのデータを書き出すにはどうすればいいですか？
-updated: 2026-12-01
-related: screen-time-csv-export, knowledgec-db-screen-time, export-screen-time-data-iphone, mac-screen-time-history, keep-screen-time-history-forever
+updated: 2026-12-19
+related: knowledgec-db-screen-time, keep-screen-time-history-forever
 faq: true
 ---
 **システム設定からスクリーンタイムを書き出すことはできません。** Macのスクリーンタイムの画面には、書き出し・共有・保存のどれもありません。データを取り出すには、レポートを手作業で写すか、ターミナルで元のデータベースを自分で読むか、スクリーンタイムのデータを読めるアプリを使います。どの方法でも、取り出せるのはAppleがまだ残している直近4週間ほどだけです。
@@ -25,13 +25,34 @@ faq: true
 
 macOSはアプリの使用状況をシステムのデータベースに記録しています。よく知られているのが `~/Library/Application Support/Knowledge/knowledgeC.db` にある `knowledgeC.db` です。これはSQLiteのファイルで、macOSには `sqlite3` コマンドが入っているので、クエリを実行して結果を保存できます。
 
-流れは次のとおりです。
+**システム設定 > プライバシーとセキュリティ > フルディスクアクセス** でターミナルを許可し、終了して開き直します。元のデータベースを変更しないよう、付随する `-wal`・`-shm` ファイルもコピーします。
 
-- **システム設定 > プライバシーとセキュリティ > フルディスクアクセス** でターミナルにフルディスクアクセスを許可します。許可しないと、macOSがターミナルからのファイルの読み取りをブロックします。
-- データベース（と、その隣にある名前が `-wal` と `-shm` で終わるファイル）を自分のフォルダにコピーします。作業はコピーに対してだけ行います。
-- アプリごと・日ごとに使用時間を合計するクエリを実行し、タイムスタンプを変換します。タイムスタンプは2001年1月1日からの秒数です。
+```
+mkdir -p ~/Desktop/screentime-copy
+cp ~/Library/Application\ Support/Knowledge/knowledgeC.db* ~/Desktop/screentime-copy/
+sqlite3 ~/Desktop/screentime-copy/knowledgeC.db ".tables"
+```
 
-サンプルのクエリつきの具体的なコマンドは [スクリーンタイムをCSVに書き出す](/screen-time-csv-export/) に、テーブルの意味は [knowledgeC.dbとスクリーンタイム](/knowledgec-db-screen-time/) にまとめています。
+`ZOBJECT` や `ZSOURCE` があれば、日別・アプリ別・デバイス別のCSVを作れます。タイムスタンプは2001年1月1日からの秒数で、978307200を足してUnix時間へ変換します。
+
+```
+sqlite3 -header -csv ~/Desktop/screentime-copy/knowledgeC.db "
+SELECT
+  date(o.ZSTARTDATE + 978307200, 'unixepoch', 'localtime') AS day,
+  o.ZVALUESTRING AS app,
+  ROUND(SUM(o.ZENDDATE - o.ZSTARTDATE) / 60.0, 1) AS minutes,
+  s.ZDEVICEID AS device
+FROM ZOBJECT o
+LEFT JOIN ZSOURCE s ON o.ZSOURCE = s.Z_PK
+WHERE o.ZSTREAMNAME = '/app/usage'
+GROUP BY day, app, device
+ORDER BY day, minutes DESC;
+" > ~/Desktop/screen-time.csv
+```
+
+CSVはNumbersやExcelで開けます。`app` は `com.apple.Safari` のようなバンドルID、`device` はデバイスです。Webサイトは別ストリームの `/app/webUsage` にあります。テーブルの意味は [knowledgeC.dbとスクリーンタイム](/knowledgec-db-screen-time/) を参照してください。
+
+何も返らない場合は `SELECT DISTINCT ZSTREAMNAME FROM ZOBJECT;` で利用できるストリームを確認します。`Operation not permitted` なら、フルディスクアクセスとターミナルの再起動を確認してください。
 
 始める前に限界を知っておいてください。Appleはこれらのデータベースの仕様を公開していません。macOS 13以降は、使用状況の多くがBiomeという新しい保存場所（`~/Library/Biome` の下）にも記録されるため、`knowledgeC.db` にスクリーンタイムのレポートの内容がすべて入っているとは限らず、合計がAppleの数字とぴったり合わないこともあります。形式はmacOSのアップデートでいつ変わってもおかしくなく、記録されている期間もレポートと同じく短いままです。
 
@@ -43,15 +64,15 @@ macOSはアプリの使用状況をシステムのデータベースに記録し
 
 MacにiPhoneの使用状況が届くのは、iPhone（**設定 > スクリーンタイム**）とMac（**システム設定 > スクリーンタイム**）の両方で **デバイス間で共有** がオンになっていて、同じApple Accountを使っている場合だけです。そうすれば **デバイス** ポップアップメニューにiPhoneが現れ、その使用状況をMacで扱えます。[iPhoneから書き出す](/export-screen-time-data-iphone/) も参照してください。
 
+## Macがない場合のCSV作成
+
+iPhoneのレポートをスクリーンショットし、日付・アプリ・分数を表に入力します。テキスト認識表示で数字をコピーする方法もあります。Numbersなら **ファイル > 書き出す > CSV** で保存できます。
+
 ## よくある質問
 
 ### ターミナルにフルディスクアクセスを与えても安全？
 
 ターミナルで実行するものすべてが保護されたファイルを読めるようになるので、必要なあいだだけ許可し、終わったら **プライバシーとセキュリティ > フルディスクアクセス** でオフに戻しましょう。データベースのコピーにクエリを実行しても、スクリーンタイムのデータ自体は変わりません。
-
-### 古いデータを書き出せないのはなぜ？
-
-もう存在しないからです。Appleは約4週間を過ぎたスクリーンタイムのデータを、レポートからも元の記録からも削除します。
 
 ### 1つのアプリだけ書き出せる？
 

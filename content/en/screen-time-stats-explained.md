@@ -2,8 +2,8 @@
 title: Screen Time stats explained: which numbers matter
 description: Screen Time gives you totals, daily average, per-app time, categories, pickups and notifications. Which stats are useful, simple ratios worth working out, and which to ignore.
 question: Which Screen Time stats should I pay attention to?
-updated: 2026-12-02
-related: screen-time-report-meaning, daily-average-screen-time-explained, screen-time-by-app, iphone-pickups, screen-time-trends, compare-screen-time-months
+updated: 2026-12-19
+related: screen-time-weekly-report-notification, daily-average-screen-time-explained, screen-time-by-app, iphone-pickups, see-screen-time-from-months-ago
 faq: true
 ---
 **The most useful Screen Time stats are your weekly daily average, your top three apps, and your pickups; most other numbers are detail.** Apple shows the raw figures, but a few simple calculations (minutes per pickup, the share of time in your top app, weekdays vs weekends) tell you far more about your habits than the headline total. And any stat means more over several weeks than on a single day.
@@ -23,14 +23,27 @@ On iPhone: **Settings** > **Screen Time** > **Daily Average** (on iOS 26 and ear
 | First Used After Pickup | App opened first after a pickup | Good signal of habits |
 | Notifications | Count of notifications per app | Counts arrivals, not opens |
 
-For what each section looks like, see [what your Screen Time report means](/screen-time-report-meaning/).
+## Read the graph
+
+| View or mark | Meaning |
+|---|---|
+| Week bars | One per day; height is the day's total |
+| Day bars | One per hour, midnight to midnight local time |
+| Colored segments | Top categories, named in the legend |
+| Grey segments | Other categories or uncategorized apps |
+| Dotted line in Week | Daily average for the week |
+| Headline in Day | That day's total, not an average |
+
+Tap a day to open it, an hour to filter **Most Used**, or an app to see its own hourly or daily bars. Swipe right for earlier weeks. On Mac, use the date arrows and **Device** menu in **App & Website Activity**.
+
+Rounding can make app and category sums differ by a few minutes. Split screen or Picture in Picture can overlap app times; All Devices combines devices, and late sync can change an earlier bar. See [Screen Time not adding up](/screen-time-not-adding-up/).
 
 ## Four stats worth working out yourself
 
 None of these are shown directly, but they take a minute with the numbers above.
 
 1. **Top-app share.** Divide your top app's weekly time by your weekly total. If one app is 40% or more, changing that one app matters more than anything else.
-2. **Minutes per pickup.** Daily total ÷ daily pickups. A low number (one or two minutes) means frequent short checks; a high number means long sessions. Short checks are better tackled with fewer notifications and fewer pickups ([reduce pickups](/reduce-pickups/)); long sessions with a time window or an allowance.
+2. **Minutes per pickup.** Daily total ÷ daily pickups. A low number (one or two minutes) means frequent short checks; a high number means long sessions. Short checks are better tackled with fewer notifications and fewer pickups ([reduce pickups](/iphone-pickups/)); long sessions with a time window or an allowance.
 3. **Weekday vs weekend.** Compare Monday–Friday bars with Saturday–Sunday in the week chart. Many people find their "problem" is concentrated on two days, or the opposite.
 4. **Evening share.** In Day view, add up the hourly bars after, say, 9 p.m. If a large part of the day lands late, the time of day is the thing to change, not the total. See [Screen Time by hour](/screen-time-by-hour/).
 
@@ -50,17 +63,13 @@ Stats become useful when you compare like with like:
 3. Write down the **same few numbers** each week: daily average, top app and its time, average daily pickups.
 4. Compare **months**, not days. A lower monthly average is a real change; one quiet Tuesday isn't. See [compare Screen Time months](/see-screen-time-from-months-ago/).
 
-The catch: Apple keeps only about four weeks, so the comparison window is short unless you save the numbers. See [Screen Time trends](/screen-time-trends/).
+The catch: Apple keeps only about four weeks, so the comparison window is short unless you save the numbers. See [Screen Time trends](/daily-average-screen-time-explained/).
 
 ## Common questions
 
 ### Is screen time the same as time the app was open?
 
 No. It counts time the app was on screen while the device was in use. An app sitting in the background, or audio playing with the screen off, generally isn't counted.
-
-### Why are my iPhone and Mac stats different?
-
-Each device records its own usage, and Share Across Devices syncs with a delay. Make sure you're comparing the same device selection. See [Screen Time wrong](/screen-time-not-adding-up/).
 
 ### What's a "good" number?
 

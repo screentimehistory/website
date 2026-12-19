@@ -3,7 +3,7 @@ title: 無料のスクリーンタイムアプリはある？標準機能と無�
 description: スクリーンタイムを無料で確認するなら、まずはiPhoneの標準機能やAndroidのDigital Wellbeingを。アプリ別の使用時間、通知、利用制限など、無料でできることを紹介します。ActivityWatch、StayFree、RescueTime Liteの対応機種と、履歴や書き出しの制約も比較します。
 question: 無料で使えるスクリーンタイムアプリはある?
 updated: 2026-12-02
-related: screen-time-tracker-app, screen-time-vs-digital-wellbeing, activitywatch-alternative-mac, stayfree-iphone-alternative, how-to-check-screen-time-on-mac, screen-time-limits-vs-tracking
+related: screen-time-history-app-mac
 faq: true
 ---
 **あります。おそらく、すでにスマートフォンに入っています。iPhone・iPad・Macの「スクリーンタイム」と、多くのAndroidスマートフォンに搭載されているGoogleのDigital Wellbeingは、追加料金なしで使える標準機能です。** どちらもアプリ別の使用時間、持ち上げ/再開やロック解除の回数、通知を記録し、使用時間を制限できます。別途インストールする無料アプリは、オープンソースのパソコン用トラッカー、ウェブサイトのブロック、有料の生産性ツールの無料プランなど、特定の機能を補うものが中心です。使い始める前に、無料プランの対象外となる機能を確認してください。
@@ -42,7 +42,7 @@ faq: true
 1. 使用時間を確認するだけなら、標準機能を使ってください。そのデバイスの利用を最も幅広く記録でき、うっかりアンインストールすることもありません。
 2. もっと厳しくブロックしたいなら、無料のブロックアプリを試せます。ただし、最も強力なモードは有料と考えておきましょう。
 3. パソコンで仕事の時間を記録するなら、無料でデータを手元に置けるActivityWatchか、サーバー側に保存するRescueTime Liteが選択肢です。
-4. 数か月・数年分の履歴を残したいなら、標準機能だけではできません。スクリーンショットや [スプレッドシート](/screen-time-spreadsheet/) で自分で保存するか、履歴を保存するアプリを使います。
+4. 数か月・数年分の履歴を残したいなら、標準機能だけではできません。スクリーンショットや [スプレッドシート](/export-screen-time-data-mac/) で自分で保存するか、履歴を保存するアプリを使います。
 
 ## よくある質問
 

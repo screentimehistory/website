@@ -2,8 +2,8 @@
 title: How to see Screen Time by hour on iPhone
 description: Open the Day view in Settings > Screen Time > See All App & Website Activity. The bar chart shows each hour; tap a bar to see that hour's time and apps.
 question: How do I see Screen Time by hour on iPhone?
-updated: 2026-12-01
-related: screen-time-by-app, iphone-pickups, first-app-after-pickup, screen-time-trends, average-screen-time
+updated: 2026-12-19
+related: screen-time-by-app, iphone-pickups, daily-average-screen-time-explained, average-screen-time
 schema: howto
 ---
 **Use the Day view: its bar chart has one bar per hour.** On iPhone, go to **Settings > Screen Time > Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) and tap **Day**. Each bar is an hour of the day, colored by category. On recent iOS versions you can tap a bar to see that hour's total and which apps you used then.
@@ -48,6 +48,14 @@ See [iPhone pickups](/iphone-pickups/) for how pickups are counted.
 - Time zone changes when traveling can shift bars, because the chart follows the phone's clock.
 
 To see which apps add up over the whole day rather than per hour, use [Screen Time by app](/screen-time-by-app/).
+
+## If every hour is full, even overnight
+
+A Settings or "Other" row near 24 hours can be a counting glitch. In **Most Used**, tap that row and check for even bars through hours when the phone was off. Cross-check **Settings > Battery**; little activity there makes the Screen Time figure suspect. Check one device at a time, since a stuck row can come from another device.
+
+Restart the affected device, install updates in **Settings > General > Software Update**, and turn on **Settings > General > Date & Time > Set Automatically**. Update other devices showing the same row too. If it continues, report it at [Apple Feedback](https://www.apple.com/feedback/).
+
+Turning **App & Website Activity** off and on is a last resort: it deletes that device's history. Save screenshots first. Already logged hours don't correct themselves, and you can't remove just one row or day.
 
 ## Where Screen Time History helps
 

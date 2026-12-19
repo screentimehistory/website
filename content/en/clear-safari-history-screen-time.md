@@ -3,7 +3,7 @@ title: Can't clear Safari history because of Screen Time? How to fix it on iPhon
 description: Clear History is greyed out in Safari while a Screen Time website limit is on. Set web content to Unrestricted, clear history, then turn the limit back on.
 question: How do I clear Safari history when Screen Time won't let me?
 updated: 2026-12-09
-related: clear-screen-time-ipad, delete-screen-time-history, content-privacy-restrictions-iphone, screen-time-website-history, private-browsing-screen-time, safari-screen-time
+related: screen-time-ipad, delete-screen-time-history, content-privacy-restrictions-iphone, screen-time-website-history, private-browsing-screen-time, safari-screen-time
 schema: howto
 faq: true
 ---

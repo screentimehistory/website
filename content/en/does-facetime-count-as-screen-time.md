@@ -3,7 +3,7 @@ title: Does FaceTime count as Screen Time? Calls, video and what shows up
 description: FaceTime video calls keep the screen on, so they can add to your Screen Time total, but users often see FaceTime missing or undercounted in the app list. Phone calls with the screen off barely count.
 question: Does FaceTime count as Screen Time?
 updated: 2026-12-08
-related: communication-limits, is-screen-time-accurate, screen-time-not-adding-up, screen-time-not-showing-apps, always-allowed-apps-screen-time
+related: communication-limits, screen-time-not-adding-up, screen-time-not-showing-apps, always-allowed-apps-screen-time
 faq: true
 ---
 **A FaceTime video call keeps the screen on, so it can add to your Screen Time total, but FaceTime often doesn't show up in the app list the way other apps do.** Many users report FaceTime missing from **Most Used** or showing a few seconds after an hour-long call, and a developer on Apple's forums noted it adding to the total without appearing in the breakdown. Ordinary phone calls with the phone at your ear and the screen off add very little. Apple doesn't document how calls are counted, so the details below come from user reports.

@@ -3,7 +3,7 @@ title: スクリーンタイムがおかしい？使用時間が多すぎる・�
 description: スクリーンタイムがおかしく見えるのは、全デバイスを合算している、画面にアプリが出ている時間をすべて数える、別の日に記録された、のどれかが多い原因。確認方法を解説します。
 question: スクリーンタイムの時間がおかしいのはなぜ？
 updated: 2026-12-01
-related: screen-time-by-app, share-across-devices-not-working, screen-time-not-updating, average-screen-time, iphone-pickups
+related: screen-time-by-app, share-across-devices-greyed-out, screen-time-not-updating, average-screen-time, iphone-pickups
 faq: true
 ---
 **たいていはでたらめな数字ではなく、思っていなかったものまで数えているだけです。** よくある原因は、「デバイス間で共有」がオンですべてのデバイスが合算されている、見ていない間もアプリが画面に出ていた（動画、マップ、自動ロックされない画面）、タイムゾーンや時計の変更で使用時間が別の日に入った、のいずれかです。まれに本当の不具合のこともあり、多くはアップデート後に、1つのアプリや「その他」の時間が増え続けます。これはたいてい再起動とソフトウェアアップデートで直ります。

@@ -2,8 +2,8 @@
 title: "Forgot your Screen Time passcode? How to reset it with your Apple Account"
 description: Reset a forgotten Screen Time passcode the official way with your Apple Account on iPhone, iPad and Mac, how parents reset a child's, and what if it fails.
 question: How do I reset my Screen Time passcode if I forgot it?
-updated: 2026-12-02
-related: app-limits-iphone, screen-time-ipad, change-screen-time-settings-mac, screen-time-reset, see-child-screen-time-history, screen-time-privacy-who-can-see
+updated: 2026-12-19
+related: app-limits-iphone, screen-time-ipad, see-child-screen-time-history, screen-time-privacy-who-can-see
 schema: howto
 ---
 **If you set up the Screen Time passcode yourself, reset it in Settings > Screen Time > Passcode & Management > Change Screen Time Passcode, then sign in with the Apple Account email and password you used when you created the passcode** (on iOS 26 and earlier, the option is in Screen Time under Change Screen Time Passcode). If it's a child's device in Family Sharing, the parent or organizer changes it from their own device. This page covers only Apple's official reset for the passcode owner; it isn't a way around a parent's passcode.
@@ -52,6 +52,27 @@ If you're the child: only the parent or guardian who set the passcode can change
 - **Erasing is a last resort.** Erasing and setting up a device as new removes the passcode but also all of its data, including Screen Time history. Back up first, and only do this on a device you own.
 - **Too many attempts.** Users report that repeated wrong entries trigger a waiting period, so stop guessing and use the Apple Account reset.
 
+## When the recovery button is missing
+
+| What you see | What to do |
+|---|---|
+| No **Forgot Passcode?** on iOS 27 | This version uses the Face ID/device-passcode flow under **Passcode & Management** above; there is no separate link. |
+| Older iOS without the link | Tap **Change Screen Time Passcode** again. Versions before iOS 13.4 lack Apple Account recovery; update if possible. |
+| **Lock Screen Time Settings** instead | No Screen Time passcode is set; this creates one. |
+| A managed child's account | The parent resets it on their own device. |
+| Work or school device | Check **Settings > General > VPN & Device Management** and ask IT. |
+| Recovery wasn't set up | Use the original recovery account, or contact [Apple Support](https://getsupport.apple.com/). |
+
+Restoring a backup after an erase can bring the passcode back. Avoid passcode “finder” tools that demand access to the phone or its backups.
+
+## Wrong attempts and waiting periods
+
+Apple publishes no Screen Time lockout table. User reports describe about 1 minute after the sixth wrong entry, 5 after the seventh, 15 after the eighth and 60 after the ninth and later; versions vary. Stop guessing and use account recovery.
+
+The device-unlock code has separate rules ([Apple Platform Security](https://support.apple.com/guide/security/sec20230a10d/web)). Its **Face ID & Passcode > Erase Data** option doesn't count Screen Time guesses, and no erase is reported after ten wrong Screen Time entries.
+
+Parents can see **Last used** in **Settings > Family >** child's name **> Passcode & Management** ([Apple](https://support.apple.com/guide/child-safety/ty3v2rlzjie5/web)); iOS 27 also notifies them when the passcode is used ([Apple](https://support.apple.com/126533)). Apple doesn't document a separate alert for wrong attempts alone.
+
 ## Avoid this next time
 
 - When you create a Screen Time passcode, don't skip **Screen Time Passcode Recovery**.
@@ -62,7 +83,7 @@ If you're the child: only the parent or guardian who set the passcode can change
 
 ### Will resetting the passcode delete my Screen Time history?
 
-No. Changing the passcode doesn't clear usage data. Turning off App & Website Activity does; see [why Screen Time resets](/screen-time-reset/).
+No. Changing the passcode doesn't clear usage data. Turning off App & Website Activity does.
 
 ### Is the Screen Time passcode the same as my iPhone passcode?
 

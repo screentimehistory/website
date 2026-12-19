@@ -3,7 +3,7 @@ title: "com.apple.finder in Screen Time: why Finder shows up (even on iPhone)"
 description: Finder or com.apple.finder in Screen Time is the Mac's file manager. Why it appears in your iPhone report, why it can show hours on a Mac, and how to read it.
 question: What is com.apple.finder in Screen Time?
 updated: 2026-12-11
-related: iphone-vs-mac-screen-time, share-across-devices-screen-time, mac-screen-time-too-high, total-screen-time-all-devices, mac-screen-time-by-app, screen-time-not-adding-up
+related: mac-screen-time-too-high, share-across-devices-screen-time, screen-time-on-mac, screen-time-not-adding-up
 faq: true
 ---
 **com.apple.finder is Finder, the Mac's file manager and desktop. If it appears in your iPhone's Screen Time, the time almost certainly came from your Mac: with Share Across Devices on, Screen Time combines usage from every device signed in to the same Apple Account, and a Mac app can show up under its bundle name (com.apple.finder) instead of its normal name.** It isn't something running on your iPhone. On the Mac itself, Finder collects time whenever it's the active app, including when you're just looking at the desktop.
@@ -18,7 +18,7 @@ To check:
 2. Open the full report: **Daily Average** on iOS 27, **See All App & Website Activity** on iOS 26 and earlier.
 3. Tap **Devices** at the top and pick your **iPhone**. If com.apple.finder disappears, it came from the Mac.
 
-More on how the two devices combine: [iPhone vs Mac Screen Time](/iphone-vs-mac-screen-time/) and [Share Across Devices](/share-across-devices-screen-time/).
+More on how the two devices combine: [iPhone vs Mac Screen Time](/mac-screen-time-too-high/) and [Share Across Devices](/share-across-devices-screen-time/).
 
 ## Why Finder can show hours on a Mac
 

@@ -2,15 +2,14 @@
 title: Is Screen Time History private? Where your data stays
 description: Screen Time History reads your Mac's Screen Time locally with Full Disk Access. No account, no analytics; your saved history is backed up only to your own iCloud.
 question: Is Screen Time History private, and where is my data stored?
-updated: 2026-12-02
-related: is-full-disk-access-safe-mac, screen-time-privacy-who-can-see, screen-time-backup, screen-time-database-biome, screen-time-history-app-mac, knowledgec-db-screen-time
-faq: true
+updated: 2026-12-19
+related: screen-time-privacy-who-can-see, keep-screen-time-history-forever, knowledgec-db-screen-time, screen-time-history-app-mac
 ---
 **Your Screen Time stays on your Mac and in your own iCloud.** Screen Time History reads the Screen Time data macOS already records, on the Mac itself, and saves each day locally. There's no account to create and no analytics. The saved history is backed up to your own iCloud, not to a server run by the developer.
 
 ## What the app reads
 
-macOS keeps Screen Time in protected system databases (see [where Screen Time is stored on a Mac](/screen-time-database-biome/)). The app reads from them:
+macOS keeps Screen Time in protected system databases (see [where Screen Time is stored on a Mac](/knowledgec-db-screen-time/)). The app reads from them:
 
 - time per app and per day on your Mac,
 - your iPhone's usage, when **Share Across Devices** is on and it has synced to the Mac,
@@ -26,7 +25,15 @@ Full Disk Access is a broad permission, so it's fair to be careful with it:
 
 - Grant it only to apps you trust, and check that list from time to time.
 - The app is notarized by Apple, which means Apple has scanned it for known malware before it can run normally on macOS.
-- You can turn the permission off in the same pane at any time. The app then stops reading new Screen Time data.
+- You can turn the permission off in the same pane at any time. The app then stops reading new Screen Time data; it does not delete anything already saved or Apple's own report.
+
+### Check the permission before granting it
+
+Full Disk Access can expose Mail, Messages, Safari history and other protected files, not just Screen Time. It doesn't give an app administrator rights or access to Keychain passwords, which are protected separately.
+
+Check that the app explains its need, is notarized, and says whether it uploads data. Download it from the developer's own site or the App Store, rather than a mirror.
+
+To add it, open **Apple menu > System Settings > Privacy & Security > Full Disk Access**, click **+** and choose the app. Your Mac password is required. To revoke it, switch it off or select it and click **−**; some apps need to be quit and reopened.
 
 ## Where your history is stored
 
@@ -38,7 +45,7 @@ Full Disk Access is a broad permission, so it's fair to be careful with it:
 | Account with the developer | None |
 | Usage analytics | None |
 
-Apple says Screen Time data synced between your own devices is end-to-end encrypted ([iCloud data security overview](https://support.apple.com/102651)). That covers Apple's sync of your iPhone usage to the Mac. The app's backup lives in your iCloud storage like other app data; more on how that works in [Screen Time History backup](/screen-time-backup/).
+Apple says Screen Time data synced between your own devices is end-to-end encrypted ([iCloud data security overview](https://support.apple.com/102651)). That covers Apple's sync of your iPhone usage to the Mac. The app's backup lives in your iCloud storage like other app data.
 
 ## What the app doesn't do
 
@@ -53,17 +60,8 @@ The same people who can open your Mac user account: anyone who can log in as you
 
 ## Common questions
 
-### Does Screen Time History upload my Screen Time anywhere?
-
-Only to your own iCloud, as a backup of the history it has saved. There's no developer server receiving your usage.
-
 ### Does the app connect to the internet at all?
-
 It checks for new versions so it can update itself. Your Screen Time data isn't part of that.
-
-### How do I stop it reading my Screen Time?
-
-Turn off Full Disk Access for the app in **System Settings > Privacy & Security > Full Disk Access**, or quit and delete the app. Apple's own Screen Time data is unaffected either way; to clear that, see [delete Screen Time history](/delete-screen-time-history/).
 
 ## Where Screen Time History helps
 

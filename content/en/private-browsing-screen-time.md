@@ -37,7 +37,7 @@ Users have reported that a time limit set for one website didn't stop that site 
 
 ## Other browsers
 
-Chrome's Incognito and Firefox's private mode count toward that browser app in Screen Time. Whether individual sites appear varies, and on Mac site-level time from other browsers may not show at all. See [Chrome screen time](/chrome-screen-time/).
+Chrome's Incognito and Firefox's private mode count toward that browser app in Screen Time. Whether individual sites appear varies, and on Mac site-level time from other browsers may not show at all. See [Chrome screen time](/safari-screen-time/).
 
 ## Common questions
 

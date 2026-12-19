@@ -3,7 +3,7 @@ title: Does Screen Time count when your iPhone is locked or apps run in the back
 description: Screen Time generally counts only time an app is on screen, so background apps and a locked iPhone add little. The exceptions users report: audio, navigation, CarPlay, StandBy and stuck system rows.
 question: Does Screen Time count apps running in the background or when the phone is locked?
 updated: 2026-12-08
-related: is-screen-time-accurate, does-music-count-as-screen-time, carplay-screen-time, battery-usage-vs-screen-time, mac-screen-time-too-high
+related: screen-time-not-adding-up, does-music-count-as-screen-time, carplay-screen-time, battery-usage-vs-screen-time, mac-screen-time-too-high
 faq: true
 ---
 **Generally no: Screen Time counts the time an app is on screen while you use the device, so apps running in the background and a locked iPhone add little or nothing.** Music playing in your pocket, a download finishing or an app refreshing in the background shows up in Battery, not in Screen Time. There are exceptions people report, though, including CarPlay, some navigation and audio cases, and glitches where a system row keeps counting. On a Mac, many users report time added while the Mac is locked, which is a different story.
@@ -27,7 +27,7 @@ Apple doesn't publish an exact list of what counts, so the "generally" and "repo
 
 - **CarPlay.** Users report Maps, music and podcast apps logging time while shown on the car's display, even with the phone locked. See [CarPlay and Screen Time](/carplay-screen-time/).
 - **Audio apps.** Most people see little time from music or podcasts with the screen off, but some report a podcast or Spotify session counting while locked. See [does music count?](/does-music-count-as-screen-time/)
-- **Stuck system rows.** Settings, "Other" or User Authentication logging nearly an hour every hour, even overnight. That's a glitch; see [Screen Time says 24 hours](/screen-time-24-hours/).
+- **Stuck system rows.** Settings, "Other" or User Authentication logging nearly an hour every hour, even overnight. That's a glitch; see [Screen Time says 24 hours](/screen-time-by-hour/).
 - **Screen that never locked.** If **Auto-Lock** is set to **Never** (in **Settings > Display & Brightness**), the phone isn't actually locked, so the app on screen keeps counting.
 
 ## How to check on your own iPhone

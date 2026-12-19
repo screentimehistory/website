@@ -171,9 +171,9 @@ nav.crumbs { font-size: small; }
 <li>Add <b>Append to Note</b> (or <b>Append to Text File</b> in iCloud Drive) to save the line.</li>
 <li>In the <b>Automation</b> tab, create a <b>Time of Day</b> automation for each morning that runs this shortcut, set to run immediately if your iOS version allows.</li>
 </ol>
-<p>Each morning, check yesterday in <b>Settings</b> &gt; <b>Screen Time</b> (switch to <b>Day</b> and step back one day), type the minutes, and the line is saved. The text file opens as a CSV in a <a href="/screen-time-spreadsheet/">spreadsheet</a>.</p>
+<p>Each morning, check yesterday in <b>Settings</b> &gt; <b>Screen Time</b> (switch to <b>Day</b> and step back one day), type the minutes, and the line is saved. The text file opens as a CSV in a <a href="/export-screen-time-data-mac/">spreadsheet</a>.</p>
 <h2>On a Mac: read the data with a script</h2>
-<p>On macOS, Screen Time data lives in system databases you can read once Terminal has Full Disk Access. A shell script with <code>sqlite3</code> can export per-app, per-day usage, and you can schedule it, or run it from a Shortcuts <b>Run Shell Script</b> action. <a href="/screen-time-csv-export/">Screen Time CSV export</a> has the query. Limits: the data format is undocumented and changes between macOS versions, and recent versions move much of it to <a href="/screen-time-database-biome/">Biome</a>.</p>
+<p>On macOS, Screen Time data lives in system databases you can read once Terminal has Full Disk Access. A shell script with <code>sqlite3</code> can export per-app, per-day usage, and you can schedule it, or run it from a Shortcuts <b>Run Shell Script</b> action. <a href="/export-screen-time-data-mac/">Screen Time CSV export</a> has the query. Limits: the data format is undocumented and changes between macOS versions, and recent versions move much of it to <a href="/knowledgec-db-screen-time/">Biome</a>.</p>
 <h2>Why there's no Screen Time action</h2>
 <p>Apple treats usage data as sensitive. Screen Time data syncs between your devices end-to-end encrypted, and third-party apps only get it through a framework that keeps raw numbers inside a sandboxed report. A Shortcuts action that hands the numbers to any shortcut would bypass that design. See <a href="/screen-time-privacy-who-can-see/">who can see your Screen Time</a>.</p>
 <h2>Common questions</h2>
@@ -238,10 +238,9 @@ nav.crumbs { font-size: small; }
 <nav>
 <h2>Related questions</h2>
 <ul>
-<li><a href="/screen-time-spreadsheet/">Track Screen Time in a spreadsheet (Excel or Google Sheets)</a></li>
+<li><a href="/export-screen-time-data-mac/">How to export Screen Time data on a Mac</a></li>
 <li><a href="/export-screen-time-data-iphone/">How to export Screen Time data from your iPhone</a></li>
-<li><a href="/screen-time-csv-export/">Can you export Screen Time to CSV?</a></li>
-<li><a href="/screen-time-widget-iphone/">How to add the Screen Time widget on iPhone</a></li>
+<li><a href="/screen-time-widget-iphone/">How to add the Screen Time widget on iPhone and Mac</a></li>
 <li><a href="/keep-screen-time-history-forever/">How to keep your Screen Time history forever</a></li>
 </ul>
 </nav>

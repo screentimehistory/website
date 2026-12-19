@@ -2,9 +2,8 @@
 title: Screen Time History vs Apple Screen Time
 description: Apple's Screen Time keeps about four weeks and adds limits and parental controls. Screen Time History keeps every day from install but has no controls.
 question: What is the difference between Screen Time History and Apple's Screen Time?
-updated: 2026-12-01
-related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, mac-screen-time-history
-faq: true
+updated: 2026-12-19
+related: screen-time-history-app-mac, keep-screen-time-history-forever, see-screen-time-from-months-ago, export-screen-time-data-mac, screen-time-on-mac
 ---
 **They do different jobs, and they work together.** Apple's Screen Time measures your usage and lets you control it: Time Allowances and Screen Time Schedule (App Limits and Downtime on iOS 26 and earlier), communication limits and parental controls, but it only shows about the last four weeks. Screen Time History is a Mac app that reads that same Screen Time data and keeps it, so you can look at months and years later; it has no controls of its own. Most people who use it keep Apple's Screen Time on, because Screen Time History depends on it.
 
@@ -36,6 +35,14 @@ Screen Time History has none of these. It doesn't block, limit or filter anythin
 
 The main difference is time. Apple deletes days after roughly four weeks, so questions like "was I on my phone less this spring than last spring?" can't be answered in Settings. Screen Time History stores every day as it happens and lets you open any day, week, month or year after install, with per-app time, categories, pickups and time-of-day patterns. It can also export daily per-app time for everything it has stored.
 
+## Choose limits, tracking, or both
+
+You can leave **App & Website Activity** on with no schedule or allowances. If you don't know where your time goes, look at the report for two or three weeks before choosing a specific app cap or bedtime schedule.
+
+Removing a Time Allowance or Schedule leaves your history intact. Turning off App & Website Activity clears it. Time used after **Ignore Limit** still counts in the report.
+
+To test a limit, save your daily average and pickups before starting, then compare complete weeks afterwards. Check total use as well as the blocked app: time can move to another app. Save the baseline before Apple's four-week window removes it. Avoid overlapping blockers on the same apps, which can produce confusing prompts.
+
 ## How they fit together
 
 Screen Time History reads the data Apple's Screen Time records; it doesn't track usage on its own. That means:
@@ -47,20 +54,7 @@ Screen Time History reads the data Apple's Screen Time records; it doesn't track
 
 ## Common questions
 
-### Do I need both?
-
-Yes, if you want long-term history. Screen Time History relies on Apple's Screen Time being on. You can ignore Apple's limits entirely and still use its tracking.
-
-### Can Screen Time History replace parental controls?
-
-No. It has no Time Allowances, Screen Time Schedule (App Limits, Downtime), content filters or Family Sharing controls. Use Apple's Screen Time for those.
-
-### Does Screen Time History see more than Apple's report?
-
-No. It sees the same data. The difference is that it keeps it after Apple deletes it, and shows longer periods.
-
 ### Where does the stored history go?
-
 It stays on your Mac and is backed up to your own iCloud in the app's folder. There's no account, no analytics, and nothing is sent to the developer.
 
 ## Where Screen Time History helps

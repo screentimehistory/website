@@ -3,7 +3,7 @@ title: "Ask to Buy: how to turn it on and approve requests (iOS 27)"
 description: Ask to Buy makes a child request approval before downloading apps or making in-app purchases. Apple's steps to turn it on, approve in Messages, and fix missing requests.
 question: How do I turn on Ask to Buy for my child?
 updated: 2026-12-02
-related: screen-time-family-sharing, content-privacy-restrictions-iphone, communication-limits, screen-time-not-blocking-apps, screen-time-for-teens
+related: screen-time-family-sharing, content-privacy-restrictions-iphone, communication-limits, app-limits-iphone
 schema: howto
 ---
 **On iOS 27, open Settings > Family, tap your child's name, then Apps & Websites > Restrictions > Ask to Buy, and turn on Require Purchase Approval.** After that, when your child tries to download an app or make an in-app purchase, you get a request in Messages and can approve or decline it. Ask to Buy works only inside a Family Sharing group, only for children, and depending on where you live it may already be on by default.
@@ -66,7 +66,7 @@ Apple's troubleshooting article [If Ask to Buy isn't working](https://support.ap
 
 Ask to Buy controls what gets installed. It doesn't limit how long an app is used or what appears inside it. Pair it with:
 
-- **Time Allowances and Screen Time Schedule** for how long and when; see [Screen Time Schedule in iOS 27](/screen-time-schedule-ios-27/).
+- **Time Allowances and Screen Time Schedule** for how long and when; see [Screen Time Schedule in iOS 27](/screen-time-ios-27-changes/).
 - **Content & Privacy Restrictions** for age ratings and features; see [Content & Privacy Restrictions](/content-privacy-restrictions-iphone/).
 - **Ask to Browse** in iOS 27, which does for new Safari websites what Ask to Buy does for apps.
 

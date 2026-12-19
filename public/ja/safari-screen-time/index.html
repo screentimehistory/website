@@ -28,7 +28,7 @@
  "description": "スクリーンタイムはSafari全体の時間と、閲覧したウェブサイト別の時間を記録します。iPhone・Macでドメイン別の一覧を開く手順、1つのサイトに時間制限をかける方法、子どものサイト閲覧の制限を紹介。Safariの合計と各サイトの時間が一致しない理由も解説します。",
  "inLanguage": "ja",
  "url": "https://screentimehistory.com/ja/safari-screen-time/",
- "dateModified": "2026-12-02",
+ "dateModified": "2026-12-19",
  "step": [
   {
    "@type": "HowToStep",
@@ -128,7 +128,7 @@ nav.crumbs { font-size: small; }
 <main>
 <article>
 <h1>Safariのスクリーンタイム：iPhone・Macでサイト別の時間を見る方法</h1>
-<p><small>更新日 <time datetime="2026-12-02">2026-12-02</time></small></p>
+<p><small>更新日 <time datetime="2026-12-19">2026-12-19</time></small></p>
 <p><b>スクリーンタイムは、Safariをアプリ全体と、閲覧したウェブサイトのドメイン別の2通りで記録します。</b> iPhoneでは <b>設定</b> &gt; <b>スクリーンタイム</b> &gt; <b>1日の平均</b>（iOS 26以前は <b>すべてのアプリとWebサイトのアクティビティを確認する</b>）を開き、<b>よく使われたもの</b> までスクロールします。<code>youtube.com</code> や <code>nytimes.com</code> などがアプリに交じって並びます。Macでは <b>システム設定</b> &gt; <b>スクリーンタイム</b> &gt; <b>アプリとウェブサイトのアクティビティ</b> で <b>ウェブサイト</b> をクリックすると、サイトだけの一覧になります。</p>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
 <h2>iPhone・iPadでサイト別の時間を見る</h2>
@@ -150,7 +150,7 @@ nav.crumbs { font-size: small; }
 <p>Macのウェブサイト表示は、閲覧時間のランキングを見るのに最もわかりやすい方法です。サイトの行にポインタを合わせると、その場で制限を追加できます。Appleのガイドは <a href="https://support.apple.com/guide/mac-help/view-app-website-activity-settings-screen-mchle37ec855/mac" rel="nofollow noopener">Macでアプリとウェブサイトのアクティビティを表示する</a> を参照してください。</p>
 <h2>ウェブサイトとして記録されるもの</h2>
 <ul>
-<li><b>ページ単位ではなく、ドメイン単位。</b> <code>wikipedia.org</code> 全体で1つの項目です。ページのタイトルやURLは表示されません。</li>
+<li><b>ページ単位ではなく、ドメイン単位。</b> <code>wikipedia.org</code> 全体で1つの項目です。ページのタイトルやURLは表示されません。Safariの履歴（MacではCmd-Y）には閲覧したページが出ますが、滞在時間は出ません。</li>
 <li><b>サブドメイン</b> の <code>mail.google.com</code> や <code>docs.google.com</code> は、別の項目になる場合があります。</li>
 <li><b>Dockやホーム画面に追加したウェブアプリ</b> は、OSのバージョンにより、ウェブサイトまたは独立した小さなアプリとして数えられます。</li>
 <li><b>ほかのアプリ内で開いたページ。</b> Instagramやメールのアプリ内ビューアで開いたリンクは、通常Safariではなく、そのアプリの時間に入ります。</li>
@@ -171,15 +171,17 @@ nav.crumbs { font-size: small; }
 <li><b>新規タブ、スタートページ、検索</b> はSafariの時間に入りますが、個々のウェブサイトには入りません。</li>
 <li><b>とても短い訪問</b> は単独の項目として出なくても、Safariの合計には加わる場合があります。</li>
 <li><b>プライベートブラウズ</b> は、サイト別の一覧に一貫して表示されるとは限りません。</li>
-<li><b>ほかのブラウザ</b> は事情が違います。ChromeやFirefoxなどはアプリとして表示され、Macではサイト別の時間がまったく出ない場合もあります。<a href="/ja/chrome-screen-time/">Chromeのスクリーンタイム</a> を参照してください。</li>
 </ul>
+<h2>Chromeで確認できる範囲</h2>
+<table>
+<tr><th>デバイス</th><th>使用時間の見方</th><th>サイト別の記録と制限</th></tr>
+<tr><td>Mac</td><td><b>アプリとウェブサイトのアクティビティ &gt; アプリ &gt; Google Chrome</b></td><td>通常はアプリ全体の合計だけです。サイト別の時間や制限はSafariほど安定しません</td></tr>
+<tr><td>iPhone・iPad</td><td><b>1日の平均 &gt; よく使われたもの &gt; Chrome</b></td><td>ドメインが表示されることもあり、ウェブサイトの制限も適用されます。ただしサイト別の記録には漏れがあります</td></tr>
+</table>
+<p>MacでChromeを制限するなら、<b>許容時間</b>（macOS 26以前は <b>アプリ使用時間の制限</b>）でアプリ全体に上限を設定できます。複数のChromeプロフィールも、スクリーンタイムでは1つのアプリとして数えられます。</p>
+<p>Chromeの <b>履歴</b> はページと訪問時刻の一覧で、滞在時間は分かりません。サイト別の記録用拡張機能を使う場合は、閲覧内容へのアクセス権限と開発元を確認してください。AppleにChromeのサイト別データがなければ、Screen Time Historyにも表示されません。</p>
 <h2>数ヶ月単位でウェブサイトの時間を見る</h2>
 <p>スクリーンタイムのウェブサイト一覧は、約4週間分しか残りません。ニュースサイトや掲示板に使う時間が、今四半期は前四半期より減ったかを知りたければ、保存が必要です。<a href="/">Screen Time History</a> は、インストールした日から、ウェブサイトも含めたAppleのスクリーンタイムを毎日保存するMacアプリです。Macと、「デバイス間で共有」を通じたiPhoneに対応し、日ごとの書き出しもできます。サイトをブロックする機能はなく、Appleがすでに削除した日は復元できません。</p>
-<h2>よくある質問</h2>
-<h3>スクリーンタイムでSafariの閲覧履歴を見られる?</h3>
-<p>いいえ。表示するのはドメインごとの時間です。Safariの履歴（MacではCmd-Y）には閲覧したページが出ますが、滞在時間は出ません。</p>
-<h3>Safariがいちばん長いのに、長時間見たサイトがないのはなぜ?</h3>
-<p>閲覧が多くのサイトに分散しているか、スタートページや検索に時間を使っているためです。Safariの項目はその合計です。</p>
 </article>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: Appleの4週間を過ぎてもスクリーンタイムを保存 &middot; <a href="/download/latest" data-dl><b>Mac版をダウンロード</b></a> <small>(macOS 14以降)</small></p>
 <div id="pop" hidden data-send="Macに送る" role="dialog" aria-modal="true" aria-label="Screen Time History">
@@ -229,7 +231,6 @@ nav.crumbs { font-size: small; }
 <h2>関連する質問</h2>
 <ul>
 <li><a href="/ja/screen-time-website-history/">スクリーンタイムでウェブサイトの閲覧履歴は見られる？確認方法と範囲</a></li>
-<li><a href="/ja/chrome-screen-time/">Chromeのスクリーンタイムの見方｜Mac・iPhoneでサイト別の時間は分かる？</a></li>
 <li><a href="/ja/screen-time-by-app/">スクリーンタイムでアプリごとの使用時間を見る方法｜iPhone・Mac</a></li>
 <li><a href="/ja/screen-time-not-showing-apps/">スクリーンタイムにアプリが表示されない原因と対処法</a></li>
 </ul>

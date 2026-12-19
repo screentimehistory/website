@@ -3,7 +3,7 @@ title: "AuthKitUIService in Screen Time: what it is and why it shows hours"
 description: AuthKitUIService is an iPhone system process tied to Apple Account sign-in screens, not an app you installed. Why it appears in Screen Time, sometimes for hours, and what to do.
 question: What is AuthKitUIService on my iPhone Screen Time?
 updated: 2026-12-11
-related: user-authentication-screen-time, screen-time-24-hours, is-screen-time-accurate, why-is-my-screen-time-so-high, screen-time-not-adding-up, imasdk-googleapis-screen-time
+related: user-authentication-screen-time, screen-time-by-hour, screen-time-not-adding-up, imasdk-googleapis-screen-time
 faq: true
 ---
 **AuthKitUIService is a part of iOS, not an app someone installed. The name points to Apple's sign-in system: it draws the screens where you confirm your Apple Account, such as password prompts and sign-in sheets.** Apple doesn't document why it appears in Screen Time, but many iPhone owners have reported it there since iOS 18, sometimes with minutes, sometimes with hours ([Apple Community](https://discussions.apple.com/thread/255827083)). A few minutes is normal. Hours usually mean Screen Time is counting the wrong thing, and an iOS update or restart is the usual fix.
@@ -44,7 +44,7 @@ Users report a few patterns:
 4. **Compare with the other apps.** If AuthKitUIService has the same time as another app, the real time probably belongs to that app.
 5. **If it's still hours after an update,** users report that turning **Share Across Devices** off and on again helped. It didn't stick for everyone.
 
-You can't hide or delete the entry by itself. Screen Time has no per-app delete; see [delete one app from Screen Time](/delete-screen-time-one-app/).
+You can't hide or delete the entry by itself. Screen Time has no per-app delete; see [delete one app from Screen Time](/does-screen-time-show-deleted-apps/).
 
 ## Is it a virus or someone logging in?
 

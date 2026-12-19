@@ -2,11 +2,17 @@
 title: How to check Screen Time on iPhone (iOS 27 and iOS 26)
 description: Check your Screen Time on iPhone in Settings > Screen Time > Daily Average. How to see today, the week, each app, pickups and notifications, on iOS 27 and iOS 26.
 question: How do I check my Screen Time on iPhone?
-updated: 2026-12-06
-related: see-average-screen-time-iphone, see-screen-time-yesterday, screen-time-by-app, screen-time-widget-iphone, what-is-screen-time, screen-time-not-showing-apps
+updated: 2026-12-19
+related: screen-time-by-app, screen-time-widget-iphone, screen-time-not-showing-apps
 schema: howto
 ---
 **Open Settings, tap Screen Time, then tap Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**). Choose **Day** for today or **Week** for the last seven days, and scroll down for time per app, pickups and notifications. If you don't see a report, App & Website Activity is off and needs to be turned on first.
+
+## What Screen Time measures
+
+Screen Time is Apple's built-in usage report and set of controls on iPhone, iPad and Mac. **App & Website Activity** records time per app and website, categories, hourly use, pickups, the first app after a pickup and notification counts. It measures apps on screen; background audio or a download with the display off isn't counted the same way.
+
+Reports stay on your devices. Apple describes Share Across Devices syncing as end-to-end encrypted through iCloud. Family Sharing lets a parent see a child's report; see [who can see Screen Time](/screen-time-privacy-who-can-see/).
 
 ## Check today's and this week's Screen Time
 
@@ -22,11 +28,11 @@ The number at the top of the **Week** view is your daily average for that week. 
 
 ## See time for each app
 
-Below the chart, Screen Time lists your most-used apps and websites. Tap **Show More** (the label can vary by version) to see the full list, and tap an app for its daily usage, pickups and notifications. Tap a category such as **Social** above the chart to filter the list. More in [most used apps on iPhone](/screen-time-by-app/) and [Screen Time by app](/screen-time-by-app/).
+Below the chart, Screen Time lists your most-used apps and websites. Tap **Show More** (the label can vary by version) to see the full list, and tap an app for its daily usage, pickups and notifications. Tap a category such as **Social** above the chart to filter the list. More in [Screen Time by app](/screen-time-by-app/).
 
 ## See one specific day
 
-Use **Day** and swipe back, or tap a bar in the **Week** chart to jump to that day. Screen Time keeps roughly the last four weeks, so you can't go further back than that. See [Screen Time for a specific day](/see-screen-time-from-months-ago/) and [yesterday's Screen Time](/see-screen-time-yesterday/).
+Use **Day** and swipe back, or tap a bar in the **Week** chart to jump to that day. Screen Time keeps roughly the last four weeks, so you can't go further back than that. See [Screen Time for a specific day](/see-screen-time-from-months-ago/).
 
 ## Set up Screen Time before checking it
 
@@ -45,9 +51,26 @@ A child's setup uses Family Sharing instead; see [Screen Time with Family Sharin
 
 ## See your other devices or all devices together
 
-If **Share Across Devices** is on (on iOS 27: **Settings > Screen Time > Manage Screen Time**), the report can show all your devices signed in to the same Apple Account. Look for a **Devices** option at the top of the report to switch between one device and all of them. The numbers then add up time from iPhone, iPad and Mac, which often explains a total that looks too high; see [total Screen Time across all devices](/total-screen-time-all-devices/).
+If **Share Across Devices** is on (on iOS 27: **Settings > Screen Time > Manage Screen Time**), the report can show all your devices signed in to the same Apple Account. Look for a **Devices** option at the top of the report to switch between one device and all of them. The numbers then add up time from iPhone, iPad and Mac, which often explains a total that looks too high
 
 Turn on **Share Across Devices** on each iPad and Mac too, using the same Apple Account; on Mac, use **System Settings > Screen Time** and enable Screen Time there. Apple says sharing also applies your limits and schedules across devices, and on iOS 27 every device needs version 27 of its OS. If sharing fails, see [Share Across Devices not working](/screen-time-not-syncing/).
+
+## Switching from Android Digital Wellbeing
+
+There is no Google Digital Wellbeing app for iPhone. The built-in equivalents are spread across Screen Time, Focus and Accessibility.
+
+| Android feature | iPhone equivalent |
+|---|---|
+| Usage dashboard, unlocks, notifications | Screen Time report, **Pickups**, **Notifications** |
+| App timers | **Time Allowances** (formerly **App Limits**) |
+| Bedtime mode | **Settings > Focus > Sleep**, plus **Screen Time Schedule** for blocking apps |
+| Focus mode | **Settings > Focus** silences notifications; Screen Time Schedule limits apps |
+| Grayscale | **Settings > Accessibility > Display & Text Size > Color Filters > Grayscale** |
+| Family Link | Screen Time with **Family Sharing** |
+
+Grayscale isn't tied to bedtime by default. Add it to **Accessibility Shortcut** to toggle with a triple-click of the side button, or schedule it through Shortcuts. Android history doesn't transfer to Screen Time; save screenshots before switching. On iPhone, an adult can dismiss limits without a passcode.
+
+For other Apple devices, Apple Watch usage can appear in the iPhone report; Apple TV has Restrictions but no Screen Time usage report. See [Apple Watch Screen Time](/apple-watch-screen-time/) and [Apple TV](/screen-time-apple-tv/).
 
 ## Check Screen Time without opening Settings
 
@@ -67,21 +90,9 @@ Parents in Family Sharing see their child's report on their own iPhone. On iOS 2
 
 ## Common questions
 
-### Where did "See All Activity" go?
-
-In iOS 27 the report opens from **Daily Average** at the top of the Screen Time screen. On iOS 26 and earlier, the same report is under **See All App & Website Activity**.
-
-### Can I see my Screen Time for last month?
-
-Only the parts still inside Apple's roughly four-week window. Screen Time has no Month view. See [Screen Time last month](/see-screen-time-from-months-ago/).
-
 ### Does a new iPhone keep my old Screen Time?
 
 Settings can transfer, but past usage generally doesn't. See [Screen Time on a new iPhone](/screen-time-new-iphone/).
-
-### Is the iPhone number just my phone?
-
-Only if you're looking at that device alone. With Share Across Devices on and all devices selected, it includes your iPad and Mac too.
 
 ## Where Screen Time History helps
 

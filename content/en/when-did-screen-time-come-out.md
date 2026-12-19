@@ -3,7 +3,7 @@ title: When did Screen Time come out? A short history of Apple's Screen Time
 description: Apple announced Screen Time with iOS 12 on June 4, 2018 and released it on September 17, 2018; it reached the Mac with macOS Catalina in October 2019. What changed since.
 question: When did Apple add Screen Time to iPhone?
 updated: 2026-12-11
-related: what-is-screen-time, screen-time-ios-27-changes, screen-time-on-mac, see-screen-time-from-months-ago, apple-screen-time-api, keep-screen-time-history-forever
+related: how-to-check-screen-time-iphone, screen-time-ios-27-changes, screen-time-on-mac, see-screen-time-from-months-ago, apple-screen-time-api, keep-screen-time-history-forever
 faq: true
 ---
 **Apple announced Screen Time on June 4, 2018, as part of iOS 12, and released it to everyone on September 17, 2018 ([Apple](https://www.apple.com/newsroom/2018/06/ios-12-introduces-new-features-to-reduce-interruptions-and-manage-screen-time/), [Apple](https://www.apple.com/newsroom/2018/09/ios-12-is-available-today/)).** It came to the Mac a year later with macOS Catalina in October 2019 ([Apple](https://www.apple.com/newsroom/2019/10/macos-catalina-is-available-today/)). Apple made it; it was presented by Craig Federighi, Apple's senior vice president of Software Engineering, as a set of tools to help people "better understand and control the time" they spend on their devices.

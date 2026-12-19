@@ -3,7 +3,7 @@ title: YouTubeの視聴時間を確認する方法：iPhone・Macのスクリー
 description: YouTubeの視聴時間は、アプリの「視聴時間」かAppleのスクリーンタイムで確認できます。過去7日間の記録、iPhone・Macでの見方、休憩・就寝の通知や1日の上限の設定方法を紹介。Shorts、ブラウザ視聴、バックグラウンド再生で数字が違う理由も解説します。
 question: YouTubeをどれくらい見ているか確認するには?
 updated: 2026-12-02
-related: screen-time-by-app, screen-time-website-history, mac-screen-time-by-app, screen-time-limits-vs-tracking, iphone-vs-mac-screen-time, safari-screen-time
+related: screen-time-by-app, screen-time-website-history, safari-screen-time
 schema: howto
 ---
 **YouTubeアプリでプロフィール写真をタップし、「視聴時間」を開きます。** 過去7日間の1日の平均や、今日の視聴時間を確認できます。Appleのスクリーンタイムなら、デバイス側から同じアプリの使用時間を見られます。**設定** > **スクリーンタイム** > **1日の平均**（iOS 26以前は **すべてのアプリとWebサイトのアクティビティを確認する**）で **YouTube** をタップしてください。Macでは通常、**システム設定** > **スクリーンタイム** > **アプリとウェブサイトのアクティビティ** の **ウェブサイト** に `youtube.com` として表示されます。
@@ -41,7 +41,7 @@ Safariでも見る場合、`youtube.com` が別の項目に表示されます。
 2. **ウェブサイト** をクリックし、`youtube.com` を探します。YouTubeをアプリ化するラッパーアプリを使っているなら、代わりに **アプリを表示** を選びます。
 3. 矢印で日や週を選びます。
 
-Macでウェブサイト別の時間を最も確認しやすいのはSafariです。Chromeなどのブラウザでは、ブラウザ全体の時間しか出ないことがあります。[Chromeのスクリーンタイム](/chrome-screen-time/) と [Safariのスクリーンタイム](/safari-screen-time/) を参照してください。
+Macでウェブサイト別の時間を最も確認しやすいのはSafariです。Chromeなどのブラウザでは、ブラウザ全体の時間しか出ないことがあります。[Chromeのスクリーンタイム](/safari-screen-time/) と [Safariのスクリーンタイム](/safari-screen-time/) を参照してください。
 
 ## スクリーンタイムでYouTubeに上限を設定する
 

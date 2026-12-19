@@ -2,8 +2,8 @@
 title: How to keep your Screen Time history forever
 description: Screen Time deletes days after about four weeks. To keep it forever, save each week before it goes: a screenshot, a simple log, or an app that stores it daily.
 question: How do I keep my Screen Time history forever?
-updated: 2026-12-06
-related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+updated: 2026-12-19
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac
 schema: howto
 ---
 **Save it before Apple deletes it.** Apple's Screen Time keeps only about four weeks, and there is no setting to make it keep more. So "forever" means copying the data somewhere else at least once every few weeks: by screenshot, by writing it down, or with an app that stores it automatically. Nothing can save days that are already gone, so the earlier you start, the longer your history.
@@ -34,7 +34,7 @@ A spreadsheet with date, weekly total, daily average and your top three apps. Ea
 
 ### Reading the database yourself (Mac, advanced)
 
-On a Mac, Screen Time data sits in system databases such as [knowledgeC.db](/knowledgec-db-screen-time/). With Full Disk Access for Terminal you can copy it and query it with `sqlite3`, then save the results. It holds only the same few weeks, so you have to repeat it regularly, and Apple changes the storage between macOS versions without notice. [Screen Time CSV export](/screen-time-csv-export/) walks through it.
+On a Mac, Screen Time data sits in system databases such as [knowledgeC.db](/knowledgec-db-screen-time/). With Full Disk Access for Terminal you can copy it and query it with `sqlite3`, then save the results. It holds only the same few weeks, so you have to repeat it regularly, and Apple changes the storage between macOS versions without notice. [Export Screen Time data on Mac](/export-screen-time-data-mac/) walks through it.
 
 ### An app that saves every day
 
@@ -48,6 +48,32 @@ A Mac app with Full Disk Access can read the same Screen Time data and store eac
 - **Share Across Devices off.** Without it, your Mac can't see your iPhone's usage, so any Mac-based saving only covers the Mac.
 
 iCloud sync of Screen Time is not a backup. It shares the same recent window between devices and deletes old days on the same schedule.
+
+## What a device backup won't preserve
+
+An iCloud or computer backup of your iPhone doesn't reliably restore old reports, even when limits transfer to a new phone. Time Machine copies Mac files, but restoring protected Screen Time databases isn't a supported way to reopen old reports. Save the visible weeks before erasing a device, switching accounts or installing a major update if you've had trouble before. See [Screen Time on a new iPhone](/screen-time-new-iphone/).
+
+## Add a journal and a measurable goal
+
+Apple has no goal-tracking feature. For a baseline, save two complete weeks of daily averages, top apps and pickups using the same device selection. Choose one or two targets, such as social apps under 45 minutes/day, 30 minutes below your current average, or fewer than 60 pickups. These are examples, not health thresholds.
+
+Copy this weekly entry into a note or notebook:
+
+```
+Week of: ____
+Device(s): iPhone / Mac / All Devices
+Daily average: ____   Previous week: ____
+Top 3 apps and time: ____
+Pickups/day: ____   First app after pickup: ____
+Heaviest time of day: ____
+What happened this week: ____
+Best use of screen time: ____
+Time I'd rather have spent differently: ____
+One thing to try next week: ____
+Goal met: ____
+```
+
+Keep it short. If testing a change, add a daily total and a word such as “travel” or “deadline”. Review four entries monthly: did the average move, did time shift between apps, and did the change help? If the goal is usually missed, make it smaller or change the method. Don't backfill forgotten weeks from memory; leave gaps when Apple no longer has them. [Screen Time stats explained](/screen-time-stats-explained/) helps with the numbers; the [30-day challenge](/screen-time-30-day-challenge/) provides a structure.
 
 ## If your history has already disappeared
 

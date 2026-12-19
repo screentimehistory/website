@@ -3,7 +3,7 @@ title: How to see how many notifications you get on iPhone and Mac
 description: Screen Time counts notifications per app. On iPhone it's under Daily Average > Notifications; on Mac, System Settings > Screen Time > Notifications.
 question: How do I see how many notifications I get a day?
 updated: 2026-12-02
-related: reduce-pickups, iphone-pickups, screen-time-by-app, screen-time-by-hour
+related: iphone-pickups, screen-time-by-app, screen-time-by-hour
 schema: howto
 ---
 **Screen Time counts every notification you receive, app by app.** On iPhone, open **Settings > Screen Time > Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) and scroll to **Notifications**. On Mac, open **System Settings > Screen Time > Notifications**. You'll see a total for the day or week, a chart, and the apps that sent the most.
@@ -42,7 +42,7 @@ It doesn't tell you which notifications you opened. For that, compare the notifi
 3. Change it in **Settings > Notifications** (iPhone) or **System Settings > Notifications** (Mac): turn off **Allow Notifications**, or add the app to **Scheduled Summary** on iPhone.
 4. Check the count again next week.
 
-For a fuller plan, see [how to reduce pickups](/reduce-pickups/).
+For a fuller plan, see [how to reduce pickups](/iphone-pickups/).
 
 ## Troubleshooting
 

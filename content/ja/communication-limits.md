@@ -3,7 +3,7 @@ title: スクリーンタイムの「コミュニケーションの制限」を�
 description: スクリーンタイムの「コミュニケーションの制限」は、子どもの通話・FaceTime・メッセージの相手を選ぶ機能です。iOS 27では「許可された連絡先」に変わりました。iPhone・Macでの設定手順、iCloud連絡先の準備、対象外のアプリ、制限が効かない原因を解説します。
 question: 子どものスクリーンタイムでコミュニケーションの制限を設定するには?
 updated: 2026-12-02
-related: screen-time-family-sharing, see-child-screen-time-history, screen-time-downtime, screen-time-privacy-who-can-see, screen-time-limits-vs-tracking
+related: screen-time-family-sharing, see-child-screen-time-history, screen-time-downtime, screen-time-privacy-who-can-see
 schema: howto
 ---
 **iOS 27では「設定 > ファミリー」で子どもの名前をタップし、「許可された連絡先 > スクリーンタイム中」を開きます。「連絡先のみ」「連絡先、および少なくとも1人の連絡先を含むグループ」「全員」から選んでください。** iOS 26以前では **コミュニケーションの制限** という名前で、**設定 > スクリーンタイム** から子どもを選ぶと設定できます。対象は電話・FaceTime・メッセージで、子どもの連絡先をiCloudに保存しておく必要があります。既知の緊急電話番号への連絡はブロックされません。

@@ -28,7 +28,7 @@
  "description": "Screen Time shows Safari as one app and each site you visit by domain. How to see which websites take your time, limit a single site, and why the totals differ.",
  "inLanguage": "en",
  "url": "https://screentimehistory.com/safari-screen-time/",
- "dateModified": "2026-12-02",
+ "dateModified": "2026-12-19",
  "step": [
   {
    "@type": "HowToStep",
@@ -128,7 +128,7 @@ nav.crumbs { font-size: small; }
 <main>
 <article>
 <h1>Safari screen time: see time per website on iPhone and Mac</h1>
-<p><small>Updated <time datetime="2026-12-02">2026-12-02</time></small></p>
+<p><small>Updated <time datetime="2026-12-19">2026-12-19</time></small></p>
 <p><b>Screen Time records Safari twice: once as the Safari app, and once per website you visited, listed by domain.</b> On iPhone, open <b>Settings</b> &gt; <b>Screen Time</b> &gt; <b>Daily Average</b> (on iOS 26 and earlier: <b>See All App &amp; Website Activity</b>) and scroll <b>Most Used</b>: sites like <code>youtube.com</code> or <code>nytimes.com</code> appear alongside apps. On Mac, open <b>System Settings</b> &gt; <b>Screen Time</b> &gt; <b>App &amp; Website Activity</b> and click <b>Websites</b> for a site-only list.</p>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <h2>See time per website on iPhone or iPad</h2>
@@ -171,15 +171,20 @@ nav.crumbs { font-size: small; }
 <li><b>New tabs, start page and search</b> count as Safari but not as any website.</li>
 <li><b>Very short visits</b> may not show up as their own line, but still add to Safari.</li>
 <li><b>Private Browsing</b> may not be listed per site in a consistent way.</li>
-<li><b>Other browsers</b> are a different story: Chrome, Firefox and others appear as apps, and on a Mac their site-level time may not show at all. See <a href="/chrome-screen-time/">Chrome screen time</a>.</li>
+<li><b>Other browsers</b> appear as apps, and on a Mac their site-level time may not show at all.</li>
 </ul>
+<h2>If you browse in Chrome</h2>
+<table>
+<tr><th>Device</th><th>What Screen Time can show</th></tr>
+<tr><td>iPhone or iPad</td><td><b>Chrome</b> under <b>Most Used</b>, plus some website domains. Website limits apply in Chrome too, though site reporting can be less complete than Safari.</td></tr>
+<tr><td>Mac</td><td><b>Google Chrome</b> under <b>Apps</b> for total browser time; <b>Websites</b> may omit Chrome sites or show only some.</td></tr>
+</table>
+<p>On Mac, check both lists in <b>System Settings &gt; Screen Time &gt; App &amp; Website Activity</b>. Multiple Chrome profiles count as one app. A web app installed through <b>Install page as app</b> can have its own row.</p>
+<p>Chrome's <b>History</b> (Cmd-Y on Mac) lists pages and visit times, not duration. Chrome has no built-in daily time dashboard for adults. Extensions can log sites, but inspect their permissions because they see browsing activity.</p>
+<p>Mac website limits and filters are reported to work fully mainly in Safari. To limit Chrome, limit the Chrome app through <b>Time Allowances</b> (formerly <b>App Limits</b>), or use Safari for the sites you want limited. For a child's Mac, use supported browsers with the web restrictions; <b>Ask to Browse</b> works in Safari and other supported browsers (<a href="https://support.apple.com/127512" rel="nofollow noopener">Apple</a>).</p>
+<p>A history app can preserve only what Apple recorded. If Chrome's per-site time is absent, Screen Time History can't supply it.</p>
 <h2>Website time over months</h2>
 <p>Screen Time keeps roughly four weeks of the Websites list. If you're trying to see whether a news site or forum takes less of your time this quarter than last, you'll need to save it. <a href="/">Screen Time History</a> is a Mac app that keeps every day of Apple's Screen Time data from installation, websites included, for your Mac and your iPhone via Share Across Devices, with per-day export. It doesn't block sites and can't recover days Apple already deleted.</p>
-<h2>Common questions</h2>
-<h3>Does Screen Time show Safari history?</h3>
-<p>No. It shows time per domain. Safari's History (Cmd-Y on Mac) shows the pages, but not time spent.</p>
-<h3>Why is Safari my most used app but no website is high?</h3>
-<p>Your browsing is spread across many sites, or a lot of time is on the start page and search. The Safari line is the sum.</p>
 </article>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <div id="pop" hidden data-send="Send it to your Mac" role="dialog" aria-modal="true" aria-label="Screen Time History">
@@ -236,10 +241,7 @@ nav.crumbs { font-size: small; }
 <h2>Related questions</h2>
 <ul>
 <li><a href="/screen-time-website-history/">Screen Time website history: what it shows and where</a></li>
-<li><a href="/chrome-screen-time/">Chrome screen time: see website time in Chrome on Mac and iPhone</a></li>
-<li><a href="/mac-screen-time-by-app/">How to see Screen Time per app on a Mac</a></li>
 <li><a href="/screen-time-by-app/">How to see Screen Time by app on iPhone and Mac</a></li>
-<li><a href="/screen-time-limits-vs-tracking/">Screen Time limits vs tracking: which do you need?</a></li>
 <li><a href="/screen-time-not-showing-apps/">Screen Time not showing apps? Why apps are missing and how to fix it</a></li>
 </ul>
 </nav>

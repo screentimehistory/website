@@ -3,7 +3,7 @@ title: Screen Time not working on Mac? Fixes for zero data and limits
 description: Screen Time on Mac showing zero, missing your iPhone, or not enforcing limits? Check App & Website Activity, the Device menu and your Apple Account, then try these fixes.
 question: Why is Screen Time not working on my Mac?
 updated: 2026-12-02
-related: screen-time-on-mac, how-to-check-screen-time-on-mac, screen-time-not-syncing, screen-time-not-working, mac-screen-time-history
+related: screen-time-on-mac, screen-time-not-syncing, screen-time-not-updating
 schema: howto
 ---
 **On a Mac, Screen Time usually "stops working" in one of three ways: the report shows zero, your iPhone is missing, or limits don't block anything.** Start by checking that **App & Website Activity** is turned on in **System Settings > Screen Time** and that you're looking at the right device in the **Device** pop-up menu. If both are right, a restart and a macOS update fix most cases. Missing iPhone data is a sync problem with Share Across Devices, not a Mac problem.
@@ -43,15 +43,15 @@ These come from Apple's community forums, not Apple's official steps. The last o
 
 - Turn **Share Across Devices** off, restart, and turn it on again.
 - Sign out of your Apple Account in **System Settings**, restart, and sign back in. This can reset Screen Time on the Mac.
-- Turn **App & Website Activity** off, restart, and turn it on again. This deletes the Mac's Screen Time history, so take screenshots of anything you want to keep first. See [why Screen Time resets](/screen-time-reset/).
+- Turn **App & Website Activity** off, restart, and turn it on again. This deletes the Mac's Screen Time history, so take screenshots of anything you want to keep first. See [why Screen Time resets](/screen-time-reset-after-ios-update/).
 
-If the report works again but older days are gone, that's expected: macOS keeps only about four weeks. See [Mac Screen Time history](/mac-screen-time-history/).
+If the report works again but older days are gone, that's expected: macOS keeps only about four weeks. See [Mac Screen Time history](/screen-time-on-mac/).
 
 ## Common questions
 
 ### Does Screen Time work on all Macs?
 
-It's in System Settings on current macOS versions; on older ones it's in System Preferences. If you can't find it at all, see [how to check Screen Time on Mac](/how-to-check-screen-time-on-mac/).
+It's in System Settings on current macOS versions; on older ones it's in System Preferences. If you can't find it at all, see [how to check Screen Time on Mac](/screen-time-on-mac/).
 
 ### Why is my Mac's Screen Time higher than I expected?
 

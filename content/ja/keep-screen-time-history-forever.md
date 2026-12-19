@@ -3,7 +3,7 @@ title: スクリーンタイムの履歴をずっと残す方法｜消える前�
 description: スクリーンタイムの履歴は約4週間で消え、保存期間を延ばす設定はありません。ずっと残すには、消える前にスクリーンショットや表に記録するか、毎日保存するアプリを使います。毎週の保存手順、履歴が途切れる原因、すでに消えた場合の確認方法と、Macで自動保存する方法を解説します。
 question: スクリーンタイムの履歴をずっと残すには？
 updated: 2026-12-06
-related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac, screen-time-csv-export, total-screen-time-all-time
+related: see-screen-time-from-months-ago, screen-time-history-app-mac, export-screen-time-data-mac
 schema: howto
 ---
 **Appleが削除する前に保存しましょう。** Appleのスクリーンタイムに残るのは約4週間分で、保存期間を延ばす設定はありません。「ずっと残す」には、少なくとも数週間に一度、スクリーンショットや手書きの記録、自動保存するアプリでデータを別の場所にコピーする必要があります。すでに消えた日は保存できないので、早く始めるほど長い履歴を残せます。
@@ -34,7 +34,7 @@ Macでは、同じレポートが **アップルメニュー > システム設�
 
 ### データベースを自分で読む（Mac・上級者向け）
 
-Macでは、スクリーンタイムのデータは [knowledgeC.db](/knowledgec-db-screen-time/) などのシステムデータベースに保存されています。ターミナルにフルディスクアクセスを許可すれば、コピーして `sqlite3` でクエリを実行し、結果を保存できます。ただし、残っているのは同じ数週間分だけなので、定期的に繰り返す必要があります。また、AppleはmacOSのバージョンによって保存方法を予告なく変更します。手順は [スクリーンタイムをCSVに書き出す方法](/screen-time-csv-export/) を参照してください。
+Macでは、スクリーンタイムのデータは [knowledgeC.db](/knowledgec-db-screen-time/) などのシステムデータベースに保存されています。ターミナルにフルディスクアクセスを許可すれば、コピーして `sqlite3` でクエリを実行し、結果を保存できます。ただし、残っているのは同じ数週間分だけなので、定期的に繰り返す必要があります。また、AppleはmacOSのバージョンによって保存方法を予告なく変更します。手順は [スクリーンタイムをCSVに書き出す方法](/export-screen-time-data-mac/) を参照してください。
 
 ### 毎日保存するアプリ
 

@@ -2,9 +2,8 @@
 title: "What changed in Screen Time in iOS 27: renamed settings and new features"
 description: iOS 27 renamed Downtime and App Limits to Screen Time Schedule and Time Allowances, added Ask to Browse and Allowed Contacts, and redesigned the report. A sourced summary.
 question: What changed in Screen Time in iOS 27?
-updated: 2026-12-02
-related: screen-time-schedule-ios-27, app-limits-iphone, screen-time-downtime, communication-limits, screen-time-family-sharing, what-is-screen-time
-faq: true
+updated: 2026-12-19
+related: app-limits-iphone, screen-time-downtime, communication-limits, screen-time-family-sharing, how-to-check-screen-time-iphone
 ---
 **iOS 27 rebuilt Screen Time, mostly around parental controls.** Downtime became **Screen Time Schedule** with multiple time windows, App Limits became category-based **Time Allowances** with age-based starting suggestions, Communication Limits became **Allowed Contacts**, and Safari got **Ask to Browse**. The report was redesigned around **Daily Average**, and parents got one-tap controls to pause a child's device. Apple released it in September 2026, and the new controls need every device in a Family Sharing group on version 27 ([Apple Newsroom](https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/)).
 
@@ -26,7 +25,20 @@ Menu locations come from Apple's [iPhone User Guide for iOS 27](https://support.
 
 ### Screen Time Schedule replaces Downtime
 
-Instead of one start and end time, you create schedules for chosen days (weekdays, weekends, custom), each with named time windows such as Before School, School and After School, and choose which app categories are available in each ([Apple](https://support.apple.com/guide/child-safety/k6zl0kw9zbgr/web)). Details: [Screen Time Schedule in iOS 27](/screen-time-schedule-ios-27/).
+Instead of one start and end time, you create schedules for chosen days (weekdays, weekends, custom), each with named time windows such as Before School, School and After School, and choose which app categories are available in each ([Apple](https://support.apple.com/guide/child-safety/k6zl0kw9zbgr/web)). Always Allowed apps and contacts remain available during each window.
+
+### Set up the new schedule
+
+Follow Apple's [iOS 27 schedule guide](https://support.apple.com/guide/iphone/set-schedules-and-time-allowances-iphb0c7313c9/27/ios/27):
+
+1. Open **Settings > Screen Time > Screen Time Schedule** and turn on **Schedule**.
+2. Tap **Add Schedule**, select the days and tap **Done**. Use separate schedules for weekdays and weekends.
+3. Tap a time window to rename it, change its start and stop times, or choose allowed categories. If no categories appear, create them in **Time Allowances > Manage Categories**.
+4. Use **Delete this Time Window** to remove a window. Turn off **Schedule** to disable the whole schedule.
+
+Windows decide which categories are available; Time Allowances decide how long they can be used. **Match Screen Time Schedule** applies allowances during scheduled times. Apps stop at either their category allowance or the overall total; Always Allowed apps sit outside both.
+
+For a child, open **Settings > Family > child's name > Screen Time Schedule** on the parent's device. If apps aren't blocked, check the passcode, Always Allowed list and whether the window excludes their category. On Mac the option is in **System Settings > Screen Time > Screen Time Schedule**.
 
 ### Time Allowances replace App Limits
 
@@ -64,18 +76,5 @@ Apple says Share Across Devices, Screen Time Schedules and the new parental cont
 
 ## Common questions
 
-### Where did Downtime go?
-
-It's now Screen Time Schedule. See [Screen Time Downtime](/screen-time-downtime/) for both versions.
-
-### Where are App Limits in iOS 27?
-
-Under **Settings > Screen Time > Time Allowances**, organized by category.
-
 ### Did iOS 27 delete my Screen Time history?
-
 The update itself isn't documented to clear it. If your report looks empty after updating, see [Screen Time reset after an iOS update](/screen-time-reset-after-ios-update/).
-
-### My child's limits stopped working after the update. Why?
-
-Often one device in the family is still on version 26, or the new controls haven't been reviewed yet. See [Screen Time not blocking apps](/screen-time-not-blocking-apps/).

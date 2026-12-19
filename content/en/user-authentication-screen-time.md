@@ -3,10 +3,10 @@ title: What is "User Authentication" in Screen Time?
 description: User Authentication in Screen Time is time logged to the system screens where you confirm it's you, such as Face ID, passcode and password prompts. Why it shows up and what to do when it's hours.
 question: What is User Authentication in Screen Time?
 updated: 2026-12-08
-related: screen-time-24-hours, is-screen-time-accurate, screen-time-not-adding-up, screen-time-categories, screen-time-not-showing-apps
+related: screen-time-by-hour, screen-time-not-adding-up, screen-time-categories, screen-time-not-showing-apps
 faq: true
 ---
-**"User Authentication" in Screen Time is a system item, not an app you installed.** Apple doesn't document it, but users who see it link it to the moments the iPhone asks you to prove it's you: Face ID, Touch ID or passcode prompts, password sheets and similar confirmation screens. A few seconds or minutes a day is normal. Hours of User Authentication are very unlikely to be real use; they point to a counting glitch, the same kind that makes [Settings show 24 hours](/screen-time-24-hours/).
+**"User Authentication" in Screen Time is a system item, not an app you installed.** Apple doesn't document it, but users who see it link it to the moments the iPhone asks you to prove it's you: Face ID, Touch ID or passcode prompts, password sheets and similar confirmation screens. A few seconds or minutes a day is normal. Hours of User Authentication are very unlikely to be real use; they point to a counting glitch, the same kind that makes [Settings show 24 hours](/screen-time-by-hour/).
 
 ## Where you'll see it
 
@@ -38,7 +38,7 @@ On a child's device, a large User Authentication number on its own doesn't prove
 
 ## Does it affect my total?
 
-Yes. Time logged to User Authentication counts toward the day's total like any other row, so a stuck row inflates your Screen Time. That's one reason the total can look higher than what you remember; see [is Screen Time accurate?](/is-screen-time-accurate/)
+Yes. Time logged to User Authentication counts toward the day's total like any other row, so a stuck row inflates your Screen Time. That's one reason the total can look higher than what you remember; see [is Screen Time accurate?](/screen-time-not-adding-up/)
 
 ## Common questions
 
@@ -48,7 +48,7 @@ Nothing in user reports suggests that. It's a normal system item that sometimes 
 
 ### Can I hide or remove User Authentication from Screen Time?
 
-No. You can't remove a single row from the report; see [delete Screen Time for one app](/delete-screen-time-one-app/).
+No. You can't remove a single row from the report; see [delete Screen Time for one app](/does-screen-time-show-deleted-apps/).
 
 ### Is it the same as Screen Time passcode prompts?
 

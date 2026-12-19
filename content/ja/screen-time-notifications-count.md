@@ -3,7 +3,7 @@ title: iPhone・Macで1日の通知数を確認する方法｜スクリーンタ
 description: スクリーンタイムでは、iPhoneやMacに届いた通知の数をアプリ別に確認できます。iPhoneは「1日の平均」から下へ、Macは「スクリーンタイム > 通知」を開きます。日・週やデバイス別の見方、通知が多いアプリの整理方法、項目がない・数が合わないときの確認点を紹介します。
 question: iPhoneやMacに1日何件の通知が届くか確認するには？
 updated: 2026-12-02
-related: reduce-pickups, iphone-pickups, screen-time-by-app, screen-time-by-hour
+related: iphone-pickups, screen-time-by-app, screen-time-by-hour
 schema: howto
 ---
 **スクリーンタイムは、届いた通知をアプリごとに数えます。** iPhoneでは **設定 > スクリーンタイム > 1日の平均**（iOS 26以前は **すべてのアプリとWebサイトのアクティビティを確認する**）を開き、**通知** までスクロールします。Macでは **システム設定 > スクリーンタイム > 通知** を開きます。日・週の合計、グラフ、通知が多いアプリを確認できます。
@@ -42,7 +42,7 @@ Appleのガイドは [Macのスクリーンタイムで通知を確認する](ht
 3. iPhoneの **設定 > 通知**、Macの **システム設定 > 通知** で変更します。**通知を許可** をオフにするか、iPhoneでは **時間指定要約** に追加します。
 4. 翌週、もう一度数を確認します。
 
-より詳しい手順は [iPhoneを持ち上げる回数を減らす方法](/reduce-pickups/) を参照してください。
+より詳しい手順は [iPhoneを持ち上げる回数を減らす方法](/iphone-pickups/) を参照してください。
 
 ## うまく表示されないとき
 

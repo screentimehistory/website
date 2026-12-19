@@ -29,8 +29,8 @@
  "inLanguage": "en",
  "url": "https://screentimehistory.com/export-screen-time-data-mac/",
  "mainEntityOfPage": "https://screentimehistory.com/export-screen-time-data-mac/",
- "dateModified": "2026-12-01",
- "datePublished": "2026-12-01",
+ "dateModified": "2026-12-19",
+ "datePublished": "2026-12-19",
  "about": "How do I export Screen Time data on my Mac?",
  "image": "https://screentimehistory.com/assets/icon-512.png",
  "author": {
@@ -61,14 +61,6 @@
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "It lets anything you run in Terminal read protected files, so grant it only while you need it and switch it off afterward in Privacy & Security > Full Disk Access. Querying a copy of the database doesn't change your Screen Time data."
-   }
-  },
-  {
-   "@type": "Question",
-   "name": "Why can't I export older data?",
-   "acceptedAnswer": {
-    "@type": "Answer",
-    "text": "Because it no longer exists. Apple removes Screen Time data after about four weeks, from the report and from the underlying records."
    }
   },
   {
@@ -152,7 +144,7 @@ nav.crumbs { font-size: small; }
 <main>
 <article>
 <h1>How to export Screen Time data on a Mac</h1>
-<p><small>Updated <time datetime="2026-12-01">2026-12-01</time></small></p>
+<p><small>Updated <time datetime="2026-12-19">2026-12-19</time></small></p>
 <p><b>System Settings can't export Screen Time.</b> There's no export, share or save option in the Mac's Screen Time pane. To get the data out you can copy the report by hand, read the underlying database yourself with Terminal, or use an app that reads Screen Time data. All of these only reach what Apple still keeps, which is roughly the last four weeks.</p>
 <p class="cta"><img src="/assets/icon-256.png" width="24" height="24" alt=""><b>Screen Time History</b>: keeps your Screen Time past Apple&#x27;s 4 weeks &middot; <a href="/download/latest" data-dl><b>Download for Mac</b></a> <small>(macOS 14 or later)</small></p>
 <h2>Option 1: copy the report from System Settings</h2>
@@ -174,17 +166,43 @@ nav.crumbs { font-size: small; }
 <li>Copy the database (and the files next to it whose names end in <code>-wal</code> and <code>-shm</code>) to a folder of your own. Work only on the copy.</li>
 <li>Run a query that sums usage per app per day and convert the timestamps, which count seconds from January 1, 2001.</li>
 </ul>
-<p>The full commands, with a sample query, are on <a href="/screen-time-csv-export/">Screen Time CSV export</a>. What the tables mean is on <a href="/knowledgec-db-screen-time/">knowledgeC.db and Screen Time</a>.</p>
+<p>What the tables mean is on <a href="/knowledgec-db-screen-time/">knowledgeC.db and Screen Time</a>.</p>
+<h3>Write daily per-app CSV rows</h3>
+<p>After granting Full Disk Access, quit and reopen Terminal. Copy the files and inspect the tables:</p>
+<pre><code>mkdir -p ~/Desktop/screentime-copy
+cp ~/Library/Application\ Support/Knowledge/knowledgeC.db* ~/Desktop/screentime-copy/
+sqlite3 ~/Desktop/screentime-copy/knowledgeC.db ".tables"</code></pre>
+<p>If <code>ZOBJECT</code> and <code>ZSOURCE</code> exist, run:</p>
+<pre><code>sqlite3 -header -csv ~/Desktop/screentime-copy/knowledgeC.db "
+SELECT
+  date(o.ZSTARTDATE + 978307200, 'unixepoch', 'localtime') AS day,
+  o.ZVALUESTRING AS app,
+  ROUND(SUM(o.ZENDDATE - o.ZSTARTDATE) / 60.0, 1) AS minutes,
+  s.ZDEVICEID AS device
+FROM ZOBJECT o
+LEFT JOIN ZSOURCE s ON o.ZSOURCE = s.Z_PK
+WHERE o.ZSTREAMNAME = '/app/usage'
+GROUP BY day, app, device
+ORDER BY day, minutes DESC;
+" &gt; ~/Desktop/screen-time.csv</code></pre>
+<p>Open the CSV in Numbers or Excel. <code>app</code> contains bundle IDs; <code>device</code> separates devices. Website time uses <code>/app/webUsage</code>. For empty results, inspect <code>SELECT DISTINCT ZSTREAMNAME FROM ZOBJECT;</code>. “Operation not permitted” means Terminal lacks Full Disk Access or needs restarting.</p>
 <p>Know the limits before you start. Apple doesn't document these databases. Since macOS 13, a lot of usage data is also recorded in a newer store called Biome (under <code>~/Library/Biome</code>), so <code>knowledgeC.db</code> may not contain everything the Screen Time report shows, and your totals may not match Apple's exactly. The format can change with any macOS update, and the records cover the same short window as the report.</p>
 <h2>Option 3: an app that reads Screen Time data</h2>
 <p>An app with Full Disk Access can do the reading for you, store each day, and export it later. Full Disk Access is required because it's the only way macOS lets any app read Screen Time data.</p>
+<h2>Keep an ongoing spreadsheet</h2>
+<p>Use one row per device per day: <b>Date | Device | Total (min) | Pickups | Top app | Top app (min) | Note</b>. Store numeric minutes, and record travel or illness in Note. Copy the numbers weekly before they expire.</p>
+<p>With dates in A, devices in B and minutes in C:</p>
+<ul>
+<li>Weekly total, starting on F1: <code>=SUMIFS(C:C, A:A, "&gt;="&amp;F1, A:A, "&lt;"&amp;F1+7)</code></li>
+<li>November daily average: <code>=AVERAGEIFS(C:C, A:A, "&gt;="&amp;DATE(2026,11,1), A:A, "&lt;"&amp;DATE(2026,12,1))</code></li>
+<li>Hours: divide minutes by 60.</li>
+</ul>
+<p>Add <code>, B:B, "iPhone"</code> to filter one device. With several devices or per-app rows, sum by Date first in a pivot table before averaging, so days aren't counted repeatedly. Numbers can save a manual sheet with <b>File &gt; Export To &gt; CSV</b>.</p>
 <h2>Including your iPhone</h2>
 <p>The Mac only has your iPhone's usage if <b>Share Across Devices</b> is on, on both the iPhone (<b>Settings &gt; Screen Time</b>) and the Mac (<b>System Settings &gt; Screen Time</b>), with the same Apple Account. Then the iPhone appears in the <b>Device</b> pop-up menu and its usage is available on the Mac. See <a href="/export-screen-time-data-iphone/">exporting from iPhone</a>.</p>
 <h2>Common questions</h2>
 <h3>Is it safe to give Terminal Full Disk Access?</h3>
 <p>It lets anything you run in Terminal read protected files, so grant it only while you need it and switch it off afterward in <b>Privacy &amp; Security &gt; Full Disk Access</b>. Querying a copy of the database doesn't change your Screen Time data.</p>
-<h3>Why can't I export older data?</h3>
-<p>Because it no longer exists. Apple removes Screen Time data after about four weeks, from the report and from the underlying records.</p>
 <h3>Can I export Screen Time for one app only?</h3>
 <p>Yes, with the database route you can filter the query by the app's bundle identifier. In System Settings, choose the app in the <b>Show</b> pop-up menu and copy its numbers.</p>
 <h2>Where Screen Time History helps</h2>
@@ -244,10 +262,8 @@ nav.crumbs { font-size: small; }
 <nav>
 <h2>Related questions</h2>
 <ul>
-<li><a href="/screen-time-csv-export/">Can you export Screen Time to CSV?</a></li>
 <li><a href="/knowledgec-db-screen-time/">knowledgeC.db and Screen Time on Mac, explained</a></li>
 <li><a href="/export-screen-time-data-iphone/">How to export Screen Time data from your iPhone</a></li>
-<li><a href="/mac-screen-time-history/">How to see Screen Time history on a Mac</a></li>
 <li><a href="/keep-screen-time-history-forever/">How to keep your Screen Time history forever</a></li>
 </ul>
 </nav>

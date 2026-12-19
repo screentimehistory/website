@@ -2,74 +2,85 @@
 title: "How to set App Limits on iPhone (Time Allowances in iOS 27)"
 description: Set daily app limits on iPhone with Time Allowances (iOS 27) or App Limits (iOS 26 and earlier), make them stick with a passcode, and check they worked.
 question: How do I set app limits on my iPhone?
-updated: 2026-12-02
-related: screen-time-limits-vs-tracking, how-to-reduce-screen-time, forgot-screen-time-passcode, screen-time-ipad, change-screen-time-settings-mac, screen-time-by-app
+updated: 2026-12-19
+related: forgot-screen-time-passcode, screen-time-ipad, screen-time-by-app
 schema: howto
 ---
-**On iOS 27, go to Settings > Screen Time > Time Allowances and set a daily allowance for app categories such as Entertainment, Games and Social Media. On iOS 26 and earlier, go to Settings > Screen Time > App Limits > Add Limit, pick apps or categories, and set a time.** In iOS 27 Apple renamed App Limits to Time Allowances and organised them by category with a shared daily total. Either way, limits can be ignored once reached unless a Screen Time passcode is set.
+**On iOS 27, go to Settings > Screen Time > Time Allowances and set a daily allowance. On iOS 26 and earlier, go to Settings > Screen Time > App Limits > Add Limit, pick apps or categories, and set a time.** iOS 27 uses categories with a shared daily total. Either way, limits can be ignored unless a Screen Time passcode is set.
 
 ## Before you start
 
-- **App & Website Activity must be on.** In **Settings** > **Screen Time**, turn it on if you see the option.
-- **Know what to limit.** Check **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) > **Week** and scroll to the app list. Limit the one or two apps that actually take your time; see [most used apps on iPhone](/screen-time-by-app/).
-- **Share Across Devices** (in **Screen Time** > **Manage Screen Time** on iOS 27) applies the same limits to your iPad and Mac signed in to the same Apple Account.
+Turn on **App & Website Activity** in **Settings > Screen Time**. Open **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) > **Week** and identify the apps taking your time. See [Screen Time by app](/screen-time-by-app/).
+
+With **Share Across Devices** on, limits cover your iPad and Mac too, using the same Apple Account. On iOS 27 this switch is in **Screen Time > Manage Screen Time**.
 
 ## Set Time Allowances on iOS 27
 
-Based on Apple's [iPhone User Guide](https://support.apple.com/guide/iphone/set-schedules-and-time-allowances-iphb0c7313c9/27/ios/27):
+Follow Apple's [iPhone User Guide](https://support.apple.com/guide/iphone/set-schedules-and-time-allowances-iphb0c7313c9/27/ios/27):
 
-1. Open **Settings** and tap **Screen Time**.
-2. Tap **Time Allowances**.
-3. Set the overall allowance by dragging the slider or using the minus and plus buttons.
-4. Under **Time Allowances**, tap a category (for example **Social Media**) and set its own allowance the same way.
-5. To add a category, tap **Manage Categories**, tap the add button and choose one, such as **Productivity**.
-6. Optional: turn on **Match Screen Time Schedule** to apply allowances only during times in your Screen Time Schedule.
+1. Open **Settings > Screen Time > Time Allowances**.
+2. Set the overall allowance with the slider or minus and plus buttons.
+3. Tap a category, such as **Social Media**, and set its allowance.
+4. To add a category, tap **Manage Categories**, the add button, then choose one.
+5. Optional: turn on **Match Screen Time Schedule** to apply allowances only during scheduled windows.
 
-Apps can be used until they reach either their category's allowance or the overall total. Apple's [child safety guide](https://support.apple.com/guide/child-safety/ewy1p5l69ury/web) notes you can add new categories or change which apps belong in a category, so to limit a single app, put it in a category of its own.
+Apps stop at whichever runs out first: their category allowance or the overall total. To limit one app, put it in its own category; Apple allows category membership changes ([child safety guide](https://support.apple.com/guide/child-safety/ewy1p5l69ury/web)).
 
 ## Set App Limits on iOS 26 and earlier
 
-Based on Apple's [iOS 26 guide](https://support.apple.com/guide/iphone/iphb0c7313c9/ios/26):
+Follow Apple's [iOS 26 guide](https://support.apple.com/guide/iphone/iphb0c7313c9/ios/26):
 
-1. Open **Settings** > **Screen Time**.
-2. Tap **App Limits**, then **Add Limit**.
-3. Select one or more categories. To limit individual apps, tap a category name and select the apps.
-4. Tap **Next**, then set the time allowed.
-5. To set different amounts on different days, tap **Customize Days**.
-6. Tap **Done**. If you use a Screen Time passcode, turn on **Block at End of Limit** on the limit screen so the app stays locked without the passcode.
+1. Open **Settings > Screen Time > App Limits > Add Limit**.
+2. Choose categories, or tap a category and select individual apps.
+3. Tap **Next**, set the time, and use **Customize Days** for different daily amounts.
+4. Tap **Done**. With a Screen Time passcode, turn on **Block at End of Limit**.
 
-To pause a limit, open **App Limits**, tap it and turn it off; to remove it, tap **Delete Limit**.
+For one cap covering the whole phone, select **All Apps & Categories**. On iOS 27, use the overall allowance instead. Start about 30–60 minutes below your current daily average. For restrictions at particular hours, use **Screen Time Schedule** (previously **Downtime**); a daily cap alone doesn't specify hours.
+
+## Change, pause or remove a limit
+
+| Version | Where to change it |
+|---|---|
+| iOS 27 | Open **Time Allowances** and adjust the category or overall slider. Remove a category through **Manage Categories** to stop limiting it. |
+| iOS 26 and earlier | Open **App Limits**, tap the limit, and change the time or **Customize Days**. Turn its switch off to pause, or tap **Delete Limit**. Turn off **App Limits** at the top to pause all limits. |
+
+If both a category and overall allowance apply, raise both as needed ([Apple](https://support.apple.com/guide/iphone/iphb0c7313c9/ios/27)). Deleting a limit preserves usage history; keep **App & Website Activity** on.
+
+For a one-off extension, the limit screen offers **Ignore Limit** or **One More Minute** without a passcode. With one, use **Ask For More Time > Enter Screen Time Passcode**, then choose 15 minutes, an hour or all day. The daily limit resumes at midnight.
 
 ## Make the limit actually stop you
 
-Apple's guide says that by default, Screen Time limits can be ignored once reached. To make limits firmer:
-
-- **Set a Screen Time passcode** (**Screen Time** > **Passcode & Management** on iOS 27; on iOS 26 and earlier, scroll down in **Screen Time** to the passcode option). If you're setting limits for yourself, some people ask a partner or friend to choose the passcode. Turn on Screen Time Passcode Recovery so you can reset it with your Apple Account; see [forgot Screen Time passcode](/forgot-screen-time-passcode/).
-- **Check Always Allowed.** Apps in **Screen Time** > **Always Allowed** aren't affected by limits. Remove anything that's a loophole.
-- **Remember browsers.** If you limit an app but its website is unlimited in Safari, the time moves there. Consider limiting the website too or the browser category.
+- Set a passcode in **Screen Time > Passcode & Management** on iOS 27; on older iOS, find the passcode option in **Screen Time**. Turn on recovery with your Apple Account. See [forgot Screen Time passcode](/forgot-screen-time-passcode/).
+- Remove apps you intend to limit from **Always Allowed**.
+- Check browser access too. Limiting an app can leave its website usable in Safari.
 
 ## Limits for a child's iPhone
 
-Parents set limits from their own device: **Settings** > **Family**, tap the child's name, then **Screen Time**. In iOS 27, children can send a request for more time when an allowance runs out. Every device in the Family Sharing group needs iOS 27, iPadOS 27 or macOS 27 for the new Screen Time features. See [your child's Screen Time history](/see-child-screen-time-history/).
+Parents use their own device: **Settings > Family >** child's name **> Screen Time**. On iOS 26 and earlier, find the child's name under **Settings > Screen Time > Family**. Approve **Ask For More Time** requests by notification or Messages for 15 minutes, an hour or all day.
+
+Every family device needs iOS 27, iPadOS 27 or macOS 27 for the new features. Older devices may retain older controls ([Apple requirements](https://support.apple.com/guide/child-safety/k6zl0kw9zbgr/web), [9to5Mac](https://9to5mac.com/2026/06/10/apple-is-giving-screen-time-and-parental-controls-a-long-overdue-upgrade-in-ios-27/)); check those settings separately.
+
+For a child, **Apps & Websites > Block App** blocks one app. That section also controls sites, and **Ask to Browse** requests approval for new ones ([Apple](https://support.apple.com/105121)). Parents are notified when the passcode is used; change it if someone else knows it, and check previously approved extra time ([Apple](https://support.apple.com/126533)). See [a child's Screen Time history](/see-child-screen-time-history/).
+
+## When limits end early or fail to block
+
+| Symptom | What to check |
+|---|---|
+| Ends before the phone used its allowance | Choose **All Devices**, then each device in the report. iPad or Mac time shares the allowance. |
+| One app stops unexpectedly | Check other apps and websites in its category, the overall cap, and today's earlier hourly bars. |
+| Wrong reset time or weekends only | Check **Customize Days** and **Settings > General > Date & Time > Set Automatically**. |
+| App still opens | Check category membership, passcode, **Block at End of Limit** on older iOS, and **Always Allowed**. |
+| Schedule does nothing | Check **Screen Time Schedule > Schedule**, its days and windows, and **Match Screen Time Schedule**. |
+| Settings unavailable | Ask the parent or work/school administrator managing the device. |
+
+For an iPhone-only limit, turn off **Share Across Devices** on other devices; they also disappear from the phone's report. Alternatively, raise the shared allowance.
+
+For apparent bugs, restart and update all devices, toggle sharing, then recreate the limit ([user reports](https://discussions.apple.com/thread/256226313)). Apple has acknowledged parental-control bugs in past releases ([TechRadar](https://www.techradar.com/phones/ios/apple-admits-bug-is-breaking-screen-time-parental-controls-on-ios-devices-but-a-fix-is-coming)).
 
 ## Check that the limit worked
 
-A limit is only useful if usage actually drops. After two weeks, open **Daily Average** > **Week** and compare that app's weekly time with your starting week. If it barely moved, it may be that you're tapping past the limit, using another device, or using the website instead. Write down the before number now: Screen Time only keeps about four weeks.
-
-## Common questions
-
-### Why isn't my app limit working?
-
-Usually the limit was ignored (no passcode), the app is in Always Allowed, or you're using the same service on another device or in a browser. Limits count per day and start again at midnight.
-
-### Do limits apply on Mac too?
-
-Yes, with **Share Across Devices** turned on, on Macs signed in with the same Apple Account. See [change Screen Time settings on Mac](/change-screen-time-settings-mac/).
-
-### Should I limit apps or just track them?
-
-Both have a place. [Screen Time limits vs tracking](/screen-time-limits-vs-tracking/) explains when each helps.
+Write down the starting usage now: Apple keeps about four weeks. After two weeks, compare the app's **Week** totals. If little changed, check ignored limits, other devices and website use.
 
 ## Where Screen Time History helps
 
-[Screen Time History](/) doesn't set or enforce limits. It's a Mac app that keeps every day of Screen Time from install, iPhone included with Share Across Devices, with per-app time, so you can see whether a limit lowered that app's usage over months, not just over Apple's four-week window.
+[Screen Time History](/) doesn't set or enforce limits. It saves each day from installation on Mac, including iPhone through Share Across Devices, so you can compare per-app usage over months after changing a limit.
