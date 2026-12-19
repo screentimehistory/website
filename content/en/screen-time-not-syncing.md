@@ -23,7 +23,7 @@ schema: howto
 5. Connect all devices to Wi-Fi, unlock them and leave them for an hour or so.
 6. Check the **Devices** menu at the top of the activity screen on iPhone, or the **Device** pop-up menu in **App & Website Activity** on Mac.
 
-The full checklist, with the mistakes people make most, is on Share Across Devices not working.
+If the switch itself can't be changed, see [Share Across Devices greyed out](/share-across-devices-greyed-out/).
 
 ## Step 3: Fix a child's device in Family Sharing
 

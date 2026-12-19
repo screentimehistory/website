@@ -16,7 +16,7 @@ The notification is a short summary, not the whole report:
 - **Up or down percentage.** How that daily average compares with the previous week's daily average. "Down 20%" means you averaged 20% less per day than the week before, not 20% less in total minutes over two weeks.
 - **Which devices.** With **Share Across Devices** on, the numbers can include your other devices signed in to the same Apple Account, not just the phone the alert arrived on.
 
-Tap it to open the week. You'll see the total, categories, **Most Used** apps, **Pickups**, **First Used after Pickup** and **Notifications** for that week. The same screen is always available in **Settings > Screen Time > Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) > **Week**, even if you dismissed the alert. Swipe right on the chart to see an earlier week, within Apple's roughly four-week window. Use **Devices** at the top, where offered, to show one device if the combined totals look odd. More on reading it: weekly Screen Time report.
+Tap it to open the week. You'll see the total, categories, **Most Used** apps, **Pickups**, **First Used after Pickup** and **Notifications** for that week. The same screen is always available in **Settings > Screen Time > Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) > **Week**, even if you dismissed the alert. Swipe right on the chart to see an earlier week, within Apple's roughly four-week window. Use **Devices** at the top, where offered, to show one device if the combined totals look odd.
 
 ## When it arrives
 

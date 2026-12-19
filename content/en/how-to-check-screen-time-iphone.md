@@ -60,7 +60,7 @@ Parents in Family Sharing see their child's report on their own iPhone. On iOS 2
 
 ## If there's no report
 
-- **"Turn On App & Website Activity" appears**: reporting is off, so nothing was recorded. Turn it on; data starts from that moment. See set up Screen Time on iPhone.
+- **"Turn On App & Website Activity" appears**: reporting is off, so nothing was recorded. Turn it on; data starts from that moment.
 - **The report is empty or zero**: see [Screen Time not showing](/screen-time-not-showing-apps/).
 - **Numbers stopped changing**: see [Screen Time not updating](/screen-time-not-updating/).
 - **Some apps are missing**: see [Screen Time not showing apps](/screen-time-not-showing-apps/).
