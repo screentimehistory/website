@@ -22,6 +22,9 @@ Front matter (between --- lines, "key: value" per line):
   faq          optional: "true" -> FAQPage JSON-LD from the "### ...?" headings and the text under them
 Markdown subset: ## and ### headings (no #), paragraphs, - lists, 1. lists, ``` code blocks,
 pipe tables, **bold**, *italic*, `code`, [text](url). Raw HTML is escaped.
+Images, on a line of their own: ![alt text](/assets/shot-month-light.webp "optional caption")
+  Local /assets/ files only (webp, png, jpg); alt text is required; width and height are read from the file.
+  For a *-light.* file, a matching *-dark.* file is served in dark mode. The first image is the JSON-LD image.
 """
 import html
 import json
@@ -244,6 +247,61 @@ def inline(s):
     return "".join(out)
 
 
+IMG_LINE = re.compile(r'^!\[([^\]]*)\]\((\S+?)(?:\s+"(.*)")?\)$')
+
+
+def image_size(fp, where):
+    """(width, height) of a webp, png or jpg file."""
+    with open(fp, "rb") as f:
+        b = f.read()
+    if b[:8] == b"\x89PNG\r\n\x1a\n":
+        return int.from_bytes(b[16:20], "big"), int.from_bytes(b[20:24], "big")
+    if b[:4] == b"RIFF" and b[8:12] == b"WEBP":
+        if b[12:16] == b"VP8X":
+            return int.from_bytes(b[24:27], "little") + 1, int.from_bytes(b[27:30], "little") + 1
+        if b[12:16] == b"VP8L":
+            n = int.from_bytes(b[21:25], "little")
+            return (n & 0x3FFF) + 1, (n >> 14 & 0x3FFF) + 1
+        if b[12:16] == b"VP8 ":
+            return int.from_bytes(b[26:28], "little") & 0x3FFF, int.from_bytes(b[28:30], "little") & 0x3FFF
+    if b[:2] == b"\xff\xd8":
+        i = 2
+        while i + 9 < len(b) and b[i] == 0xFF:
+            if b[i + 1] == 0xFF:  # fill byte
+                i += 1
+                continue
+            if 0xC0 <= b[i + 1] <= 0xCF and b[i + 1] not in (0xC4, 0xC8, 0xCC):
+                return int.from_bytes(b[i + 7:i + 9], "big"), int.from_bytes(b[i + 5:i + 7], "big")
+            i += 2 + int.from_bytes(b[i + 2:i + 4], "big")
+    die("%s: cannot read the size of %s (webp, png or jpg only)" % (where, os.path.basename(fp)))
+
+
+def figure(line, where):
+    """(html, path) for an image line. Styles are inline so pages without images stay unchanged."""
+    m = IMG_LINE.match(line)
+    if not m:
+        die("%s: an image needs its own line, ![alt](/assets/file.webp \"caption\"): %r" % (where, line))
+    alt, src, caption = m.group(1).strip(), m.group(2), (m.group(3) or "").strip()
+    if not alt:
+        die("%s: image without alt text: %r" % (where, line))
+    if not re.match(r"^/assets/[A-Za-z0-9_-][A-Za-z0-9._-]*$", src):
+        die("%s: images must be local /assets/ files: %r" % (where, src))
+    fp = os.path.join(PUBLIC, src.lstrip("/"))
+    if not os.path.isfile(fp):
+        die("%s: image not found in public/assets: %s" % (where, src))
+    size = image_size(fp, where)
+    img = ('<img src="%s" width="%d" height="%d" alt="%s" loading="lazy" decoding="async" '
+           'style="max-width:100%%;height:auto;border-radius:8px">' % (src, size[0], size[1], html.escape(alt)))
+    dark = re.sub(r"-light(\.\w+)$", r"-dark\1", src)
+    dark_fp = os.path.join(PUBLIC, dark.lstrip("/"))
+    if dark != src and os.path.isfile(dark_fp):
+        if image_size(dark_fp, where) != size:
+            die("%s: %s and %s differ in size" % (where, src, dark))
+        img = '<picture><source srcset="%s" media="(prefers-color-scheme: dark)">%s</picture>' % (dark, img)
+    cap = "\n<figcaption><small>%s</small></figcaption>" % inline(caption) if caption else ""
+    return '<figure style="margin:1em 0">\n%s%s\n</figure>' % (img, cap), src
+
+
 def markdown(src, where):
     """Returns (html, blocks); blocks is a list of (kind, data) used for JSON-LD extraction."""
     lines = src.split("\n")
@@ -271,6 +329,12 @@ def markdown(src, where):
             out.append("<pre><code>%s</code></pre>" % html.escape("\n".join(code), quote=False))
             blocks.append(("code", "\n".join(code)))
             i = j + 1; continue
+        if "![" in re.sub(r"`[^`]*`", "", s):
+            flush()
+            fig, img = figure(s, where)
+            out.append(fig)
+            blocks.append(("img", img))
+            i += 1; continue
         m = re.match(r"^(#{1,6})\s+(.*)$", s)
         if m:
             flush()
@@ -326,6 +390,9 @@ def markdown(src, where):
         para.append(line)
         i += 1
     flush()
+    for kind, data in blocks:
+        if kind not in ("img", "code") and "![" in re.sub(r"`[^`]*`", "", str(data)):
+            die("%s: an image needs its own line (not inside a list, table or quote)" % where)
     return "\n".join(out), blocks
 
 
@@ -548,9 +615,14 @@ def render_page(page, pages, ui, dl):
                  "description": meta["description"], "inLanguage": LANG[lang]["hreflang"], "url": url,
                  "dateModified": meta["updated"],
                  "step": [{"@type": "HowToStep", "position": n + 1, "text": plain(s)} for n, s in enumerate(steps)]}
+    first_image = next((b[1] for b in blocks if b[0] == "img"), None)
+    if first_image:
+        ld[0]["image"] = SITE + first_image
     if meta.get("faq") == "true":
         qa, cur = [], None
         for kind, data in blocks:
+            if kind == "img":
+                continue
             if kind in ("h2", "h3"):
                 cur = {"q": data, "a": []} if kind == "h3" and data.rstrip().endswith(("?", "？", "؟")) else None
                 if cur:
