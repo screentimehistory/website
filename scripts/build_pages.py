@@ -94,6 +94,32 @@ def home_path(lang):
     return "/" if lang == "en" else "/%s/" % lang
 
 
+# Pages that stay live for people and other search engines but are closed to Google (googlebot noindex).
+# content/google_closed.json: {"closed": {"<lang>": ["slug", ...]}, "closed_on": {"default": "YYYY-MM-DD", "<lang>/<slug>": "YYYY-MM-DD"}}
+# ("closed_on" is optional; it only sets lastmod in sitemap-closed.xml). No file or no slugs: nothing is closed.
+CLOSED_DEFAULT_DATE = "2026-12-19"
+MIN_RELATED = 3  # a closed page is linked under "Related" only while there are fewer open ones than this
+CLOSED, CLOSED_ON = set(), {}
+
+
+def load_closed():
+    p = os.path.join(CONTENT, "google_closed.json")
+    if not os.path.exists(p):
+        return
+    with open(p, encoding="utf-8") as f:
+        d = json.load(f)
+    CLOSED.update((lang, slug) for lang, slugs in d.get("closed", {}).items() for slug in slugs)
+    CLOSED_ON.update(d.get("closed_on", {}))
+
+
+def is_closed(lang, slug):
+    return (lang, slug) in CLOSED
+
+
+def closed_date(lang, slug):
+    return CLOSED_ON.get("%s/%s" % (lang, slug)) or CLOSED_ON.get("default") or CLOSED_DEFAULT_DATE
+
+
 def out_file(path):
     return os.path.join(PUBLIC, path.strip("/"), "index.html")
 
@@ -422,12 +448,14 @@ POP_JS = """<script>
 """
 
 
-def head(lang, title, description, canonical, alternates, ld, og_type):
+def head(lang, title, description, canonical, alternates, ld, og_type, closed=False, x_default=True):
     L = LANG[lang]
     alt = "\n".join('<link rel="alternate" hreflang="%s" href="%s">' % (LANG[c]["hreflang"], SITE + p)
                     for c, p in alternates)
-    if alternates:
+    if alternates and x_default:
         alt += '\n<link rel="alternate" hreflang="x-default" href="%s">' % (SITE + dict(alternates).get("en", alternates[0][1]))
+    if closed:  # Google only: never name="robots", and never block these URLs in robots.txt (Google must see the tag)
+        alt = '<meta name="googlebot" content="noindex">'
     lds = "\n".join('<script type="application/ld+json">\n%s\n</script>' % json.dumps(x, ensure_ascii=False, indent=1)
                     for x in ld)
     e = lambda s: html.escape(s, quote=True)
@@ -496,7 +524,10 @@ def render_page(page, pages, ui, dl):
     LINK_CTX.update(lang=lang, have=set(pages.get(lang, {})), en=set(pages["en"]))
     body_html, blocks = markdown(page["body"], where)
     path = page_path(lang, slug)
-    alternates = [(c, page_path(c, slug)) for c in LANG if slug in pages.get(c, {})]
+    versions = [c for c in LANG if slug in pages.get(c, {})]
+    alternates = [(c, page_path(c, slug)) for c in versions if not is_closed(c, slug)]  # hreflang: open pages only
+    visible = alternates + [(c, page_path(c, slug)) for c in versions if is_closed(c, slug)]  # links for people
+    closed = is_closed(lang, slug)
     url = SITE + path
 
     ld = [{
@@ -536,7 +567,7 @@ def render_page(page, pages, ui, dl):
     crumbs = [(ui["home"], home_link(lang)), (ui["faq"], hub_path(lang)), (meta["title"], path)]
     ld.append(breadcrumb_ld(crumbs))
 
-    related = []
+    related, related_closed = [], []
     for r in meta["related"]:
         if r == slug:
             continue
@@ -545,10 +576,13 @@ def render_page(page, pages, ui, dl):
             if r not in pages.get("en", {}) and r not in KNOWN_SLUGS:
                 die("%s: related slug %r is neither a page nor listed in content/themes.json" % (where, r))
             continue  # not written / not translated yet: skip in this language
-        related.append('<li><a href="%s">%s</a></li>' % (page_path(lang, r), html.escape(rp["meta"]["title"])))
+        (related_closed if is_closed(lang, r) else related).append(
+            '<li><a href="%s">%s</a></li>' % (page_path(lang, r), html.escape(rp["meta"]["title"])))
+    related += related_closed[:max(0, MIN_RELATED - len(related))]
 
     e = html.escape
-    parts = [head(lang, meta["title"] + " · Screen Time History", meta["description"], path, alternates, ld, "article"),
+    parts = [head(lang, meta["title"] + " · Screen Time History", meta["description"], path, alternates, ld, "article",
+                  closed=closed, x_default=not is_closed("en", slug)),
              header(ui, lang, crumbs[:2] + [(meta["title"], None)]),
              "<main>\n<article>\n<h1>%s</h1>\n" % e(meta["title"]),
              '<p><small>%s <time datetime="%s">%s</time></small></p>\n' % (e(ui["updated"]), meta["updated"], meta["updated"]),
@@ -565,7 +599,7 @@ def render_page(page, pages, ui, dl):
     if related:
         parts.append("<nav>\n<h2>%s</h2>\n<ul>\n%s\n</ul>\n</nav>\n" % (e(ui["related"]), "\n".join(related)))
     parts.append("</main>\n")
-    parts.append(lang_links(ui, lang, alternates))
+    parts.append(lang_links(ui, lang, visible))
     parts.append(footer(ui, lang))
     return path, "".join(parts)
 
@@ -583,6 +617,9 @@ def render_hub(lang, pages, ui, themes):
     rest = sorted(s for s in mine if s not in seen)
     if rest:
         grouped.append(("other", rest))
+    # open pages first in each theme; themes with no open page last
+    grouped = [(tid, sorted(slugs, key=lambda x: is_closed(lang, x))) for tid, slugs in grouped]
+    grouped.sort(key=lambda g: is_closed(lang, g[1][0]))
     e = html.escape
     items = []
     for tid, slugs in grouped:
@@ -717,12 +754,13 @@ def _urlset(urls):
 
 def sitemaps(pages, hubs, homes):
     """English is split by theme (sitemap-en-<theme>.xml + sitemap-en-core.xml) so Search Console
-    shows indexing per theme; other languages get one sitemap each."""
+    shows indexing per theme; other languages get one sitemap each. Pages closed to Google are only in
+    sitemap-closed.xml, so Google recrawls them and sees the tag, and other engines still find them."""
     today = date.today().isoformat()
     langs = [c for c in LANG if pages.get(c)]
     with open(os.path.join(CONTENT, "themes.json"), encoding="utf-8") as f:
         theme_of = {s: t["id"] for t in json.load(f)["themes"] for s in t["slugs"]}
-    files = []
+    files, closed = [], []
     for lang in langs:
         groups = {}
         core = [(hub_path(lang), hubs[lang], [(c, hub_path(c)) for c in langs])]
@@ -733,14 +771,20 @@ def sitemaps(pages, hubs, homes):
             core = [(home_path(lang), today, home_alts)] + core
         groups["core" if lang == "en" else lang] = core
         for slug, p in sorted(pages[lang].items()):
+            if is_closed(lang, slug):
+                closed.append((page_path(lang, slug), closed_date(lang, slug), []))
+                continue
             entry = (page_path(lang, slug), p["meta"]["updated"],
-                     [(c, page_path(c, slug)) for c in LANG if slug in pages.get(c, {})])
+                     [(c, page_path(c, slug)) for c in LANG if slug in pages.get(c, {}) and not is_closed(c, slug)])
             key = theme_of.get(slug, "other") if lang == "en" else lang
             groups.setdefault(key, []).append(entry)
         for key, urls in groups.items():
             name = "sitemap-en-%s.xml" % key if lang == "en" else "sitemap-%s.xml" % lang
             write(os.path.join(PUBLIC, name), _urlset(urls))
             files.append((name, max(u[1] for u in urls)))
+    if closed:
+        write(os.path.join(PUBLIC, "sitemap-closed.xml"), _urlset(closed))
+        files.append(("sitemap-closed.xml", max(u[1] for u in closed)))
     idx = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for name, lastmod in files:
@@ -795,6 +839,7 @@ def main():
     for t in themes:
         KNOWN_SLUGS.update(t["slugs"])
     dl = download_url()
+    load_closed()
 
     if check_only:  # parse and render everything, write nothing
         for lang in pages:
@@ -851,6 +896,7 @@ def main():
     print("languages: %d (%s)" % (len(hubs), " ".join(hubs)))
     print("homepages: %d (%s)" % (len(homes), " ".join(homes)))
     print("question pages: %d, faq hubs: %d, sitemaps: %d + index" % (n_pages, len(hubs), len(maps)))
+    print("closed to Google: %d" % sum(is_closed(lang, slug) for lang in pages for slug in pages[lang]))
     print("URLs in sitemaps: %d" % (n_pages + len(hubs) + 2))
 
 

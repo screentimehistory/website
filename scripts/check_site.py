@@ -5,7 +5,10 @@ Every generated page (listed in scripts/generated_files.txt) must have: exactly 
 canonical link equal to its own URL, hreflang alternates (including itself and x-default) that
 point at existing pages and are reciprocal, a meta description, and JSON-LD that parses.
 Every HTML file in public/ is checked for broken internal links (href/src to "/...").
-Sitemaps must parse and list only existing URLs. Exit code 1 on any error.
+Sitemaps must parse and list only existing URLs.
+Pages in content/google_closed.json (closed to Google) must exist, carry <meta name="googlebot" content="noindex">,
+have no hreflang, be nobody's hreflang alternate and be listed only in sitemap-closed.xml; no other page may
+carry the tag, and no page may carry a robots noindex. Exit code 1 on any error.
 """
 import json
 import os
@@ -28,6 +31,7 @@ class Page(HTMLParser):
         self.canonical = []
         self.alternates = {}
         self.description = None
+        self.googlebot, self.robots = [], []
         self.links = []
         self.ld, self._in_ld, self._buf = [], False, []
         self.lang = None
@@ -44,6 +48,8 @@ class Page(HTMLParser):
             self.alternates[a["hreflang"]] = a.get("href")
         if tag == "meta" and a.get("name") == "description":
             self.description = a.get("content")
+        if tag == "meta" and (a.get("name") or "").lower() in ("googlebot", "robots"):
+            getattr(self, a["name"].lower()).append((a.get("content") or "").lower())
         if tag == "script" and a.get("type") == "application/ld+json":
             self._in_ld, self._buf = True, []
         for k in ("href", "src"):
@@ -87,6 +93,23 @@ def file_to_url(fp):
     return "/" + rel
 
 
+def load_closed(errors):
+    """URL paths of the pages closed to Google."""
+    p = os.path.join(ROOT, "content", "google_closed.json")
+    if not os.path.exists(p):
+        return set()
+    with open(p, encoding="utf-8") as f:
+        d = json.load(f)
+    paths = set()
+    for lang, slugs in d.get("closed", {}).items():
+        for slug in slugs:
+            path = ("/" if lang == "en" else "/%s/" % lang) + slug + "/"
+            if slug == "faq" or not os.path.isfile(os.path.join(ROOT, "content", lang, slug + ".md")) or not url_to_file(path):
+                errors.append("google_closed.json: %s/%s is not a page" % (lang, slug))
+            paths.add(path)
+    return paths
+
+
 def main():
     errors, warnings = [], []
     err = lambda f, m: errors.append("%s: %s" % (os.path.relpath(f, PUBLIC), m))
@@ -104,12 +127,24 @@ def main():
         dirs[:] = [x for x in dirs if os.path.relpath(os.path.join(d, x), PUBLIC) not in SKIP_DIRS]
         html_files += [os.path.join(d, x) for x in files if x.endswith(".html")]
 
-    parsed, ld_count, link_count = {}, 0, 0
+    closed = load_closed(errors)
+    parsed, ld_count, link_count, tagged = {}, 0, 0, 0
     for fp in sorted(html_files):
         p = Page()
         with open(fp, encoding="utf-8") as f:
             p.feed(f.read())
         parsed[fp] = p
+        tagged += p.googlebot == ["noindex"]
+        if file_to_url(fp) in closed:
+            if p.googlebot != ["noindex"]:
+                err(fp, "closed to Google but googlebot tag is %r" % p.googlebot)
+        elif p.googlebot:
+            err(fp, "open page carries a googlebot tag %r" % p.googlebot)
+        if any("noindex" in x or "none" in x for x in p.robots):
+            err(fp, "robots noindex (would close the page to every engine)")
+        for hl, href in p.alternates.items():
+            if urlsplit(href).path in closed:
+                err(fp, "hreflang %s -> closed page %s" % (hl, href))
         for raw in p.links:
             u = urlsplit(raw)
             if u.scheme or u.netloc:
@@ -148,14 +183,19 @@ def main():
             err(fp, "no JSON-LD")
         if not p.lang:
             err(fp, "no <html lang>")
-        if not p.alternates:
+        if file_to_url(fp) in closed:
+            if p.alternates:
+                err(fp, "closed page has hreflang alternates")
+        elif not p.alternates:
             err(fp, "no hreflang alternates")
         else:
             if own not in p.alternates.values():
                 err(fp, "hreflang alternates do not include the page itself")
             if p.alternates.get(p.lang) != own:
                 err(fp, "hreflang %s does not point to the page itself" % p.lang)
-            if "x-default" not in p.alternates:
+            # x-default is the English version; it is left out only when that one is closed
+            en_path = re.sub(r"^/%s/" % re.escape(os.path.relpath(fp, PUBLIC).split(os.sep)[0]), "/", file_to_url(fp))
+            if "x-default" not in p.alternates and en_path not in closed:
                 err(fp, "no hreflang x-default")
             for hl, href in p.alternates.items():
                 target = url_to_file(urlsplit(href).path)
@@ -164,8 +204,8 @@ def main():
                 elif hl != "x-default" and target in parsed and own not in parsed[target].alternates.values():
                     err(fp, "hreflang %s -> %s does not link back" % (hl, href))
 
-    sitemap_urls = 0
-    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+    sitemap_urls, closed_listed = 0, set()
+    ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9", "x": "http://www.w3.org/1999/xhtml"}
     try:
         idx = ET.parse(os.path.join(PUBLIC, "sitemap.xml")).getroot()
         for loc in idx.findall("s:sitemap/s:loc", ns):
@@ -173,17 +213,30 @@ def main():
             if not os.path.isfile(sm):
                 errors.append("sitemap.xml lists missing %s" % loc.text)
                 continue
-            for u in ET.parse(sm).getroot().findall("s:url/s:loc", ns):
+            root, is_closed_map = ET.parse(sm).getroot(), os.path.basename(sm) == "sitemap-closed.xml"
+            for link in root.findall("s:url/x:link", ns):
+                if urlsplit(link.get("href")).path in closed:
+                    errors.append("%s: hreflang -> closed page %s" % (os.path.basename(sm), link.get("href")))
+            for u in root.findall("s:url/s:loc", ns):
                 sitemap_urls += 1
+                path = urlsplit(u.text).path
+                if is_closed_map:
+                    closed_listed.add(path)
+                if (path in closed) != is_closed_map:
+                    errors.append("%s lists %s page %s" % (os.path.basename(sm), "closed" if path in closed else "open", u.text))
                 if not url_to_file(urlsplit(u.text).path):
                     errors.append("%s lists missing %s" % (os.path.basename(sm), u.text))
     except (ET.ParseError, OSError) as e:
         errors.append("sitemap: %s" % e)
+    for path in sorted(closed - closed_listed):
+        errors.append("sitemap-closed.xml does not list %s" % path)
 
     langs = sorted({os.path.relpath(f, PUBLIC).split(os.sep)[0] if os.path.relpath(f, PUBLIC).count(os.sep) == 2 else "en"
                     for f in generated})
     print("HTML files checked: %d (generated: %d)" % (len(parsed), len(generated)))
     print("languages: %s" % " ".join(langs))
+    print("closed to Google: %d listed, %d pages with the googlebot tag, %d in sitemap-closed.xml" % (
+        len(closed), tagged, len(closed_listed)))
     print("URLs in sitemaps: %d" % sitemap_urls)
     print("internal links checked: %d, JSON-LD blocks parsed: %d" % (link_count, ld_count))
     for w in warnings:
