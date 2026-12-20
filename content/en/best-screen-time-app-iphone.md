@@ -17,7 +17,7 @@ faq: true
 | [one sec](https://tutorials.one-sec.app/whats-included-in-one-sec-pro) | Delay before opening an app | iPhone, Mac | Free for one app + paid Pro |
 | [ScreenZen](https://apps.apple.com/app/id1541027222) | Pause screen + scheduled blocks | iPhone | Free, optional tips |
 | [finit](https://apps.apple.com/app/id6786888937) | Long-term screen time record + goals | iPhone, Apple Watch | Free + in-app purchases |
-| [Screen Time History](/) | Long-term history and reports | Mac (iPhone via Share Across Devices) | Direct download for Mac |
+| [Screen Time History](/) | Long-term history and reports | Mac (iPhone via Share Across Devices) | Free for Mac, no account |
 
 Features and plans change; check each app's App Store page before you decide.
 
@@ -54,7 +54,7 @@ finit keeps every day and app of your iPhone screen time over time, imports the 
 
 ## Screen Time History
 
-[Screen Time History](/) is a Mac app (macOS 14+) that reads the Screen Time data your Mac already has and keeps every day from the day you install it. With Share Across Devices on in iPhone and Mac Screen Time settings, your iPhone's usage is included, shown side by side with the Mac. It has totals and averages by day, week, month and year, categories, most-used apps, a time-of-day heat map, pickups and the first app after each pickup, and per-app daily export. There's no account and no analytics; history is backed up to your own iCloud. It needs Full Disk Access, it doesn't block or limit anything, and it can't recover days Apple deleted before install. An iPhone app is coming soon.
+[Screen Time History](/) is a FREE Mac app (macOS 14+) that reads the Screen Time data your Mac already has and keeps every day from the day you install it. With Share Across Devices on in iPhone and Mac Screen Time settings, your iPhone's usage is included, shown side by side with the Mac. It has totals and averages by day, week, month and year, categories, most-used apps, a time-of-day heat map, pickups and the first app after each pickup, and per-app daily export. There's no account and no analytics; history is backed up to your own iCloud. It needs Full Disk Access, it doesn't block or limit anything, and it can't recover days Apple deleted before install. An iPhone app is coming soon.
 
 **Good for:** people with a Mac who want months and years of iPhone and Mac history, and exports.
 

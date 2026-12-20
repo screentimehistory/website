@@ -2,7 +2,7 @@
 title: Best screen time apps for Mac: trackers, blockers and history
 description: Apple's Screen Time, Timing, RescueTime, ActivityWatch, Opal, one sec and Screen Time History compared on Mac: what each tracks, blocks or keeps, and who it suits.
 question: What is the best screen time app for Mac?
-updated: 2026-12-02
+updated: 2026-12-20
 related: best-screen-time-app-iphone, screen-time-history-app-mac, how-to-check-screen-time-on-mac, screen-time-on-mac, export-screen-time-data-mac, mac-screen-time-history
 faq: true
 ---
@@ -18,7 +18,7 @@ faq: true
 | [ActivityWatch](https://activitywatch.net/) | Open-source app and website tracker | No | Free, open source |
 | [Opal](https://help.opalapp.com/article/how-do-i-use-the-mac-app) | Blocking apps and websites | Separate iPhone app | Free tier + paid Pro |
 | [one sec](https://feedback.one-sec.app/help/articles/0284448-one-sec-for-mac) | Delay before opening apps and sites | Separate iPhone app | Free for one app + paid Pro |
-| [Screen Time History](/) | Long-term Screen Time history and reports | Yes, with Share Across Devices | Direct download |
+| [Screen Time History](/) | Long-term Screen Time history and reports | Yes, with Share Across Devices | Free, no account |
 
 Plans and features change, so check each developer's site before deciding.
 
@@ -52,14 +52,14 @@ Both are known on iPhone and also have Mac apps. Opal blocks chosen apps and web
 
 ## Screen Time History
 
-[Screen Time History](/) is a Mac app for macOS 14 or later that reads the Screen Time data your Mac already records and keeps every day from the day you install it. With Share Across Devices on, your iPhone is included, side by side with the Mac. It shows totals and averages by day, week, month and year, categories, most-used apps, a time-of-day heat map, pickups and the first app after each pickup, and exports daily per-app time. There's no account and no analytics; history is backed up to your own iCloud. It's notarized by Apple, downloads as a DMG from the site, and updates itself. It needs Full Disk Access, it doesn't block or limit apps, and it can't recover days Apple deleted before install. More: [Screen Time History for Mac](/screen-time-history-app-mac/).
+[Screen Time History](/) is a FREE Mac app for macOS 14 or later that reads the Screen Time data your Mac already records and keeps every day from the day you install it. With Share Across Devices on, your iPhone is included, side by side with the Mac. It shows totals and averages by day, week, month and year, categories, most-used apps, a time-of-day heat map, pickups and the first app after each pickup, and exports daily per-app time. There's no account and no analytics; history is backed up to your own iCloud. It's notarized by Apple, downloads as a DMG from the site, and updates itself. It needs Full Disk Access, it doesn't block or limit apps, and it can't recover days Apple deleted before install. More: [Screen Time History for Mac](/screen-time-history-app-mac/).
 
 **Good for:** seeing months and years of Mac and iPhone Screen Time, and exporting it.
 
 ## How to choose
 
 - **Track work by project or client:** Timing.
-- **Free and fully local:** ActivityWatch, or Apple's Screen Time.
+- **Free, no account:** ActivityWatch, Apple's Screen Time, or Screen Time History.
 - **Block distractions while you work:** Opal or one sec, or Apple's Time Allowances.
 - **Keep your Apple Screen Time (iPhone included) past four weeks:** Screen Time History, or Timing's Screen Time import if you already use Timing.
 
@@ -69,7 +69,7 @@ Trackers and blockers can run together. Apps that read Screen Time data don't ch
 
 ### Is there a free screen time tracker for Mac?
 
-Yes: Apple's Screen Time is built in, ActivityWatch is free and open source, and RescueTime has a free Lite plan.
+Yes: Apple's Screen Time is built in, ActivityWatch is free and open source, and RescueTime has a free Lite plan. Screen Time History is free too, with no subscription and no account.
 
 ### Which Mac apps can show iPhone screen time?
 

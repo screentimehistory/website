@@ -1,12 +1,12 @@
 ---
 title: Screen Time History for Mac: what it does and how to set it up
-description: Screen Time History is a Mac app that keeps your Screen Time past Apple's four weeks, iPhone included via Share Across Devices. Setup takes a few minutes.
+description: Screen Time History is a free Mac app that keeps your Screen Time past Apple's four weeks, iPhone included via Share Across Devices. Setup takes a few minutes.
 question: Is there a Mac app that keeps Screen Time history?
 updated: 2026-12-19
 related: keep-screen-time-history-forever, screen-time-history-vs-apple-screen-time, screen-time-on-mac, screen-time-not-syncing, export-screen-time-data-mac
 schema: howto
 ---
-**Yes: Screen Time History is a Mac app that saves your Screen Time every day so it isn't lost after Apple's roughly four-week limit.** It reads the same Screen Time data your Mac already records, and with Share Across Devices on it includes your iPhone too. It needs macOS 14 or later and Full Disk Access. It keeps history from the day you install it; it can't bring back days Apple already deleted.
+**Yes: Screen Time History is a FREE Mac app that saves your Screen Time every day so it isn't lost after Apple's roughly four-week limit.** It reads the same Screen Time data your Mac already records, and with Share Across Devices on it includes your iPhone too. It needs macOS 14 or later and Full Disk Access. It keeps history from the day you install it; it can't bring back days Apple already deleted.
 
 ## Set it up
 

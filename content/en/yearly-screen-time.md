@@ -59,4 +59,4 @@ That isn't available anywhere in iOS. See [total Screen Time of all time](/total
 
 ## Where Screen Time History helps
 
-[Screen Time History](/) is a Mac app that keeps every day of Screen Time from the day you install it, so after a year it can show the year's total, the daily average and the change from the previous period, with per-app time. It includes your iPhone when Share Across Devices is on. The yearly view only covers days since install; it can't recover earlier ones.
+[Screen Time History](/) is a FREE Mac app that keeps every day of Screen Time from the day you install it, so after a year it can show the year's total, the daily average and the change from the previous period, with per-app time. It includes your iPhone when Share Across Devices is on. The yearly view only covers days since install; it can't recover earlier ones.

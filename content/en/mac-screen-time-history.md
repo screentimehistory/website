@@ -47,4 +47,4 @@ A Time Machine backup may include copies of these system databases, but Apple do
 
 ## Where Screen Time History helps
 
-[Screen Time History](/) is a Mac app that reads this same data with your permission (Full Disk Access) and keeps every day from the day you install it, so you get month and year views, daily averages, per-app time and an export of your whole history. With Share Across Devices on, your iPhone is included. It can't restore days macOS deleted before it was installed.
+[Screen Time History](/) is a FREE Mac app that reads this same data with your permission (Full Disk Access) and keeps every day from the day you install it, so you get month and year views, daily averages, per-app time and an export of your whole history. With Share Across Devices on, your iPhone is included. It can't restore days macOS deleted before it was installed.

@@ -2,7 +2,7 @@
 title: Free screen time apps: what you get without paying
 description: The most complete free screen time app is the one already on your phone. What Apple Screen Time, Digital Wellbeing, ActivityWatch, StayFree and RescueTime Lite offer at no cost.
 question: Is there a free screen time app?
-updated: 2026-12-02
+updated: 2026-12-20
 related: screen-time-history-app-mac, screen-time-on-mac, screen-time-history-vs-apple-screen-time
 faq: true
 ---
@@ -26,6 +26,7 @@ In **Settings > Digital Wellbeing** (on some phones **Digital Wellbeing & parent
 |---|---|---|---|
 | [ActivityWatch](https://activitywatch.net/) | Mac, Windows, Linux, Android | Everything; open source (MPL-2.0) | No iPhone app. Data stays on your device. More setup than a typical app. |
 | [StayFree](https://stayfreeapps.com/) | iPhone, iPad, Android, Windows, Mac, Chrome | Free to download | Focused on blocking and limits plus usage history. On iPhone it tracks from install, not before. |
+| [Screen Time History](/) | Mac (macOS 14+), with iPhone data via Share Across Devices | The Mac app; no subscription, no account | Keeps Apple's Screen Time past four weeks, from install onward. Needs Full Disk Access. Doesn't block apps. |
 | [RescueTime](https://www.rescuetime.com/pricing) Lite | Mac, Windows (desktop) | Free Lite plan | Paid plans unlock more. Its iPhone app needs a paid plan ([RescueTime help](https://help.rescuetime.com/article/436-rescuetime-for-ios-features)). |
 
 Features, plans and platforms change, so check each official page before deciding.
@@ -60,4 +61,4 @@ Check what permission they ask for and where data goes. Apps using Apple's Scree
 
 ## Where Screen Time History helps
 
-[Screen Time History](/) is a Mac app that keeps your Apple Screen Time past the four-week limit, from the day you install it, iPhone included when Share Across Devices is on. It has no account and no analytics, and backs up to your own iCloud. It doesn't block apps, so it works alongside the free built-in limits.
+[Screen Time History](/) is a FREE Mac app that keeps your Apple Screen Time past the four-week limit, from the day you install it, iPhone included when Share Across Devices is on. It has no account and no analytics, and backs up to your own iCloud. It doesn't block apps, so it works alongside the free built-in limits.

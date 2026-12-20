@@ -58,4 +58,4 @@ It's tedious for daily per-app data, but realistic for weekly totals. You can al
 
 ## Where Screen Time History helps
 
-[Screen Time History](/) is a Mac app that reads the same Screen Time data with Full Disk Access, so you don't need Terminal or SQL. It keeps every day from the day you install it, including your iPhone when Share Across Devices is on, and exports daily per-app time for the whole history. It can't export days Apple removed before installation.
+[Screen Time History](/) is a FREE Mac app that reads the same Screen Time data with Full Disk Access, so you don't need Terminal or SQL. It keeps every day from the day you install it, including your iPhone when Share Across Devices is on, and exports daily per-app time for the whole history. It can't export days Apple removed before installation.

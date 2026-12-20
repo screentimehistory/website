@@ -96,4 +96,4 @@ Yes, with the database route you can filter the query by the app's bundle identi
 
 ## Where Screen Time History helps
 
-[Screen Time History](/) is a Mac app for macOS 14 or later that reads Screen Time data with Full Disk Access, keeps every day from install onward (iPhone included when Share Across Devices is on), and exports daily per-app time for the whole history. It can't export days Apple deleted before you installed it.
+[Screen Time History](/) is a FREE Mac app for macOS 14 or later that reads Screen Time data with Full Disk Access, keeps every day from install onward (iPhone included when Share Across Devices is on), and exports daily per-app time for the whole history. It can't export days Apple deleted before you installed it.

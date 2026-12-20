@@ -70,4 +70,4 @@ Related but separate. Check that your Screen Time Schedule and Time Allowances (
 
 ## Where Screen Time History helps
 
-[Screen Time History](/) keeps every day of Screen Time on your Mac from the day it's installed, including iPhone usage that syncs through Share Across Devices, with a backup in your own iCloud. If a later update empties Apple's report, the days the app already saved are still there. It can't recover days lost before it was installed.
+[Screen Time History](/) is a FREE Mac app that keeps every day of Screen Time from the day it's installed, including iPhone usage that syncs through Share Across Devices, with a backup in your own iCloud. If a later update empties Apple's report, the days the app already saved are still there. It can't recover days lost before it was installed.

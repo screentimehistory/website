@@ -53,4 +53,4 @@ Not reliably. Share Across Devices syncs devices signed in to the same Apple Acc
 
 ## Where Screen Time History helps
 
-[Screen Time History](/) is a Mac app, so it follows route 2: with Share Across Devices on, it reads the iPhone's Screen Time data that syncs to the Mac, keeps every day from install onward, and can export daily per-app time for the whole history. An iPhone app is coming soon on the App Store. It can't export days Apple deleted before it was installed.
+[Screen Time History](/) is a FREE Mac app, so it follows route 2: with Share Across Devices on, it reads the iPhone's Screen Time data that syncs to the Mac, keeps every day from install onward, and can export daily per-app time for the whole history. An iPhone app is coming soon on the App Store. It can't export days Apple deleted before it was installed.
