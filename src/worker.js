@@ -6,8 +6,8 @@
 //    (header X-Ingest-Key = INGEST_KEY secret) by scripts/publish_pages.py, so thousands of pages
 //    don't need an asset deploy.
 //  - The Mac app's releases live on GitHub (github.com/screentimehistory/app/releases), not here.
-//    /appcast.xml (the update feed the app reads, on every domain) is the latest release's
-//    appcast; /download/latest and every old /download/ScreenTimeHistory-*.dmg link send you to
+//    /appcast.xml (the update feed the app reads, on every domain) is appcast.xml on the app repo's main branch;
+//    /download/latest and every old /download/ScreenTimeHistory-*.dmg link send you to
 //    the latest DMG; the landing page shows the latest version. Cached for five minutes.
 //  - Visit counting for backlink attribution: each page view and download writes one row to
 //    D1 (database "sth-visits", table visits): source (?ref= tag or referring host), path,
@@ -70,16 +70,23 @@ export default {
 
 const RELEASES = "https://github.com/screentimehistory/app/releases";
 
-/// The latest release's appcast, from GitHub, kept five minutes in the edge cache.
+/// The update feed. Read from the app repo's main branch (raw.githubusercontent.com), so these reads don't add to the
+/// release download counts the GitHub downloads badge shows; the latest release's appcast.xml asset is only a fallback
+/// (releases no longer get one). Kept five minutes in the edge cache.
+const APPCAST_SRC = "https://raw.githubusercontent.com/screentimehistory/app/main/appcast.xml";
 async function latestAppcast(ctx) {
   const cache = caches.default;
   const key = new Request("https://screentimehistory.com/_latest/appcast.xml");
   const hit = await cache.match(key);
   if (hit) return hit.text();
-  const res = await fetch(RELEASES + "/latest/download/appcast.xml", { headers: { "User-Agent": "screentimehistory.com" } });
-  if (!res.ok) return null;
-  const body = await res.text();
-  if (!body.includes("<enclosure")) return null;
+  let body = null;
+  for (const src of [APPCAST_SRC, RELEASES + "/latest/download/appcast.xml"]) {
+    const res = await fetch(src, { headers: { "User-Agent": "screentimehistory.com" } }).catch(() => null);
+    if (!res || !res.ok) continue;
+    const text = await res.text();
+    if (text.includes("<enclosure")) { body = text; break; }
+  }
+  if (!body) return null;
   ctx.waitUntil(cache.put(key, new Response(body, { headers: { "Cache-Control": "public, max-age=300" } })));
   return body;
 }
