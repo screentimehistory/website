@@ -60,4 +60,4 @@ They measure differently. ActivityWatch uses idle detection and window focus; Sc
 
 ## Where Screen Time History helps
 
-[Screen Time History](/) is a Mac app (macOS 14+) that reads the Screen Time data your Mac already records and keeps every day from install, iPhone included via Share Across Devices. It needs Full Disk Access, has no account or analytics, backs up to your own iCloud, and exports per-app daily data. It doesn't block apps or track window titles.
+[Screen Time History](/) is a FREE Mac app (macOS 14+), with no subscription, that reads the Screen Time data your Mac already records and keeps every day from install, iPhone included via Share Across Devices. It needs Full Disk Access, has no account or analytics, backs up to your own iCloud, and exports per-app daily data. It doesn't block apps or track window titles.
