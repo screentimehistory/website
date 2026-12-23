@@ -23,7 +23,7 @@ faq: true
 | 使用時限、螢幕使用時間排程（iOS 26 或更早版本為 App 限制、停用時間）、通訊限制 | 有 | 無 |
 | 內容與隱私權限制、家人共享控制 | 有 | 無 |
 | 匯出 | 無 | 整段歷史中每天各 App 的使用時間 |
-| 運作裝置 | iPhone、iPad、Mac 等 | Mac（macOS 14 或以上版本）；iPhone App 即將推出 |
+| 運作裝置 | iPhone、iPad、Mac 等 | Mac（macOS 14 或以上版本） |
 | 找回已刪除日期 | 無法 | 無法（紀錄從安裝當天開始） |
 
 ## Apple 螢幕使用時間能做、Screen Time History 不能做的事

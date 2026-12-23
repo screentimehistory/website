@@ -40,7 +40,7 @@ Não há conta nem analytics. O histórico salvo tem backup no seu próprio iClo
 ## Limites, sendo honesto
 
 - **O histórico começa no dia da instalação.** Dias que a Apple apagou antes de você instalar não podem ser recuperados, nem por este app nem por ninguém. Quanto antes instalar, mais você guarda.
-- **Precisa de um Mac.** Ele roda num Mac com macOS 14 ou posterior. Um app para iPhone chega em breve na App Store.
+- **Precisa de um Mac.** Ele roda num Mac com macOS 14 ou posterior.
 - **Os dados do iPhone dependem da sincronização da Apple.** Sem Sincronizar Entre Dispositivos nos dois aparelhos e sem a mesma Conta Apple, só o uso do Mac entra. Atrasos na sincronização do sistema da Apple também atrasam os dados do iPhone no app.
 - **Ele mostra o que a Apple registra.** Se o Tempo de Uso contar algo errado, o app mostra o mesmo número. Veja [por que o Tempo de Uso pode estar errado](/screen-time-wrong/).
 - **Ele não bloqueia apps.** Não há Limites de Tempo nem Horários do Tempo de Uso (Repouso e Limites de Apps no iOS 26 e anteriores) nem controle parental. Continue usando o Tempo de Uso da Apple para isso; este app funciona ao lado dele. Para uma comparação lado a lado, veja [Screen Time History x Tempo de Uso da Apple](/screen-time-history-vs-apple-screen-time/).
@@ -49,7 +49,7 @@ Não há conta nem analytics. O histórico salvo tem backup no seu próprio iClo
 
 ### Funciona sem Mac?
 
-Não. Ele roda no Mac e lê os dados do Tempo de Uso de lá. Os dados do seu iPhone chegam até ele por Sincronizar Entre Dispositivos. Um app para iPhone chega em breve.
+Não. Ele roda no Mac e lê os dados do Tempo de Uso de lá. Os dados do seu iPhone chegam até ele por Sincronizar Entre Dispositivos.
 
 ### Ele muda os meus ajustes do Tempo de Uso?
 

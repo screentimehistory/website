@@ -56,4 +56,4 @@ iPhone 数据到了 Mac 上，就有更多办法：用 `sqlite3` 读取系统数
 
 ## Screen Time History 能帮上什么忙
 
-[Screen Time History](/) 是一款 Mac App，采用方法二：开启“在设备之间共享”后，读取同步到 Mac 的 iPhone 屏幕使用时间，从安装当天起保存每天的数据，并能导出整个历史中的每日各 App 使用时长。iPhone 版即将在 App Store 上线。安装前已经被 Apple 删除的日期无法导出。
+[Screen Time History](/) 是一款 Mac App，采用方法二：开启“在设备之间共享”后，读取同步到 Mac 的 iPhone 屏幕使用时间，从安装当天起保存每天的数据，并能导出整个历史中的每日各 App 使用时长。安装前已经被 Apple 删除的日期无法导出。

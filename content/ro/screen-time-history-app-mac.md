@@ -40,7 +40,7 @@ Nu există cont și nici analiză a utilizării aplicației. Istoricul salvat ar
 ## Limitele, pe scurt și fără promisiuni în plus
 
 - **Istoricul începe în ziua instalării.** Zilele șterse de Apple înainte să instalezi aplicația nu pot fi recuperate nici de ea, nici de altcineva. Cu cât o instalezi mai devreme, cu atât păstrezi mai mult.
-- **Este necesar un Mac.** Rulează pe un Mac cu macOS 14 sau o versiune ulterioară. O aplicație pentru iPhone va fi disponibilă în curând în App Store.
+- **Este necesar un Mac.** Rulează pe un Mac cu macOS 14 sau o versiune ulterioară.
 - **Datele iPhone-ului depind de sincronizarea Apple.** Fără Partajare între dispozitive pe ambele dispozitive și același cont Apple, este inclusă doar utilizarea Mac-ului. Întârzierile sincronizării Apple întârzie și datele iPhone-ului din aplicație.
 - **Arată ce înregistrează Apple.** Dacă Timp de utilizare numără ceva greșit, aplicația afișează aceeași valoare. Vezi [de ce Timp de utilizare poate greși](/screen-time-wrong/).
 - **Nu blochează aplicații.** Nu oferă Alocări de timp sau Program „Timp de utilizare” (Perioadă de repaus și Limitare aplicații în iOS 26 și versiunile anterioare) și nici control parental. Folosește în continuare Timp de utilizare de la Apple pentru acestea; aplicația funcționează alături de el. Vezi [Screen Time History față de Timp de utilizare Apple](/screen-time-history-vs-apple-screen-time/) pentru o comparație directă.
@@ -49,7 +49,7 @@ Nu există cont și nici analiză a utilizării aplicației. Istoricul salvat ar
 
 ### Funcționează fără Mac?
 
-Nu. Rulează pe Mac și citește datele Timp de utilizare de acolo. Datele iPhone-ului ajung prin Partajare între dispozitive. O aplicație pentru iPhone va fi disponibilă în curând.
+Nu. Rulează pe Mac și citește datele Timp de utilizare de acolo. Datele iPhone-ului ajung prin Partajare între dispozitive.
 
 ### Îmi modifică setările Timp de utilizare?
 

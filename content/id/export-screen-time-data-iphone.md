@@ -56,4 +56,4 @@ Tidak bisa diandalkan. Bagikan di Semua Perangkat menyinkronkan perangkat dengan
 
 ## Kapan Screen Time History membantu?
 
-[Screen Time History](/) adalah app Mac, jadi menggunakan cara kedua: saat Bagikan di Semua Perangkat aktif, app membaca data Durasi Layar iPhone yang tersinkron ke Mac, menyimpan setiap hari sejak dipasang, dan dapat mengekspor durasi harian per app untuk seluruh riwayat. App iPhone segera hadir di App Store. App ini tidak bisa mengekspor hari yang sudah dihapus Apple sebelum pemasangan.
+[Screen Time History](/) adalah app Mac, jadi menggunakan cara kedua: saat Bagikan di Semua Perangkat aktif, app membaca data Durasi Layar iPhone yang tersinkron ke Mac, menyimpan setiap hari sejak dipasang, dan dapat mengekspor durasi harian per app untuk seluruh riwayat. App ini tidak bisa mengekspor hari yang sudah dihapus Apple sebelum pemasangan.

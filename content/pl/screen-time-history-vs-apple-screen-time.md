@@ -23,7 +23,7 @@ faq: true
 | Limity czasu, Harmonogram Czasu przed ekranem (w iOS 26 i starszych: Limity aplikacji, Czas bez urządzenia), limity komunikacji | Tak | Nie |
 | Ograniczenia treści i prywatności, ustawienia kontroli w Chmurze rodzinnej | Tak | Nie |
 | Eksport | Brak | Dzienny czas aplikacji z całej historii |
-| Gdzie działa | iPhone, iPad, Mac i inne urządzenia | Mac (macOS 14 lub nowszy); aplikacja na iPhone’a wkrótce |
+| Gdzie działa | iPhone, iPad, Mac i inne urządzenia | Mac (macOS 14 lub nowszy) |
 | Odzyskiwanie usuniętych dni | Niemożliwe | Niemożliwe (historia zaczyna się od instalacji) |
 
 ## Co robi Czas przed ekranem Apple, a czego nie robi Screen Time History

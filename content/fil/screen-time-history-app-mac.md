@@ -40,7 +40,7 @@ Walang account at walang analytics. May backup ang na-save mong history sa saril
 ## Mga limitasyon, nang tapat
 
 - **Sa araw ng pag-install nagsisimula ang history.** Hindi mababawi ng app na ito o sinuman ang mga araw na binura na ng Apple bago mo ito na-install. Mas maagang ma-install, mas marami ang maitatago.
-- **Kailangan ng Mac.** Gumagana ito sa Mac na may macOS 14 o mas bago. Malapit nang dumating ang iPhone app sa App Store.
+- **Kailangan ng Mac.** Gumagana ito sa Mac na may macOS 14 o mas bago.
 - **Nakasalalay sa sync ng Apple ang iPhone data.** Kung hindi naka-on ang **Share Across Devices** sa parehong device at hindi pareho ang Apple Account, usage lang ng Mac ang kasama. Kapag may pagkaantala sa sync ng Apple, mahuhuli rin ang iPhone data sa app.
 - **Kung ano ang itinala ng Apple, iyon ang ipinapakita.** Kung mali ang bilang ng **Screen Time**, parehong numero ang makikita sa app. Tingnan kung [bakit maaaring mali ang Screen Time](/screen-time-wrong/).
 - **Hindi ito nagba-block ng app.** Wala itong **Time Allowances** o **Screen Time Schedule** (**Downtime** at **App Limits** sa iOS 26 at mas luma) at walang parental control. Gamitin pa rin ang **Screen Time** ng Apple para roon; katuwang lang nito ang app na ito. Para sa magkatabing paghahambing, tingnan ang [Screen Time History kumpara sa Screen Time ng Apple](/screen-time-history-vs-apple-screen-time/).
@@ -49,7 +49,7 @@ Walang account at walang analytics. May backup ang na-save mong history sa saril
 
 ### Gumagana ba ito nang walang Mac?
 
-Hindi. Sa Mac ito tumatakbo at nagbabasa ng **Screen Time** data. Nakararating dito ang data ng iPhone sa pamamagitan ng **Share Across Devices**. Malapit nang dumating ang iPhone app.
+Hindi. Sa Mac ito tumatakbo at nagbabasa ng **Screen Time** data. Nakararating dito ang data ng iPhone sa pamamagitan ng **Share Across Devices**.
 
 ### Binabago ba nito ang Screen Time settings ko?
 

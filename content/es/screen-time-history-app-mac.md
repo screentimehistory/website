@@ -40,7 +40,7 @@ No hay cuenta ni analíticas. El historial guardado se copia en tu propio iCloud
 ## Límites, sin rodeos
 
 - **El historial empieza el día de la instalación.** Los días que Apple borró antes de instalarla no se pueden recuperar, ni con esta app ni con ninguna otra. Cuanto antes la instales, más conservarás.
-- **Hace falta un Mac.** Funciona en un Mac con macOS 14 o posterior. La app para iPhone llegará pronto al App Store.
+- **Hace falta un Mac.** Funciona en un Mac con macOS 14 o posterior.
 - **Los datos del iPhone dependen de la sincronización de Apple.** Sin Compartir entre dispositivos activado en los dos dispositivos y la misma cuenta de Apple, solo se incluye el uso del Mac. Los retrasos de sincronización del sistema de Apple también retrasan los datos del iPhone en la app.
 - **Muestra lo que Apple registra.** Si Tiempo de uso cuenta algo mal, la app muestra el mismo número. Consulta [por qué Tiempo de uso puede estar mal](/screen-time-wrong/).
 - **No bloquea apps.** No tiene Límites de tiempo ni Horario de tiempo de uso (Tiempo de inactividad y Límites de uso de apps en iOS 26 y versiones anteriores), ni control parental. Para eso sigue usando Tiempo de uso de Apple; esta app funciona a su lado. Si quieres una comparación punto por punto, consulta [Screen Time History frente a Tiempo de uso de Apple](/screen-time-history-vs-apple-screen-time/).
@@ -49,7 +49,7 @@ No hay cuenta ni analíticas. El historial guardado se copia en tu propio iCloud
 
 ### ¿Funciona sin un Mac?
 
-No. Se ejecuta en el Mac y lee ahí los datos de Tiempo de uso. Los datos del iPhone le llegan mediante Compartir entre dispositivos. La app para iPhone llegará pronto.
+No. Se ejecuta en el Mac y lee ahí los datos de Tiempo de uso. Los datos del iPhone le llegan mediante Compartir entre dispositivos.
 
 ### ¿Cambia mis ajustes de Tiempo de uso?
 

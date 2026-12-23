@@ -56,4 +56,4 @@ Nicht zuverlässig. «Geräteübergreifend teilen» synchronisiert Geräte, die 
 
 ## Was Screen Time History dabei übernimmt
 
-[Screen Time History](/) ist eine Mac-App und geht daher Weg 2: Mit «Geräteübergreifend teilen» liest sie die iPhone-Daten der Bildschirmzeit, die auf den Mac synchronisiert werden, bewahrt jeden Tag ab der Installation auf und kann die tägliche Zeit pro App für den gesamten Verlauf exportieren. Eine iPhone-App kommt bald in den App Store. Tage, die Apple vor der Installation gelöscht hat, kann sie nicht exportieren.
+[Screen Time History](/) ist eine Mac-App und geht daher Weg 2: Mit «Geräteübergreifend teilen» liest sie die iPhone-Daten der Bildschirmzeit, die auf den Mac synchronisiert werden, bewahrt jeden Tag ab der Installation auf und kann die tägliche Zeit pro App für den gesamten Verlauf exportieren. Tage, die Apple vor der Installation gelöscht hat, kann sie nicht exportieren.

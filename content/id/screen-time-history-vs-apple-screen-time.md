@@ -23,7 +23,7 @@ faq: true
 | Alokasi Waktu, Jadwal Durasi Layar (Batas App, Waktu Henti di iOS 26 dan versi sebelumnya), batas komunikasi | Ya | Tidak |
 | Pembatasan konten dan privasi, kontrol Keluarga Berbagi | Ya | Tidak |
 | Ekspor | Tidak ada | Durasi harian per app untuk seluruh riwayat |
-| Perangkat yang didukung | iPhone, iPad, Mac, dan lainnya | Mac (macOS 14 atau lebih baru); app iPhone segera hadir |
+| Perangkat yang didukung | iPhone, iPad, Mac, dan lainnya | Mac (macOS 14 atau lebih baru) |
 | Memulihkan hari yang dihapus | Tidak bisa | Tidak bisa (riwayat dimulai saat dipasang) |
 
 ## Yang bisa dilakukan Durasi Layar Apple, tetapi tidak oleh Screen Time History

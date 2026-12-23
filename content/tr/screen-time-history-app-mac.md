@@ -40,7 +40,7 @@ Hesap yok, analitik yok. Kaydedilen geçmişiniz kendi iCloud'unuzda, uygulaman�
 ## Sınırlar, açıkça
 
 - **Geçmiş yükleme gününden başlar.** Siz yüklemeden önce Apple'ın sildiği günler ne bu uygulama ne de başka biri tarafından kurtarılabilir. Ne kadar erken yüklerseniz o kadar çok şey saklarsınız.
-- **Mac gerekir.** macOS 14 veya daha yenisi olan bir Mac'te çalışır. Bir iPhone uygulaması yakında App Store'da.
+- **Mac gerekir.** macOS 14 veya daha yenisi olan bir Mac'te çalışır.
 - **iPhone verisi Apple'ın eşzamanlamasına bağlıdır.** İki aygıtta da Tüm Aygıtlarla Paylaş açık değilse ve aynı Apple Hesabı kullanılmıyorsa yalnızca Mac'in kullanımı dahil edilir. Apple'ın sistemindeki eşzamanlama gecikmeleri iPhone verisinin uygulamaya gelmesini de geciktirir.
 - **Apple'ın kaydettiğini gösterir.** Ekran Süresi bir şeyi yanlış sayarsa uygulama da aynı rakamı gösterir. [Ekran Süresi neden yanlış olabilir](/screen-time-wrong/) sayfasına bakın.
 - **Uygulamaları engellemez.** Süre İzinleri veya Ekran Süresi Zamanlaması (iOS 26 ve öncesinde Atıl Süre ve Uygulama Sınırları) ya da ebeveyn denetimleri yoktur. Bunlar için Apple'ın Ekran Süresi'ni kullanmaya devam edin; bu uygulama onun yanında çalışır. Yan yana karşılaştırma için [Screen Time History ve Apple Ekran Süresi](/screen-time-history-vs-apple-screen-time/) sayfasına bakın.
@@ -49,7 +49,7 @@ Hesap yok, analitik yok. Kaydedilen geçmişiniz kendi iCloud'unuzda, uygulaman�
 
 ### Mac olmadan çalışır mı?
 
-Hayır. Mac'te çalışır ve Ekran Süresi verisini orada okur. iPhone'unuzun verisi ona Tüm Aygıtlarla Paylaş üzerinden ulaşır. Bir iPhone uygulaması yakında geliyor.
+Hayır. Mac'te çalışır ve Ekran Süresi verisini orada okur. iPhone'unuzun verisi ona Tüm Aygıtlarla Paylaş üzerinden ulaşır.
 
 ### Ekran Süresi ayarlarımı değiştirir mi?
 

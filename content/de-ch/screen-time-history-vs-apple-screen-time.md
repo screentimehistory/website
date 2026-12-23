@@ -23,7 +23,7 @@ faq: true
 | Nutzungszeiten, Zeitplan für Bildschirmzeit (bis iOS 26: App-Limits, Auszeit), Kommunikationslimits | Ja | Nein |
 | Inhalts- und Datenschutzbeschränkungen, Steuerung per Familienfreigabe | Ja | Nein |
 | Export | Keiner | Tägliche Nutzungszeit pro App für den gesamten Verlauf |
-| Verfügbare Geräte | iPhone, iPad, Mac und weitere | Mac (macOS 14 oder neuer); iPhone-App kommt bald |
+| Verfügbare Geräte | iPhone, iPad, Mac und weitere | Mac (macOS 14 oder neuer) |
 | Gelöschte Tage wiederherstellen | Nicht möglich | Nicht möglich (Verlauf beginnt bei der Installation) |
 
 ## Was nur Apples Bildschirmzeit bietet

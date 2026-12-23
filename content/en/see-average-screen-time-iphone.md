@@ -63,4 +63,4 @@ There's no single benchmark; published figures vary a lot by survey, country and
 
 ## Where Screen Time History helps
 
-The iPhone only gives you weekly averages for the last few weeks. With **Share Across Devices** on, [Screen Time History](/) on your Mac keeps every day of your iPhone's Screen Time from the day you install it and shows daily averages for any week, month or year, with the change from the previous period. An iPhone version is coming soon.
+The iPhone only gives you weekly averages for the last few weeks. With **Share Across Devices** on, [Screen Time History](/) on your Mac keeps every day of your iPhone's Screen Time from the day you install it and shows daily averages for any week, month or year, with the change from the previous period.

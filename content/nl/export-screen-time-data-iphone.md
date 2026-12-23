@@ -56,4 +56,4 @@ Niet betrouwbaar. Deel op alle apparaten synchroniseert apparaten met dezelfde A
 
 ## Wat heb je aan Screen Time History?
 
-[Screen Time History](/) is een Mac-app en gebruikt dus manier 2: als Deel op alle apparaten aanstaat, leest de app de iPhone-Schermtijd uit die naar de Mac wordt gesynchroniseerd. De app bewaart vanaf de installatie elke dag en kan de dagelijkse gebruiksduur per app voor de hele geschiedenis exporteren. Er komt binnenkort een iPhone-app in de App Store. Dagen die Apple vóór de installatie al had verwijderd, kan de app niet exporteren.
+[Screen Time History](/) is een Mac-app en gebruikt dus manier 2: als Deel op alle apparaten aanstaat, leest de app de iPhone-Schermtijd uit die naar de Mac wordt gesynchroniseerd. De app bewaart vanaf de installatie elke dag en kan de dagelijkse gebruiksduur per app voor de hele geschiedenis exporteren. Dagen die Apple vóór de installatie al had verwijderd, kan de app niet exporteren.

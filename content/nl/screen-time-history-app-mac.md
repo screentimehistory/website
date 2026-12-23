@@ -40,7 +40,7 @@ Er is geen account en geen gebruiksanalyse. Je opgeslagen geschiedenis krijgt ee
 ## De beperkingen, eerlijk uitgelegd
 
 - **De geschiedenis begint op de installatiedag.** Dagen die Apple vóór de installatie heeft verwijderd, kan deze app niet terughalen, en geen enkele andere app kan dat ook. Hoe eerder je installeert, hoe meer je bewaart.
-- **Een Mac is vereist.** De app draait op een Mac met macOS 14 of nieuwer. Er komt binnenkort een iPhone-app in de App Store.
+- **Een Mac is vereist.** De app draait op een Mac met macOS 14 of nieuwer.
 - **iPhone-gegevens zijn afhankelijk van Apples synchronisatie.** Zonder Deel op alle apparaten op beide apparaten en dezelfde Apple Account telt alleen het Mac-gebruik mee. Vertraging in Apples synchronisatie vertraagt ook de iPhone-gegevens in de app.
 - **De app toont wat Apple vastlegt.** Als Schermtijd iets verkeerd telt, toont de app hetzelfde getal. Zie [waarom Schermtijd niet altijd klopt](/screen-time-wrong/).
 - **De app blokkeert geen apps.** Er zijn geen Tijdslimieten of Schema voor schermtijd (Apparaatvrije tijd en Applimieten in iOS 26 en ouder) en geen ouderlijk toezicht. Blijf daarvoor Schermtijd van Apple gebruiken; deze app werkt ernaast. Voor een vergelijking zie [Screen Time History tegenover Schermtijd van Apple](/screen-time-history-vs-apple-screen-time/).
@@ -49,7 +49,7 @@ Er is geen account en geen gebruiksanalyse. Je opgeslagen geschiedenis krijgt ee
 
 ### Werkt de app zonder Mac?
 
-Nee. De app draait op de Mac en leest daar Schermtijdgegevens uit. Je iPhone-gegevens komen binnen via Deel op alle apparaten. Er komt binnenkort een iPhone-app.
+Nee. De app draait op de Mac en leest daar Schermtijdgegevens uit. Je iPhone-gegevens komen binnen via Deel op alle apparaten.
 
 ### Verandert de app mijn Schermtijdinstellingen?
 

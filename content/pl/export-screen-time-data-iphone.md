@@ -56,4 +56,4 @@ Nie można na tym polegać. Opcja Na wszystkich urządzeniach synchronizuje urz�
 
 ## W czym pomaga Screen Time History
 
-[Screen Time History](/) to aplikacja na Maca, więc korzysta z drugiego sposobu: po włączeniu opcji Na wszystkich urządzeniach odczytuje dane iPhone’a zsynchronizowane z Makiem, zachowuje każdy dzień od instalacji i pozwala wyeksportować dzienny czas poszczególnych aplikacji z całej historii. Aplikacja na iPhone’a pojawi się wkrótce w App Store. Nie wyeksportuje dni usuniętych przez Apple przed instalacją.
+[Screen Time History](/) to aplikacja na Maca, więc korzysta z drugiego sposobu: po włączeniu opcji Na wszystkich urządzeniach odczytuje dane iPhone’a zsynchronizowane z Makiem, zachowuje każdy dzień od instalacji i pozwala wyeksportować dzienny czas poszczególnych aplikacji z całej historii. Nie wyeksportuje dni usuniętych przez Apple przed instalacją.

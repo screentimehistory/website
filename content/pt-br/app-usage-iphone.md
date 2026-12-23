@@ -61,7 +61,7 @@ A Apple informa que o relatório fica armazenado de forma criptografada no dispo
 
 ## Como o Screen Time History pode ajudar
 
-Nenhum dos registros do iOS guarda o uso de apps por muito tempo: cerca de quatro semanas no Tempo de Uso e cerca de uma semana em Bateria e no Relatório de Privacidade dos Apps. O [Screen Time History](/) é um app para Mac que guarda todos os dias do Tempo de Uso desde a instalação, incluindo o iPhone quando Sincronizar Entre Dispositivos está ativado. Você tem tempo por app por dia, mês e ano, apps mais usados, ativações e o primeiro app após cada ativação, além de exportação diária por app. O app para iPhone chega em breve.
+Nenhum dos registros do iOS guarda o uso de apps por muito tempo: cerca de quatro semanas no Tempo de Uso e cerca de uma semana em Bateria e no Relatório de Privacidade dos Apps. O [Screen Time History](/) é um app para Mac que guarda todos os dias do Tempo de Uso desde a instalação, incluindo o iPhone quando Sincronizar Entre Dispositivos está ativado. Você tem tempo por app por dia, mês e ano, apps mais usados, ativações e o primeiro app após cada ativação, além de exportação diária por app.
 
 ## Perguntas frequentes
 

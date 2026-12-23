@@ -23,7 +23,7 @@ faq: true
 | Tijdslimieten, Schema voor schermtijd (Applimieten, Apparaatvrije tijd in iOS 26 en ouder), communicatielimieten | Ja | Nee |
 | Beperkingen voor materiaal en privacy, toezicht via Delen met gezin | Ja | Nee |
 | Export | Geen | Dagelijkse gebruiksduur per app voor de hele geschiedenis |
-| Waar het werkt | iPhone, iPad, Mac en meer | Mac (macOS 14 of nieuwer); iPhone-app volgt binnenkort |
+| Waar het werkt | iPhone, iPad, Mac en meer | Mac (macOS 14 of nieuwer) |
 | Verwijderde dagen herstellen | Niet mogelijk | Niet mogelijk (geschiedenis begint bij installatie) |
 
 ## Wat doet Schermtijd van Apple dat Screen Time History niet doet?

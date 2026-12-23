@@ -23,7 +23,7 @@ faq: true
 | Límites de tiempo, Horario de tiempo de uso (Límites de uso de apps, Tiempo de inactividad en iOS 26 y versiones anteriores), límites de comunicación | Sí | No |
 | Restricciones de contenido y privacidad, controles de En familia | Sí | No |
 | Exportación | No hay | Tiempo diario por app de todo el historial |
-| Dónde funciona | iPhone, iPad, Mac y otros | Mac (macOS 14 o posterior); app para iPhone próximamente |
+| Dónde funciona | iPhone, iPad, Mac y otros | Mac (macOS 14 o posterior) |
 | Recuperar días borrados | No es posible | No es posible (el historial empieza en la instalación) |
 
 ## Lo que hace Tiempo de uso de Apple y Screen Time History no

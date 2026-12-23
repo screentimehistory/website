@@ -56,4 +56,4 @@ No de forma fiable. Compartir entre dispositivos sincroniza los dispositivos que
 
 ## Dónde ayuda Screen Time History
 
-[Screen Time History](/) es una app para Mac, así que sigue la opción 2: con Compartir entre dispositivos activado, lee los datos de Tiempo de uso del iPhone que se sincronizan con el Mac, conserva cada día desde la instalación y puede exportar el tiempo diario por app de todo el historial. Pronto habrá una app para iPhone en la App Store. No puede exportar los días que Apple borró antes de instalarla.
+[Screen Time History](/) es una app para Mac, así que sigue la opción 2: con Compartir entre dispositivos activado, lee los datos de Tiempo de uso del iPhone que se sincronizan con el Mac, conserva cada día desde la instalación y puede exportar el tiempo diario por app de todo el historial. No puede exportar los días que Apple borró antes de instalarla.

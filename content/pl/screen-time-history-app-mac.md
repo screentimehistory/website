@@ -40,7 +40,7 @@ Nie ma konta ani analityki. Kopia zapisanej historii trafia na Twoje własne iCl
 ## Ograniczenia bez niedomówień
 
 - **Historia zaczyna się w dniu instalacji.** Dni usuniętych wcześniej przez Apple nie odzyska ani ta aplikacja, ani żadna inna. Im wcześniej ją zainstalujesz, tym więcej zachowasz.
-- **Wymagany Mac.** Aplikacja działa na Macu z macOS 14 lub nowszym. Wersja na iPhone’a pojawi się wkrótce w App Store.
+- **Wymagany Mac.** Aplikacja działa na Macu z macOS 14 lub nowszym.
 - **Dane iPhone’a zależą od synchronizacji Apple.** Bez opcji Na wszystkich urządzeniach na obu urządzeniach i tego samego konta Apple uwzględniany jest tylko Mac. Opóźnienia synchronizacji Apple oznaczają też opóźnione dane iPhone’a w aplikacji.
 - **Pokazuje to, co rejestruje Apple.** Jeśli Czas przed ekranem źle coś policzy, aplikacja pokaże tę samą liczbę. Zobacz [dlaczego Czas przed ekranem bywa błędny](/screen-time-wrong/).
 - **Nie blokuje aplikacji.** Nie oferuje funkcji Limity czasu ani Harmonogram Czasu przed ekranem (w iOS 26 i starszych: Czas bez urządzenia i Limity aplikacji) ani kontroli rodzicielskiej. Do tego nadal służy funkcja Apple — ta aplikacja działa obok niej. Porównanie znajdziesz na stronie [Screen Time History a Czas przed ekranem Apple](/screen-time-history-vs-apple-screen-time/).
@@ -49,7 +49,7 @@ Nie ma konta ani analityki. Kopia zapisanej historii trafia na Twoje własne iCl
 
 ### Czy działa bez Maca?
 
-Nie. Działa na Macu i tam odczytuje dane Czasu przed ekranem. Dane iPhone’a trafiają do niej przez opcję Na wszystkich urządzeniach. Aplikacja na iPhone’a pojawi się wkrótce.
+Nie. Działa na Macu i tam odczytuje dane Czasu przed ekranem. Dane iPhone’a trafiają do niej przez opcję Na wszystkich urządzeniach.
 
 ### Czy zmienia ustawienia Czasu przed ekranem?
 

@@ -39,7 +39,7 @@ There's no account and no analytics. Your saved history is backed up to your own
 ## Limits, honestly
 
 - **History starts on install day.** Days Apple deleted before you installed it can't be recovered, by this app or anyone else. The sooner it's installed, the more you keep.
-- **Mac required.** It runs on a Mac with macOS 14 or later. An iPhone app is coming soon on the App Store.
+- **Mac required.** It runs on a Mac with macOS 14 or later.
 - **iPhone data depends on Apple's sync.** Without Share Across Devices on both devices and the same Apple Account, only the Mac's usage is included. Sync delays in Apple's system also delay iPhone data in the app.
 - **It shows what Apple records.** If Screen Time miscounts something, the app shows the same number. See [why Screen Time can be wrong](/screen-time-not-adding-up/).
 - **It doesn't block apps.** There are no Time Allowances or Screen Time Schedule (Downtime and App Limits on iOS 26 and earlier) and no parental controls. Keep using Apple's Screen Time for those; this app sits alongside it. For a side-by-side comparison, see [Screen Time History vs Apple Screen Time](/screen-time-history-vs-apple-screen-time/).

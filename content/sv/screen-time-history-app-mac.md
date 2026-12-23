@@ -40,7 +40,7 @@ Det finns inget konto och ingen användningsanalys. Din sparade historik säkerh
 ## Begränsningarna, utan omsvep
 
 - **Historiken börjar på installationsdagen.** Dagar som Apple raderade före installationen kan inte återskapas, av den här appen eller någon annan. Ju tidigare du installerar, desto mer behåller du.
-- **Mac krävs.** Appen körs på Mac med macOS 14 eller senare. En iPhone-app kommer snart till App Store.
+- **Mac krävs.** Appen körs på Mac med macOS 14 eller senare.
 - **iPhone-data beror på Apples synkning.** Utan Dela mellan enheter på båda enheterna och samma Apple-konto ingår bara användningen på Mac. Fördröjningar i Apples synkning fördröjer också iPhone-data i appen.
 - **Den visar det Apple registrerar.** Om Skärmtid räknar fel visar appen samma siffra. Se [varför Skärmtid kan visa fel](/screen-time-wrong/).
 - **Den blockerar inte appar.** Det finns inga Tidsbegränsningar eller Skärmtidsschema (Skärmfri tid och Appbegränsningar i iOS 26 och tidigare) och ingen föräldrakontroll. Fortsätt använda Apples Skärmtid för det. Appen fungerar vid sidan av den. Se [Screen Time History jämfört med Apples Skärmtid](/screen-time-history-vs-apple-screen-time/) för en jämförelse sida vid sida.
@@ -49,7 +49,7 @@ Det finns inget konto och ingen användningsanalys. Din sparade historik säkerh
 
 ### Fungerar appen utan Mac?
 
-Nej. Den körs på Mac och läser skärmtidsdata där. Din iPhones uppgifter når appen via Dela mellan enheter. En iPhone-app kommer snart.
+Nej. Den körs på Mac och läser skärmtidsdata där. Din iPhones uppgifter når appen via Dela mellan enheter.
 
 ### Ändrar appen mina inställningar för Skärmtid?
 

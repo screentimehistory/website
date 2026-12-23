@@ -56,4 +56,4 @@ Hindi ito maaasahan. Ang **Share Across Devices** ay nagsi-sync ng mga device na
 
 ## Paano nakakatulong ang Screen Time History
 
-Mac app ang [Screen Time History](/), kaya ang ikalawang paraan ang gamit nito: kapag naka-on ang **Share Across Devices**, binabasa nito ang **Screen Time** data ng iPhone na nagsi-sync sa Mac, itinatago ang bawat araw mula sa pag-install, at naie-export ang daily time kada app para sa buong history. Malapit nang dumating ang iPhone app sa App Store. Hindi nito maie-export ang mga araw na binura na ng Apple bago ito na-install.
+Mac app ang [Screen Time History](/), kaya ang ikalawang paraan ang gamit nito: kapag naka-on ang **Share Across Devices**, binabasa nito ang **Screen Time** data ng iPhone na nagsi-sync sa Mac, itinatago ang bawat araw mula sa pag-install, at naie-export ang daily time kada app para sa buong history. Hindi nito maie-export ang mga araw na binura na ng Apple bago ito na-install.

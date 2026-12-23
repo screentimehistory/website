@@ -23,7 +23,7 @@ faq: true
 | **Time Allowances**, **Screen Time Schedule** (**App Limits**, **Downtime** sa iOS 26 at mas luma), communication limit | Oo | Wala |
 | **Content & Privacy Restrictions**, **Family Sharing** control | Oo | Wala |
 | Export | Wala | Daily time kada app para sa buong history |
-| Saan tumatakbo | iPhone, iPad, Mac at iba pa | Mac (macOS 14 o mas bago); malapit nang dumating ang iPhone app |
+| Saan tumatakbo | iPhone, iPad, Mac at iba pa | Mac (macOS 14 o mas bago) |
 | Pagbawi ng naburang araw | Hindi posible | Hindi posible (sa pag-install nagsisimula ang history) |
 
 ## Ano ang nagagawa ng Screen Time ng Apple na wala sa Screen Time History

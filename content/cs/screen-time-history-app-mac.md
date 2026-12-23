@@ -40,7 +40,7 @@ macOS ukládá Čas u obrazovky do chráněných systémových databází. Úpln
 ## Otevřeně o omezeních
 
 - **Historie začíná dnem instalace.** Dny, které Apple smazal dřív, neobnoví tato ani jiná aplikace. Čím dřív ji nainstalujete, tím víc uchováte.
-- **Je nutný Mac.** Aplikace běží na Macu s macOS 14 nebo novějším. Verze pro iPhone brzy dorazí do App Storu.
+- **Je nutný Mac.** Aplikace běží na Macu s macOS 14 nebo novějším.
 - **Data iPhonu závisí na synchronizaci Applu.** Bez volby Sdílet mezi zařízeními na obou zařízeních a stejného účtu Apple zahrnuje jen Mac. Zpoždění synchronizace Applu zpozdí data iPhonu i v aplikaci.
 - **Ukazuje to, co zaznamená Apple.** Pokud Čas u obrazovky něco spočítá chybně, aplikace ukáže stejné číslo. Viz [proč může být Čas u obrazovky nepřesný](/screen-time-wrong/).
 - **Neblokuje aplikace.** Nenabízí Vymezený čas ani Rozvrh Času u obrazovky (v iOS 26 a starších Klidový čas a Limity pro aplikace) ani rodičovskou kontrolu. K tomu dál používejte Čas u obrazovky od Applu; tato aplikace ho doplňuje. Přímé srovnání najdete v článku [Screen Time History versus Čas u obrazovky od Applu](/screen-time-history-vs-apple-screen-time/).

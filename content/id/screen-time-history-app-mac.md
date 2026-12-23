@@ -40,7 +40,7 @@ Tidak ada akun maupun analitik. Riwayat tersimpan dicadangkan ke iCloud Anda sen
 ## Batasan yang perlu diketahui
 
 - **Riwayat dimulai pada hari pemasangan.** Hari yang dihapus Apple sebelum app dipasang tidak bisa dipulihkan oleh app ini maupun pihak lain. Semakin cepat dipasang, semakin banyak yang tersimpan.
-- **Harus ada Mac.** App berjalan di Mac dengan macOS 14 atau lebih baru. App iPhone segera hadir di App Store.
+- **Harus ada Mac.** App berjalan di Mac dengan macOS 14 atau lebih baru.
 - **Data iPhone bergantung pada sinkronisasi Apple.** Tanpa Bagikan di Semua Perangkat pada kedua perangkat dan Akun Apple yang sama, hanya penggunaan Mac yang tercakup. Keterlambatan sinkronisasi Apple juga menunda data iPhone di app.
 - **Menampilkan yang dicatat Apple.** Jika Durasi Layar salah menghitung, app menampilkan angka yang sama. Lihat [mengapa Durasi Layar bisa salah](/screen-time-wrong/).
 - **Tidak memblokir app.** Tidak ada Alokasi Waktu atau Jadwal Durasi Layar (Waktu Henti dan Batas App di iOS 26 dan versi sebelumnya), maupun pengawasan orang tua. Tetap gunakan Durasi Layar Apple untuk itu; app ini melengkapinya. Untuk perbandingan berdampingan, lihat [Screen Time History vs Durasi Layar Apple](/screen-time-history-vs-apple-screen-time/).
@@ -49,7 +49,7 @@ Tidak ada akun maupun analitik. Riwayat tersimpan dicadangkan ke iCloud Anda sen
 
 ### Apakah bisa digunakan tanpa Mac?
 
-Tidak. App berjalan di Mac dan membaca data Durasi Layar di sana. Data iPhone sampai melalui Bagikan di Semua Perangkat. App iPhone segera hadir.
+Tidak. App berjalan di Mac dan membaca data Durasi Layar di sana. Data iPhone sampai melalui Bagikan di Semua Perangkat.
 
 ### Apakah app mengubah pengaturan Durasi Layar saya?
 

@@ -40,7 +40,7 @@ Không có tài khoản và không thu thập dữ liệu phân tích. Lịch s�
 ## Những giới hạn cần nói rõ
 
 - **Lịch sử bắt đầu từ ngày cài đặt.** Những ngày Apple đã xóa trước khi bạn cài không thể được ứng dụng này hay bất kỳ ai khôi phục. Cài càng sớm, bạn giữ được càng nhiều.
-- **Cần có Mac.** Ứng dụng chạy trên Mac với macOS 14 trở lên. Phiên bản iPhone sắp có trên App Store.
+- **Cần có Mac.** Ứng dụng chạy trên Mac với macOS 14 trở lên.
 - **Dữ liệu iPhone phụ thuộc vào đồng bộ của Apple.** Nếu không bật Chia sẻ trên các thiết bị ở cả hai máy và dùng cùng Tài khoản Apple, ứng dụng chỉ có dữ liệu sử dụng Mac. Đồng bộ trong hệ thống Apple chậm thì dữ liệu iPhone trong ứng dụng cũng chậm theo.
 - **Hiển thị những gì Apple ghi lại.** Nếu Thời gian sử dụng tính sai, ứng dụng cũng hiển thị số đó. Xem [vì sao Thời gian sử dụng có thể sai](/screen-time-wrong/).
 - **Không chặn ứng dụng.** Không có Thời gian cho phép hay Lịch trình Thời gian sử dụng (Giờ nghỉ và Giới hạn ứng dụng trên iOS 26 trở về trước), cũng không có kiểm soát của phụ huynh. Hãy tiếp tục dùng Thời gian sử dụng của Apple cho các chức năng đó; ứng dụng này hoạt động song song. Xem bảng đối chiếu tại [Screen Time History và Thời gian sử dụng của Apple](/screen-time-history-vs-apple-screen-time/).
@@ -49,7 +49,7 @@ Không có tài khoản và không thu thập dữ liệu phân tích. Lịch s�
 
 ### Không có Mac thì dùng được không?
 
-Không. Ứng dụng chạy trên Mac và đọc dữ liệu Thời gian sử dụng tại đó. Dữ liệu iPhone đến ứng dụng qua Chia sẻ trên các thiết bị. Phiên bản iPhone sắp ra mắt.
+Không. Ứng dụng chạy trên Mac và đọc dữ liệu Thời gian sử dụng tại đó. Dữ liệu iPhone đến ứng dụng qua Chia sẻ trên các thiết bị.
 
 ### Ứng dụng có thay đổi cài đặt Thời gian sử dụng không?
 

@@ -22,7 +22,7 @@ related: screen-time-history-app-mac, keep-screen-time-history-forever, see-scre
 | 許容時間、スクリーンタイムのスケジュール（iOS 26以前はアプリ使用時間の制限、休止時間）、通信/通話の制限 | あり | なし |
 | コンテンツとプライバシーの制限、ファミリー共有の管理 | あり | なし |
 | 書き出し | なし | 全期間の日ごと・アプリごとの時間 |
-| 動作環境 | iPhone、iPad、Macなど | Mac（macOS 14以降）、iPhoneアプリは近日公開予定 |
+| 動作環境 | iPhone、iPad、Macなど | Mac（macOS 14以降） |
 | 削除された日の復元 | できない | できない（履歴はインストール日から） |
 
 ## Appleのスクリーンタイムにできて、Screen Time Historyにできないこと

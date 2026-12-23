@@ -61,7 +61,7 @@ Apple'a göre rapor aygıtınızda şifrelenmiş olarak saklanır ([Uygulama Giz
 
 ## Screen Time History nerede işe yarar?
 
-iOS'teki bu kayıtların hiçbiri uygulama kullanımını uzun süre saklamaz: Ekran Süresi yaklaşık dört hafta, Pil ve Uygulama Gizlilik Raporu yaklaşık bir hafta tutar. [Screen Time History](/), yüklediğiniz günden itibaren Ekran Süresi'nin her gününü saklayan bir Mac uygulamasıdır; Tüm Aygıtlarla Paylaş açıkken iPhone'unuz da dahildir. Gün, ay ve yıl bazında uygulama sürelerini, en çok kullanılan uygulamaları, uyandırmaları ve her uyandırmadan sonraki ilk uygulamayı gösterir; uygulama başına günlük dışa aktarma da sunar. iPhone uygulaması yakında geliyor.
+iOS'teki bu kayıtların hiçbiri uygulama kullanımını uzun süre saklamaz: Ekran Süresi yaklaşık dört hafta, Pil ve Uygulama Gizlilik Raporu yaklaşık bir hafta tutar. [Screen Time History](/), yüklediğiniz günden itibaren Ekran Süresi'nin her gününü saklayan bir Mac uygulamasıdır; Tüm Aygıtlarla Paylaş açıkken iPhone'unuz da dahildir. Gün, ay ve yıl bazında uygulama sürelerini, en çok kullanılan uygulamaları, uyandırmaları ve her uyandırmadan sonraki ilk uygulamayı gösterir; uygulama başına günlük dışa aktarma da sunar.
 
 ## Sık sorulan sorular
 

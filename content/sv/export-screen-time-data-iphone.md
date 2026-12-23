@@ -56,4 +56,4 @@ Inte på ett tillförlitligt sätt. Dela mellan enheter synkar enheter som är i
 
 ## När Screen Time History är till hjälp
 
-[Screen Time History](/) är en Mac-app och följer därför alternativ 2. Med Dela mellan enheter aktiverat läser den de skärmtidsdata från iPhone som synkas till Mac, sparar varje dag från installationen och kan exportera daglig tid per app för hela historiken. En iPhone-app kommer snart till App Store. Appen kan inte exportera dagar som Apple raderade innan den installerades.
+[Screen Time History](/) är en Mac-app och följer därför alternativ 2. Med Dela mellan enheter aktiverat läser den de skärmtidsdata från iPhone som synkas till Mac, sparar varje dag från installationen och kan exportera daglig tid per app för hela historiken. Appen kan inte exportera dagar som Apple raderade innan den installerades.

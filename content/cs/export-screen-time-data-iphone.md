@@ -56,4 +56,4 @@ Ne spolehlivě. Sdílet mezi zařízeními synchronizuje zařízení se stejným
 
 ## S čím pomůže Screen Time History
 
-[Screen Time History](/) je aplikace pro Mac, takže využívá druhou cestu: při zapnuté volbě Sdílet mezi zařízeními načítá data iPhonu synchronizovaná do Macu, uchovává každý den od instalace a umí exportovat denní časy jednotlivých aplikací za celou historii. Aplikace pro iPhone brzy dorazí do App Storu. Dny, které Apple smazal před instalací, exportovat nedokáže.
+[Screen Time History](/) je aplikace pro Mac, takže využívá druhou cestu: při zapnuté volbě Sdílet mezi zařízeními načítá data iPhonu synchronizovaná do Macu, uchovává každý den od instalace a umí exportovat denní časy jednotlivých aplikací za celou historii. Dny, které Apple smazal před instalací, exportovat nedokáže.

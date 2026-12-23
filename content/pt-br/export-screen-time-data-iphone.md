@@ -56,4 +56,4 @@ Não de forma confiável. O Sincronizar Entre Dispositivos sincroniza aparelhos 
 
 ## Onde o Screen Time History ajuda
 
-O [Screen Time History](/) é um app para Mac, então segue o caminho 2: com Sincronizar Entre Dispositivos ativado, ele lê os dados do Tempo de Uso do iPhone que chegam ao Mac, guarda todos os dias a partir da instalação e pode exportar o tempo diário por app de todo o histórico. Um app para iPhone chega em breve à App Store. Ele não consegue exportar dias que a Apple apagou antes da instalação.
+O [Screen Time History](/) é um app para Mac, então segue o caminho 2: com Sincronizar Entre Dispositivos ativado, ele lê os dados do Tempo de Uso do iPhone que chegam ao Mac, guarda todos os dias a partir da instalação e pode exportar o tempo diário por app de todo o histórico. Ele não consegue exportar dias que a Apple apagou antes da instalação.

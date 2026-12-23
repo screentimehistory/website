@@ -23,7 +23,7 @@ faq: true
 | Thời gian cho phép, Lịch trình Thời gian sử dụng (Giới hạn ứng dụng, Giờ nghỉ trên iOS 26 trở về trước), giới hạn liên lạc | Có | Không |
 | Giới hạn nội dung và quyền riêng tư, công cụ kiểm soát Chia sẻ trong gia đình | Có | Không |
 | Xuất dữ liệu | Không | Thời gian từng ứng dụng, từng ngày cho toàn bộ lịch sử |
-| Nền tảng | iPhone, iPad, Mac và các thiết bị khác | Mac (macOS 14 trở lên); sắp có ứng dụng iPhone |
+| Nền tảng | iPhone, iPad, Mac và các thiết bị khác | Mac (macOS 14 trở lên) |
 | Khôi phục ngày đã xóa | Không thể | Không thể (lịch sử bắt đầu khi cài đặt) |
 
 ## Những việc Thời gian sử dụng của Apple làm được mà Screen Time History không có

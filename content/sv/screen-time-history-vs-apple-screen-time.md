@@ -23,7 +23,7 @@ faq: true
 | Tidsbegränsningar, Skärmtidsschema (Appbegränsningar, Skärmfri tid i iOS 26 och tidigare), kommunikationsgränser | Ja | Nej |
 | Begränsa innehåll/integritet, kontroller för Familjedelning | Ja | Nej |
 | Export | Ingen | Daglig tid per app för hela historiken |
-| Plattformar | iPhone, iPad, Mac med flera | Mac (macOS 14 eller senare), iPhone-app kommer snart |
+| Plattformar | iPhone, iPad, Mac med flera | Mac (macOS 14 eller senare) |
 | Återskapa raderade dagar | Inte möjligt | Inte möjligt (historiken börjar vid installationen) |
 
 ## Det Apples Skärmtid gör som Screen Time History inte gör

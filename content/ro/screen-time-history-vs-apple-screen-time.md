@@ -23,7 +23,7 @@ faq: true
 | Alocări de timp, Program „Timp de utilizare” (Limitare aplicații și Perioadă de repaus în iOS 26 și versiunile anterioare), limite de comunicare | Da | Nu |
 | Restricții de conținut și intimitate, controale prin Partajare familială | Da | Nu |
 | Export | Nu | Timp zilnic pe aplicații pentru întregul istoric |
-| Unde funcționează | iPhone, iPad, Mac și altele | Mac (macOS 14 sau o versiune ulterioară); aplicație pentru iPhone în curând |
+| Unde funcționează | iPhone, iPad, Mac și altele | Mac (macOS 14 sau o versiune ulterioară) |
 | Recuperarea zilelor șterse | Imposibilă | Imposibilă; istoricul începe la instalare |
 
 ## Ce face Timp de utilizare Apple și nu face Screen Time History

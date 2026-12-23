@@ -56,4 +56,4 @@ iPhone 資料出現在 Mac 後，就有更多選擇：透過 `sqlite3` 讀取系
 
 ## Screen Time History 能幫上什麼忙？
 
-[Screen Time History](/) 是 Mac App，因此採用方法二：開啟「在所有裝置上共享」後，讀取同步到 Mac 的 iPhone 螢幕使用時間，從安裝當天起保存每天的資料，並可匯出整段紀錄中每天各 App 的使用時間。iPhone App 即將在 App Store 推出。它無法匯出安裝前 Apple 已刪除的日期。
+[Screen Time History](/) 是 Mac App，因此採用方法二：開啟「在所有裝置上共享」後，讀取同步到 Mac 的 iPhone 螢幕使用時間，從安裝當天起保存每天的資料，並可匯出整段紀錄中每天各 App 的使用時間。它無法匯出安裝前 Apple 已刪除的日期。

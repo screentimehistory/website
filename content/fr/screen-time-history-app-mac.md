@@ -40,7 +40,7 @@ Pas de compte, pas d’analytics. Ton historique enregistré est sauvegardé dan
 ## Les limites, en toute transparence
 
 - **L’historique commence le jour de l’installation.** Les jours qu’Apple a supprimés avant l’installation ne peuvent être récupérés, ni par cette app ni par une autre. Plus tôt tu l’installes, plus tu en gardes.
-- **Un Mac est indispensable.** Elle fonctionne sur un Mac sous macOS 14 ou version ultérieure. Une app iPhone arrive bientôt sur l’App Store.
+- **Un Mac est indispensable.** Elle fonctionne sur un Mac sous macOS 14 ou version ultérieure.
 - **Les données de l’iPhone dépendent de la synchronisation d’Apple.** Sans « Partager entre les appareils » activé sur les deux appareils et le même compte Apple, seule l’utilisation du Mac est prise en compte. Les retards de synchronisation côté Apple retardent aussi les données iPhone dans l’app.
 - **Elle affiche ce qu’Apple enregistre.** Si « Temps d’écran » compte mal quelque chose, l’app affiche le même chiffre. Voir [pourquoi Temps d’écran peut se tromper](/screen-time-wrong/).
 - **Elle ne bloque pas les apps.** Pas de temps accordés ni de programme de temps d’écran (temps d’arrêt et limites d’app sous iOS 26 et versions antérieures), et pas de contrôle parental. Continue d’utiliser « Temps d’écran » d’Apple pour cela ; cette app fonctionne à côté. Pour une comparaison détaillée, voir [Screen Time History ou Temps d’écran d’Apple](/screen-time-history-vs-apple-screen-time/).
@@ -49,7 +49,7 @@ Pas de compte, pas d’analytics. Ton historique enregistré est sauvegardé dan
 
 ### Est-ce qu’elle fonctionne sans Mac ?
 
-Non. Elle tourne sur le Mac et y lit les données « Temps d’écran ». Les données de ton iPhone lui parviennent via « Partager entre les appareils ». Une app iPhone arrive bientôt.
+Non. Elle tourne sur le Mac et y lit les données « Temps d’écran ». Les données de ton iPhone lui parviennent via « Partager entre les appareils ».
 
 ### Est-ce qu’elle modifie mes réglages Temps d’écran ?
 

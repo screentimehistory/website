@@ -23,7 +23,7 @@ faq: true
 | Temps accordés, programme de temps d’écran (limites d’app, temps d’arrêt sous iOS 26 et versions antérieures), limites de communication | Oui | Non |
 | Restrictions relatives au contenu et à la confidentialité, contrôles du partage familial | Oui | Non |
 | Exportation | Aucune | Temps quotidien par app pour tout l’historique |
-| Appareils | iPhone, iPad, Mac et autres | Mac (macOS 14 ou ultérieur) ; app iPhone bientôt disponible |
+| Appareils | iPhone, iPad, Mac et autres | Mac (macOS 14 ou ultérieur) |
 | Récupération des jours supprimés | Impossible | Impossible (l’historique commence à l’installation) |
 
 ## Ce que fait Temps d’écran d’Apple et que Screen Time History ne fait pas

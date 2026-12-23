@@ -23,7 +23,7 @@ faq: true
 | Süre İzinleri, Ekran Süresi Zamanlaması (iOS 26 ve öncesinde Uygulama Sınırları, Atıl Süre), iletişim sınırları | Evet | Hayır |
 | İçerik ve Gizlilik Sınırlamaları, Aile Paylaşımı denetimleri | Evet | Hayır |
 | Dışa aktarma | Yok | Tüm geçmiş için günlük, uygulama başına süre |
-| Nerede çalışır | iPhone, iPad, Mac ve diğerleri | Mac (macOS 14 veya daha yenisi); iPhone uygulaması yakında |
+| Nerede çalışır | iPhone, iPad, Mac ve diğerleri | Mac (macOS 14 veya daha yenisi) |
 | Silinmiş günleri kurtarma | Mümkün değil | Mümkün değil (geçmiş yüklemeyle başlar) |
 
 ## Apple'ın Ekran Süresi'nin yapıp Screen Time History'nin yapmadıkları

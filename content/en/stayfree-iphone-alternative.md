@@ -63,4 +63,4 @@ Apps using Apple's Screen Time framework run within limits Apple sets. If you no
 
 ## Where Screen Time History helps
 
-[Screen Time History](/) is a Mac app; an iPhone app is coming soon. On the Mac, it keeps every day of your iPhone's Screen Time (via Share Across Devices) and your Mac's, from the day you install it, with month and year totals, top apps, pickups and the first app after each pickup. It doesn't block apps.
+[Screen Time History](/) is a FREE Mac app. On the Mac, it keeps every day of your iPhone's Screen Time (via Share Across Devices) and your Mac's, from the day you install it, with month and year totals, top apps, pickups and the first app after each pickup. It doesn't block apps.

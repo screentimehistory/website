@@ -40,7 +40,7 @@ Es gibt kein Konto und keine Nutzungsanalyse. Dein gespeicherter Verlauf wird in
 ## Die Grenzen, ganz offen
 
 - **Der Verlauf beginnt am Installationstag.** Tage, die Apple vor der Installation gelöscht hat, lassen sich nicht wiederherstellen – weder von dieser App noch von anderen. Je früher du sie installierst, desto mehr bleibt erhalten.
-- **Ein Mac ist nötig.** Die App läuft auf einem Mac mit macOS 14 oder neuer. Eine iPhone-App kommt bald in den App Store.
+- **Ein Mac ist nötig.** Die App läuft auf einem Mac mit macOS 14 oder neuer.
 - **iPhone-Daten hängen von Apples Synchronisierung ab.** Ohne „Geräteübergreifend teilen“ auf beiden Geräten und denselben Apple Account wird nur die Mac-Nutzung erfasst. Verzögerungen in Apples Synchronisierung verzögern auch die iPhone-Daten in der App.
 - **Sie zeigt, was Apple aufzeichnet.** Zählt die Bildschirmzeit etwas falsch, zeigt die App denselben Wert. Siehe [Warum die Bildschirmzeit falsch sein kann](/screen-time-wrong/).
 - **Sie blockiert keine Apps.** Es gibt weder Nutzungszeiten noch einen Zeitplan für Bildschirmzeit (bis iOS 26: Auszeit und App-Limits) und keine Kindersicherung. Verwende dafür weiterhin Apples Bildschirmzeit; diese App ergänzt sie. Einen direkten Vergleich findest du unter [Screen Time History im Vergleich zu Apples Bildschirmzeit](/screen-time-history-vs-apple-screen-time/).
@@ -49,7 +49,7 @@ Es gibt kein Konto und keine Nutzungsanalyse. Dein gespeicherter Verlauf wird in
 
 ### Funktioniert die App ohne Mac?
 
-Nein. Sie läuft auf dem Mac und liest dort die Bildschirmzeit-Daten aus. Die Daten deines iPhone kommen über „Geräteübergreifend teilen“ an. Eine iPhone-App kommt bald.
+Nein. Sie läuft auf dem Mac und liest dort die Bildschirmzeit-Daten aus. Die Daten deines iPhone kommen über „Geräteübergreifend teilen“ an.
 
 ### Ändert sie meine Bildschirmzeit-Einstellungen?
 

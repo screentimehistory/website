@@ -22,7 +22,7 @@ related: screen-time-history-app-mac, keep-screen-time-history-forever, see-scre
 | Time Allowances, Screen Time Schedule (App Limits, Downtime on iOS 26 and earlier), communication limits | Yes | No |
 | Content & Privacy Restrictions, Family Sharing controls | Yes | No |
 | Export | None | Daily per-app time for the whole history |
-| Where it runs | iPhone, iPad, Mac and more | Mac (macOS 14 or later); iPhone app coming soon |
+| Where it runs | iPhone, iPad, Mac and more | Mac (macOS 14 or later) |
 | Recovering deleted days | Not possible | Not possible (history starts at install) |
 
 ## What Apple's Screen Time does that Screen Time History doesn't

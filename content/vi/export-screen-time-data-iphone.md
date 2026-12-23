@@ -56,4 +56,4 @@ Không thể trông cậy vào cách này. Chia sẻ trên các thiết bị đ�
 
 ## Screen Time History giúp được gì?
 
-[Screen Time History](/) là ứng dụng Mac nên dùng cách 2: khi bật Chia sẻ trên các thiết bị, ứng dụng đọc dữ liệu Thời gian sử dụng của iPhone đã đồng bộ sang Mac, lưu từng ngày kể từ khi cài đặt và có thể xuất thời gian theo từng ứng dụng, từng ngày cho toàn bộ lịch sử. Phiên bản iPhone sắp có trên App Store. Ứng dụng không thể xuất những ngày Apple đã xóa trước khi được cài đặt.
+[Screen Time History](/) là ứng dụng Mac nên dùng cách 2: khi bật Chia sẻ trên các thiết bị, ứng dụng đọc dữ liệu Thời gian sử dụng của iPhone đã đồng bộ sang Mac, lưu từng ngày kể từ khi cài đặt và có thể xuất thời gian theo từng ứng dụng, từng ngày cho toàn bộ lịch sử. Ứng dụng không thể xuất những ngày Apple đã xóa trước khi được cài đặt.

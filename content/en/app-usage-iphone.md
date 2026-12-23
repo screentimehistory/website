@@ -61,7 +61,7 @@ Apple says the report is stored encrypted on your device ([About App Privacy Rep
 
 ## Where Screen Time History helps
 
-None of iOS's records keep app usage for long: about four weeks in Screen Time, about a week in Battery and App Privacy Report. [Screen Time History](/) is a Mac app that keeps every day of Screen Time from the day you install it, including your iPhone when Share Across Devices is on. You get per-app time by day, month and year, top apps, pickups and the first app after each pickup, and a daily per-app export. The iPhone app is coming soon.
+None of iOS's records keep app usage for long: about four weeks in Screen Time, about a week in Battery and App Privacy Report. [Screen Time History](/) is a Mac app that keeps every day of Screen Time from the day you install it, including your iPhone when Share Across Devices is on. You get per-app time by day, month and year, top apps, pickups and the first app after each pickup, and a daily per-app export.
 
 ## Common questions
 

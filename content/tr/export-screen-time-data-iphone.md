@@ -56,4 +56,4 @@ Güvenilir şekilde değil. Tüm Aygıtlarla Paylaş, aynı Apple Hesabı ile gi
 
 ## Screen Time History nerede işe yarar?
 
-[Screen Time History](/) bir Mac uygulaması olduğu için 2. yolu izler: Tüm Aygıtlarla Paylaş açıkken Mac'e eşzamanlanan iPhone Ekran Süresi verilerini okur, yüklendiği günden itibaren her günü saklar ve tüm geçmiş için günlük, uygulama başına süreyi dışa aktarabilir. iPhone uygulaması yakında App Store'da. Yüklenmeden önce Apple'ın sildiği günleri dışa aktaramaz.
+[Screen Time History](/) bir Mac uygulaması olduğu için 2. yolu izler: Tüm Aygıtlarla Paylaş açıkken Mac'e eşzamanlanan iPhone Ekran Süresi verilerini okur, yüklendiği günden itibaren her günü saklar ve tüm geçmiş için günlük, uygulama başına süreyi dışa aktarabilir. Yüklenmeden önce Apple'ın sildiği günleri dışa aktaramaz.
