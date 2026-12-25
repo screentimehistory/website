@@ -2,7 +2,8 @@
 title: Why doesn't my Screen Time add up? App times vs. the total
 description: Screen Time's app times rarely add up to the total. Websites are listed next to Safari, two apps can be on screen at once, and some time belongs to no app at all.
 question: Why does my Screen Time not add up?
-updated: 2026-12-19
+updated: 2026-12-25
+#2026-12-19
 related: screen-time-by-app, screen-time-not-showing-apps, average-screen-time, screen-time-not-updating
 faq: true
 ---
@@ -50,7 +51,7 @@ For another device's usage, the total and the app list can update at different m
 In **Day** view, tap the app or website responsible in **Most Used**, then check the hourly chart for use while you were asleep or away.
 
 - **An app stayed on screen.** Video, navigation or a recipe left open can count even when you aren't looking. Check **Settings > Display & Brightness > Auto-Lock** if it is set to **Never**. An app left in front on an awake Mac can also add time.
-- **Background audio is an exception to check.** Music or podcasts with the screen locked generally aren't counted, according to community reports. Some people still see background audio, CarPlay or location-using apps counted. Apple doesn't document the exact boundaries.
+- **Background audio is the first thing to check.** If one app (often Phone or a music app) shows close to 24 hours on iPhone, the most common cause we see is audio that keeps playing in the background, such as Spotify left running. Stop the audio, close the app, and check the next day's numbers. CarPlay and location-using apps are counted for some people too; Apple doesn't document the exact boundaries.
 - **Usage landed on the wrong day.** Travel or a manually changed clock can shift usage into a neighboring day. Turn on **Settings > General > Date & Time > Set Automatically**.
 
 ## Check accuracy, then the reason for a high total
