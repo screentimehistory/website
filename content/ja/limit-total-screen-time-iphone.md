@@ -3,7 +3,7 @@ title: iPhone全体の使用時間を制限する方法｜すべてのアプリ�
 description: iPhone全体の1日の上限は、iOS 27では「設定 > スクリーンタイム > 許容時間」で設定します。iOS 26以前は「アプリ使用時間の制限」で「すべてのAppおよびカテゴリ」を選びます。無理のない目標時間の決め方、常に許可するアプリの確認、パスコードで制限を有効に保つ方法を解説します。
 question: iPhoneの合計使用時間を制限するには？
 updated: 2026-12-03
-related: app-limits-iphone, always-allowed-apps-screen-time, average-screen-time, screen-time-downtime, screen-time-limits-vs-tracking
+related: app-limits-iphone, always-allowed-apps-screen-time, average-screen-time, screen-time-downtime
 schema: howto
 ---
 **iOS 27では「設定 > スクリーンタイム > 許容時間」を開き、上部のスライダで1日全体の合計時間を設定します。iOS 26以前では「設定 > スクリーンタイム > アプリ使用時間の制限 > 制限を追加」で「すべてのAppおよびカテゴリ」を選び、時間を設定します。** どちらも「常に許可」のアプリを除いて、1日共通の上限になります。スクリーンタイムパスコードがなければ無視できるリマインダーですが、設定すれば実際に使用を止められます。

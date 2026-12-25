@@ -3,7 +3,7 @@ title: "iPhone uygulama kullanımına nasıl bakılır? iOS'te 4 farklı kayıt"
 description: iPhone'da süre için Ekran Süresi'ne, enerji için Pil'e, son kullanım için iPhone Saklama Alanı'na, veri erişimi için Uygulama Gizlilik Raporu'na bakın.
 question: iPhone'da uygulama kullanımını nasıl kontrol edebilirim?
 updated: 2026-12-02
-related: screen-time-by-app, battery-usage-vs-screen-time, screen-time-categories
+related: 
 schema: howto
 ---
 **Her uygulamayı ne kadar kullandığınızı görmek için Ayarlar > Ekran Süresi > Günlük Ortalama'yı açın (iOS 26 ve öncesinde: Tüm Etkinlikleri Gör) ve En Çok Kullanılan bölümüne kaydırın.** iPhone'daki temel uygulama kullanım raporu budur. iOS ayrıca farklı soruları yanıtlayan üç kayıt daha tutar: **Pil** (arka plan dahil hangi uygulamaların enerji harcadığı), **iPhone Saklama Alanı** (her uygulamayı en son ne zaman açtığınız) ve **Uygulama Gizlilik Raporu** (hangi uygulamaların konumunuza, kameranıza, kişilerinize veya ağa eriştiği). İşte her birinin gösterdikleri ve ne zaman işe yaradıkları.

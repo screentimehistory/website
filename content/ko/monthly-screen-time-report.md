@@ -3,7 +3,7 @@ title: 아이폰 스크린타임 월별 리포트 보는 법
 description: Apple 스크린 타임에는 일·주 보기만 있고 월별 리포트는 없습니다. 기록이 사라지기 전에 해당 월의 일별 합계나 4~5주의 합계를 직접 더해야 합니다. 약 4주만 보관하므로 월말에는 월초 기록이 이미 없을 수 있어, 매주 따로 기록해 두는 방법이 현실적입니다.
 question: 아이폰에서 한 달 스크린타임을 어떻게 보나요?
 updated: 2026-12-01
-related: see-screen-time-last-month, weekly-screen-time-report, compare-screen-time-months, yearly-screen-time, keep-screen-time-history-forever
+related: 
 schema: howto
 ---
 **Apple은 월별 리포트를 제공하지 않습니다.** 아이폰, 아이패드, Mac의 스크린 타임에는 **일**과 **주** 보기만 있고 기록도 약 4주만 남습니다. 월간 수치를 얻으려면 주별 또는 일별 합계로 직접 계산해야 하며, 가장 오래된 주가 사라지기 전에 해야 합니다.

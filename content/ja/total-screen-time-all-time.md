@@ -3,7 +3,7 @@ title: これまでのスクリーンタイムの累計を見る方法
 description: Appleのスクリーンタイムに累計はなく、対象は約4週間分だけです。1日の平均から生涯の合計を見積もるか、今日から累計をつけ始めましょう。
 question: これまでのスクリーンタイムの総合計を見るには？
 updated: 2026-12-01
-related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
+related: average-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
 faq: true
 ---
 **スクリーンタイムに累計はありません。** Appleが表示するいちばん大きな数字は1週間の合計で、レポートは約4週間前までしか遡れません。これまでの使用時間の合計は、見られる場所のどこにも保存されていません。1日の平均から見積もるか、今日から累計をつけ始めて、時間をかけて本当の数字にしていくしかありません。

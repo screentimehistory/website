@@ -3,7 +3,7 @@ title: 可以查看幾個月前的螢幕使用時間嗎？
 description: 不行，Apple 的螢幕使用時間只保留約四週，兩、三或六個月前的日期已被刪除，沒有設定、iCloud 選項或隱藏選單能還原。你仍可確認裝置目前最早能查到哪一週，並尋找自己以前的截圖、訊息或試算表紀錄。若想未來能回顧幾個月前的數字，需要從現在開始，在資料消失前定期保存。
 question: 如何查看幾個月以前的螢幕使用時間？
 updated: 2026-12-01
-related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
+related: 
 faq: true
 ---
 **看不到，至少 Apple 的螢幕使用時間不行。** iPhone、iPad 和 Mac 大致只保留最近四週的使用資料，更早的日期會自動刪除。沒有設定、iCloud 選項或隱藏選單能帶回幾個月前的資料。你能做的是確認裝置目前還能往回查多久、找找自己曾保存的紀錄，並從今天開始保留歷史。

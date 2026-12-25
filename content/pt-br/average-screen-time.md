@@ -3,7 +3,7 @@ title: Como ver a média do Tempo de Uso no iPhone e no Mac
 description: A média diária do Tempo de Uso aparece no topo da visão Semana, em Ajustes > Tempo de Uso > Média Diária, com a variação em relação à semana passada.
 question: Como ver minha média diária de tempo de tela?
 updated: 2026-12-01
-related: weekly-screen-time-report, compare-screen-time-months, screen-time-trends, monthly-screen-time-report, screen-time-wrong
+related: screen-time-trends
 faq: true
 ---
 **Abra a visão Semana: o número grande no topo é a sua média diária.** No iPhone, vá em **Ajustes > Tempo de Uso > Média Diária** (no iOS 26 e anteriores: **Ver Todas as Atividades em Apps e Sites**) e toque em **Semana**. O Tempo de Uso mostra a média por dia daquela semana e se ela subiu ou caiu em relação à semana anterior. A Apple só calcula médias semanais; não existe média mensal nem anual.
@@ -35,7 +35,7 @@ Algumas coisas fazem a média parecer errada:
 
 - **Vários dispositivos.** Com **Sincronizar Entre Dispositivos** ativado, a visão padrão pode incluir também o tempo do iPad e do Mac. Escolha um único dispositivo em **Dispositivos** para ver só o celular.
 - **Tela ligada à toa.** Vídeo, navegação GPS ou uma tela que não bloqueou continuam contando como tempo de uso.
-- **Dias faltando.** Se o Tempo de Uso ficou desativado ou foi zerado durante parte da semana, a média cobre menos dados do que você imagina. Veja [Tempo de Uso errado](/screen-time-wrong/) para outras causas.
+- **Dias faltando.** Se o Tempo de Uso ficou desativado ou foi zerado durante parte da semana, a média cobre menos dados do que você imagina. Veja Tempo de Uso errado para outras causas.
 
 ## Como chegar a uma média mensal
 

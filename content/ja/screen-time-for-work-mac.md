@@ -3,7 +3,7 @@ title: Macのスクリーンタイムで仕事中の時間の使い方を確認�
 description: Macのスクリーンタイムを見ると、仕事中にどのアプリやサイトを使っているか、活動が多い時間帯、夜や週末への仕事の持ち越しを確認できます。アプリ別・カテゴリ別・時間帯別のレポートを仕事の振り返りに使う方法と、プロジェクト管理や請求用の時間記録には向かない点を解説します。
 question: Macのスクリーンタイムで仕事の時間の使い方を知るには？
 updated: 2026-12-02
-related: how-to-check-screen-time-on-mac, track-mac-app-usage, screen-time-by-hour, screen-time-categories, timing-app-alternative, rescuetime-alternative-mac
+related: screen-time-by-hour, screen-time-categories
 faq: true
 ---
 **Macでシステム設定 > スクリーンタイム > アプリとWebサイトのアクティビティを開き、普段の仕事の1週間を見てみましょう。アプリの一覧で何に時間を使ったか、カテゴリで仕事とそれ以外の内訳、日表示の時間ごとの棒グラフで仕事の開始・ピーク・終了が分かります。** スクリーンタイムは、どのプロジェクトに取り組んだかを判断したり、請求用の時間を集計したりはできません。ただ、多くのMacですでに動いており、オンにする以外の準備もほぼ不要です。「仕事の1日は実際には何に消えている？」を知るには十分役立ちます。

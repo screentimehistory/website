@@ -3,7 +3,7 @@ title: Jak sprawdzić łączny czas przed ekranem od początku?
 description: Czas przed ekranem Apple nie podaje sumy od początku, tylko około czterech tygodni. Oszacuj ją ze średniej dziennej lub zacznij zapisywać wyniki.
 question: Jak sprawdzić całkowity czas przed ekranem ze wszystkich lat?
 updated: 2026-12-01
-related: average-screen-time, yearly-screen-time, keep-screen-time-history-forever, see-screen-time-from-months-ago
+related: 
 faq: true
 ---
 **Czas przed ekranem nie ma sumy za cały okres używania.** Największa suma pokazywana przez Apple dotyczy jednego tygodnia, a raport sięga tylko około czterech tygodni wstecz. Całe użycie z poprzednich lat nigdy nie było przechowywane w dostępnym dla Ciebie miejscu. Możesz je oszacować ze średniej dziennej albo od dzisiaj prowadzić narastającą sumę, która z czasem będzie oparta na rzeczywistych danych.

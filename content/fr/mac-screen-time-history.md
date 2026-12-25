@@ -3,7 +3,7 @@ title: Comment voir l’historique de Temps d’écran sur Mac
 description: Sur Mac, l’historique se consulte dans Réglages Système > Temps d’écran, avec le menu Date. Il remonte à environ quatre semaines, pas davantage.
 question: Comment consulter mon historique de Temps d’écran sur Mac ?
 updated: 2026-12-01
-related: screen-time-on-mac, see-screen-time-from-months-ago, knowledgec-db-screen-time, export-screen-time-data-mac, keep-screen-time-history-forever, screen-time-history-app-mac
+related: export-screen-time-data-mac
 faq: true
 ---
 **Ouvre Réglages Système > Temps d’écran > Activité dans les apps et sur les sites web, puis remonte le temps avec les flèches ou le menu local Date.** Tu peux consulter une journée ou une semaine entière, pour le Mac seul ou pour tous tes appareils. L’historique ne remonte qu’à environ quatre semaines : macOS supprime les journées plus anciennes. Aucun réglage, export ou exemplaire dans iCloud ne les conserve plus longtemps.

@@ -3,7 +3,7 @@ title: "O que mudou no Tempo de Uso no iOS 27: novos nomes e recursos"
 description: No iOS 27, Repouso virou Horários do Tempo de Uso e Limites de Apps virou Limites de Tempo. Veja o novo relatório e as mudanças nos controles parentais.
 question: O que mudou no Tempo de Uso no iOS 27?
 updated: 2026-12-02
-related: app-limits-iphone, screen-time-downtime, communication-limits, screen-time-family-sharing
+related: app-limits-iphone, screen-time-downtime, screen-time-family-sharing
 faq: true
 ---
 **O iOS 27 reformulou o Tempo de Uso, principalmente os controles parentais.** Repouso virou **Horários do Tempo de Uso**, com vários intervalos; Limites de Apps virou **Limites de Tempo**, organizado por categorias e com sugestões iniciais por idade; Limites de Comunicação virou **Contatos Permitidos**; e o Safari ganhou **Pedir para Navegar**. O relatório foi redesenhado em torno da **Média Diária**, e os responsáveis ganharam controles para pausar o dispositivo de uma criança com um toque. A Apple lançou a versão em setembro de 2026, e os novos controles exigem a versão 27 em todos os dispositivos do grupo de Compartilhamento Familiar ([Apple Newsroom](https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/)).

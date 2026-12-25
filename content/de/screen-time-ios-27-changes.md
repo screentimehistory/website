@@ -3,7 +3,7 @@ title: "Bildschirmzeit in iOS 27: neue Funktionen und umbenannte Einstellungen"
 description: iOS 27 ersetzt Auszeit und App-Limits durch Zeitplan für Bildschirmzeit und Nutzungszeiten. Dazu kommen neue Kindersicherungen und ein überarbeiteter Bericht.
 question: Was hat sich bei der Bildschirmzeit in iOS 27 geändert?
 updated: 2026-12-02
-related: app-limits-iphone, screen-time-downtime, communication-limits, screen-time-family-sharing
+related: app-limits-iphone, screen-time-downtime, screen-time-family-sharing
 faq: true
 ---
 **Mit iOS 27 hat Apple die Bildschirmzeit grundlegend überarbeitet, vor allem die Kindersicherung.** Aus „Auszeit“ wurde **Zeitplan für Bildschirmzeit** mit mehreren Zeitfenstern. „App-Limits“ heißen jetzt **Nutzungszeiten**, sind nach Kategorien organisiert und bieten altersabhängige Startvorschläge. Aus „Kommunikationslimits“ wurden **Erlaubte Kontakte**, und Safari hat **Zum Surfen anfragen** bekommen. Der Bericht wurde rund um **Durchschnitt/Tag** neu gestaltet. Eltern können das Gerät ihres Kindes nun mit einem Tippen pausieren. Apple veröffentlichte das Update im September 2026. Für die neuen Funktionen müssen alle Geräte einer Familienfreigabe-Gruppe Version 27 verwenden ([Apple Newsroom](https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/)).

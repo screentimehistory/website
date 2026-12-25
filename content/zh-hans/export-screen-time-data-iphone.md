@@ -3,7 +3,7 @@ title: iPhone 屏幕使用时间怎么导出？
 description: iPhone 的屏幕使用时间没有导出、分享或下载按钮，手机上的 App 也不能读取原始记录来导出。可以截图或手动抄下报告，也可以开启“在设备之间共享”，把数据同步到同一 Apple 账户的 Mac 再导出。两种方式都只能获取 Apple 尚未删除的约四周数据，无法找回更早的记录。
 question: 怎么导出 iPhone 的屏幕使用时间数据？
 updated: 2026-12-01
-related: export-screen-time-data-mac, screen-time-csv-export, share-across-devices-not-working, keep-screen-time-history-forever, knowledgec-db-screen-time
+related: 
 faq: true
 ---
 **iPhone 上没有导出选项。** iOS 的屏幕使用时间没有导出、分享或下载按钮，手机上的 App 也无法读取它的原始数据。实际可行的有两条路：手动复制报告（截图或记录数字），或者开启**在设备之间共享**，将 iPhone 使用数据同步到 Mac，再从 Mac 导出。无论哪种方式，都只能获取最近约四周的数据，因为 Apple 只保留这么多。
@@ -29,7 +29,7 @@ faq: true
 
 iPhone 数据到了 Mac 上，就有更多办法：用 `sqlite3` 读取系统数据库，或使用能读取屏幕使用时间数据的 Mac App。参见[在 Mac 上导出屏幕使用时间数据](/export-screen-time-data-mac/)，以及[导出屏幕使用时间 CSV 的详细步骤](/screen-time-csv-export/)。
 
-如果 iPhone 一直不出现在“设备”菜单中，参见[“在设备之间共享”无法使用](/share-across-devices-not-working/)。
+如果 iPhone 一直不出现在“设备”菜单中，参见“在设备之间共享”无法使用。
 
 ## 哪些方法行不通
 

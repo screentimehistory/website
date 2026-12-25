@@ -3,7 +3,7 @@ title: Cara membandingkan Masa Skrin antara bulan
 description: Masa Skrin Apple hanya membandingkan minggu dan menyimpan kira-kira empat minggu. Untuk membandingkan bulan, rekod purata harian setiap minggu.
 question: Bagaimanakah saya membandingkan Masa Skrin dari satu bulan ke bulan lain?
 updated: 2026-12-01
-related: monthly-screen-time-report, screen-time-trends, average-screen-time, see-screen-time-last-month, keep-screen-time-history-forever
+related: 
 schema: howto
 ---
 **Masa Skrin Apple tidak boleh melakukannya.** Satu-satunya perbandingan terbina dalam ialah peratusan di bahagian atas paparan **Minggu**, yang membandingkan purata harian minggu ini dengan minggu lalu. Oleh sebab Apple hanya menyimpan kira-kira empat minggu, sebahagian atau seluruh bulan lalu biasanya sudah tiada. Untuk membandingkan bulan, anda perlu menyimpan rekod purata harian setiap bulan sendiri.

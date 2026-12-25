@@ -3,7 +3,7 @@ title: スクリーンタイムの推移を長期間で見る方法
 description: Appleのスクリーンタイムで見られる推移は約4週間分だけ。週のグラフと先週比の％のみです。それより長い推移を見るには、自分で記録を残す必要があります。
 question: スクリーンタイムの推移を長い期間で見るには？
 updated: 2026-12-01
-related: compare-screen-time-months, average-screen-time, yearly-screen-time, keep-screen-time-history-forever, screen-time-by-app
+related: average-screen-time, keep-screen-time-history-forever, screen-time-by-app
 faq: true
 ---
 **Appleが見せてくれるのは短期間の推移だけです。** スクリーンタイムの **週** の表示には、1日ごとの棒と1日の平均、そして先週と比べて何％増えたか減ったかが表示されます。スワイプで戻れるのは約4週間前まで。何ヶ月・何年にわたるグラフはないので、もっと長い推移は自分の記録から作るしかありません。

@@ -3,7 +3,7 @@ title: スクリーンタイム記録アプリの選び方｜制限・作業時�
 description: スクリーンタイムの記録アプリは、Appleの標準機能、iPhoneの記録・ブロック用、パソコンの作業時間用、履歴保存用の4種類に分けられます。まず標準のレポートを確認し、足りない機能に合うものを選びましょう。対応デバイス、データの保存先、権限、書き出しなど、導入前の確認点も紹介します。
 question: スクリーンタイムを記録するなら、どんなアプリを選べばいい？
 updated: 2026-12-02
-related: screen-time-limits-vs-tracking, keep-screen-time-history-forever, screen-time-history-vs-apple-screen-time, how-to-check-screen-time-on-mac, free-screen-time-app, screen-time-tracker-mac-no-subscription
+related: keep-screen-time-history-forever, screen-time-history-vs-apple-screen-time, free-screen-time-app
 faq: true
 ---
 **まずは、すでに入っているAppleのスクリーンタイムを使いましょう。iPhone、iPad、Macのアプリ、ウェブサイト、持ち上げ回数、通知を記録します。** 別のアプリを追加するのは、もっと厳しくブロックしたい、パソコンの作業時間を詳しく記録したい、約4週間を超えて履歴を残したいなど、標準機能ではできないことがある場合です。「おすすめアプリ」の順位ではなく、何が1つ足りないかで選びます。

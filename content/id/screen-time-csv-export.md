@@ -3,7 +3,7 @@ title: Bisakah data Screen Time diekspor ke CSV?
 description: Durasi Layar tidak menyediakan ekspor CSV. Di Mac, buat CSV dari knowledgeC.db dengan sqlite3; di iPhone, gunakan tangkapan layar dan catatan manual.
 question: Bagaimana cara mengekspor data Durasi Layar ke berkas CSV?
 updated: 2026-12-01
-related: export-screen-time-data-mac, knowledgec-db-screen-time, export-screen-time-data-iphone, keep-screen-time-history-forever, screen-time-by-app
+related: 
 schema: howto
 ---
 **Tidak dari Durasi Layar Apple; tidak ada ekspor CSV maupun format lain.** Di Mac, Anda bisa membuat CSV sendiri dengan menjalankan kueri database sistem `knowledgeC.db` memakai alat bawaan `sqlite3`, setelah memberi Terminal Akses Disk Penuh. Datanya hanya mencakup sekitar empat minggu terakhir, dan angkanya mungkin tidak persis sama dengan laporan Apple. Tanpa Mac, satu-satunya cara adalah mengetik angka dari tangkapan layar ke lembar kerja.

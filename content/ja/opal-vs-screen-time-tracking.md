@@ -3,7 +3,7 @@ title: OpalとAppleのスクリーンタイムの違い｜ブロックと使用�
 description: Opalは集中セッションやアプリのブロックが中心で、Appleのスクリーンタイムは使用状況のレポートに制限を加えた機能です。どちらが向いているかは目的で変わります。制限の強さ、アプリ別の記録、導入前の履歴、長期保存の違いと、ブロックの効果を確かめるための数字の見方を解説します。
 question: OpalはAppleのスクリーンタイムよりいい？
 updated: 2026-12-02
-related: screen-time-limits-vs-tracking, screen-time-tracker-app, stayfree-iphone-alternative, reduce-pickups, keep-screen-time-history-forever
+related: screen-time-tracker-app, keep-screen-time-history-forever
 faq: true
 ---
 **OpalとAppleのスクリーンタイムには共通点がありますが、主な役割は違います。** Opalが重視しているのはブロックです。予定に合わせた集中セッション、解除しにくいアプリ・ウェブサイトのブロック、集中度のスコアを備えています。Appleのスクリーンタイムは使用状況のレポートが中心で、それに制限機能が加わっています。スクリーンタイムの制限を簡単に無視してしまうなら、Opalのほうが強くブロックできます。一方、スマホの使い方を正確に記録したいなら、基本になるのはAppleのレポートです。Opalでは、インストール前の使用状況は見られません。

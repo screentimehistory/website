@@ -3,7 +3,7 @@ title: Exporter les données Temps d’écran de son iPhone
 description: L’iPhone n’a pas d’export Temps d’écran. Fais des captures ou un relevé à la main, ou synchronise-le sur un Mac avec Partager entre les appareils et exporte de là.
 question: Comment exporter les données Temps d’écran de mon iPhone ?
 updated: 2026-12-01
-related: export-screen-time-data-mac, screen-time-csv-export, share-across-devices-not-working, keep-screen-time-history-forever, knowledgec-db-screen-time
+related: export-screen-time-data-mac
 faq: true
 ---
 **Il n’y a aucune option d’export sur iPhone.** Temps d’écran sous iOS n’a pas de bouton d’export, de partage ou de téléchargement, et les apps ne peuvent pas lire ses données brutes sur le téléphone. Tu as deux solutions pratiques : recopier le rapport à la main (captures d’écran ou relevé), ou activer **Partager entre les appareils** pour que l’utilisation de l’iPhone se synchronise sur un Mac, et récupérer les données sur le Mac. Dans les deux cas, tu n’obtiens qu’environ les quatre dernières semaines, car c’est tout ce qu’Apple conserve.
@@ -29,7 +29,7 @@ Si tu as un Mac connecté au même compte Apple, le temps d’écran de ton iPho
 
 Une fois les données de l’iPhone sur le Mac, tu as plus d’options : les lire dans la base de données système avec `sqlite3`, ou utiliser une app Mac qui lit les données Temps d’écran. Voir [exporter les données Temps d’écran sur Mac](/export-screen-time-data-mac/) et le pas-à-pas [export CSV du temps d’écran](/screen-time-csv-export/).
 
-Si l’iPhone n’apparaît jamais dans le menu des appareils, voir [Partager entre les appareils ne fonctionne pas](/share-across-devices-not-working/).
+Si l’iPhone n’apparaît jamais dans le menu des appareils, voir Partager entre les appareils ne fonctionne pas.
 
 ## Ce qui ne marche pas
 

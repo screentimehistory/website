@@ -3,7 +3,7 @@ title: Bildschirmzeit am Mac exportieren: drei Möglichkeiten
 description: Der Mac bietet keinen Bildschirmzeit-Export. Du kannst Werte von Hand sichern, die Datenbank mit sqlite3 auslesen oder eine passende App verwenden.
 question: Wie kann ich meine Bildschirmzeit am Mac exportieren?
 updated: 2026-12-01
-related: screen-time-csv-export, knowledgec-db-screen-time, export-screen-time-data-iphone, mac-screen-time-history, keep-screen-time-history-forever
+related: 
 faq: true
 ---
 **Die Bildschirmzeit in den Systemeinstellungen hat keine Exportfunktion.** Auch Teilen oder Sichern ist dort nicht vorgesehen. Du kannst die Werte aus dem Bericht von Hand übernehmen, die Systemdatenbank im Terminal auslesen oder eine App dafür verwenden. Alle drei Möglichkeiten erfassen nur die Daten, die Apple noch aufbewahrt: ungefähr die letzten vier Wochen.

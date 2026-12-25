@@ -3,7 +3,7 @@ title: スクリーンタイムの計算方法｜1日平均から年間・生涯
 description: 1日の平均使用時間に365を掛けると年間の時間、24で割ると丸何日分かが分かります。週・月・生涯の使用時間の計算式と早見表、1日30分減らした場合の例を紹介します。正確な平均の調べ方や、複数デバイスの分け方、計算結果が実測値ではなく見積もりになる理由も説明します。
 question: スマホを1年に何時間使っているか計算するには？
 updated: 2026-12-02
-related: average-screen-time, daily-average-screen-time-explained, yearly-screen-time, total-screen-time-all-time, screen-time-spreadsheet
+related: average-screen-time, daily-average-screen-time-explained, total-screen-time-all-time
 faq: true
 ---
 **1日の平均使用時間に365を掛けると年間の時間、さらに24で割ると丸何日分になるかが分かります。** 1日4時間なら年間1,460時間で、約61日分、つまり6日に1日ほどに当たります。難しいのは計算より、普段の使い方を表す平均を得ることです。iPhoneやMacのスクリーンタイムで確認できます。

@@ -3,7 +3,7 @@ title: スクリーンタイムをCSVで書き出す方法はある？
 description: Appleのスクリーンタイムには、CSVへの書き出し機能はありません。MacならknowledgeC.dbからsqlite3でCSVを作れます。iPhoneはスクリーンショットと手入力の記録で対応します。
 question: スクリーンタイムのデータをCSVファイルに書き出すには？
 updated: 2026-12-01
-related: export-screen-time-data-mac, knowledgec-db-screen-time, export-screen-time-data-iphone, keep-screen-time-history-forever, screen-time-by-app
+related: export-screen-time-data-mac, knowledgec-db-screen-time, keep-screen-time-history-forever, screen-time-by-app
 schema: howto
 ---
 **Appleのスクリーンタイムからはできません。CSVに限らず、書き出し機能そのものがありません。** Macなら、ターミナルにフルディスクアクセスを許可したうえで、標準の `sqlite3` ツールでシステムのデータベース `knowledgeC.db` を読み出せば、自分でCSVを作れます。ただし対象はおおむね直近4週間分だけで、数字がAppleのレポートと完全には一致しないこともあります。Macがない場合は、スクリーンショットの数字を表計算シートに手で入力するしかありません。

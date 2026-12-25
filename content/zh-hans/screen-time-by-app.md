@@ -3,7 +3,7 @@ title: iPhone 和 Mac 怎么查看每个 App 的使用时间？
 description: 打开“设置 > 屏幕使用时间”的活动报告，选择“每天”或“每周”，向下找到“最常用 App”，就能按时长查看各 App 和网站。点 App 名称可看详情，点“显示更多”展开完整列表。Mac 上可在“App 与网站活动”查看。记录约保留四周，设备共享可能合并多台设备，Safari 与网站时间不要重复相加。
 question: 怎么查看每个 App 用了多长时间？
 updated: 2026-12-01
-related: average-screen-time, screen-time-by-hour, first-app-after-pickup, export-screen-time-data-iphone, screen-time-wrong
+related: average-screen-time, export-screen-time-data-iphone
 schema: howto
 ---
 **查看屏幕使用时间里的“最常用 App”列表。** 在 iPhone 打开**设置 > 屏幕使用时间 > 日均**（iOS 26 及更早版本为**查看所有 App 与网站活动**），选择**每天**或**每周**，向下滚动到**最常用 App**。各 App 和网站会按使用时长从长到短排列。轻点某个 App，可查看它的图表和详情。
@@ -46,7 +46,7 @@ schema: howto
 - 合并了两台设备的数据。
 - 屏幕使用时间还没更新完，其他设备同步来的数字可能晚到。
 
-更多处理方法见[屏幕使用时间不准确](/screen-time-wrong/)。要看一天中什么时候用了某个 App，可使用**每天**视图的小时图表，详见[按小时查看屏幕使用时间](/screen-time-by-hour/)。
+更多处理方法见屏幕使用时间不准确。要看一天中什么时候用了某个 App，可使用**每天**视图的小时图表，详见[按小时查看屏幕使用时间](/screen-time-by-hour/)。
 
 ## Screen Time History 能帮上什么忙
 

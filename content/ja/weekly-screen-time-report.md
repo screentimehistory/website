@@ -3,7 +3,7 @@ title: iPhoneのスクリーンタイム週間レポートはいつ届く？見�
 description: スクリーンタイムの週間レポートは、iPhoneに週1回（たいてい日曜）届く通知です。オン・オフは「設定」>「通知」>「スクリーンタイム」で切り替えられます。
 question: iPhoneでスクリーンタイムの週間レポートを見るには？
 updated: 2026-12-01
-related: average-screen-time, compare-screen-time-months, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
+related: average-screen-time, monthly-screen-time-report, screen-time-trends, see-screen-time-from-months-ago
 faq: true
 ---
 **週に1回通知で届き、同じレポートはいつでも開けます。** スクリーンタイムがオンなら、iPhoneに「スクリーンタイムの週間レポート」の通知が届きます。多くの人は日曜の朝に受け取っています。タップするとその週のまとめが開きます。見逃しても、週の表示は **設定 > スクリーンタイム > 1日の平均**（iOS 26以前は **すべてのアプリとWebサイトのアクティビティを確認する**）**> 週** でいつでも見られます。

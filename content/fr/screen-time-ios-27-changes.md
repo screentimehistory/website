@@ -3,7 +3,7 @@ title: "Temps d’écran sous iOS 27 : nouveautés et réglages renommés"
 description: iOS 27 remplace Temps d’arrêt et Limites d’app par Programme de temps d’écran et Temps accordés, et ajoute de nouveaux contrôles parentaux.
 question: Qu’est-ce qui change dans Temps d’écran avec iOS 27 ?
 updated: 2026-12-02
-related: app-limits-iphone, screen-time-downtime, communication-limits, screen-time-family-sharing
+related: app-limits-iphone, screen-time-downtime, screen-time-family-sharing
 faq: true
 ---
 **iOS 27 a repensé Temps d’écran, surtout pour le contrôle parental.** Temps d’arrêt devient **Programme de temps d’écran**, avec plusieurs plages horaires. Limites d’app devient **Temps accordés**, par catégorie, avec des suggestions de départ selon l’âge. Limites de communication devient **Contacts autorisés**, et Safari intègre **Demander l’autorisation de naviguer**. Le rapport est réorganisé autour de **Moyenne quotidienne**, et les parents peuvent mettre l’appareil d’un enfant en pause d’un geste. Apple a publié cette version en septembre 2026. Les nouveaux contrôles nécessitent la version 27 sur tous les appareils du groupe de partage familial ([Apple Newsroom](https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/)).

@@ -3,7 +3,7 @@ title: Come esportare i dati di Tempo di utilizzo dall’iPhone
 description: iPhone non esporta Tempo di utilizzo. Puoi salvare schermate, annotare i dati o sincronizzarli con un Mac tramite Condividi sui dispositivi ed esportarli lì.
 question: Come esporto i dati di Tempo di utilizzo dal mio iPhone?
 updated: 2026-12-01
-related: export-screen-time-data-mac, screen-time-csv-export, share-across-devices-not-working, keep-screen-time-history-forever, knowledgec-db-screen-time
+related: 
 faq: true
 ---
 **Su iPhone non c’è un’opzione di esportazione.** Tempo di utilizzo di Apple su iOS non ha pulsanti per esportare, condividere o scaricare i dati, e le app non possono leggere i dati grezzi sul telefono. Hai due strade pratiche: copiare il resoconto a mano, con schermate o un registro, oppure attivare **Condividi sui dispositivi** per sincronizzare l’utilizzo dell’iPhone con un Mac ed estrarre i dati da lì. In entrambi i casi ottieni solo le ultime quattro settimane circa, perché è tutto ciò che Apple conserva.
@@ -29,7 +29,7 @@ Se hai un Mac con lo stesso Apple Account, il tempo di utilizzo dell’iPhone pu
 
 Quando i dati dell’iPhone sono sul Mac hai più opzioni: leggerli dal database di sistema con `sqlite3` oppure usare un’app per Mac che legge i dati di Tempo di utilizzo. Vedi [esportare i dati di Tempo di utilizzo su Mac](/export-screen-time-data-mac/) e la guida passo passo per [esportare Tempo di utilizzo in CSV](/screen-time-csv-export/).
 
-Se l’iPhone non compare mai nel menu Dispositivi, vedi [Condividi sui dispositivi non funziona](/share-across-devices-not-working/).
+Se l’iPhone non compare mai nel menu Dispositivi, vedi Condividi sui dispositivi non funziona.
 
 ## Cosa non funziona
 

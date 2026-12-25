@@ -3,7 +3,7 @@ title: Bildschirmzeit älter als vier Wochen anzeigen – geht das?
 description: Bildschirmzeit von vor zwei, drei oder sechs Monaten ist nicht mehr abrufbar. Apple speichert nur etwa vier Wochen. Eigene Aufzeichnungen können noch helfen.
 question: Wie kann ich meine Bildschirmzeit von vor mehreren Monaten sehen?
 updated: 2026-12-01
-related: keep-screen-time-history-forever, yearly-screen-time, compare-screen-time-months
+related: 
 faq: true
 ---
 **Das geht nicht, zumindest nicht in Apples Bildschirmzeit.** iPhone, iPad und Mac bewahren ungefähr die letzten vier Wochen Nutzung auf. Ältere Tage werden automatisch gelöscht. Keine Einstellung, iCloud-Option oder versteckte Ansicht holt Daten von vor Monaten zurück. Was du tun kannst: prüfen, wie weit dein Gerät noch zurückreicht, nach eigenen Aufzeichnungen suchen und ab heute einen Verlauf aufbewahren.

@@ -3,7 +3,7 @@ title: Så ser du din genomsnittliga skärmtid på iPhone och Mac
 description: Din genomsnittliga skärmtid per dag visas överst i veckovyn i Skärmtid, tillsammans med förändringen i procent jämfört med föregående vecka.
 question: Hur ser jag min genomsnittliga skärmtid per dag?
 updated: 2026-12-01
-related: weekly-screen-time-report, compare-screen-time-months, screen-time-trends, monthly-screen-time-report, screen-time-wrong
+related: 
 faq: true
 ---
 **Öppna veckovyn. Den stora siffran högst upp är ditt dagliga genomsnitt.** På iPhone går du till **Inställningar > Skärmtid > Dagligt genomsnitt** (i iOS 26 och tidigare: **Visa all app- och webbplatsaktivitet**) och trycker på **Vecka**. Skärmtid visar genomsnittet per dag för veckan och om det har ökat eller minskat jämfört med veckan innan. Apple beräknar bara veckogenomsnitt, inte månads- eller årsgenomsnitt.
@@ -35,7 +35,7 @@ Några saker kan få genomsnittet att se fel ut:
 
 - **Flera enheter.** Om **Dela mellan enheter** är aktiverat kan även tid på iPad och Mac ingå i standardvyn. Välj en enda enhet under **Enheter** för att bara se telefonen.
 - **Skärmen har lämnats på.** Video, navigering eller en skärm som inte låstes räknas fortfarande som skärmtid.
-- **Dagar saknas.** Om Skärmtid var avstängt eller nollställdes under veckan bygger genomsnittet på färre uppgifter än du tror. Fler orsaker finns i [Skärmtid visar fel](/screen-time-wrong/).
+- **Dagar saknas.** Om Skärmtid var avstängt eller nollställdes under veckan bygger genomsnittet på färre uppgifter än du tror. Fler orsaker finns i Skärmtid visar fel.
 
 ## Så får du ett månadsgenomsnitt
 

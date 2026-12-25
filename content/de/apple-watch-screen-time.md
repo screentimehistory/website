@@ -3,7 +3,7 @@ title: "Bildschirmzeit auf der Apple Watch: Was wird erfasst?"
 description: Für die verwaltete Apple Watch eines Kindes dokumentiert Apple Bildschirmzeit und Beschränkungen. Für die eigene Watch gibt es keinen Nutzungsbericht.
 question: Kann man die Bildschirmzeit einer Apple Watch sehen?
 updated: 2026-12-02
-related: total-screen-time-all-devices, screen-time-family-sharing, screen-time-downtime, iphone-vs-mac-screen-time, screen-time-not-showing-apps
+related: total-screen-time-all-devices, screen-time-family-sharing, screen-time-downtime, iphone-vs-mac-screen-time
 faq: true
 ---
 **Das hängt davon ab, wem die Watch gehört.** Für die Apple Watch eines Kindes, die ein Elternteil eingerichtet hat und verwaltet („Apple Watch für deine Kinder“, früher „Familienkonfiguration“), dokumentiert Apple Bildschirmzeit-Einstellungen und einen Aktivitätsbericht, den Eltern auf ihrem iPhone öffnen können. Für deine eigene Apple Watch, die mit deinem eigenen iPhone gekoppelt ist, dokumentiert Apple keinen Bildschirmzeit-Nutzungsbericht: Die Hilfeseiten zum Anzeigen der Bildschirmzeit beschreiben iPhone, iPad und Mac, nicht die App-Nutzung auf der Watch. Wenn du wissen möchtest, wie viel du deine Watch nutzt, liefern Apples Werkzeuge keine verlässliche Zahl.

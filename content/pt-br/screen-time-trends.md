@@ -3,7 +3,7 @@ title: Como ver a evolução do Tempo de Uso ao longo do tempo
 description: O Tempo de Uso só mostra tendência de umas quatro semanas: gráfico semanal e variação contra a semana passada. Para mais tempo, só com seu próprio registro.
 question: Como ver a evolução do meu tempo de tela ao longo do tempo?
 updated: 2026-12-01
-related: compare-screen-time-months, average-screen-time, yearly-screen-time, keep-screen-time-history-forever, screen-time-by-app
+related: average-screen-time, yearly-screen-time
 faq: true
 ---
 **A Apple só mostra uma tendência de curto prazo.** A visualização **Semana** do Tempo de Uso mostra uma barra para cada dia, sua média diária e uma porcentagem para cima ou para baixo em relação à semana passada. Dá para voltar cerca de quatro semanas. Não existe gráfico de meses ou anos, então uma tendência mais longa precisa vir dos seus próprios registros.

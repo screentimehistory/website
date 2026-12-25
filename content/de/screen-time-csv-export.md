@@ -3,7 +3,7 @@ title: Bildschirmzeit als CSV exportieren – geht das?
 description: Apple bietet keinen CSV-Export der Bildschirmzeit. Auf dem Mac kannst du mit sqlite3 eine CSV aus knowledgeC.db erstellen; am iPhone bleibt manuelles Erfassen.
 question: Wie exportiere ich Bildschirmzeit-Daten als CSV-Datei?
 updated: 2026-12-01
-related: export-screen-time-data-mac, knowledgec-db-screen-time, export-screen-time-data-iphone, keep-screen-time-history-forever, screen-time-by-app
+related: export-screen-time-data-iphone
 schema: howto
 ---
 **Nicht direkt aus Apples Bildschirmzeit: Sie bietet weder CSV noch einen anderen Export.** Auf dem Mac kannst du selbst eine CSV erstellen, indem du die Systemdatenbank `knowledgeC.db` mit dem mitgelieferten Werkzeug `sqlite3` abfragst. Dafür braucht Terminal Festplattenvollzugriff. Die Daten umfassen nur etwa die letzten vier Wochen und stimmen möglicherweise nicht genau mit Apples Bericht überein. Ohne Mac bleibt nur, die Zahlen von Screenshots in eine Tabelle zu übertragen.

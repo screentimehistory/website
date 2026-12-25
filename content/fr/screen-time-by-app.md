@@ -3,7 +3,7 @@ title: Voir son temps d’écran par app sur iPhone et Mac
 description: Va dans Réglages > Temps d’écran > Moyenne quotidienne et descends jusqu’à Plus utilisées. Touche une app pour voir son temps, ses activations et notifications.
 question: Comment voir le temps passé sur chaque app ?
 updated: 2026-12-01
-related: average-screen-time, screen-time-by-hour, first-app-after-pickup, export-screen-time-data-iphone, screen-time-wrong
+related: export-screen-time-data-iphone
 schema: howto
 ---
 **Regarde la liste Plus utilisées dans « Temps d’écran ».** Sur iPhone, ouvre **Réglages > Temps d’écran > Moyenne quotidienne** (sous iOS 26 et versions antérieures : **Voir toute l’activité (apps et sites web)**), choisis **Jour** ou **Semaine**, puis fais défiler jusqu’à **Plus utilisées**. Chaque app et chaque site web y figure avec son temps, du plus long au plus court. Touche une app pour voir son propre graphique et ses détails.
@@ -46,7 +46,7 @@ Quelques causes fréquentes :
 - Deux appareils sont combinés.
 - « Temps d’écran » n’est pas encore à jour : les chiffres synchronisés depuis d’autres appareils peuvent arriver avec du retard.
 
-Voir [temps d’écran faux](/screen-time-wrong/) pour d’autres solutions. Pour savoir à quel moment de la journée tu as utilisé une app, sers-toi du graphique par heure de la vue **Jour**, expliqué dans [temps d’écran par heure](/screen-time-by-hour/).
+Voir temps d’écran faux pour d’autres solutions. Pour savoir à quel moment de la journée tu as utilisé une app, sers-toi du graphique par heure de la vue **Jour**, expliqué dans [temps d’écran par heure](/screen-time-by-hour/).
 
 ## Ce que Screen Time History apporte
 

@@ -3,7 +3,7 @@ title: Exporter les données Temps d’écran sur Mac
 description: Temps d’écran sur Mac n’a pas de bouton d’export. Recopie le rapport, interroge la base système avec sqlite3 après l’Accès complet au disque, ou passe par une app.
 question: Comment exporter les données Temps d’écran sur mon Mac ?
 updated: 2026-12-01
-related: screen-time-csv-export, knowledgec-db-screen-time, export-screen-time-data-iphone, mac-screen-time-history, keep-screen-time-history-forever
+related: export-screen-time-data-iphone, mac-screen-time-history
 faq: true
 ---
 **Réglages Système ne permet pas d’exporter Temps d’écran.** La fenêtre Temps d’écran du Mac n’a aucune option d’export, de partage ou d’enregistrement. Pour récupérer les données, tu peux recopier le rapport à la main, lire toi-même la base de données sous-jacente avec Terminal, ou utiliser une app qui lit les données Temps d’écran. Toutes ces méthodes ne donnent accès qu’à ce qu’Apple conserve encore, soit à peu près les quatre dernières semaines.

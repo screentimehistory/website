@@ -3,7 +3,7 @@ title: iPhone、Mac 螢幕使用時間沒有顯示資料怎麼辦？
 description: 螢幕使用時間沒有資料，先檢查「App 與網站活動」是否開啟，以及是否選錯裝置。若報告仍空白，可能剛重置、尚未累積資料，或報告暫時卡住，可依序切換每日與每週檢視、重新啟動及更新系統。約四週以前的日期消失則屬正常。不要急著關閉再開啟此功能，因為那會清除該裝置現有的歷史紀錄。
 question: 為什麼螢幕使用時間完全沒有顯示資料？
 updated: 2026-12-01
-related: screen-time-not-updating, share-across-devices-not-working, keep-screen-time-history-forever, screen-time-on-mac, screen-time-wrong
+related: 
 schema: howto
 ---
 **先確認「App 與網站活動」已開啟。** 關閉時，螢幕使用時間不會記錄任何資料，報告也會一直空白。如果已開啟但仍沒有資料，常見原因是在 Mac 選錯裝置、剛重置而尚未累積多少資料，或暫時性的報告異常，可透過重新啟動或軟體更新排除。約四週以前的日期消失是正常的，因為 Apple 會刪除它們。
@@ -26,7 +26,7 @@ schema: howto
 
 ### Mac 沒有顯示 iPhone
 
-只有兩部裝置的螢幕使用時間設定都開啟**在所有裝置上共享**，並使用同一個 Apple 帳號，Mac 才會顯示 iPhone 資料。如果**裝置**彈出式選單完全沒有 iPhone，請看[「在所有裝置上共享」無法同步](/share-across-devices-not-working/)。
+只有兩部裝置的螢幕使用時間設定都開啟**在所有裝置上共享**，並使用同一個 Apple 帳號，Mac 才會顯示 iPhone 資料。如果**裝置**彈出式選單完全沒有 iPhone，請看「在所有裝置上共享」無法同步。
 
 ### 家長裝置看不到孩子的資料
 

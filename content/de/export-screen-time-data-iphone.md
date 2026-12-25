@@ -3,7 +3,7 @@ title: Bildschirmzeit-Daten vom iPhone exportieren: Was möglich ist
 description: Das iPhone hat keinen Export für die Bildschirmzeit. Du kannst den Bericht abfotografieren oder abtippen oder ihn per „Geräteübergreifend teilen“ zum Mac holen.
 question: Wie exportiere ich Bildschirmzeit-Daten von meinem iPhone?
 updated: 2026-12-01
-related: export-screen-time-data-mac, screen-time-csv-export, share-across-devices-not-working, keep-screen-time-history-forever, knowledgec-db-screen-time
+related: screen-time-csv-export
 faq: true
 ---
 **Auf dem iPhone gibt es keine Exportfunktion.** Die Bildschirmzeit in iOS hat keine Taste zum Exportieren, Teilen oder Herunterladen, und Apps können die Rohdaten auf dem Handy nicht auslesen. Praktisch bleiben dir zwei Wege: den Bericht von Hand übernehmen (Bildschirmfotos oder eine Liste) oder **Geräteübergreifend teilen** aktivieren, damit die iPhone-Nutzung auf einen Mac synchronisiert wird, und die Daten dort herausholen. So oder so bekommst du nur etwa die letzten vier Wochen, denn mehr speichert Apple nicht.
@@ -29,7 +29,7 @@ Hast du einen Mac, der mit demselben Apple Account angemeldet ist, kann die Bild
 
 Sind die iPhone-Daten auf dem Mac, hast du mehr Möglichkeiten: Du liest sie mit `sqlite3` aus der Systemdatenbank aus oder nutzt eine Mac-App, die Bildschirmzeit-Daten liest. Siehe [Bildschirmzeit-Daten auf dem Mac exportieren](/export-screen-time-data-mac/) und die Schritt-für-Schritt-Anleitung [Bildschirmzeit als CSV exportieren](/screen-time-csv-export/).
 
-Taucht das iPhone im Gerätemenü nie auf, lies [Geräteübergreifend teilen funktioniert nicht](/share-across-devices-not-working/).
+Taucht das iPhone im Gerätemenü nie auf, lies Geräteübergreifend teilen funktioniert nicht.
 
 ## Was nicht funktioniert
 
