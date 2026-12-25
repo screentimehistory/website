@@ -246,9 +246,12 @@ async function ingest(request, env) {
   ).bind(p.path, p.ctype || "text/html; charset=utf-8", p.body, now));
   for (const path of remove) stmts.push(env.DB.prepare("DELETE FROM pages WHERE path = ?").bind(path));
   if (stmts.length) await env.DB.batch(stmts);
-  const cache = caches.default;
-  await Promise.all([...pages.map(p => p.path), ...remove].map(p => cache.delete(new Request(new URL(request.url).origin + p))));
-  return Response.json({ ok: true, upserted: pages.length, removed: remove.length });
+  // Cache API calls count toward the free plan's 50 subrequests per request, so only the first 40 paths are cleared
+  // here; the rest refresh within the 10-minute edge cache.
+  const cache = caches.default, origin = new URL(request.url).origin;
+  const paths = [...pages.map(p => p.path), ...remove];
+  await Promise.all(paths.slice(0, 40).map(p => cache.delete(new Request(origin + p)).catch(() => false)));
+  return Response.json({ ok: true, upserted: pages.length, removed: remove.length, cache_cleared: Math.min(paths.length, 40) });
 }
 
 async function track(env, request, url, kind, status) {

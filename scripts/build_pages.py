@@ -799,7 +799,9 @@ def render_home(lang, ui, homes):
           "description": ui["home_ld_description"], "inLanguage": L["hreflang"], "applicationCategory": "UtilitiesApplication",
           "operatingSystem": "macOS 14 or later", "softwareVersion": "1.0.27", "downloadUrl": SITE + "/download/latest",
           "image": SITE + "/assets/icon-512.png", "screenshot": SITE + "/assets/shot-week-light.webp",
-          "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
+          "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+          # the iPhone app (read-only viewer), so both apps tie to one brand
+          "sameAs": ["https://apps.apple.com/app/id6838291875"]}
     vals = {
         "html_lang": L["hreflang"], "dir": ' dir="rtl"' if L["dir"] == "rtl" else "", "canonical": canonical,
         "alternates": alternates, "og_locale": L["hreflang"].replace("-", "_"),
