@@ -57,7 +57,7 @@ export default {
     if ((request.method === "GET" || request.method === "HEAD") && !url.pathname.startsWith("/download/")) res = await fromD1(env, url, request);
     if (!res) res = await env.ASSETS.fetch(request);
     // the landing page and its translations (/ja/, /pt-br/ ...) name the latest version
-    if (url.pathname === "/" || url.pathname === "/index.html" || /^\/[a-z]{2,3}(-[a-z]+)?\/$/.test(url.pathname)) res = await withVersion(res, ctx);
+    if (url.pathname === "/" || url.pathname === "/index.html" || /^\/[a-z]{2,3}(-[a-z]+)?\/$/.test(url.pathname)) res = await withVersion(res, ctx, env);
     else res = await withSize(res, ctx);
     const type = res.headers.get("Content-Type") || "";
     if (res.status === 200 && type.includes("text/html")) res = withSeen(res);
@@ -125,15 +125,48 @@ async function downloadsTotal(ctx) {
   return n;
 }
 
+/// The three countries with the most Mac downloads (from the visit log, bots left out), with today's (UTC) count;
+/// kept ten minutes in the edge cache. Uses the partial index visits_downloads, so it reads only download rows.
+async function topCountries(env, ctx) {
+  const cache = caches.default;
+  const key = new Request("https://screentimehistory.com/_latest/countries");
+  const hit = await cache.match(key);
+  if (hit) return hit.json();
+  const r = await env.DB.prepare(
+    "SELECT country, count(*) AS n, sum(ts >= strftime('%Y-%m-%d', 'now')) AS today FROM visits " +
+    "WHERE kind = 'download' AND device != 'bot' AND length(country) = 2 AND country NOT IN ('XX', 'T1') " +
+    "GROUP BY country ORDER BY n DESC, country LIMIT 3").all().catch(() => null);
+  const rows = (r && r.results || []).filter((x) => /^[A-Z]{2}$/.test(x.country));
+  if (rows.length) ctx.waitUntil(cache.put(key, new Response(JSON.stringify(rows), { headers: { "Cache-Control": "public, max-age=600" } })));
+  return rows;
+}
+
+function flag(cc) {
+  return String.fromCodePoint(...[...cc].map((c) => 0x1f1a5 + c.charCodeAt(0)));
+}
+
+function geoTable(rows, totalLabel, todayLabel) {
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const head = rows.map((x) => `<th title="${x.country}">${flag(x.country)}</th>`).join("");
+  const total = rows.map((x) => `<td><b>${x.n}</b></td>`).join("");
+  const today = rows.map((x) => `<td>${x.today ? "+" + x.today : "0"}</td>`).join("");
+  return `<tr><th></th>${head}</tr><tr><td>${esc(totalLabel)}</td>${total}</tr><tr><td>${esc(todayLabel)}</td>${today}</tr>`;
+}
+
 /// The landing page names the latest version: [data-mac-version], its DMG size [data-mac-size], the JSON-LD softwareVersion
 /// and the download count [data-mac-downloads] (left as built when GitHub can't be reached).
-async function withVersion(res, ctx) {
+async function withVersion(res, ctx, env) {
   if (!(res.headers.get("Content-Type") || "").includes("text/html")) return res;
-  const [rel, dls] = await Promise.all([latest(ctx), downloadsTotal(ctx)]);
+  const [rel, dls, geo] = await Promise.all([latest(ctx), downloadsTotal(ctx), env ? topCountries(env, ctx).catch(() => []) : []]);
   if (!rel) return res;
   let ld = "";
   return new HTMLRewriter()
     .on("[data-mac-downloads]", { element(el) { if (dls) el.setInnerContent(String(dls)); } })
+    .on("table[data-geo]", { element(el) {
+      if (!geo.length) return;
+      el.setInnerContent(geoTable(geo, el.getAttribute("data-total") || "total", el.getAttribute("data-today") || "today"), { html: true });
+      el.removeAttribute("hidden");
+    } })
     .on("[data-mac-version]", { element(el) { el.setInnerContent(rel.version); } })
     .on("[data-mac-size]", { element(el) { if (rel.size) el.setInnerContent(rel.size); } })
     .on('script[type="application/ld+json"]', { text(t) {

@@ -48,11 +48,16 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
 .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
 .dl .size { font-weight: normal; opacity: .9; }
 .sub { margin: -4px 0 0; text-align: center; line-height: 1.5; }
-/* download count under the button: a small pill in the button's colour, links to the GitHub releases it counts */
-.count { display: inline-flex; align-items: center; gap: 5px; margin-top: 6px; padding: 3px 12px 3px 9px; border-radius: 999px;
-  background: #ecebfb; color: #4644c0; font-size: .9em; text-decoration: none; white-space: nowrap; }
-.count svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-@media (prefers-color-scheme: dark) { .count { background: #2c2b5e; color: #d6d5ff; } }
+/* download count in the button's top-left corner */
+.dl { position: relative; }
+.dl .count { position: absolute; top: 6px; left: 12px; font-size: .6em; font-weight: normal; opacity: .9; }
+/* top three download countries: a small sideways table (the worker fills it from the visit log; hidden if it can't) */
+.geo { margin: 2px auto 0; border-collapse: collapse; font-size: .85em; text-align: center; }
+.geo th, .geo td { padding: 1px 9px; }
+.geo th { font-weight: normal; }
+.geo th:first-child, .geo td:first-child { text-align: right; opacity: .7; padding-left: 0; }
+.geo tr:first-child th:not(:first-child) { font-size: 1.25em; }
+.geo td b { font-weight: bold; }
 /* phone: smaller story and monkey so both fit side by side */
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 /* phone: every line stays on one line; sizes follow the screen width (vw) so nothing wraps or overlaps */
@@ -72,7 +77,8 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .top .story li { margin: 4px 0; white-space: nowrap; }
   .story ul { padding-left: 4.5vw; }
   .top .story img { width: 30vw; }
-  .dl { font-size: 4.6vw; padding: 14px 8px; }
+  .dl { font-size: 4.6vw; padding: 20px 8px 14px; }
+  .dl .count { top: 4px; left: 10px; }
   .sub { margin-top: -2px; line-height: 1.35; }
   .sub small { font-size: 2.9vw; white-space: nowrap; }
 }
@@ -86,9 +92,9 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 /* feedback takes the height left under the chart: the text box grows, Send sits under it on the right */
 .fbbox { flex: 1; display: flex; flex-direction: column; margin-top: 14px; }
 .fbbox h3 { margin: 0 0 6px; }
-#fb { flex: 1; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+#fb { flex: 1; display: flex; flex-direction: column; gap: 6px; }
 #fb textarea { flex: 1; align-self: stretch; box-sizing: border-box; min-height: 4.5em; margin: 0; padding: 6px 8px; font: inherit; resize: vertical; border-radius: 6px; }
-#fb button { font: inherit; padding: 4px 18px; }
+#fb button { font: inherit; padding: 5px 18px; align-self: stretch; }
 #fb .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
 @media (min-width: 760px) { .top .right { border-left: 1px solid #ccc; padding-left: 20px; } }
 /* phone: questions first, then the screenshots full width at the very bottom */
@@ -119,8 +125,9 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 </ul>
 <img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="{{@home_monkey_alt}}">
 </div>
-<a class="dl" id="dl" href="/download/latest" aria-label="{{@home_download}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>{{home_download}}</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
-<p class="sub"><small>{{home_sub}} <span data-mac-version>1.0.27</span></small><br><a class="count" href="https://github.com/screentimehistory/app/releases" target="_blank" rel="noopener" title="{{@home_downloads_title}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14"/></svg><b data-mac-downloads>{{downloads}}</b> {{home_downloads}}</a></p>
+<a class="dl" id="dl" href="/download/latest" aria-label="{{@home_download}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span class="count" title="{{@home_downloads_title}}">↓ <span data-mac-downloads>{{downloads}}</span> {{home_downloads}}</span><b>{{home_download}}</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<p class="sub"><small>{{home_sub}} <span data-mac-version>1.0.27</span></small></p>
+<table class="geo" data-geo hidden aria-label="{{@home_geo_title}}" data-total="{{@home_geo_total}}" data-today="{{@home_geo_today}}"></table>
 </div>
 
 <div class="right">
