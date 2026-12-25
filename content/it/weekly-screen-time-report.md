@@ -43,7 +43,7 @@ Apple non documenta giorno e ora esatti e vengono regolarmente segnalate settima
 
 - **Le notifiche di Tempo di utilizzo sono disattivate.** Segui i passaggi sopra, comprese le opzioni di visualizzazione in **Schermata di blocco** e **Centro Notifiche**.
 - **Full immersion o riepilogo notifiche.** Una modalità Full immersion o un riepilogo programmato può trattenere l’avviso, che quindi non vedi comparire.
-- **Tempo di utilizzo è stato disattivato o azzerato durante la settimana.** Se ci sono pochi dati o nessuno, non c’è nulla da riepilogare. Vedi [Tempo di utilizzo si è azzerato](/screen-time-reset/).
+- **Tempo di utilizzo è stato disattivato o azzerato durante la settimana.** Se ci sono pochi dati o nessuno, non c’è nulla da riepilogare. Vedi [Tempo di utilizzo si è azzerato](/screen-time-reset-after-ios-update/).
 - **Un altro dispositivo.** Con **Condividi sui dispositivi** attivo la notifica arriva sull’iPhone, ma i numeri possono includere altri dispositivi. Se i totali sembrano strani, usa **Dispositivi** in alto nella schermata dell’attività per sceglierne uno solo.
 
 ## Domande frequenti

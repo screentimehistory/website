@@ -3,7 +3,7 @@ title: Screen Time limits vs tracking: which do you need?
 description: Screen Time does two different jobs: reports that track usage and limits that restrict it. How each works, when limits help, and why tracking over time matters too.
 question: What's the difference between Screen Time limits and Screen Time tracking?
 updated: 2026-12-02
-related: screen-time-trends, average-screen-time, see-child-screen-time-history, change-screen-time-settings-mac, keep-screen-time-history-forever, compare-screen-time-months
+related: screen-time-trends, average-screen-time, see-child-screen-time-history, keep-screen-time-history-forever, compare-screen-time-months
 faq: true
 ---
 **Tracking tells you how you use your devices; limits change it.** In Apple's Screen Time, tracking is App & Website Activity: the report of time per day, apps, pickups and notifications. Limits are Screen Time Schedule, Time Allowances and Communication Limits (on iOS 26 and earlier: Downtime, App Limits, Communication Limits). Limits work only if tracking is on, but tracking is useful on its own, especially to see whether anything is actually changing.
@@ -28,7 +28,7 @@ Its limit is memory: about four weeks. It's good for "how was this week" and wea
 - **Always Allowed:** apps that keep working during limits.
 - **Content & Privacy Restrictions:** what kind of content and purchases are allowed.
 
-For yourself, limits are reminders: when the time is up you can tap **Ignore Limit** unless someone else set a passcode. For a child, a parent sets them with a Screen Time passcode, which makes them binding. To set them on a Mac, see [change Screen Time settings on Mac](/change-screen-time-settings-mac/).
+For yourself, limits are reminders: when the time is up you can tap **Ignore Limit** unless someone else set a passcode. For a child, a parent sets them with a Screen Time passcode, which makes them binding. To set them on a Mac,.
 
 ## Which do you need?
 
@@ -56,7 +56,7 @@ No. Time on an app before the limit is counted normally. Time after tapping **Ig
 
 ### Why isn't my limit working?
 
-Usually the passcode isn't set, the app is in Always Allowed, or the limit is on a different device. See [Screen Time not working](/screen-time-not-working/).
+Usually the passcode isn't set, the app is in Always Allowed, or the limit is on a different device. See [Screen Time not working](/screen-time-not-updating/).
 
 ## Where Screen Time History helps
 

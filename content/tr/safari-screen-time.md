@@ -3,7 +3,7 @@ title: Safari ekran süresi nasıl görülür? iPhone ve Mac'te site süreleri
 description: Ekran Süresi, Safari toplamını ve siteleri alan adına göre gösterir. Site başına süreyi görün, sınır koyun ve toplamların neden farklı olduğunu öğrenin.
 question: Safari'de her web sitesinde ne kadar zaman geçirdiğimi nasıl görebilirim?
 updated: 2026-12-02
-related: screen-time-website-history, chrome-screen-time, mac-screen-time-by-app, screen-time-by-app, screen-time-limits-vs-tracking, screen-time-not-showing-apps
+related: screen-time-website-history, mac-screen-time-by-app, screen-time-by-app, screen-time-limits-vs-tracking, screen-time-not-showing-apps
 schema: howto
 ---
 **Ekran Süresi, Safari'yi iki şekilde kaydeder: Safari uygulaması olarak ve ziyaret ettiğiniz her web sitesini alan adıyla ayrı ayrı listeleyerek.** iPhone'da **Ayarlar** > **Ekran Süresi** > **Günlük Ortalama**'yı açın (iOS 26 ve öncesinde: **Tüm Etkinlikleri Gör**) ve **En Çok Kullanılan** bölümüne kaydırın: `youtube.com` veya `nytimes.com` gibi siteler uygulamalarla birlikte görünür. Mac'te yalnızca sitelerin listesini görmek için **Sistem Ayarları** > **Ekran Süresi** > **Uygulama ve Web Sitesi Etkinliği**'ni açıp **Web Siteleri**'ni tıklayın.
@@ -55,7 +55,7 @@ Süre dolduğunda Safari o site için bir sınır sayfası gösterir; diğer sit
 - **Yeni sekmeler, başlangıç sayfası ve arama** Safari'ye sayılır ama herhangi bir web sitesine sayılmaz.
 - **Çok kısa ziyaretler** kendi satırlarında görünmeyebilir ama yine de Safari'ye eklenir.
 - **Özel Dolaşma** site başına tutarlı biçimde listelenmeyebilir.
-- **Diğer tarayıcılarda durum farklıdır:** Chrome, Firefox ve diğerleri uygulama olarak görünür; Mac'te site bazındaki süreleri hiç görünmeyebilir. [Chrome ekran süresi](/chrome-screen-time/) sayfasına bakın.
+- **Diğer tarayıcılarda durum farklıdır:** Chrome, Firefox ve diğerleri uygulama olarak görünür; Mac'te site bazındaki süreleri hiç görünmeyebilir. Chrome ekran süresi sayfasına bakın.
 
 ## Web sitesi sürelerini aylar boyunca görmek
 

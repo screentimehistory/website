@@ -3,7 +3,7 @@ title: How to check your Instagram screen time on iPhone
 description: Check Instagram time in Your activity > Time spent or in Apple's Screen Time, set a daily limit in either, and see why Reels-heavy days look different in each.
 question: How do I check how much time I spend on Instagram?
 updated: 2026-12-02
-related: screen-time-by-app, average-social-media-screen-time, facebook-screen-time, screen-time-limits-vs-tracking, reduce-pickups, screen-time-not-adding-up
+related: screen-time-by-app, average-screen-time, screen-time-limits-vs-tracking, reduce-pickups, screen-time-not-adding-up
 schema: howto
 ---
 **Inside Instagram, go to your profile, tap the menu (☰), then Your activity > Time spent.** It shows your daily average for the last week and lets you set a daily limit. For a fuller picture on iPhone, open **Settings** > **Screen Time** > **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**) and tap **Instagram**: Apple's view adds notifications, a per-day chart and comparison with your other apps.
@@ -49,7 +49,7 @@ Instagram's own limit is easy to dismiss. Apple's is a little firmer:
 
 You can still tap **Ignore Limit** on your own phone. On a child's iPhone set up with Family Sharing, the parent's Screen Time passcode makes it binding.
 
-Instagram counts as a social app in both places. If you want to limit Instagram and Facebook together, a single Time Allowance can include both apps; see also [Facebook screen time](/facebook-screen-time/).
+Instagram counts as a social app in both places. If you want to limit Instagram and Facebook together, a single Time Allowance can include both apps.
 
 ## Why Instagram's number and Screen Time's differ
 

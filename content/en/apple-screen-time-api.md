@@ -47,7 +47,7 @@ They can't send the report data from the sandboxed extension. They may still col
 
 ### Is the API available on Android?
 
-No, it's Apple-only. Android has its own usage-stats permission, which works differently; see [screen time on Android](/screen-time-android/).
+No, it's Apple-only. Android has its own usage-stats permission, which works differently.
 
 ## Where Screen Time History helps
 

@@ -3,7 +3,7 @@ title: Bildschirmzeit zeigt keine Apps an? Ursachen und Lösungen
 description: Fehlen Apps in der Bildschirmzeit, ist die Liste oft gekürzt, auf ein anderes Gerät gefiltert oder hängt fest. So findest du die fehlenden Apps.
 question: Warum zeigt meine Bildschirmzeit keine Apps an?
 updated: 2026-12-02
-related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
+related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating
 schema: howto
 ---
 **Meist sind die Apps vorhanden, werden aber durch die Darstellung der Liste ausgeblendet.** Die Bildschirmzeit zeigt zunächst nur die meistgenutzten Apps, bis du auf **Mehr anzeigen** tippst. Außerdem kann der Bericht auf ein einzelnes Gerät gefiltert sein. Manche Nutzungszeit erscheint unter Websites oder Systemeinträgen statt unter einem App-Namen. Zeigt der Bericht eine Gesamtzeit, aber eine völlig leere App-Liste, hängt meist die Berichterstellung. Ein Neustart und ein Softwareupdate helfen dann oft. Ist der gesamte Bericht leer, beginne stattdessen bei [Bildschirmzeit wird nicht angezeigt](/screen-time-not-showing-apps/).
@@ -54,7 +54,7 @@ Dieser Anzeigefehler wird in Apples Foren beschrieben, oft nach einem Update. Pr
 2. **Installiere Updates** unter **Einstellungen > Allgemein > Softwareupdate** (Mac: **Systemeinstellungen > Allgemein > Softwareupdate**).
 3. **Prüfe, ob „App- & Websiteaktivität“ aktiviert ist**, unter **Einstellungen > Bildschirmzeit**.
 4. **Schalte „Geräteübergreifend teilen“ aus und wieder ein**, wenn die fehlenden Apps von einem anderen Gerät stammen.
-5. Als letzten Ausweg kannst du **„App- & Websiteaktivität“ aus- und wieder einschalten**. Dabei werden der Bildschirmzeit-Verlauf und die Limits des Geräts gelöscht. Lies vorher [Warum wurde meine Bildschirmzeit zurückgesetzt?](/screen-time-reset/).
+5. Als letzten Ausweg kannst du **„App- & Websiteaktivität“ aus- und wieder einschalten**. Dabei werden der Bildschirmzeit-Verlauf und die Limits des Geräts gelöscht. Lies vorher [Warum wurde meine Bildschirmzeit zurückgesetzt?](/screen-time-reset-after-ios-update/).
 
 ## Beim Einrichten eines Limits fehlen Apps
 

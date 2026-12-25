@@ -43,7 +43,7 @@ Apple dokumenterar ingen exakt dag eller tid, och användare rapporterar regelbu
 
 - **Notiser för Skärmtid är avstängda.** Följ stegen ovan och kontrollera även visning på **Låsskärm** och i **Notiscenter**.
 - **Fokus eller notissammanfattning.** Ett fokus eller en schemalagd sammanfattning kan hålla tillbaka notisen så att du inte ser den dyka upp.
-- **Skärmtid stängdes av eller nollställdes under veckan.** Om veckan har lite eller inga uppgifter finns inget att rapportera. Se [nollställning av Skärmtid](/screen-time-reset/).
+- **Skärmtid stängdes av eller nollställdes under veckan.** Om veckan har lite eller inga uppgifter finns inget att rapportera. Se [nollställning av Skärmtid](/screen-time-reset-after-ios-update/).
 - **En annan enhet.** Med **Dela mellan enheter** aktiverat kommer notisen till iPhone, men siffrorna kan omfatta dina andra enheter. Om summorna verkar konstiga väljer du en enda under **Enheter** högst upp i aktivitetsvyn.
 
 ## Vanliga frågor

@@ -3,7 +3,7 @@ title: "Solicitar la compra: activar y aprobar solicitudes en iOS 27"
 description: Activa Solicitar la compra en Ajustes > Familia para aprobar las descargas y compras de tus hijos desde Mensajes. Así se configura y se resuelven los fallos.
 question: ¿Cómo activo Solicitar la compra para mi hijo?
 updated: 2026-12-02
-related: screen-time-family-sharing, content-privacy-restrictions-iphone, communication-limits, screen-time-not-blocking-apps, screen-time-for-teens
+related: screen-time-family-sharing, content-privacy-restrictions-iphone, communication-limits
 schema: howto
 ---
 **En iOS 27, abre Ajustes > Familia, toca el nombre del menor y después Apps y Sitios Web > Restricciones > Solicitar la compra, y activa Solicitar Aprobación de Compra.** A partir de ahí, cuando intente descargar una app o hacer una compra dentro de una app, recibirás una solicitud en Mensajes para aprobarla o rechazarla. Solicitar la compra solo funciona dentro de un grupo de En familia y para menores; según dónde vivas, puede estar activado por omisión.
@@ -66,7 +66,7 @@ El artículo de Apple [Si Solicitar la compra no funciona](https://support.apple
 
 Solicitar la compra controla qué se instala. No limita cuánto tiempo se usa una app ni lo que aparece dentro. Combínalo con:
 
-- **Límites de tiempo y Horario de tiempo de uso** para decidir cuánto tiempo y en qué momentos; consulta [Horario de tiempo de uso en iOS 27](/screen-time-schedule-ios-27/).
+- **Límites de tiempo y Horario de tiempo de uso** para decidir cuánto tiempo y en qué momentos; consulta Horario de tiempo de uso en iOS 27.
 - **Restricciones de contenido y privacidad** para clasificaciones por edades y funciones; consulta [restricciones de contenido y privacidad](/content-privacy-restrictions-iphone/).
 - **Pedir Permiso para Navegar** en iOS 27, que hace con los sitios nuevos de Safari lo que Solicitar la compra hace con las apps.
 

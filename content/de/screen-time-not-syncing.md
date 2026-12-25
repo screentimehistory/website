@@ -3,7 +3,7 @@ title: Bildschirmzeit synchronisiert nicht zwischen Geräten – was tun?
 description: Wenn Bildschirmzeit zwischen iPhone, iPad und Mac oder zum Gerät der Eltern nicht synchronisiert, prüfe zuerst Account, Freigabe und iCloud-Verbindung.
 question: Warum synchronisiert die Bildschirmzeit nicht zwischen meinen Geräten?
 updated: 2026-12-06
-related: screen-time-not-available-7-days, screen-time-not-updating, screen-time-not-working, screen-time-not-working-mac, ipad-screen-time-not-working
+related: screen-time-not-available-7-days, screen-time-not-updating, screen-time-not-working-mac, ipad-screen-time-not-working
 schema: howto
 ---
 **Bildschirmzeit wird auf zwei getrennten Wegen synchronisiert, die aus unterschiedlichen Gründen ausfallen können.** Deine eigenen iPhones, iPads und Macs werden über **Geräteübergreifend teilen** zusammengefasst. Dafür müssen alle denselben Apple Account verwenden und die Funktion auf jedem Gerät eingeschaltet sein. Die Nutzung eines Kindes erreicht die Eltern über die **Familienfreigabe**. Dafür muss das Gerät des Kindes online und bei iCloud angemeldet sein. Beides läuft ohne festen Zeitplan über iCloud. Ein paar Stunden Verzögerung sind deshalb normal. Wenn Daten gar nicht ankommen, passen meist ein Account oder eine Einstellung nicht zusammen.
@@ -50,7 +50,7 @@ Diese Vorschläge stammen aus Apples Community-Foren, nicht aus Apples offiziell
 - Schalte **Geräteübergreifend teilen** auf allen Geräten aus, starte sie neu und schalte die Funktion wieder ein.
 - Aktualisiere jedes Gerät auf die neueste iOS-, iPadOS- und macOS-Version. Weit auseinanderliegende Versionen verhalten sich uneinheitlich.
 - Melde dich auf dem nicht synchronisierenden Gerät vom Apple Account ab und wieder an. Dabei kann Bildschirmzeit auf diesem Gerät zurückgesetzt werden.
-- Als letzten Versuch kannst du **App- & Websiteaktivität** aus- und wieder einschalten. Das löscht den Nutzungsverlauf und die Limits dieses Geräts. Mache vorher Screenshots. Siehe [Warum Bildschirmzeit zurückgesetzt wird](/screen-time-reset/).
+- Als letzten Versuch kannst du **App- & Websiteaktivität** aus- und wieder einschalten. Das löscht den Nutzungsverlauf und die Limits dieses Geräts. Mache vorher Screenshots. Siehe [Warum Bildschirmzeit zurückgesetzt wird](/screen-time-reset-after-ios-update/).
 
 Wenn das Problem nur ein Gerät betrifft, siehe [Bildschirmzeit funktioniert auf dem Mac nicht](/screen-time-not-working-mac/) oder [Bildschirmzeit funktioniert auf dem iPad nicht](/ipad-screen-time-not-working/).
 

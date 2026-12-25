@@ -3,7 +3,7 @@ title: Bildschirmzeit stimmt nicht mit den App-Zeiten überein – warum?
 description: App-Zeiten und Gesamtzeit der Bildschirmzeit stimmen selten genau überein. Websites, gleichzeitige Apps und Systembildschirme erklären die Unterschiede.
 question: Warum ergeben meine App-Zeiten nicht die gesamte Bildschirmzeit?
 updated: 2026-12-06
-related: screen-time-by-app, screen-time-not-showing-apps, average-screen-time, screen-time-not-working
+related: screen-time-by-app, screen-time-not-showing-apps, average-screen-time, screen-time-not-updating
 faq: true
 ---
 **Die App-Liste und die Gesamtzeit messen etwas unterschiedliche Dinge und stimmen deshalb fast nie genau überein.** Die Gesamtzeit gibt an, wie lange der Bildschirm genutzt wurde. Die App-Liste zählt, wie lange jede App auf dem Bildschirm zu sehen war. Mehrere Dinge sorgen für Unterschiede: Websites stehen als eigene Einträge neben dem Browser, in dem sie geöffnet waren, zwei Apps können gleichzeitig sichtbar sein und Zeit auf dem Home-Bildschirm, Sperrbildschirm oder anderen Systembildschirmen gehört zu keiner App. Wenn du ein einzelnes Gerät mit der Gesamtzeit aller Geräte vergleichst, kann der Unterschied mehrere Stunden betragen.

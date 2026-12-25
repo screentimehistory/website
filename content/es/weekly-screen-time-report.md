@@ -43,7 +43,7 @@ Apple no documenta el día ni la hora exactos, y es habitual que la gente diga q
 
 - **Las notificaciones de Tiempo de uso están desactivadas.** Revisa los pasos de arriba, incluida la entrega en **Pantalla bloqueada** y en el **Centro de notificaciones**.
 - **Un modo de concentración o el resumen de notificaciones.** Un modo de concentración o un resumen programado pueden retener el aviso y que nunca lo veas aparecer.
-- **Tiempo de uso se desactivó o se reinició durante la semana.** Si la semana tiene pocos datos o ninguno, no hay nada que informar. Consulta [Tiempo de uso se ha reiniciado](/screen-time-reset/).
+- **Tiempo de uso se desactivó o se reinició durante la semana.** Si la semana tiene pocos datos o ninguno, no hay nada que informar. Consulta [Tiempo de uso se ha reiniciado](/screen-time-reset-after-ios-update/).
 - **Otro dispositivo.** Con **Compartir entre dispositivos** activado, la notificación llega al iPhone, pero las cifras pueden incluir tus otros dispositivos. Si los totales te parecen raros, usa **Dispositivos** en la parte superior de la pantalla de actividad para elegir uno.
 
 ## Preguntas frecuentes

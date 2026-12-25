@@ -3,7 +3,7 @@ title: How to check Screen Time on a Mac or MacBook
 description: Open System Settings > Screen Time > App & Website Activity. Use the date arrows for past days, the Device menu for iPhone vs Mac, and Show Apps or Categories.
 question: How do I check my Screen Time on my MacBook?
 updated: 2026-12-02
-related: screen-time-on-mac, where-is-screen-time-on-mac, mac-screen-time-history, screen-time-by-app, screen-time-widget-mac, see-screen-time-specific-day
+related: screen-time-on-mac, where-is-screen-time-on-mac, mac-screen-time-history, screen-time-by-app, screen-time-widget-mac, see-screen-time-from-months-ago
 schema: howto
 ---
 **Choose Apple menu > System Settings > Screen Time, then click App & Website Activity.** The chart at the top is today's usage on this Mac; the list below shows time per app, category or website. Use the arrows next to the date to step back through days, switch to a week view, or pick another device (like your iPhone) from the **Device** pop-up menu. If you see a button to turn it on instead, Screen Time isn't recording yet; see [turn on Screen Time on Mac](/screen-time-on-mac/).

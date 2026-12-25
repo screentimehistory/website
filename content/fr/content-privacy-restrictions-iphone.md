@@ -3,7 +3,7 @@ title: Restrictions Contenu et confidentialité sur iPhone (iOS 27 et iOS 26)
 description: Sur iPhone, Contenu et confidentialité filtre les contenus et bloque des fonctions. Sous iOS 27, les contrôles d’un enfant sont répartis dans Famille.
 question: Comment utiliser les restrictions Contenu et confidentialité sur iPhone ?
 updated: 2026-12-02
-related: screen-time-family-sharing, ask-to-buy, communication-limits, screen-time-not-blocking-apps, screen-time-privacy-who-can-see
+related: screen-time-family-sharing, ask-to-buy, communication-limits, screen-time-privacy-who-can-see
 schema: howto
 ---
 **Sur votre propre iPhone sous iOS 27, ouvrez Réglages > Temps d’écran > Contenu et confidentialité.** Vous pouvez y bloquer du contenu selon sa classification, désactiver des fonctions intégrées comme AirDrop ou l’appareil photo, et contrôler Siri et Apple Intelligence. Pour un enfant, iOS 27 répartit les réglages : ouvrez **Réglages > Famille**, touchez le nom de l’enfant, puis utilisez **Contenu et confidentialité** pour les classifications, Siri et la confidentialité, et **Apps et sites web** pour bloquer des apps, des achats sur l’App Store et des sites web. Sous iOS 26 et les versions antérieures, tout se trouve dans **Réglages > Temps d’écran > Contenu et confidentialité**.
@@ -60,11 +60,11 @@ Les intitulés varient légèrement selon la version d’iOS : choisissez la rub
 
 ## Ce que les restrictions ne font pas
 
-- **Elles ne limitent pas la durée.** Pour les horaires et les plafonds quotidiens, utilisez Programme de temps d’écran et Temps accordés ; consultez [Programme de temps d’écran sous iOS 27](/screen-time-schedule-ios-27/) et [les limites d’app](/app-limits-iphone/).
+- **Elles ne limitent pas la durée.** Pour les horaires et les plafonds quotidiens, utilisez Programme de temps d’écran et Temps accordés ; consultez Programme de temps d’écran sous iOS 27 et [les limites d’app](/app-limits-iphone/).
 - **Elles ne couvrent pas tous les contenus internes des apps.** Une classification s’applique à l’App Store et aux médias Apple ; ce qu’une app affiche dépend de ses propres réglages.
-- **Elles ne suivent pas l’utilisation.** C’est le rôle du rapport Temps d’écran ; consultez [Qu’est-ce que Temps d’écran ?](/what-is-screen-time/).
+- **Elles ne suivent pas l’utilisation.** C’est le rôle du rapport Temps d’écran ; consultez Qu’est-ce que Temps d’écran ?
 
-Si une restriction ne semble pas s’appliquer, vérifiez le code et assurez-vous que tous les appareils de la famille sont en version 27 ; consultez [Temps d’écran ne bloque pas les apps](/screen-time-not-blocking-apps/).
+Si une restriction ne semble pas s’appliquer, vérifiez le code et assurez-vous que tous les appareils de la famille sont en version 27 ; consultez Temps d’écran ne bloque pas les apps.
 
 ## Questions fréquentes
 

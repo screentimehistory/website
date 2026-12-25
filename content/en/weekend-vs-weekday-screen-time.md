@@ -3,7 +3,7 @@ title: Weekend vs weekday Screen Time: how to compare them
 description: Screen Time has no weekend filter, but the Week view shows one bar per day. How to work out your weekday and weekend averages on iPhone and Mac, and what the difference tells you.
 question: How do I compare my weekend and weekday screen time?
 updated: 2026-12-02
-related: screen-time-weekly-report-notification, daily-average-screen-time-explained, screen-time-calculator, average-screen-time-per-week, iphone-vs-mac-screen-time, late-night-screen-time
+related: screen-time-weekly-report-notification, daily-average-screen-time-explained, screen-time-calculator, average-screen-time, iphone-vs-mac-screen-time
 faq: true
 ---
 **Use the Week view and read the daily bars.** Screen Time doesn't split weekdays and weekends for you, but the Week view has one bar per day, and tapping a bar shows that day's total. Add up Saturday and Sunday and divide by two, do the same for the five weekdays, and you have the two averages. Look at two or three weeks, because one week can be unusual.
@@ -38,7 +38,7 @@ The weekly **Daily Average** mixes both, so it can hide a big gap; see [daily av
 The pattern depends on the device:
 
 - **Phone higher at the weekend** is common: more free time, more video and social apps. If the weekend number bothers you, it's the leisure time to look at.
-- **Mac higher on weekdays** usually means the Mac is your work computer. That time isn't what most screen-time guidelines are about, since they focus on recreational use ([good daily screen time](/good-daily-screen-time/)).
+- **Mac higher on weekdays** usually means the Mac is your work computer. That time isn't what most screen-time guidelines are about, since they focus on recreational use ([good daily screen time](/average-screen-time/)).
 - **Weekdays and weekends almost the same** on the phone can mean phone habits that don't depend on free time, such as checking out of reflex. [Pickups](/iphone-pickups/) are worth a look then.
 
 Compare **categories**, not just totals. A weekend with four hours of Entertainment and a weekday with four hours of Productivity are very different days. On iPhone the chart colors show categories; on Mac choose **Show Categories** below the chart.
@@ -47,7 +47,7 @@ Compare **categories**, not just totals. A weekend with four hours of Entertainm
 
 - **Use full weeks.** The current week is incomplete until Sunday (or Saturday, depending on your region's calendar).
 - **Skip holidays and sick days**, or note them. One trip can flip the result.
-- **Check late nights.** Friday and Saturday usage often runs past midnight and lands on the next day's total; see [late-night screen time](/late-night-screen-time/).
+- **Check late nights.** Friday and Saturday usage often runs past midnight and lands on the next day's total.
 - **Keep the same device selection** for every week you compare.
 
 ## Common questions

@@ -3,7 +3,7 @@ title: Screen Time tidak update? Penyebab dan cara mengatasinya
 description: Durasi Layar bisa macet setelah pembaruan, saat daya rendah, atau karena sinkronisasi lambat. Mulai ulang dan periksa Bagikan di Semua Perangkat.
 question: Mengapa Durasi Layar saya tidak diperbarui?
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **Biasanya hanya terlambat, bukan kehilangan data.** Durasi Layar pada perangkat itu sendiri umumnya diperbarui dalam hitungan menit. Namun, laporan bisa macet setelah pembaruan perangkat lunak, saat daya perangkat rendah, atau ketika penggunaan dari perangkat lain belum tersinkron. Memulai ulang mengatasi sebagian besar kasus pada satu perangkat. Jika angka yang macet berasal dari perangkat lain—iPhone yang dilihat di Mac, atau ponsel anak yang dilihat orang tua—penyebabnya hampir selalu sinkronisasi, yang bisa terlambat berjam-jam.

@@ -3,7 +3,7 @@ title: Skärmtid uppdateras inte – orsaker och lösningar
 description: Skärmtid kan fastna efter en uppdatering, med strömsparläge eller vid långsam synkning. Starta om, uppdatera och kontrollera Dela mellan enheter.
 question: Varför uppdateras inte min skärmtid?
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **Det är oftast en fördröjning, inte förlorade data.** Skärmtid på själva enheten uppdateras normalt inom några minuter. Rapporten kan däremot frysa efter en programuppdatering, när enheten har låg batterinivå eller när användning från en annan enhet ännu inte har synkats. En omstart löser de flesta fall på en enskild enhet. Om siffrorna som fastnat gäller en annan enhet, som din iPhone sedd på Mac eller barnets telefon sedd på förälderns enhet, är orsaken nästan alltid synkning. Den kan släpa efter i timmar.

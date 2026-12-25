@@ -33,7 +33,7 @@ Some users report Finder at 18 to 24 hours a day on a Mac they used for a few ho
 
 ## What to do if Finder looks wrong
 
-1. **Let the display sleep.** Set a shorter display timer in System Settings > Lock Screen; see [Mac screen timeout](/mac-screen-timeout/).
+1. **Let the display sleep.** Set a shorter display timer in System Settings > Lock Screen.
 2. **Restart the Mac** and update macOS.
 3. **Check for apps that keep the Mac awake** in Activity Monitor > Energy > Preventing Sleep.
 4. **Look at one device at a time** on both iPhone and Mac before comparing totals.

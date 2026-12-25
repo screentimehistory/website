@@ -35,7 +35,7 @@ Users also report that app limits on FaceTime don't reliably stop calls already 
 
 ## Should video calls count as screen time?
 
-Screen Time can't tell a call with family from scrolling, so it counts screen-on time either way. Many people simply note that a long call explains a high day. For children, guidance from pediatric groups often treats live video chat with family differently from other screen use; see [Screen Time recommendations by age](/screen-time-recommendations-by-age/).
+Screen Time can't tell a call with family from scrolling, so it counts screen-on time either way. Many people simply note that a long call explains a high day. For children, guidance from pediatric groups often treats live video chat with family differently from other screen use.
 
 ## Common questions
 

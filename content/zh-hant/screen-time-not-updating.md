@@ -3,7 +3,7 @@ title: 螢幕使用時間沒有更新、數字卡住怎麼辦？
 description: 螢幕使用時間停止更新，通常是報告或同步延遲，不代表資料遺失。先完整關閉設定再開啟，確認「App 與網站活動」已開啟，再重新啟動、更新系統並檢查日期時間。若卡住的是其他裝置的數字，請讓兩邊連上 Wi-Fi 並確認「在所有裝置上共享」已開啟。關閉再開啟活動功能會刪除歷史，應留到最後才嘗試。
 question: 為什麼螢幕使用時間一直沒有更新？
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **通常是延遲，而不是資料遺失。** 裝置本身的螢幕使用時間一般幾分鐘內就會更新，但軟體更新後、電量不足，或其他裝置的使用資料尚未同步時，報告可能卡住。單一裝置的問題大多可透過重新啟動解決。如果不動的是其他裝置的數字，例如在 Mac 查看 iPhone，或家長查看孩子手機，幾乎都是同步造成，可能延遲數小時。

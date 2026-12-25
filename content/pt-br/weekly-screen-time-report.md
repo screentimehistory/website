@@ -43,7 +43,7 @@ A Apple não documenta o dia nem o horário exato, e é comum gente relatar sema
 
 - **As notificações do Tempo de Uso estão desativadas.** Confira os passos acima, incluindo a entrega na **Tela Bloqueada** e na **Central de Notificações**.
 - **Foco ou resumo de notificações.** Um modo Foco ou um resumo agendado pode segurar o alerta, e você nunca o vê aparecer.
-- **O Tempo de Uso foi desativado ou zerado durante a semana.** Se a semana tem poucos ou nenhum dado, não há o que relatar. Veja [Tempo de Uso zerou](/screen-time-reset/).
+- **O Tempo de Uso foi desativado ou zerado durante a semana.** Se a semana tem poucos ou nenhum dado, não há o que relatar. Veja [Tempo de Uso zerou](/screen-time-reset-after-ios-update/).
 - **Outro aparelho.** Com **Sincronizar Entre Dispositivos** ativado, a notificação vai para o iPhone, mas os números podem incluir seus outros aparelhos. Se os totais parecerem estranhos, use **Dispositivos** no topo da tela de atividade para escolher um.
 
 ## Perguntas frequentes

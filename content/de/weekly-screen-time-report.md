@@ -43,7 +43,7 @@ Apple dokumentiert keinen genauen Tag und keine Uhrzeit. Immer wieder berichten 
 
 - **Mitteilungen für die Bildschirmzeit sind deaktiviert.** Prüfe die Schritte oben, einschließlich der Anzeige unter **Sperrbildschirm** und **Mitteilungszentrale**.
 - **Fokus oder Mitteilungsübersicht.** Ein Fokus oder eine geplante Übersicht kann die Mitteilung zurückhalten, sodass du sie nicht aufpoppen siehst.
-- **Die Bildschirmzeit wurde während der Woche ausgeschaltet oder zurückgesetzt.** Enthält die Woche wenig oder keine Daten, gibt es nichts zu berichten. Siehe [Bildschirmzeit zurückgesetzt](/screen-time-reset/).
+- **Die Bildschirmzeit wurde während der Woche ausgeschaltet oder zurückgesetzt.** Enthält die Woche wenig oder keine Daten, gibt es nichts zu berichten. Siehe [Bildschirmzeit zurückgesetzt](/screen-time-reset-after-ios-update/).
 - **Ein anderes Gerät.** Bei aktiviertem **Geräteübergreifend teilen** kommt die Mitteilung auf dem iPhone an, die Zahlen können aber andere Geräte enthalten. Wirken die Summen merkwürdig, wähle oben in der Aktivitätsansicht unter **Geräte** ein einzelnes Gerät.
 
 ## Häufige Fragen

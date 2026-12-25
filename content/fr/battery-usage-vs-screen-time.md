@@ -3,7 +3,7 @@ title: "Batterie et Temps d’écran : pourquoi les chiffres diffèrent sur iPho
 description: Batterie mesure l’énergie consommée, Temps d’écran mesure le temps passé dans les apps. L’arrière-plan et les appareils inclus expliquent les écarts.
 question: Pourquoi le temps affiché dans Batterie diffère-t-il de Temps d’écran ?
 updated: 2026-12-02
-related: screen-time-not-adding-up, screen-time-wrong, total-screen-time-all-devices, daily-average-screen-time-explained, how-much-time-on-my-phone
+related: screen-time-not-adding-up, screen-time-wrong, total-screen-time-all-devices, daily-average-screen-time-explained
 faq: true
 ---
 **Ils mesurent deux choses différentes.** **Réglages > Batterie** concerne l’énergie : la charge consommée par chaque app, y compris son activité en arrière-plan et lorsque l’écran est inactif. **Temps d’écran** concerne votre utilisation : combien de temps chaque app est restée affichée et utilisée, par jour et par semaine, éventuellement sur plusieurs appareils. Une app peut donc être en tête dans Batterie et presque absente de Temps d’écran (navigation ou musique, par exemple). Les totaux coïncident rarement. Pour savoir combien de temps vous passez sur votre téléphone, utilisez Temps d’écran.
@@ -37,7 +37,7 @@ Apple a repensé cet écran sous iOS 26. Les versions précédentes présentent 
 
 ### Les causes concrètes des écarts
 
-- **Apps en arrière-plan.** Spotify avec l’écran éteint, Plans qui vous guide dans votre poche, une app de sport qui suit une course : ces apps consomment de la batterie, mais peu ou pas de Temps d’écran. Consultez par exemple [le temps d’écran de Spotify](/spotify-screen-time/).
+- **Apps en arrière-plan.** Spotify avec l’écran éteint, Plans qui vous guide dans votre poche, une app de sport qui suit une course : ces apps consomment de la batterie, mais peu ou pas de Temps d’écran. Consultez par exemple le temps d’écran de Spotify.
 - **Des journées découpées différemment.** Les vues de Batterie et les journées de minuit à minuit de Temps d’écran ne couvrent pas exactement les mêmes heures. Si vous consultez Batterie tard le soir, une partie d’« aujourd’hui » peut correspondre à hier dans Temps d’écran.
 - **« Tous les appareils » dans Temps d’écran.** Ce réglage inclut votre Mac et votre iPad, que Batterie ne prend jamais en compte. Sélectionnez uniquement votre iPhone pour comparer la même chose. En détail dans [le temps d’écran total sur tous les appareils](/total-screen-time-all-devices/).
 - **Écran inactif.** Batterie peut inclure du temps où l’écran était allumé sans utilisation active, ou des apps qui travaillaient sans interaction. Apple ne définit pas précisément chaque intitulé. Sur les forums de la communauté Apple, les avis divergent sur ce que recouvre exactement l’écran inactif : ne le considérez pas comme une mesure précise.

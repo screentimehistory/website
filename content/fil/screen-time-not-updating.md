@@ -3,7 +3,7 @@ title: Hindi nag-a-update ang Screen Time? Mga dahilan at solusyon
 description: Puwedeng ma-stuck ang Screen Time pagkatapos ng update o kapag mabagal ang sync. I-restart, i-update at tingnan ang Share Across Devices para maayos ito.
 question: Bakit hindi nag-a-update ang Screen Time ko?
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **Kadalasan, delay lang ito, hindi nawawalang data.** Karaniwang nag-a-update sa loob ng ilang minuto ang **Screen Time** sa mismong device, pero puwedeng ma-freeze ang report pagkatapos ng software update, kapag kulang sa baterya ang device, o kung hindi pa na-sync ang usage mula sa ibang device. Restart ang solusyon sa karamihan ng kaso sa iisang device. Kung para sa ibang device ang hindi gumagalaw na numero (iPhone na tinitingnan sa Mac, o phone ng bata na tinitingnan sa device ng magulang), halos palaging sync ang dahilan, na puwedeng mahuli nang ilang oras.

@@ -3,7 +3,7 @@ title: Where is Screen Time on Mac? How to find it
 description: Screen Time on a Mac is in System Settings, not in an app or the menu bar. Open Apple menu > System Settings and scroll the sidebar to Screen Time. Here is how to find it, and why it can be missing.
 question: Where is Screen Time on my Mac?
 updated: 2026-12-02
-related: how-to-check-screen-time-on-mac, screen-time-on-mac, change-screen-time-settings-mac, screen-time-widget-mac, screen-time-not-showing-apps
+related: how-to-check-screen-time-on-mac, screen-time-on-mac, screen-time-widget-mac, screen-time-not-showing-apps
 schema: howto
 ---
 **Screen Time is a section of System Settings, not a separate app.** Click the **Apple menu** in the top-left corner, choose **System Settings**, then scroll down the sidebar and click **Screen Time** (it sits in the group with Focus and General settings). There's no Screen Time icon in the Dock, Launchpad or menu bar, which is why it's easy to miss. On older Macs it's in **System Preferences** instead.
@@ -42,7 +42,7 @@ The Screen Time pane groups everything in one place:
 - **Limits**: Screen Time Schedule, Time Allowances and Always Allowed (on macOS 26 and earlier: Downtime, App Limits and Always Allowed), plus Communication Limits and Content & Privacy.
 - **Options** further down: **Share Across Devices** and **Lock Screen Time Settings**.
 
-How to read the report is covered in [how to check Screen Time on a Mac](/how-to-check-screen-time-on-mac/); changing limits and options is in [change Screen Time settings on Mac](/change-screen-time-settings-mac/).
+How to read the report is covered in [how to check Screen Time on a Mac](/how-to-check-screen-time-on-mac/); changing limits and options is in change Screen Time settings on Mac.
 
 ## If you can't find Screen Time
 

@@ -3,7 +3,7 @@ title: Inhalts- und Datenschutzbeschränkungen am iPhone (iOS 27 und 26)
 description: Unter Bildschirmzeit findest du die Inhalts- und Datenschutzbeschränkungen. So sperrst du Inhalte, Funktionen und Käufe für dich oder dein Kind.
 question: Wie nutze ich die Inhalts- und Datenschutzbeschränkungen auf dem iPhone?
 updated: 2026-12-02
-related: screen-time-family-sharing, ask-to-buy, communication-limits, screen-time-not-blocking-apps, screen-time-privacy-who-can-see
+related: screen-time-family-sharing, ask-to-buy, communication-limits, screen-time-privacy-who-can-see
 schema: howto
 ---
 **Auf deinem eigenen iPhone mit iOS 27 öffnest du Einstellungen > Bildschirmzeit > Inhalts- und Datenschutzbeschränkungen.** Dort kannst du Inhalte nach Altersfreigabe sperren, integrierte Funktionen wie AirDrop oder Kamera ausschalten und Siri sowie Apple Intelligence steuern. Für Kinder sind die Einstellungen unter iOS 27 aufgeteilt: Öffne **Einstellungen > Familie**, tippe auf dein Kind und verwende **Inhalts- und Datenschutzbeschränkungen** für Altersfreigaben, Siri und Datenschutz. Unter **Apps & Websites** sperrst du Apps, App-Store-Käufe und Websites. Unter iOS 26 und älter liegt alles unter **Einstellungen > Bildschirmzeit > Beschränkungen**.
@@ -60,11 +60,11 @@ Die Namen der Bereiche unterscheiden sich je nach iOS-Version leicht. Orientiere
 
 ## Was Beschränkungen nicht leisten
 
-- **Sie begrenzen nicht die Nutzungsdauer.** Für feste Zeiten und tägliche Obergrenzen gibt es den Zeitplan für Bildschirmzeit und Nutzungszeiten. Siehe [Zeitplan für Bildschirmzeit in iOS 27](/screen-time-schedule-ios-27/) und [App-Limits](/app-limits-iphone/).
+- **Sie begrenzen nicht die Nutzungsdauer.** Für feste Zeiten und tägliche Obergrenzen gibt es den Zeitplan für Bildschirmzeit und Nutzungszeiten. Siehe Zeitplan für Bildschirmzeit in iOS 27 und [App-Limits](/app-limits-iphone/).
 - **Sie erfassen nicht sämtliche Inhalte innerhalb einer App.** Eine Altersfreigabe gilt für den App Store und Apples Medien. Welche Inhalte eine App selbst zeigt, hängt von ihren eigenen Einstellungen ab.
-- **Sie erfassen keine Nutzung.** Dafür gibt es den Bildschirmzeit-Bericht. Siehe [Was ist Bildschirmzeit?](/what-is-screen-time/).
+- **Sie erfassen keine Nutzung.** Dafür gibt es den Bildschirmzeit-Bericht. Siehe Was ist Bildschirmzeit?
 
-Wenn eine Beschränkung nicht zu greifen scheint, prüfe den Code und ob alle Geräte der Familie Version 27 verwenden. Siehe [Bildschirmzeit sperrt Apps nicht](/screen-time-not-blocking-apps/).
+Wenn eine Beschränkung nicht zu greifen scheint, prüfe den Code und ob alle Geräte der Familie Version 27 verwenden. Siehe Bildschirmzeit sperrt Apps nicht.
 
 ## Häufige Fragen
 

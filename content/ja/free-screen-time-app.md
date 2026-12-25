@@ -18,7 +18,7 @@ faq: true
 
 ### GoogleのDigital Wellbeing（Android）
 
-**設定 > Digital Wellbeing**（機種によっては **Digital Wellbeing と保護者による使用制限**）のダッシュボードに、利用時間、起動回数、通知数が表示されます。アプリタイマー、おやすみ時間モード、フォーカスモードもあります（[Googleのヘルプ](https://support.google.com/android/answer/9346420)）。iPhoneでは使えません。両者の違いは [スクリーンタイムとDigital Wellbeingの比較](/screen-time-vs-digital-wellbeing/) を参照してください。
+**設定 > Digital Wellbeing**（機種によっては **Digital Wellbeing と保護者による使用制限**）のダッシュボードに、利用時間、起動回数、通知数が表示されます。アプリタイマー、おやすみ時間モード、フォーカスモードもあります（[Googleのヘルプ](https://support.google.com/android/answer/9346420)）。iPhoneでは使えません。両者の違いは スクリーンタイムとDigital Wellbeingの比較 を参照してください。
 
 ## インストールして使う無料アプリ
 

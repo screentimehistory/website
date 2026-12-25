@@ -61,7 +61,7 @@ No US government figure covers all devices. Country comparisons need the same st
 
 ## Averages are different from guidance
 
-The [WHO](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) recommends no sedentary screen time under 2 and at most 1 hour/day at ages 2–4. [Canadian movement guidelines](https://csepguidelines.ca/) suggest at most 2 recreational hours for ages 5–17 and 3 for adults 18–64. The UK found insufficient evidence for a single cap ([RCPCH](https://www.rcpch.ac.uk/news-events/news/rcpch-responds-social-media-screen-time-guidance-chief-medical-officers)). See [good daily screen time](/good-daily-screen-time/).
+The [WHO](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more) recommends no sedentary screen time under 2 and at most 1 hour/day at ages 2–4. [Canadian movement guidelines](https://csepguidelines.ca/) suggest at most 2 recreational hours for ages 5–17 and 3 for adults 18–64. The UK found insufficient evidence for a single cap ([RCPCH](https://www.rcpch.ac.uk/news-events/news/rcpch-responds-social-media-screen-time-guidance-chief-medical-officers)). See [good daily screen time](/average-screen-time/).
 
 ## Where Screen Time History helps
 

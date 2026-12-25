@@ -21,7 +21,7 @@ faq: true
 | Settings > Battery | Can appear by name, per Apple |
 | App Store purchase history | Yes, unless you hide the purchase separately |
 
-Only apps you downloaded can be hidden; apps that come with iOS can be locked but not hidden. Steps are on [lock apps on iPhone](/lock-apps-iphone/).
+Only apps you downloaded can be hidden; apps that come with iOS can be locked but not hidden.
 
 ## See a hidden app's time
 

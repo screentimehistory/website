@@ -3,7 +3,7 @@ title: "iOS 27 Ekran Süresi yenilikleri: değişen ayarlar ve yeni özellikler"
 description: iOS 27'de Atıl Süre ve Uygulama Sınırları'nın adı değişti; Dolaşma İzni İste ve İzin Verilen Kişiler eklendi. Yeni Ekran Süresi özellikleri ve menüleri.
 question: iOS 27'de Ekran Süresi'nde neler değişti?
 updated: 2026-12-02
-related: screen-time-schedule-ios-27, app-limits-iphone, screen-time-downtime, communication-limits, screen-time-family-sharing, what-is-screen-time
+related: app-limits-iphone, screen-time-downtime, communication-limits, screen-time-family-sharing
 faq: true
 ---
 **iOS 27, Ekran Süresi'ni ağırlıklı olarak ebeveyn denetimleri etrafında yeniden tasarladı.** Atıl Süre, birden fazla zaman aralığı sunan **Ekran Süresi Zamanlaması**'na; Uygulama Sınırları, yaşa göre başlangıç önerileri sunan, kategori tabanlı **Süre İzinleri**'ne; İletişim Sınırları da **İzin Verilen Kişiler**'e dönüştü. Safari'ye **Dolaşma İzni İste** eklendi. Rapor **Günlük Ortalama** etrafında yeniden düzenlendi ve ebeveynler çocuğun aygıtını tek dokunuşla duraklatma denetimlerine kavuştu. Apple güncellemeyi Eylül 2026'da yayımladı; yeni denetimler için Aile Paylaşımı grubundaki her aygıtın 27 sürümünde olması gerekiyor ([Apple Newsroom](https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/)).
@@ -26,7 +26,7 @@ Menü konumlarının kaynakları Apple'ın [iOS 27 iPhone Kullanma Kılavuzu](ht
 
 ### Atıl Süre'nin yerini Ekran Süresi Zamanlaması aldı
 
-Tek bir başlangıç ve bitiş saati yerine seçtiğiniz günler için (hafta içi, hafta sonu, özel) zamanlamalar oluşturursunuz. Her zamanlamada Okul Öncesi, Okul ve Okul Sonrası gibi adlandırılmış zaman aralıkları bulunur; her aralıkta hangi uygulama kategorilerinin kullanılabileceğini seçersiniz ([Apple](https://support.apple.com/guide/child-safety/k6zl0kw9zbgr/web)). Ayrıntılar: [iOS 27'de Ekran Süresi Zamanlaması](/screen-time-schedule-ios-27/).
+Tek bir başlangıç ve bitiş saati yerine seçtiğiniz günler için (hafta içi, hafta sonu, özel) zamanlamalar oluşturursunuz. Her zamanlamada Okul Öncesi, Okul ve Okul Sonrası gibi adlandırılmış zaman aralıkları bulunur; her aralıkta hangi uygulama kategorilerinin kullanılabileceğini seçersiniz ([Apple](https://support.apple.com/guide/child-safety/k6zl0kw9zbgr/web)). Ayrıntılar: iOS 27'de Ekran Süresi Zamanlaması.
 
 ### Uygulama Sınırları'nın yerini Süre İzinleri aldı
 
@@ -78,4 +78,4 @@ Güncellemenin kendisinin geçmişi sildiğine dair bir belge yok. Güncellemede
 
 ### Güncellemeden sonra çocuğumun sınırları çalışmayı bıraktı. Neden?
 
-Çoğu zaman ailedeki bir aygıt hâlâ 26 sürümündedir veya yeni denetimler henüz gözden geçirilmemiştir. [Ekran Süresi uygulamaları engellemiyor](/screen-time-not-blocking-apps/) sayfasına bakın.
+Çoğu zaman ailedeki bir aygıt hâlâ 26 sürümündedir veya yeni denetimler henüz gözden geçirilmemiştir. Ekran Süresi uygulamaları engellemiyor sayfasına bakın.

@@ -3,7 +3,7 @@ title: 스크린타임 업데이트 안 됨 원인과 해결 방법
 description: 스크린 타임은 소프트웨어 업데이트 후, 저전력 모드 사용 중, 또는 기기 간 동기화가 느릴 때 수치 갱신이 멈출 수 있습니다. 재시작과 업데이트를 하고 모든 기기에서 공유를 확인하세요. 다른 기기의 기록은 몇 시간 늦을 수도 있으며, 껐다 켜기 전에는 기록을 저장해야 합니다.
 question: 스크린타임이 업데이트되지 않는 이유는 뭔가요?
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **대부분은 데이터 손실이 아니라 지연입니다.** 기기 자체의 스크린 타임은 보통 몇 분 안에 갱신되지만, 소프트웨어 업데이트 뒤나 배터리가 부족할 때, 다른 기기 기록이 아직 동기화되지 않았을 때 멈출 수 있습니다. 한 기기의 문제라면 대개 재시작으로 해결됩니다. Mac에서 보는 아이폰이나 부모 기기에서 보는 자녀 휴대전화처럼 다른 기기의 숫자가 멈췄다면 거의 항상 동기화 문제이며 몇 시간씩 늦을 수 있습니다.

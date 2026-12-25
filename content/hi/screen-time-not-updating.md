@@ -3,7 +3,7 @@ title: Screen Time अपडेट नहीं हो रहा? वजह औ�
 description: अपडेट के बाद, कम पावर मोड या धीमे सिंक से स्क्रीन टाइम अटक सकता है। रीस्टार्ट, सॉफ़्टवेयर अपडेट और सभी डिवाइस पर शेयर करें की जाँच से मदद मिलती है।
 question: मेरा Screen Time अपडेट क्यों नहीं हो रहा?
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **आम तौर पर यह देरी है, डेटा खोना नहीं।** उसी डिवाइस का स्क्रीन टाइम सामान्यतः कुछ मिनट में अपडेट हो जाता है। लेकिन सॉफ़्टवेयर अपडेट के बाद, बैटरी कम होने पर या दूसरे डिवाइस का इस्तेमाल अभी सिंक न होने पर रिपोर्ट अटक सकती है। एक ही डिवाइस की ज़्यादातर समस्याएँ रीस्टार्ट से ठीक होती हैं। अटके आँकड़े दूसरे डिवाइस के हों (Mac पर अपना iPhone या अभिभावक के डिवाइस पर बच्चे का फ़ोन), तो वजह लगभग हमेशा सिंक है, जिसमें घंटों की देरी हो सकती है।

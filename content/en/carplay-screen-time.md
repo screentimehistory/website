@@ -26,7 +26,7 @@ If it does, that time isn't phone use in the usual sense. Mentally subtract it, 
 ## Keep CarPlay from getting in the way
 
 - **Always Allowed:** if you use app limits or Screen Time Schedule (on iOS 26 and earlier: Downtime), add your navigation and audio apps to **Always Allowed** so a limit can't block them mid-drive. See [always allowed apps](/always-allowed-apps-screen-time/). This doesn't remove the time from the report.
-- **Driving Focus:** silences notifications while driving, which cuts phone pickups at red lights. See [Driving Focus](/driving-focus-iphone/).
+- **Driving Focus:** silences notifications while driving, which cuts phone pickups at red lights.
 - **Audio instead of a screen:** starting a playlist before you drive and leaving the car display on navigation means fewer app switches.
 
 There's no setting to exclude CarPlay from Screen Time. If you want one, ask Apple at [apple.com/feedback](https://www.apple.com/feedback/).

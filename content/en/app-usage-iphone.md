@@ -3,7 +3,7 @@ title: How to check app usage on iPhone: 4 places iOS records it
 description: Your iPhone records app usage in four places: Screen Time for time, Battery for energy, iPhone Storage for last used, and App Privacy Report for data access.
 question: How do I check app usage on my iPhone?
 updated: 2026-12-02
-related: screen-time-by-app, battery-usage-vs-screen-time, screen-time-categories, how-much-time-on-my-phone
+related: screen-time-by-app, battery-usage-vs-screen-time, screen-time-categories
 schema: howto
 ---
 **For how long you use each app, open Settings > Screen Time > Daily Average (on iOS 26 and earlier: See All App & Website Activity) and scroll to Most Used.** That's the main app usage report on iPhone. iOS also keeps three other records that answer different questions: **Battery** (which apps use power, including in the background), **iPhone Storage** (when you last opened each app) and **App Privacy Report** (which apps accessed your location, camera, contacts or the network). Here's what each one shows and when to use it.

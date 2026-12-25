@@ -3,7 +3,7 @@ title: "Pedir para Comprar: como ativar e aprovar pedidos no iOS 27"
 description: O Pedir para Comprar exige aprovação antes de a criança baixar apps ou fazer compras dentro deles. Veja como ativar, aprovar pelo Mensagens e resolver falhas.
 question: Como ativar o Pedir para Comprar para uma criança?
 updated: 2026-12-02
-related: screen-time-family-sharing, content-privacy-restrictions-iphone, communication-limits, screen-time-not-blocking-apps, screen-time-for-teens
+related: screen-time-family-sharing, content-privacy-restrictions-iphone, communication-limits
 schema: howto
 ---
 **No iOS 27, abra Ajustes > Família, toque no nome da criança, depois em Apps e Sites > Restrições > Pedir para Comprar e ative Requer Aprovação de Compra.** Depois disso, quando a criança tentar baixar um app ou fazer uma compra dentro de um app, você recebe um pedido no Mensagens e pode aprovar ou recusar. O Pedir para Comprar só funciona dentro de um grupo de Compartilhamento Familiar, apenas para crianças e adolescentes e, dependendo de onde você mora, pode já vir ativado.
@@ -66,7 +66,7 @@ O artigo da Apple [Se o recurso Pedir para Comprar não estiver funcionando](htt
 
 O Pedir para Comprar controla o que é instalado. Ele não limita o tempo de uso de um app nem o que aparece dentro dele. Combine com:
 
-- **Limites de Tempo e Horários do Tempo de Uso** para controlar por quanto tempo e em quais horários; veja [Horários do Tempo de Uso no iOS 27](/screen-time-schedule-ios-27/).
+- **Limites de Tempo e Horários do Tempo de Uso** para controlar por quanto tempo e em quais horários; veja Horários do Tempo de Uso no iOS 27.
 - **Restrições de Conteúdo e Privacidade** para classificações etárias e recursos; veja [Restrições de Conteúdo e Privacidade](/content-privacy-restrictions-iphone/).
 - **Pedir para Navegar** no iOS 27, que faz para novos sites no Safari o que o Pedir para Comprar faz para apps.
 

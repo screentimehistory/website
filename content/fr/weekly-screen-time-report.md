@@ -43,7 +43,7 @@ Apple ne précise ni le jour ni l’heure exacts, et des personnes signalent ré
 
 - **Les notifications de Temps d’écran sont désactivées.** Vérifie les étapes ci-dessus, y compris l’affichage sur l’**Écran verrouillé** et dans le **Centre de notifications**.
 - **Un mode de concentration ou un résumé de notifications.** Un mode de concentration ou un résumé programmé peut retenir l’alerte : tu ne la vois alors pas apparaître.
-- **Temps d’écran a été désactivé ou réinitialisé pendant la semaine.** Si la semaine contient peu ou pas de données, il n’y a rien à résumer. Consulte [la réinitialisation de Temps d’écran](/screen-time-reset/).
+- **Temps d’écran a été désactivé ou réinitialisé pendant la semaine.** Si la semaine contient peu ou pas de données, il n’y a rien à résumer. Consulte [la réinitialisation de Temps d’écran](/screen-time-reset-after-ios-update/).
 - **Un autre appareil.** Avec **Partager entre les appareils** activé, la notification arrive sur l’iPhone, mais les chiffres peuvent inclure tes autres appareils. Si les totaux semblent étranges, utilise **Appareils** en haut de l’écran d’activité pour en choisir un seul.
 
 ## Questions fréquentes

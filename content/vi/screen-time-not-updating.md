@@ -3,7 +3,7 @@ title: Thời gian sử dụng không cập nhật: nguyên nhân và cách sử
 description: Thời gian sử dụng có thể ngừng cập nhật sau khi nâng cấp phần mềm, pin yếu hoặc đồng bộ chậm. Hãy khởi động lại, cập nhật và kiểm tra chia sẻ thiết bị.
 question: Vì sao Thời gian sử dụng của tôi không cập nhật?
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **Thường chỉ là chậm cập nhật, không phải mất dữ liệu.** Thời gian sử dụng trên chính thiết bị thường cập nhật trong vài phút, nhưng báo cáo có thể đứng sau khi cập nhật phần mềm, khi pin yếu hoặc khi dữ liệu sử dụng từ thiết bị khác chưa đồng bộ. Khởi động lại giải quyết được phần lớn trường hợp trên một thiết bị. Nếu số liệu bị đứng là của thiết bị khác (xem iPhone trên Mac, hoặc xem điện thoại của con trên máy phụ huynh), nguyên nhân gần như luôn là đồng bộ, có thể chậm hàng giờ.

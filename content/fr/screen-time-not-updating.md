@@ -3,7 +3,7 @@ title: Temps d’écran ne se met pas à jour : comment le débloquer
 description: Temps d’écran peut rester figé après une mise à jour ou si la synchronisation tarde. Redémarre, mets l’appareil à jour et vérifie le partage entre appareils.
 question: Pourquoi mon temps d’écran ne se met-il plus à jour ?
 updated: 2026-12-01
-related: screen-time-not-showing-apps, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing-apps, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **Il s’agit généralement d’un retard, pas d’une perte de données.** Sur l’appareil lui-même, Temps d’écran s’actualise normalement en quelques minutes. Mais le rapport peut se figer après une mise à jour, quand la batterie est faible ou quand l’usage d’un autre appareil n’a pas encore été synchronisé. Un redémarrage suffit dans la plupart des cas sur un seul appareil. Si les chiffres bloqués concernent un autre appareil — ton iPhone vu depuis le Mac, ou celui d’un enfant vu depuis l’appareil d’un parent — la cause est presque toujours la synchronisation, qui peut avoir plusieurs heures de retard.

@@ -3,7 +3,7 @@ title: Mac・MacBookのスクリーンタイムの見方｜使用時間を確認
 description: Macの使用時間は「システム設定 > スクリーンタイム > アプリとウェブサイトのアクティビティ」で確認できます。日付横の矢印で過去の日に戻り、デバイスメニューでiPhoneとMacを切り替えます。アプリ・カテゴリ別の内訳、通知や持ち上げ回数、数字が合わないときの確認点も解説します。
 question: MacBookのスクリーンタイムを見るには？
 updated: 2026-12-02
-related: screen-time-on-mac, where-is-screen-time-on-mac, mac-screen-time-history, screen-time-by-app, screen-time-widget-mac, see-screen-time-specific-day
+related: screen-time-on-mac, where-is-screen-time-on-mac, mac-screen-time-history, screen-time-by-app, screen-time-widget-mac, see-screen-time-from-months-ago
 schema: howto
 ---
 **アップルメニュー > システム設定 > スクリーンタイムを開き、「アプリとウェブサイトのアクティビティ」をクリックします。** 上部のグラフが、このMacの今日の使用状況です。その下の一覧には、アプリ、カテゴリ、ウェブサイト別の時間が表示されます。日付横の矢印で過去の日に戻ったり、週単位に切り替えたり、**デバイス** ポップアップメニューでiPhoneなど別のデバイスを選んだりできます。代わりにオンにするボタンが出ている場合、まだ記録は始まっていません。[Macでスクリーンタイムをオンにする方法](/screen-time-on-mac/) を参照してください。
@@ -23,7 +23,7 @@ MacBookもiMacも手順は同じです。macOS Monterey以前では、**シス�
 - **日付のポップアップメニュー** では、**今週**、**先週**、**今日** に移動できます。
 - 週単位の表示では、合計は1週間全体の時間で、棒グラフ1本が1日分です。
 
-さかのぼれるのは約4週間で、それより古い日は自動的に削除されます。詳しくは [Macのスクリーンタイム履歴](/mac-screen-time-history/) と [特定の日のスクリーンタイムを見る方法](/see-screen-time-specific-day/) を参照してください。
+さかのぼれるのは約4週間で、それより古い日は自動的に削除されます。詳しくは [Macのスクリーンタイム履歴](/mac-screen-time-history/) と [特定の日のスクリーンタイムを見る方法](/see-screen-time-from-months-ago/) を参照してください。
 
 ## アプリ・カテゴリ・ウェブサイト別の時間を見る
 

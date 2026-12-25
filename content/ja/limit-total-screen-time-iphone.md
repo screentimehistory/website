@@ -3,7 +3,7 @@ title: iPhone全体の使用時間を制限する方法｜すべてのアプリ�
 description: iPhone全体の1日の上限は、iOS 27では「設定 > スクリーンタイム > 許容時間」で設定します。iOS 26以前は「アプリ使用時間の制限」で「すべてのAppおよびカテゴリ」を選びます。無理のない目標時間の決め方、常に許可するアプリの確認、パスコードで制限を有効に保つ方法を解説します。
 question: iPhoneの合計使用時間を制限するには？
 updated: 2026-12-03
-related: app-limits-iphone, change-app-time-limit-iphone, always-allowed-apps-screen-time, good-daily-screen-time, screen-time-downtime, screen-time-limits-vs-tracking
+related: app-limits-iphone, always-allowed-apps-screen-time, average-screen-time, screen-time-downtime, screen-time-limits-vs-tracking
 schema: howto
 ---
 **iOS 27では「設定 > スクリーンタイム > 許容時間」を開き、上部のスライダで1日全体の合計時間を設定します。iOS 26以前では「設定 > スクリーンタイム > アプリ使用時間の制限 > 制限を追加」で「すべてのAppおよびカテゴリ」を選び、時間を設定します。** どちらも「常に許可」のアプリを除いて、1日共通の上限になります。スクリーンタイムパスコードがなければ無視できるリマインダーですが、設定すれば実際に使用を止められます。
@@ -16,7 +16,7 @@ schema: howto
 2. 1日の平均をメモします。
 3. そこから30〜60分ほど短い時間で始め、1〜2週間ごとに少しずつ減らします。
 
-目標に迷う場合は、[1日の適切なスクリーンタイム](/good-daily-screen-time/) を参照してください。
+目標に迷う場合は、[1日の適切なスクリーンタイム](/average-screen-time/) を参照してください。
 
 ## iOS 27で全体の上限を設定する
 
@@ -53,7 +53,7 @@ Appleの [iOS 27のiPhoneユーザガイド](https://support.apple.com/guide/iph
 
 ## 子どものiPhoneの場合
 
-保護者が自分のデバイスで、**設定** > **ファミリー** > 子どもの名前 > **スクリーンタイム** を開き、同じ手順で設定します。iOS 27では、許容時間を使い切ると子どもが延長をリクエストでき、保護者のスマホで承認・却下できます。新機能には、家族全員のデバイスでiOS 27、iPadOS 27、macOS 27が必要です。[Appleのスクリーンタイムによるペアレンタルコントロール](/apple-screen-time-parental-controls/) を参照してください。
+保護者が自分のデバイスで、**設定** > **ファミリー** > 子どもの名前 > **スクリーンタイム** を開き、同じ手順で設定します。iOS 27では、許容時間を使い切ると子どもが延長をリクエストでき、保護者のスマホで承認・却下できます。新機能には、家族全員のデバイスでiOS 27、iPadOS 27、macOS 27が必要です。Appleのスクリーンタイムによるペアレンタルコントロール を参照してください。
 
 ## 効果があるか確認する
 
@@ -63,7 +63,7 @@ Appleの [iOS 27のiPhoneユーザガイド](https://support.apple.com/guide/iph
 - 「常に許可」のアプリに時間を使っていないか。
 - 別のデバイスやブラウザに使用が移っていないか。
 
-後で変更・解除したい場合は、[使用時間制限を解除・延長する方法](/change-app-time-limit-iphone/) を参照してください。
+後で変更・解除したい場合は、使用時間制限を解除・延長する方法 を参照してください。
 
 ## よくある質問
 

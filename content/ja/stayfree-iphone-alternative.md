@@ -3,7 +3,7 @@ title: iPhone版StayFreeでできることと代わりになる機能・アプ�
 description: iPhone版StayFreeはアプリのブロックや導入後の使用状況を表示できますが、Appleが記録済みの履歴は読み取れません。Android版とは使えるデータが違います。詳しいレポートなら標準のスクリーンタイム、強い制限ならブロッカー、数ヶ月分の保存ならMac経由という目的別の選び方を解説します。
 question: iPhoneでStayFreeの代わりに使えるものは？
 updated: 2026-12-02
-related: opal-vs-screen-time-tracking, digital-wellbeing-iphone, screen-time-tracker-app, screen-time-by-app, keep-screen-time-history-forever
+related: opal-vs-screen-time-tracking, screen-time-tracker-app, screen-time-by-app, keep-screen-time-history-forever
 faq: true
 ---
 **iPhoneで最も詳しく使用状況を確認できるのは、Apple標準のスクリーンタイムです。StayFreeなどのアプリは、その上にブロック、制限、独自の使用状況表示を加えます。** これは、詳しい使用時間の記録アプリとして知られるAndroid版StayFreeとは違います。Androidでは、使用状況へのアクセスを許可されたアプリがスマホの利用統計を読めますが、iOSではサードパーティ製アプリがAppleのスクリーンタイム履歴を読むことはできません。AndroidのStayFreeから乗り換えたなら、記録はスクリーンタイム、ブロッカーは必要に応じて追加すると考えると分かりやすいです。

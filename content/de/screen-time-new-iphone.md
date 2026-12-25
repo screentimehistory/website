@@ -3,7 +3,7 @@ title: Wird die Bildschirmzeit auf ein neues iPhone übertragen?
 description: Bildschirmzeit-Einstellungen und Code können auf ein neues iPhone wechseln. Der Nutzungsverlauf meist nicht. So sicherst du deine Daten vor dem Wechsel.
 question: Wird mein Bildschirmzeit-Verlauf auf ein neues iPhone übertragen?
 updated: 2026-12-02
-related: screen-time-reset, keep-screen-time-history-forever, screen-time-not-syncing, export-screen-time-data-iphone
+related: screen-time-reset-after-ios-update, keep-screen-time-history-forever, screen-time-not-syncing, export-screen-time-data-iphone
 faq: true
 ---
 **Die Einstellungen kommen meistens mit, dein Nutzungsverlauf meistens nicht.** Wechselst du mit Schnellstart oder einem iCloud-Backup auf ein neues iPhone, stellt Apple Apps, Daten und Einstellungen wieder her. Bildschirmzeit-Limits, Beschränkungen und Code können deshalb mit übertragen werden. Der Bericht über die tatsächliche Nutzung deines alten iPhones – Tagessummen, meistgenutzte Apps und Aktivierungen – gehört nicht zu den von Apple ausdrücklich genannten übertragenen Daten. Nutzer berichten durchgehend, dass die Bildschirmzeit auf dem neuen iPhone bei null beginnt.

@@ -41,7 +41,7 @@ Wenn du auch in Safari schaust, erscheint `youtube.com` als eigener Eintrag. Add
 2. Klicke auf **Websites** und suche nach `youtube.com`. Nutze stattdessen **Apps**, wenn du YouTube über eine Wrapper-App verwendest.
 3. Wähle mit den Pfeilen einen Tag oder eine Woche.
 
-Website-Zeiten werden auf dem Mac am zuverlässigsten in Safari erfasst. In Chrome oder anderen Browsern siehst du möglicherweise nur die Gesamtzeit des Browsers. Siehe [Chrome-Bildschirmzeit](/chrome-screen-time/) und [Safari-Bildschirmzeit](/safari-screen-time/).
+Website-Zeiten werden auf dem Mac am zuverlässigsten in Safari erfasst. In Chrome oder anderen Browsern siehst du möglicherweise nur die Gesamtzeit des Browsers. Siehe Chrome-Bildschirmzeit und [Safari-Bildschirmzeit](/safari-screen-time/).
 
 ## Ein YouTube-Limit mit Bildschirmzeit einrichten
 

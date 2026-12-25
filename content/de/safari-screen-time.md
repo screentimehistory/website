@@ -3,7 +3,7 @@ title: "Safari-Bildschirmzeit: Zeit pro Website auf iPhone und Mac sehen"
 description: Bildschirmzeit erfasst Safari als App und besuchte Websites nach Domain. So siehst du die Zeit pro Seite, setzt Limits und verstehst abweichende Gesamtwerte.
 question: Wie sehe ich, wie viel Zeit ich auf einzelnen Websites in Safari verbringe?
 updated: 2026-12-02
-related: screen-time-website-history, chrome-screen-time, mac-screen-time-by-app, screen-time-by-app, screen-time-limits-vs-tracking, screen-time-not-showing-apps
+related: screen-time-website-history, mac-screen-time-by-app, screen-time-by-app, screen-time-limits-vs-tracking, screen-time-not-showing-apps
 schema: howto
 ---
 **Bildschirmzeit erfasst Safari auf zwei Arten: einmal als Safari-App und einmal pro besuchter Website, aufgelistet nach Domain.** Öffne auf dem iPhone **Einstellungen** > **Bildschirmzeit** > **Durchschnitt/Tag** (unter iOS 26 und älter: **Alle App- & Website-Aktivitäten anzeigen**) und scrolle zu **Am häufigsten verwendet**. Websites wie `youtube.com` oder `nytimes.com` stehen dort neben Apps. Öffne auf dem Mac **Systemeinstellungen** > **Bildschirmzeit** > **App- & Websiteaktivität** und klicke auf **Websites**, um nur Websites zu sehen.
@@ -55,7 +55,7 @@ Wähle unter **Beschränkungen** > **App Store, Medien, Web & Spiele** > **Webin
 - **Neue Tabs, Startseite und Suche** zählen zu Safari, aber zu keiner Website.
 - **Sehr kurze Besuche** erscheinen möglicherweise nicht als eigener Eintrag, zählen aber trotzdem zur Safari-Zeit.
 - **Privates Surfen** wird unter Umständen nicht einheitlich pro Website aufgeschlüsselt.
-- **Andere Browser** sind ein eigener Fall: Chrome, Firefox und weitere erscheinen als Apps. Auf dem Mac werden ihre Zeiten pro Website möglicherweise gar nicht angezeigt. Siehe [Chrome-Bildschirmzeit](/chrome-screen-time/).
+- **Andere Browser** sind ein eigener Fall: Chrome, Firefox und weitere erscheinen als Apps. Auf dem Mac werden ihre Zeiten pro Website möglicherweise gar nicht angezeigt. Siehe Chrome-Bildschirmzeit.
 
 ## Website-Zeiten über Monate betrachten
 

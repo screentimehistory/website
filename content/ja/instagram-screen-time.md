@@ -3,7 +3,7 @@ title: Instagramの使用時間の見方｜iPhoneのスクリーンタイムで�
 description: Instagramの使用時間は、アプリ内の「アクティビティ」から「利用時間」を開くか、iPhoneのスクリーンタイムで確認できます。1日の上限を設定する手順と、リールを長く見た日に2つの数値が違って見える理由を解説します。複数アカウントやブラウザの扱い、数ヶ月分の履歴を残す方法も紹介します。
 question: Instagramをどのくらい使っているか確認するには？
 updated: 2026-12-02
-related: screen-time-by-app, average-social-media-screen-time, facebook-screen-time, screen-time-limits-vs-tracking, reduce-pickups, screen-time-not-adding-up
+related: screen-time-by-app, average-screen-time, screen-time-limits-vs-tracking, reduce-pickups, screen-time-not-adding-up
 schema: howto
 ---
 **Instagram内では、自分のプロフィールでメニュー（☰）をタップし、「アクティビティ」>「利用時間」を開きます。** 直近1週間の1日の平均を確認でき、1日の上限も設定できます。iPhoneでもう少し詳しく見るなら、**設定** > **スクリーンタイム** > **1日の平均**（iOS 26以前は **すべてのアプリとWebサイトのアクティビティを確認する**）で **Instagram** をタップしてください。通知数、日別のグラフ、ほかのアプリとの比較も見られます。
@@ -49,7 +49,7 @@ Instagram内の上限通知は簡単に閉じられます。Appleの制限は、
 
 自分のiPhoneでは、引き続き **制限を無視** をタップできます。ファミリー共有で設定された子どものiPhoneでは、保護者のスクリーンタイムパスコードによって制限を守らせることができます。
 
-Instagramは、どちらでもSNSのアプリとして扱われます。Facebookとまとめて制限したいなら、1つの許容時間に両方を含められます。[Facebookのスクリーンタイム](/facebook-screen-time/) も参照してください。
+Instagramは、どちらでもSNSのアプリとして扱われます。Facebookとまとめて制限したいなら、1つの許容時間に両方を含められます。Facebookのスクリーンタイム も参照してください。
 
 ## Instagramとスクリーンタイムの数値が違う理由
 

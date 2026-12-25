@@ -3,7 +3,7 @@ title: Tempo de Uso não atualiza? Por que os totais travam e como resolver
 description: O Tempo de Uso pode travar após uma atualização, no Modo de Pouca Energia ou com sincronização lenta. Reinicie, atualize e confira a sincronização.
 question: Por que o meu Tempo de Uso não atualiza?
 updated: 2026-12-01
-related: screen-time-not-showing-apps, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing-apps, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **Normalmente é só atraso, não dados perdidos.** No próprio aparelho, o Tempo de Uso costuma atualizar em poucos minutos, mas o relatório pode travar depois de uma atualização de software, quando o aparelho está com pouca energia ou quando o uso de outro aparelho ainda não sincronizou. Reiniciar resolve a maioria dos casos num único aparelho. Se os números travados são de outro aparelho (o seu iPhone visto no Mac, ou o celular de uma criança visto no aparelho dos pais), a causa quase sempre é a sincronização, que pode atrasar horas.

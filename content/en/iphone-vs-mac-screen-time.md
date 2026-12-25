@@ -49,7 +49,7 @@ Share Across Devices is on and you're looking at **All Devices**. Pick your iPho
 
 ### Which number should I try to reduce?
 
-Whichever is mostly leisure. Guidelines on adult screen time talk about recreational time, not work (see [how much screen time is good](/good-daily-screen-time/)). For many people that's the phone, but check your own categories.
+Whichever is mostly leisure. Guidelines on adult screen time talk about recreational time, not work (see [how much screen time is good](/average-screen-time/)). For many people that's the phone, but check your own categories.
 
 ### Can I see iPhone and Mac side by side in one chart?
 

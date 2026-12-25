@@ -3,7 +3,7 @@ title: Bildschirmzeit aktualisiert nicht – Ursachen und Lösungen
 description: Wenn die Bildschirmzeit nicht aktualisiert, helfen meist Neustart, Updates und die Prüfung von „Geräteübergreifend teilen“. Häufig sind nur Daten verspätet.
 question: Warum aktualisiert sich meine Bildschirmzeit nicht?
 updated: 2026-12-01
-related: screen-time-not-showing-apps, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing-apps, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **Meist ist es eine Verzögerung, kein Datenverlust.** Auf dem Gerät selbst aktualisiert sich die Bildschirmzeit normalerweise innerhalb weniger Minuten. Nach einem Softwareupdate, bei niedrigem Akkustand oder wenn die Nutzung eines anderen Geräts noch nicht synchronisiert wurde, kann der Bericht aber stehen bleiben. Auf einem einzelnen Gerät hilft meistens ein Neustart. Betreffen die unveränderten Zahlen ein anderes Gerät – etwa dein iPhone auf dem Mac oder das iPhone eines Kindes auf dem Gerät eines Elternteils –, liegt es fast immer an der Synchronisierung. Die kann Stunden hinterherhinken.

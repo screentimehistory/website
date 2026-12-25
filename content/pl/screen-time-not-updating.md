@@ -3,7 +3,7 @@ title: Czas przed ekranem nie aktualizuje się — jak to naprawić?
 description: Czas przed ekranem może utknąć po aktualizacji lub przy wolnej synchronizacji. Uruchom urządzenie ponownie i sprawdź opcję Na wszystkich urządzeniach.
 question: Dlaczego mój Czas przed ekranem się nie aktualizuje?
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **Zwykle to opóźnienie, nie utrata danych.** Na samym urządzeniu Czas przed ekranem zazwyczaj aktualizuje się w ciągu kilku minut. Raport może jednak utknąć po aktualizacji systemu, przy niskim poziomie baterii lub gdy dane z innego urządzenia jeszcze się nie zsynchronizowały. Na jednym urządzeniu najczęściej pomaga ponowne uruchomienie. Jeśli zastygłe liczby dotyczą innego urządzenia — iPhone’a oglądanego na Macu lub telefonu dziecka na urządzeniu rodzica — przyczyną niemal zawsze jest synchronizacja, która może opóźniać się o godziny.

@@ -3,7 +3,7 @@ title: スクリーンタイムが7日間利用できないと表示される原
 description: スクリーンタイムが7日間利用できないという表示は、保護者のデバイスに子どもの使用状況が約1週間届いていない警告です。子どものiPhoneのネット接続、iCloudへのサインイン、iOSの更新を確認します。履歴や制限への影響、機種変更後も警告が消えない場合の対処法をまとめました。
 question: スクリーンタイムが7日間利用できないと表示されるのはなぜ？
 updated: 2026-12-02
-related: screen-time-not-syncing, screen-time-not-updating, screen-time-not-working, screen-time-ipad
+related: screen-time-not-syncing, screen-time-not-updating, screen-time-ipad
 schema: howto
 ---
 **このメッセージは、確認に使っているデバイスに、別のデバイスのスクリーンタイムが約1週間届いていないことを意味します。** 特に、ファミリー共有で子どものデバイスを管理している保護者のiPhoneによく表示されます。Appleのメッセージは、相手のデバイスがインターネットに接続され、そのApple AccountでiCloudにサインインしているかを確認するよう案内しています。通常、子どものデバイス自体は正常で、端末内では記録が続いていますが、データがiCloudに届いていません。機種変更やアップデートをきっかけに同期できなくなることもあります。

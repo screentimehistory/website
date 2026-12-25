@@ -3,7 +3,7 @@ title: "App-Nutzung am iPhone ansehen: 4 Übersichten in iOS"
 description: Das iPhone erfasst App-Nutzung an vier Stellen: Bildschirmzeit für die Dauer, Batterie für Energie, iPhone-Speicher für letzte Nutzung und Datenschutzbericht.
 question: Wie kann ich meine App-Nutzung auf dem iPhone sehen?
 updated: 2026-12-02
-related: screen-time-by-app, battery-usage-vs-screen-time, screen-time-categories, how-much-time-on-my-phone
+related: screen-time-by-app, battery-usage-vs-screen-time, screen-time-categories
 schema: howto
 ---
 **Wie lange du jede App nutzt, siehst du unter Einstellungen > Bildschirmzeit > Durchschnitt/Tag (unter iOS 26 und älter: Alle App- & Website-Aktivitäten anzeigen). Scrolle zu „Am häufigsten verwendet“.** Das ist die wichtigste Übersicht zur App-Nutzung auf dem iPhone. iOS führt außerdem drei weitere Übersichten für andere Fragen: **Batterie** zeigt den Stromverbrauch von Apps, auch im Hintergrund. **iPhone-Speicher** zeigt, wann du eine App zuletzt geöffnet hast. Im **App-Datenschutzbericht** siehst du, welche Apps auf Standort, Kamera, Kontakte oder das Netzwerk zugegriffen haben. Hier erfährst du, welche Übersicht wann hilft.

@@ -3,7 +3,7 @@ title: Schermtijd wordt niet bijgewerkt: oorzaken en oplossingen
 description: Schermtijd kan blijven hangen na een update, in de energiebesparingsmodus of door trage synchronisatie. Herstart en controleer Deel op alle apparaten.
 question: Waarom wordt mijn Schermtijd niet bijgewerkt?
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **Meestal is er vertraging, geen gegevensverlies.** Schermtijd op het apparaat zelf wordt normaal binnen enkele minuten bijgewerkt. Het rapport kan echter blijven hangen na een software-update, als de batterij bijna leeg is of als gebruik van een ander apparaat nog niet is gesynchroniseerd. Op één apparaat helpt opnieuw opstarten meestal. Gaan de vastgelopen cijfers over een ander apparaat — je iPhone op een Mac of de telefoon van een kind op het apparaat van een ouder — dan ligt het vrijwel altijd aan synchronisatie. Die kan uren achterlopen.

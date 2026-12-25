@@ -3,7 +3,7 @@ title: Best screen time apps for iPhone: an honest comparison
 description: Apple's built-in Screen Time, Opal, one sec, ScreenZen, finit and Screen Time History do different jobs: blocking, slowing you down, or keeping history. Which fits which goal.
 question: What is the best screen time app for iPhone?
 updated: 2026-12-02
-related: best-screen-time-app-mac, screen-time-limits-vs-tracking, screen-time-history-vs-apple-screen-time, keep-screen-time-history-forever, reduce-pickups, average-phone-screen-time
+related: best-screen-time-app-mac, screen-time-limits-vs-tracking, screen-time-history-vs-apple-screen-time, keep-screen-time-history-forever, reduce-pickups, average-screen-time
 faq: true
 ---
 **The best screen time app depends on what you want it to do: block apps, slow down the urge to open them, or keep a long-term record.** Start with Apple's built-in Screen Time, which is free and already tracks everything. Add a blocker such as Opal if you need stricter limits, a "pause" app such as one sec or ScreenZen if you open apps out of habit, or a history app such as finit or Screen Time History if you want to see your usage beyond Apple's roughly four weeks.

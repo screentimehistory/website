@@ -3,7 +3,7 @@ title: Was ist der Bildschirmzeit-Code auf dem iPhone?
 description: Der Bildschirmzeit-Code ist ein eigener vierstelliger Code für Limits und Einstellungen. Er ist nicht der Gerätecode. So findest du ihn unter iOS 27.
 question: Was ist der Bildschirmzeit-Code auf dem iPhone?
 updated: 2026-12-02
-related: change-screen-time-passcode, turn-off-screen-time-passcode, forgot-screen-time-passcode, screen-time-has-been-restricted, screen-time-family-sharing, app-limits-iphone
+related: forgot-screen-time-passcode, screen-time-has-been-restricted, screen-time-family-sharing, app-limits-iphone
 faq: true
 ---
 **Der Bildschirmzeit-Code ist ein separater vierstelliger Code, der deine Bildschirmzeit-Einstellungen schützt.** Sobald er festgelegt ist, kann niemand ohne ihn Limits ändern, Bildschirmzeit ausschalten oder eine Nutzungszeit verlängern (unter iOS 26 und älter: App-Limits). Er ist weder der Entsperrcode deines iPhones noch das Passwort deines Apple Accounts. Bei einem Kindergerät legt ein Elternteil ihn auf dem eigenen iPhone fest. Auf deinem eigenen Gerät richtest du ihn unter **Einstellungen > Bildschirmzeit > Code & Verwaltung > Bildschirmzeit-Einstellungen sperren** ein.
@@ -30,7 +30,7 @@ Laut Apple muss die organisierende Person oder ein Elternteil bei der Familienfr
 **iPhone oder iPad, iOS 27:** Einstellungen > Bildschirmzeit > **Code & Verwaltung**. Dort kannst du:
 
 - Mit **Bildschirmzeit-Einstellungen sperren** einen Code erstellen.
-- Mit **Bildschirmzeit-Code ändern** den Code ändern oder ausschalten. Siehe [Bildschirmzeit-Code ändern](/change-screen-time-passcode/) und [Bildschirmzeit-Code ausschalten](/turn-off-screen-time-passcode/).
+- Mit **Bildschirmzeit-Code ändern** den Code ändern oder ausschalten. Siehe [Bildschirmzeit-Code ändern](/forgot-screen-time-passcode/) und [Bildschirmzeit-Code ausschalten](/forgot-screen-time-passcode/).
 
 **iOS 26 und älter:** Einstellungen > Bildschirmzeit, dann nach unten zu **Bildschirmzeit-Einstellungen sperren** scrollen, um einen Code zu erstellen. In deutlich älteren Versionen heißt die Option **Bildschirmzeit-Code verwenden**. Einen bestehenden Code verwaltest du unter **Bildschirmzeit-Code ändern**.
 

@@ -45,7 +45,7 @@ Los pasos de Apple son: **menú Apple > Ajustes del Sistema > Tiempo de uso**, e
 
 - **Incluye:** llamadas telefónicas, FaceTime y Mensajes (iMessage y SMS) con personas que estén o no en los contactos, tanto entrantes como salientes.
 - **Siempre permitido:** Apple indica que la comunicación con números de emergencia conocidos se permite siempre, sea cual sea el ajuste.
-- **No incluye:** apps de chat de terceros como WhatsApp, Discord o Snapchat. Tienen sus propios ajustes, y puedes gestionar el tiempo que se pasa en ellas con Límites de tiempo (en iOS 26 y versiones anteriores: Límites de uso de apps). Consulta un ejemplo en [Tiempo de uso de Discord](/discord-screen-time/).
+- **No incluye:** apps de chat de terceros como WhatsApp, Discord o Snapchat. Tienen sus propios ajustes, y puedes gestionar el tiempo que se pasa en ellas con Límites de tiempo (en iOS 26 y versiones anteriores: Límites de uso de apps). Consulta un ejemplo en Tiempo de uso de Discord.
 - **Función independiente:** Seguridad en las comunicaciones difumina imágenes con desnudos, contenido sangriento o violencia en las apps compatibles. Apple la activa por omisión para menores de 18 años en iPhone, iPad, Mac y Apple Watch.
 
 ## Si los límites parecen no funcionar

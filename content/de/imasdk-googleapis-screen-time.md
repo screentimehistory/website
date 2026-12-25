@@ -3,7 +3,7 @@ title: "imasdk.googleapis.com in Bildschirmzeit: Was steckt dahinter?"
 description: imasdk.googleapis.com und doubleclick.net sind Google-Werbedomains, die Apps laden. Ihr Auftauchen in Bildschirmzeit ist kein Hinweis auf einen Hack.
 question: Was bedeutet imasdk.googleapis.com in meiner Bildschirmzeit?
 updated: 2026-12-09
-related: screen-time-website-history, safari-screen-time, screen-time-not-showing-apps, is-screen-time-accurate, delete-screen-time-one-app, why-is-my-screen-time-so-high
+related: screen-time-website-history, safari-screen-time, screen-time-not-showing-apps, screen-time-not-adding-up
 faq: true
 ---
 **imasdk.googleapis.com ist eine Google-Domain, über die Apps Videowerbung laden. Sie erscheint in Bildschirmzeit, wenn eine App oder ein Spiel dir Werbung in einer eingebetteten Webansicht zeigt.** „IMA SDK“ steht für Googles Softwarepaket „Interactive Media Ads“, mit dem viele kostenlose Apps und Spiele Werbung abspielen. Bildschirmzeit erkennt die geladene Werbung als Website und führt die Domain neben deinen Apps auf. Das bedeutet nicht, dass dein iPhone gehackt wurde oder du die Seite selbst geöffnet hast. Andere Werbe- und Sicherheitsdomains wie googleads.g.doubleclick.net, adx.doubleclick.net und recaptcha.net erscheinen auf dieselbe Weise.
@@ -29,7 +29,7 @@ Häufig sehen Nutzer bei einer dieser Domains eine Stunde oder mehr, manchmal na
 
 - **Werbung gegen Belohnungen.** In Spielen, die Münzen oder Leben für das Ansehen von Werbung vergeben, kann sich über den Tag viel Werbezeit ansammeln.
 - **Offen gebliebene Werbung.** Eine Werbeanzeige, die beim Weglegen des Handys geöffnet bleibt, zählt weiter, bis der Bildschirm gesperrt wird.
-- **Zählfehler.** Manche Nutzer berichten, dass Werbedomains Zeit sammeln, obwohl der Bildschirm ausgeschaltet war. Wenn das Stundendiagramm Nutzung zeigt, während du geschlafen hast, behandle es als Zählproblem wie unter [Wie genau ist Bildschirmzeit?](/is-screen-time-accurate/)
+- **Zählfehler.** Manche Nutzer berichten, dass Werbedomains Zeit sammeln, obwohl der Bildschirm ausgeschaltet war. Wenn das Stundendiagramm Nutzung zeigt, während du geschlafen hast, behandle es als Zählproblem wie unter [Wie genau ist Bildschirmzeit?](/screen-time-not-adding-up/)
 
 ## Die App dahinter finden
 
@@ -41,7 +41,7 @@ Häufig sehen Nutzer bei einer dieser Domains eine Stunde oder mehr, manchmal na
 
 ## Kannst du den Eintrag entfernen oder verhindern?
 
-Du kannst nicht eine einzelne Website-Zeile aus Bildschirmzeit löschen. Den Bericht kannst du nur durch vollständiges Zurücksetzen leeren. Siehe [Bildschirmzeit für eine einzelne App löschen](/delete-screen-time-one-app/). Um neue Einträge zu verhindern, sind diese Möglichkeiten praktikabel:
+Du kannst nicht eine einzelne Website-Zeile aus Bildschirmzeit löschen. Den Bericht kannst du nur durch vollständiges Zurücksetzen leeren. Siehe Bildschirmzeit für eine einzelne App löschen. Um neue Einträge zu verhindern, sind diese Möglichkeiten praktikabel:
 
 - Nutze die App weniger oder wechsle zu einer werbefreien Version, falls der Entwickler eine anbietet.
 - Wenn das Spiel offline funktioniert, spiele im Flugmodus. Ohne Verbindung kann die meiste Werbung nicht geladen werden.

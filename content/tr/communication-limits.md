@@ -45,7 +45,7 @@ Apple'ın Mac adımları: **Apple menüsü > Sistem Ayarları > Ekran Süresi**'
 
 - **Kapsananlar:** kişi listesinde olan veya olmayan kişilerle iki yönlü telefon aramaları, FaceTime ve Mesajlar (iMessage ve SMS).
 - **Her zaman izin verilenler:** Apple'a göre ayar ne olursa olsun bilinen acil servis numaralarıyla iletişime her zaman izin verilir.
-- **Kapsanmayanlar:** WhatsApp, Discord veya Snapchat gibi üçüncü taraf sohbet uygulamaları. Bunların kendi ayarları vardır; içlerinde geçirilen süreyi Süre İzinleri (iOS 26 ve öncesinde: Uygulama Sınırları) ile yönetebilirsiniz. Örnek için [Discord ekran süresi](/discord-screen-time/) sayfasına bakın.
+- **Kapsanmayanlar:** WhatsApp, Discord veya Snapchat gibi üçüncü taraf sohbet uygulamaları. Bunların kendi ayarları vardır; içlerinde geçirilen süreyi Süre İzinleri (iOS 26 ve öncesinde: Uygulama Sınırları) ile yönetebilirsiniz. Örnek için Discord ekran süresi sayfasına bakın.
 - **Ayrı bir özellik:** İletişim Güvenliği, desteklenen uygulamalarda çıplaklık, kanlı görüntüler veya şiddet içeren görselleri bulanıklaştırır. Apple bunu iPhone, iPad, Mac ve Apple Watch'ta 18 yaş altındaki çocuklar için varsayılan olarak açar.
 
 ## Sınırlar çalışmıyor gibi görünüyorsa

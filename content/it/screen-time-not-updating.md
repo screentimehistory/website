@@ -3,7 +3,7 @@ title: Tempo di utilizzo non si aggiorna: cause e soluzioni
 description: Tempo di utilizzo può bloccarsi dopo un aggiornamento o per ritardi di sincronizzazione. Riavvia, aggiorna e controlla Condividi sui dispositivi.
 question: Perché Tempo di utilizzo non si aggiorna?
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **Di solito è un ritardo, non una perdita di dati.** Sul dispositivo stesso Tempo di utilizzo normalmente si aggiorna entro pochi minuti, ma il resoconto può bloccarsi dopo un aggiornamento software, quando la batteria è scarica o se l’utilizzo di un altro dispositivo non si è ancora sincronizzato. Un riavvio risolve la maggior parte dei casi su un singolo dispositivo. Se i numeri bloccati riguardano un altro dispositivo — l’iPhone visto dal Mac o il telefono di un minore visto dal genitore — la causa è quasi sempre la sincronizzazione, che può ritardare di ore.

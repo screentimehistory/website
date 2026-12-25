@@ -3,7 +3,7 @@ title: "App von Bildschirmzeit ausnehmen: „Immer erlaubt“ erklärt"
 description: Mit „Immer erlaubt“ nimmst du Apps von Bildschirmzeit-Limits und Zeitplänen aus. Ihre Nutzung zählt trotzdem weiter und bleibt im Bericht sichtbar.
 question: Wie nehme ich eine App von der Bildschirmzeit aus?
 updated: 2026-12-03
-related: delete-screen-time-one-app, app-limits-iphone, limit-total-screen-time-iphone, screen-time-downtime, screen-time-not-blocking-apps, change-screen-time-settings-mac
+related: app-limits-iphone, limit-total-screen-time-iphone, screen-time-downtime
 schema: howto
 ---
 **Um eine App von Bildschirmzeit-Limits auszunehmen, füge sie zu „Immer erlaubt“ hinzu: Einstellungen > Bildschirmzeit > Immer erlaubt, dann auf „Apps hinzufügen“ tippen. Unter iOS 26 und älter tippst du unter „Immer erlauben“ im Bereich „Apps“ auf die Hinzufügen-Taste neben der App.** Eine immer erlaubte App funktioniert während deines Zeitplans für Bildschirmzeit weiter und wird nicht durch Nutzungszeiten gesperrt, unter iOS 26 und älter durch Auszeit und App-Limits. Ausblenden lässt sie sich damit nicht: Ihre Nutzung wird weiter aufgezeichnet und im Bildschirmzeit-Bericht angezeigt. Es gibt keine Einstellung, um die Erfassung einer einzelnen App zu beenden.
@@ -14,7 +14,7 @@ schema: howto
 |---|---|---|
 | Eine App weiter verwenden, wenn Limits oder der Zeitplan greifen | Ja | Mit „Immer erlaubt“, siehe unten |
 | Verhindern, dass die Zeit einer App zur Gesamtsumme zählt | Nein | Die Zeit jeder App zählt, auch wenn sie immer erlaubt ist |
-| Eine App aus dem Bericht oder Verlauf entfernen | Nein | Nur vollständiges Zurücksetzen löscht den Verlauf; siehe [Bildschirmzeit für eine App löschen](/delete-screen-time-one-app/) |
+| Eine App aus dem Bericht oder Verlauf entfernen | Nein | Nur vollständiges Zurücksetzen löscht den Verlauf; siehe Bildschirmzeit für eine App löschen |
 | Eine App im Bericht eines Kindes vor den Eltern verbergen | Nein | Das ist nicht möglich, und dabei würden wir auch nicht helfen |
 
 ## Immer erlaubte Apps unter iOS 27 hinzufügen oder entfernen
@@ -37,7 +37,7 @@ Nach Apples [Anleitung für iOS 26](https://support.apple.com/guide/iphone/iphb0
 
 ## Auf dem Mac
 
-Öffne **Apple-Menü > Systemeinstellungen > Bildschirmzeit**, klicke auf **Immer erlaubt** und schalte Apps ein oder aus. Diese Apps bleiben während deines Zeitplans für Bildschirmzeit nutzbar und werden nicht durch Limits gesperrt. Weitere Mac-Einstellungen: [Bildschirmzeit-Einstellungen auf dem Mac ändern](/change-screen-time-settings-mac/).
+Öffne **Apple-Menü > Systemeinstellungen > Bildschirmzeit**, klicke auf **Immer erlaubt** und schalte Apps ein oder aus. Diese Apps bleiben während deines Zeitplans für Bildschirmzeit nutzbar und werden nicht durch Limits gesperrt. Weitere Mac-Einstellungen: Bildschirmzeit-Einstellungen auf dem Mac ändern.
 
 Apps, die nur auf deinem Mac installiert sind, stehen nur in dessen Liste. Prüfe sie deshalb separat, auch wenn du „Geräteübergreifend teilen“ verwendest.
 
@@ -56,7 +56,7 @@ Sinnvolle Kandidaten:
 
 Besser nicht aufnehmen:
 
-- **Apps, für die du ein Limit festgelegt hast.** „Immer erlaubt“ setzt es außer Kraft, sodass das Limit nie greift. Das ist ein häufiger Grund, warum [Limits Apps nicht sperren](/screen-time-not-blocking-apps/).
+- **Apps, für die du ein Limit festgelegt hast.** „Immer erlaubt“ setzt es außer Kraft, sodass das Limit nie greift. Das ist ein häufiger Grund, warum Limits Apps nicht sperren.
 - **Browser**, wenn du soziale Medien oder Videos begrenzen möchtest. Dieselben Websites sind dort nur einen Tab entfernt.
 - **Messenger mit Feeds oder Kurzvideos**, wenn du dort viel Zeit verbringst.
 

@@ -3,7 +3,7 @@ title: スクリーンタイムの合計が合わないのはなぜ？アプリ�
 description: スクリーンタイムのアプリ別時間を足しても、合計とぴったり一致するとは限りません。ブラウザとサイトの重複、複数アプリの同時表示、ホーム画面などの時間が差を生みます。同じデバイスと日付で比較する手順、合計より多い・少ない理由、不具合が疑われる場合の対処法を解説します。
 question: スクリーンタイムのアプリ別時間と合計が合わないのはなぜ？
 updated: 2026-12-19
-related: screen-time-by-app, screen-time-not-showing-apps, average-screen-time, screen-time-not-working
+related: screen-time-by-app, screen-time-not-showing-apps, average-screen-time, screen-time-not-updating
 faq: true
 ---
 **アプリ一覧と合計では数えているものが少し違うため、完全には一致しないことがほとんどです。** 合計は画面が使われていた時間で、アプリ一覧は各アプリが画面に表示されていた時間です。ブラウザと、その中で開いたウェブサイトが別々に並ぶこと、2つのアプリが同時に表示されること、ホーム画面・ロック画面・システム画面の時間がどのアプリにも属さないことなどが差につながります。1台分のアプリ一覧を全デバイスの合計と比べていれば、数時間違うこともあります。

@@ -3,7 +3,7 @@ title: "Temps d’écran sous iOS 27 : nouveautés et réglages renommés"
 description: iOS 27 remplace Temps d’arrêt et Limites d’app par Programme de temps d’écran et Temps accordés, et ajoute de nouveaux contrôles parentaux.
 question: Qu’est-ce qui change dans Temps d’écran avec iOS 27 ?
 updated: 2026-12-02
-related: screen-time-schedule-ios-27, app-limits-iphone, screen-time-downtime, communication-limits, screen-time-family-sharing, what-is-screen-time
+related: app-limits-iphone, screen-time-downtime, communication-limits, screen-time-family-sharing
 faq: true
 ---
 **iOS 27 a repensé Temps d’écran, surtout pour le contrôle parental.** Temps d’arrêt devient **Programme de temps d’écran**, avec plusieurs plages horaires. Limites d’app devient **Temps accordés**, par catégorie, avec des suggestions de départ selon l’âge. Limites de communication devient **Contacts autorisés**, et Safari intègre **Demander l’autorisation de naviguer**. Le rapport est réorganisé autour de **Moyenne quotidienne**, et les parents peuvent mettre l’appareil d’un enfant en pause d’un geste. Apple a publié cette version en septembre 2026. Les nouveaux contrôles nécessitent la version 27 sur tous les appareils du groupe de partage familial ([Apple Newsroom](https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/)).
@@ -26,7 +26,7 @@ Ces emplacements proviennent du [guide d’utilisation de l’iPhone sous iOS 27
 
 ### Programme de temps d’écran remplace Temps d’arrêt
 
-Au lieu d’une seule heure de début et de fin, vous créez des programmes pour certains jours (semaine, week-end ou sélection personnalisée). Chacun contient des plages nommées, comme avant l’école, pendant l’école et après l’école. Vous choisissez les catégories d’apps accessibles pendant chaque plage ([Apple](https://support.apple.com/guide/child-safety/k6zl0kw9zbgr/web)). En détail : [Programme de temps d’écran sous iOS 27](/screen-time-schedule-ios-27/).
+Au lieu d’une seule heure de début et de fin, vous créez des programmes pour certains jours (semaine, week-end ou sélection personnalisée). Chacun contient des plages nommées, comme avant l’école, pendant l’école et après l’école. Vous choisissez les catégories d’apps accessibles pendant chaque plage ([Apple](https://support.apple.com/guide/child-safety/k6zl0kw9zbgr/web)). En détail : Programme de temps d’écran sous iOS 27.
 
 ### Temps accordés remplace Limites d’app
 
@@ -78,4 +78,4 @@ Aucune documentation n’indique que la mise à jour elle-même l’efface. Si l
 
 ### Les limites de mon enfant ne fonctionnent plus depuis la mise à jour. Pourquoi ?
 
-Souvent, un appareil de la famille est encore en version 26, ou les nouveaux contrôles n’ont pas encore été revus. Consultez [Temps d’écran ne bloque pas les apps](/screen-time-not-blocking-apps/).
+Souvent, un appareil de la famille est encore en version 26, ou les nouveaux contrôles n’ont pas encore été revus. Consultez Temps d’écran ne bloque pas les apps.

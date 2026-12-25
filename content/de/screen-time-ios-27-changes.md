@@ -3,7 +3,7 @@ title: "Bildschirmzeit in iOS 27: neue Funktionen und umbenannte Einstellungen"
 description: iOS 27 ersetzt Auszeit und App-Limits durch Zeitplan für Bildschirmzeit und Nutzungszeiten. Dazu kommen neue Kindersicherungen und ein überarbeiteter Bericht.
 question: Was hat sich bei der Bildschirmzeit in iOS 27 geändert?
 updated: 2026-12-02
-related: screen-time-schedule-ios-27, app-limits-iphone, screen-time-downtime, communication-limits, screen-time-family-sharing, what-is-screen-time
+related: app-limits-iphone, screen-time-downtime, communication-limits, screen-time-family-sharing
 faq: true
 ---
 **Mit iOS 27 hat Apple die Bildschirmzeit grundlegend überarbeitet, vor allem die Kindersicherung.** Aus „Auszeit“ wurde **Zeitplan für Bildschirmzeit** mit mehreren Zeitfenstern. „App-Limits“ heißen jetzt **Nutzungszeiten**, sind nach Kategorien organisiert und bieten altersabhängige Startvorschläge. Aus „Kommunikationslimits“ wurden **Erlaubte Kontakte**, und Safari hat **Zum Surfen anfragen** bekommen. Der Bericht wurde rund um **Durchschnitt/Tag** neu gestaltet. Eltern können das Gerät ihres Kindes nun mit einem Tippen pausieren. Apple veröffentlichte das Update im September 2026. Für die neuen Funktionen müssen alle Geräte einer Familienfreigabe-Gruppe Version 27 verwenden ([Apple Newsroom](https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/)).
@@ -26,7 +26,7 @@ Die Menüpfade stammen aus Apples [iPhone-Benutzerhandbuch für iOS 27](https://
 
 ### Zeitplan für Bildschirmzeit ersetzt Auszeit
 
-Statt einer einzigen Start- und Endzeit erstellst du Zeitpläne für ausgewählte Tage: Wochentage, Wochenenden oder eine eigene Auswahl. Jeder Zeitplan enthält benannte Zeitfenster, etwa vor der Schule, Schule und nach der Schule. Für jedes legst du fest, welche App-Kategorien verfügbar sind ([Apple](https://support.apple.com/guide/child-safety/k6zl0kw9zbgr/web)). Details: [Zeitplan für Bildschirmzeit in iOS 27](/screen-time-schedule-ios-27/).
+Statt einer einzigen Start- und Endzeit erstellst du Zeitpläne für ausgewählte Tage: Wochentage, Wochenenden oder eine eigene Auswahl. Jeder Zeitplan enthält benannte Zeitfenster, etwa vor der Schule, Schule und nach der Schule. Für jedes legst du fest, welche App-Kategorien verfügbar sind ([Apple](https://support.apple.com/guide/child-safety/k6zl0kw9zbgr/web)). Details: Zeitplan für Bildschirmzeit in iOS 27.
 
 ### Nutzungszeiten ersetzen App-Limits
 
@@ -78,4 +78,4 @@ Es ist nicht dokumentiert, dass das Update selbst den Verlauf löscht. Wenn dein
 
 ### Warum funktionieren die Limits meines Kindes nach dem Update nicht mehr?
 
-Oft verwendet noch ein Gerät in der Familie Version 26, oder die neuen Einstellungen wurden noch nicht überprüft. Siehe [Bildschirmzeit sperrt Apps nicht](/screen-time-not-blocking-apps/).
+Oft verwendet noch ein Gerät in der Familie Version 26, oder die neuen Einstellungen wurden noch nicht überprüft. Siehe Bildschirmzeit sperrt Apps nicht.

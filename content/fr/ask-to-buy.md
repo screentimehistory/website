@@ -3,7 +3,7 @@ title: "Demander l’autorisation d’achat : activation et approbation sous iOS
 description: Demander l’autorisation d’achat oblige un enfant à faire approuver ses téléchargements et achats intégrés. Activez-la dans Famille et répondez dans Messages.
 question: Comment activer Demander l’autorisation d’achat pour mon enfant ?
 updated: 2026-12-02
-related: screen-time-family-sharing, content-privacy-restrictions-iphone, communication-limits, screen-time-not-blocking-apps, screen-time-for-teens
+related: screen-time-family-sharing, content-privacy-restrictions-iphone, communication-limits
 schema: howto
 ---
 **Sous iOS 27, ouvrez Réglages > Famille, touchez le nom de votre enfant, puis Apps et sites web > Restrictions > Demander l’autorisation d’achat, et activez Exiger l’approbation des achats.** Ensuite, quand votre enfant essaie de télécharger une app ou de faire un achat intégré, vous recevez une demande dans Messages que vous pouvez approuver ou refuser. Cette fonction ne marche que dans un groupe de partage familial, uniquement pour les enfants. Selon votre pays, elle peut déjà être activée par défaut.
@@ -66,7 +66,7 @@ L’article de dépannage d’Apple [Si Demander l’autorisation d’achat ne f
 
 Demander l’autorisation d’achat contrôle ce qui est installé. La fonction ne limite ni la durée d’utilisation d’une app ni ce qui s’y affiche. Associez-la à :
 
-- **Temps accordés et Programme de temps d’écran** pour la durée et les horaires ; consultez [Programme de temps d’écran sous iOS 27](/screen-time-schedule-ios-27/).
+- **Temps accordés et Programme de temps d’écran** pour la durée et les horaires ; consultez Programme de temps d’écran sous iOS 27.
 - **Contenu et confidentialité** pour les classifications d’âge et les fonctionnalités ; consultez [les restrictions Contenu et confidentialité](/content-privacy-restrictions-iphone/).
 - **Demander l’autorisation de naviguer** sous iOS 27, qui joue pour les nouveaux sites Safari le même rôle que l’autorisation d’achat pour les apps.
 

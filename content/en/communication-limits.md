@@ -45,7 +45,7 @@ Apple's Mac steps: **Apple menu > System Settings > Screen Time**, choose your c
 
 - **Covered:** phone calls, FaceTime and Messages (iMessage and SMS) with people in or outside the contact list, in both directions.
 - **Always allowed:** Apple says communication with known emergency numbers is always allowed, whatever the setting.
-- **Not covered:** third-party chat apps such as WhatsApp, Discord or Snapchat. Those have their own settings, and you can manage the time spent in them with Time Allowances (on iOS 26 and earlier: App Limits). See [Discord screen time](/discord-screen-time/) for one example.
+- **Not covered:** third-party chat apps such as WhatsApp, Discord or Snapchat. Those have their own settings, and you can manage the time spent in them with Time Allowances (on iOS 26 and earlier: App Limits).
 - **Separate feature:** Communication Safety blurs nude, gory or violent images in supported apps. Apple turns it on by default for children under 18 on iPhone, iPad, Mac and Apple Watch.
 
 ## If the limits don't seem to work

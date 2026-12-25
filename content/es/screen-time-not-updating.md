@@ -3,7 +3,7 @@ title: ¿Tiempo de uso no se actualiza? Por qué se congela y cómo arreglarlo
 description: Tiempo de uso puede dejar de actualizarse tras una actualización, en modo de bajo consumo o si la sincronización va lenta. Reinicia, actualiza y revisa Compartir entre dispositivos.
 question: ¿Por qué no se actualiza mi Tiempo de uso?
 updated: 2026-12-01
-related: screen-time-not-showing-apps, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing-apps, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **Normalmente es un retraso, no datos perdidos.** En el propio dispositivo, Tiempo de uso suele actualizarse en pocos minutos, pero el informe puede quedarse congelado después de una actualización de software, cuando el dispositivo va justo de batería o cuando el uso de otro dispositivo todavía no se ha sincronizado. En un solo dispositivo, reiniciar lo arregla casi siempre. Si los números atascados son de otro dispositivo (tu iPhone visto desde el Mac, o el móvil de un hijo visto desde el de su padre o su madre), la causa es casi siempre la sincronización, que puede ir con horas de retraso.

@@ -45,7 +45,7 @@ Les étapes d’Apple : **menu Pomme > Réglages Système > Temps d’écran**, 
 
 - **Couvert :** appels téléphoniques, FaceTime et Messages (iMessage et SMS) avec des personnes présentes ou non dans les contacts, dans les deux sens.
 - **Toujours autorisé :** selon Apple, les communications avec les numéros d’urgence connus restent possibles, quel que soit le réglage.
-- **Non couvert :** apps de messagerie tierces comme WhatsApp, Discord ou Snapchat. Elles ont leurs propres réglages. Vous pouvez limiter le temps qu’on y passe avec Temps accordés (sous iOS 26 et les versions antérieures : Limites d’app). Consultez par exemple [le temps d’écran de Discord](/discord-screen-time/).
+- **Non couvert :** apps de messagerie tierces comme WhatsApp, Discord ou Snapchat. Elles ont leurs propres réglages. Vous pouvez limiter le temps qu’on y passe avec Temps accordés (sous iOS 26 et les versions antérieures : Limites d’app). Consultez par exemple le temps d’écran de Discord.
 - **Fonction distincte :** Sécurité des communications floute les images de nudité et les images sanglantes ou violentes dans les apps compatibles. Apple l’active par défaut pour les moins de 18 ans sur iPhone, iPad, Mac et Apple Watch.
 
 ## Si les limites semblent ne pas fonctionner

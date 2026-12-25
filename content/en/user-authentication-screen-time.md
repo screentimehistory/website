@@ -19,7 +19,7 @@ Users in Apple Community mostly noticed it after updating to iOS 18 ([example th
 
 Based on what users describe, time can land here when a system prompt to confirm your identity is on screen, for example:
 
-- Unlocking an app with **Require Face ID** (see [lock apps on iPhone](/lock-apps-iphone/)).
+- Unlocking an app with **Require Face ID** (see lock apps on iPhone).
 - Entering a passcode or password in a system sheet, such as for the App Store, Apple Account or a saved password.
 - Approving an app's request for Screen Time access, which asks for Face ID, Touch ID or the passcode.
 

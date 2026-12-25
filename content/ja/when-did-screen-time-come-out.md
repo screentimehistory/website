@@ -3,7 +3,7 @@ title: スクリーンタイムはいつから？iPhone・Macへの追加時期�
 description: Appleのスクリーンタイムは2018年6月4日にiOS 12の機能として発表され、同年9月17日に公開されました。Macには2019年10月のmacOS Catalinaで追加されています。最初からあった機能、iOS 27で変わった名前、今も約4週間に限られる履歴の保存期間を振り返ります。
 question: iPhoneにスクリーンタイムが追加されたのはいつ？
 updated: 2026-12-11
-related: what-is-screen-time, screen-time-ios-27-changes, screen-time-on-mac, see-screen-time-from-months-ago, apple-screen-time-api, keep-screen-time-history-forever
+related: screen-time-ios-27-changes, screen-time-on-mac, see-screen-time-from-months-ago, apple-screen-time-api, keep-screen-time-history-forever
 faq: true
 ---
 **Appleは2018年6月4日、iOS 12の機能としてスクリーンタイムを発表し、2018年9月17日に一般公開しました（[Apple](https://www.apple.com/newsroom/2018/06/ios-12-introduces-new-features-to-reduce-interruptions-and-manage-screen-time/)、[Apple](https://www.apple.com/newsroom/2018/09/ios-12-is-available-today/)）。** Macに加わったのは約1年後、2019年10月のmacOS Catalinaです（[Apple](https://www.apple.com/newsroom/2019/10/macos-catalina-is-available-today/)）。開発したのはAppleで、ソフトウェアエンジニアリング担当シニアバイスプレジデントのCraig Federighiが、デバイスに費やす時間を「よりよく理解し、管理する」ためのツールとして紹介しました。

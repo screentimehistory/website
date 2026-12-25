@@ -3,7 +3,7 @@ title: "Como ver o uso de apps no iPhone: 4 registros do iOS"
 description: O iPhone registra o uso de apps em quatro lugares. Veja o tempo em cada app, o consumo de bateria, o último uso e o acesso a dados pessoais nos Ajustes.
 question: Como ver o uso dos aplicativos no iPhone?
 updated: 2026-12-02
-related: screen-time-by-app, battery-usage-vs-screen-time, screen-time-categories, how-much-time-on-my-phone
+related: screen-time-by-app, battery-usage-vs-screen-time, screen-time-categories
 schema: howto
 ---
 **Para saber quanto tempo você passa em cada app, abra Ajustes > Tempo de Uso > Média Diária (no iOS 26 e anteriores: Ver Todas as Atividades em Apps e Sites) e role até Mais Usados.** Esse é o principal relatório de uso de apps do iPhone. O iOS também mantém outros três registros, que respondem a perguntas diferentes: **Bateria** (quais apps consomem energia, inclusive em segundo plano), **Armazenamento do iPhone** (quando você abriu cada app pela última vez) e **Relatório de Privacidade dos Apps** (quais apps acessaram sua localização, câmera, contatos ou a rede). Veja o que cada um mostra e quando usar.

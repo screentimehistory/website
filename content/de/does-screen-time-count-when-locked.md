@@ -3,7 +3,7 @@ title: Zählt Bildschirmzeit bei gesperrtem iPhone oder bei Apps im Hintergrund?
 description: Bildschirmzeit zählt meist nur Apps auf dem Bildschirm. Hintergrundnutzung und ein gesperrtes iPhone zählen kaum, mit gemeldeten Ausnahmen etwa bei CarPlay.
 question: Zählt Bildschirmzeit Apps im Hintergrund oder bei gesperrtem iPhone?
 updated: 2026-12-08
-related: is-screen-time-accurate, does-music-count-as-screen-time, carplay-screen-time, battery-usage-vs-screen-time, mac-screen-time-too-high
+related: screen-time-not-adding-up, does-music-count-as-screen-time, carplay-screen-time, battery-usage-vs-screen-time, mac-screen-time-too-high
 faq: true
 ---
 **Normalerweise nicht: Bildschirmzeit zählt die Zeit, in der eine App während der Gerätenutzung auf dem Bildschirm zu sehen ist. Apps im Hintergrund und ein gesperrtes iPhone tragen deshalb wenig oder nichts bei.** Musik in deiner Tasche, ein fertiglaufender Download oder die Hintergrundaktualisierung einer App erscheinen unter „Batterie“, nicht in Bildschirmzeit. Nutzer berichten allerdings von Ausnahmen: CarPlay, manche Navigations- und Audiofälle und Fehler, bei denen ein Systemeintrag weiterzählt. Auf dem Mac berichten viele von zusätzlicher Zeit bei gesperrtem Gerät. Dort sieht es also anders aus.
@@ -27,7 +27,7 @@ Apple veröffentlicht keine genaue Liste dazu, was zählt. Die als „normalerwe
 
 - **CarPlay.** Nutzer berichten, dass Karten-, Musik- und Podcast-Apps Zeit aufzeichnen, während sie auf dem Autodisplay angezeigt werden, selbst bei gesperrtem iPhone. Siehe [CarPlay und Bildschirmzeit](/carplay-screen-time/).
 - **Audio-Apps.** Bei den meisten verursacht Musik oder ein Podcast mit ausgeschaltetem Bildschirm wenig Zeit. Manche berichten aber, dass Podcasts oder Spotify bei gesperrtem Gerät weiterzählen. Siehe [Zählt Musik zur Bildschirmzeit?](/does-music-count-as-screen-time/)
-- **Festhängende Systemeinträge.** Einstellungen, „Andere“ oder „User Authentication“ erfassen fast jede Stunde eine volle Stunde, auch nachts. Das ist ein Fehler. Siehe [Bildschirmzeit zeigt 24 Stunden](/screen-time-24-hours/).
+- **Festhängende Systemeinträge.** Einstellungen, „Andere“ oder „User Authentication“ erfassen fast jede Stunde eine volle Stunde, auch nachts. Das ist ein Fehler. Siehe [Bildschirmzeit zeigt 24 Stunden](/screen-time-not-adding-up/).
 - **Der Bildschirm wurde nie gesperrt.** Ist **Automatische Sperre** unter **Einstellungen > Anzeige & Helligkeit** auf **Nie** gesetzt, ist das iPhone nicht tatsächlich gesperrt. Die sichtbare App zählt dann weiter.
 
 ## So prüfst du es auf deinem iPhone

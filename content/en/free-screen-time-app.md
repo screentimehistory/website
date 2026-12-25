@@ -18,7 +18,7 @@ What's included: daily and weekly totals, time per app and category, pickups, no
 
 ### Google Digital Wellbeing (Android)
 
-In **Settings > Digital Wellbeing** (on some phones **Digital Wellbeing & parental controls**), the dashboard shows screen time, times opened and notifications, with app timers, Bedtime mode and Focus mode ([Google's help page](https://support.google.com/android/answer/9346420)). It isn't available on iPhone; [Screen Time vs Digital Wellbeing](/screen-time-vs-digital-wellbeing/) compares the two.
+In **Settings > Digital Wellbeing** (on some phones **Digital Wellbeing & parental controls**), the dashboard shows screen time, times opened and notifications, with app timers, Bedtime mode and Focus mode ([Google's help page](https://support.google.com/android/answer/9346420)). It isn't available on iPhone; Screen Time vs Digital Wellbeing compares the two.
 
 ## Free apps you can install
 

@@ -3,7 +3,7 @@ title: スクリーンタイムが勝手にオフになるのはなぜ？原因�
 description: スクリーンタイムは、iOS更新やApple Accountの変更、ファミリー共有・デバイス管理の設定変更後にオフになることがあります。Appleは原因を公開していませんが、ユーザーから報告されています。再度オンにする手順、パスコードで設定を守る方法、消えた履歴や記録されなかった時間の扱いを説明します。
 question: スクリーンタイムが勝手にオフになるのはなぜ？
 updated: 2026-12-09
-related: how-to-check-screen-time-iphone, screen-time-reset-after-ios-update, screen-time-not-working, screen-time-not-showing-apps, screen-time-passcode, screen-time-not-syncing
+related: how-to-check-screen-time-iphone, screen-time-reset-after-ios-update, screen-time-not-updating, screen-time-not-showing-apps, screen-time-passcode, screen-time-not-syncing
 faq: true
 ---
 **スクリーンタイムが勝手にオフになるのは、通常、ソフトウェア更新後、Apple Accountからのサインアウトやアカウント変更後、ファミリー共有・デバイス管理の設定が変わったときです。** Appleはこれらを原因として説明していませんが、Appleコミュニティには、更新後に「アプリとウェブサイトのアクティビティ」や制限がオフになったという報告が多数あります。**設定 > スクリーンタイム** でオンに戻し、最新の更新を適用してください。設定をロックしたい場合はスクリーンタイムパスコードも設定します。オフだった間の使用状況は記録されず、復元できません。

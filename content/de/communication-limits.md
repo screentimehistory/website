@@ -45,7 +45,7 @@ Apples Anleitung für den Mac: **Apple-Menü > Systemeinstellungen > Bildschirmz
 
 - **Abgedeckt:** Anrufe, FaceTime und Nachrichten (iMessage und SMS) mit Personen innerhalb und außerhalb der Kontaktliste, in beide Richtungen.
 - **Immer erlaubt:** Laut Apple ist die Kommunikation mit bekannten Notrufnummern unabhängig von der Einstellung immer möglich.
-- **Nicht abgedeckt:** Chat-Apps anderer Anbieter wie WhatsApp, Discord oder Snapchat. Sie haben eigene Einstellungen. Die darin verbrachte Zeit kannst du mit Nutzungszeiten begrenzen (unter iOS 26 und älter: App-Limits). Ein Beispiel findest du unter [Discord-Bildschirmzeit](/discord-screen-time/).
+- **Nicht abgedeckt:** Chat-Apps anderer Anbieter wie WhatsApp, Discord oder Snapchat. Sie haben eigene Einstellungen. Die darin verbrachte Zeit kannst du mit Nutzungszeiten begrenzen (unter iOS 26 und älter: App-Limits). Ein Beispiel findest du unter Discord-Bildschirmzeit.
 - **Separate Funktion:** Kommunikationssicherheit macht nackte, blutige oder gewalttätige Bilder in unterstützten Apps unkenntlich. Apple aktiviert sie standardmäßig für Kinder unter 18 auf iPhone, iPad, Mac und Apple Watch.
 
 ## Wenn die Limits nicht zu funktionieren scheinen

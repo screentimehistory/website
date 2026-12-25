@@ -3,7 +3,7 @@ title: "Batterienutzung und Bildschirmzeit: Warum die Zahlen abweichen"
 description: Batterie misst Energieverbrauch, Bildschirmzeit die Zeit in Apps – bei Bedarf über mehrere Geräte. Deshalb stimmen die Werte selten überein.
 question: Warum unterscheiden sich die Zeiten unter Batterie und Bildschirmzeit?
 updated: 2026-12-02
-related: screen-time-not-adding-up, screen-time-wrong, total-screen-time-all-devices, daily-average-screen-time-explained, how-much-time-on-my-phone
+related: screen-time-not-adding-up, screen-time-wrong, total-screen-time-all-devices, daily-average-screen-time-explained
 faq: true
 ---
 **Die beiden Übersichten messen etwas anderes.** **Einstellungen > Batterie** zeigt den Energieverbrauch: wie viel Ladung jede App verbraucht hat, auch im Hintergrund und bei eingeschaltetem, aber ungenutztem Bildschirm. **Bildschirmzeit** betrachtet deine Nutzung: wie lange jede App auf dem Bildschirm geöffnet war und verwendet wurde, nach Tagen und Wochen geordnet und möglicherweise über mehrere Geräte zusammengefasst. Deshalb kann eine App unter „Batterie“ weit oben stehen und in der Bildschirmzeit kaum auftauchen, etwa eine Navigations- oder Musik-App. Die Gesamtwerte stimmen selten überein. Für die Frage „Wie lange bin ich am Handy?“ verwende Bildschirmzeit.
@@ -37,7 +37,7 @@ Apple hat diese Ansicht mit iOS 26 überarbeitet. Ältere Versionen zeigen die T
 
 ### Typische Ursachen
 
-- **Apps im Hintergrund.** Spotify bei ausgeschaltetem Bildschirm, die Navigation mit Karten in der Hosentasche oder eine Fitness-App, die einen Lauf aufzeichnet: Das verbraucht Batterie, aber wenig oder keine Bildschirmzeit. Ein Beispiel findest du unter [Spotify-Bildschirmzeit](/spotify-screen-time/).
+- **Apps im Hintergrund.** Spotify bei ausgeschaltetem Bildschirm, die Navigation mit Karten in der Hosentasche oder eine Fitness-App, die einen Lauf aufzeichnet: Das verbraucht Batterie, aber wenig oder keine Bildschirmzeit. Ein Beispiel findest du unter Spotify-Bildschirmzeit.
 - **Unterschiedliche Tagesgrenzen.** Die Batterieansichten und die Bildschirmzeit-Tage von Mitternacht bis Mitternacht umfassen nicht genau dieselben Stunden. Wenn du spätabends unter „Batterie“ nachsiehst, kann ein Teil von „heute“ in der Bildschirmzeit zu gestern gehören.
 - **„Alle Geräte“ in Bildschirmzeit.** Ist der Bericht auf alle Geräte eingestellt, enthält er deinen Mac und dein iPad, die unter „Batterie“ nie auftauchen. Wechsle zum iPhone, um dasselbe Gerät zu vergleichen. Mehr unter [Gesamte Bildschirmzeit über alle Geräte](/total-screen-time-all-devices/).
 - **Bildschirm im Leerlauf.** „Batterie“ kann Zeit erfassen, in der der Bildschirm eingeschaltet war, aber nicht aktiv genutzt wurde, oder Apps gearbeitet haben, ohne dass du sie bedient hast. Apple definiert nicht jede Bezeichnung genau. Auch in Apples Community-Foren sind sich Nutzer uneinig, was genau „Bildschirm im Leerlauf“ umfasst. Betrachte den Wert daher nicht als präzise Messung.

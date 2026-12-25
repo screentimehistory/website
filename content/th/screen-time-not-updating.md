@@ -3,7 +3,7 @@ title: เวลาหน้าจอไม่อัปเดต ตัวเล
 description: เวลาหน้าจออาจไม่อัปเดตหลังอัปเดตระบบ ขณะใช้โหมดพลังงานต่ำ หรือซิงค์ช้า ลองรีสตาร์ท ติดตั้งอัปเดต และตรวจแชร์ทุกอุปกรณ์ก่อนรีเซ็ตข้อมูล
 question: ทำไมเวลาหน้าจอของฉันไม่อัปเดต
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **ส่วนใหญ่เป็นความล่าช้า ไม่ใช่ข้อมูลหาย** เวลาหน้าจอบนอุปกรณ์เองปกติอัปเดตภายในไม่กี่นาที แต่รายงานอาจค้างหลังอัปเดตซอฟต์แวร์ เมื่อแบตเตอรี่เหลือน้อย หรือเมื่อข้อมูลจากอุปกรณ์อื่นยังซิงค์ไม่มา ถ้าเป็นเครื่องเดียว การรีสตาร์ทมักช่วยได้ แต่ถ้าตัวเลขที่ค้างมาจากอีกอุปกรณ์ เช่น ดู iPhone บน Mac หรือดูโทรศัพท์ลูกบนเครื่องผู้ปกครอง สาเหตุแทบทุกครั้งคือการซิงค์ ซึ่งอาจช้าหลายชั่วโมง

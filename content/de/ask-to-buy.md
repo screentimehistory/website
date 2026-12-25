@@ -3,7 +3,7 @@ title: "Kaufanfrage aktivieren und Anfragen genehmigen (iOS 27)"
 description: Mit Kaufanfrage braucht dein Kind eine Genehmigung für App-Downloads und In-App-Käufe. So aktivierst du die Funktion und genehmigst Anfragen in Nachrichten.
 question: Wie aktiviere ich Kaufanfrage für mein Kind?
 updated: 2026-12-02
-related: screen-time-family-sharing, content-privacy-restrictions-iphone, communication-limits, screen-time-not-blocking-apps, screen-time-for-teens
+related: screen-time-family-sharing, content-privacy-restrictions-iphone, communication-limits
 schema: howto
 ---
 **Öffne unter iOS 27 Einstellungen > Familie, tippe auf den Namen deines Kindes und dann auf Apps & Websites > Beschränkungen > Kaufanfrage. Aktiviere „Genehmigung für Käufe verlangen“.** Wenn dein Kind danach eine App herunterladen oder einen In-App-Kauf tätigen möchte, erhältst du eine Anfrage in „Nachrichten“ und kannst zustimmen oder ablehnen. Kaufanfrage funktioniert nur innerhalb einer Familienfreigabe-Gruppe und nur für Kinder. Je nach Land oder Region ist die Funktion möglicherweise bereits standardmäßig aktiviert.
@@ -66,7 +66,7 @@ Apples Hilfeartikel [Wenn die Kaufanfrage nicht funktioniert](https://support.ap
 
 Kaufanfrage bestimmt, was installiert wird. Die Funktion begrenzt weder die Nutzungsdauer einer App noch die darin angezeigten Inhalte. Kombiniere sie mit:
 
-- **Nutzungszeiten und Zeitplan für Bildschirmzeit** für die Nutzungsdauer und erlaubten Uhrzeiten. Siehe [Zeitplan für Bildschirmzeit in iOS 27](/screen-time-schedule-ios-27/).
+- **Nutzungszeiten und Zeitplan für Bildschirmzeit** für die Nutzungsdauer und erlaubten Uhrzeiten. Siehe Zeitplan für Bildschirmzeit in iOS 27.
 - **Inhalts- und Datenschutzbeschränkungen** für Altersfreigaben und Funktionen. Siehe [Inhalts- und Datenschutzbeschränkungen](/content-privacy-restrictions-iphone/).
 - **Zum Surfen anfragen** in iOS 27: Diese Funktion macht für neue Safari-Websites das, was Kaufanfrage für Apps macht.
 

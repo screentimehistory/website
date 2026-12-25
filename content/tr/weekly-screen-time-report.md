@@ -43,7 +43,7 @@ Apple tam günü ya da saati belgelemiyor ve kullanıcılar bildirimin hiç gelm
 
 - **Ekran Süresi bildirimleri kapalı.** Yukarıdaki adımlara, **Kilitli Ekran** ve **Bildirim Merkezi** teslimatı dahil, bakın.
 - **Odak ya da bildirim özeti.** Bir Odak modu ya da zamanlanmış bir özet uyarıyı bekletebilir, böylece hiç açılır bildirim görmezsiniz.
-- **Ekran Süresi hafta içinde kapatıldı ya da sıfırlandı.** Haftada çok az veri varsa ya da hiç yoksa raporlanacak bir şey de yoktur. [Ekran süresi sıfırlandı](/screen-time-reset/) sayfasına bakın.
+- **Ekran Süresi hafta içinde kapatıldı ya da sıfırlandı.** Haftada çok az veri varsa ya da hiç yoksa raporlanacak bir şey de yoktur. [Ekran süresi sıfırlandı](/screen-time-reset-after-ios-update/) sayfasına bakın.
 - **Farklı bir aygıt.** **Tüm Aygıtlarla Paylaş** açıkken bildirim iPhone'a gelir ama rakamlar diğer aygıtlarınızı da içerebilir. Toplamlar tuhaf görünüyorsa etkinlik ekranının üstündeki **Aygıtlar**'dan birini seçin.
 
 ## Sık sorulan sorular

@@ -45,7 +45,7 @@ O caminho indicado pela Apple é **menu Apple > Ajustes do Sistema > Tempo de Us
 
 - **Cobre:** ligações telefônicas, FaceTime e Mensagens (iMessage e SMS) com pessoas dentro ou fora da lista de contatos, tanto recebidas quanto enviadas.
 - **Sempre permitido:** a Apple diz que a comunicação com números de emergência conhecidos é sempre permitida, qualquer que seja o ajuste.
-- **Não cobre:** apps de conversa de terceiros, como WhatsApp, Discord ou Snapchat. Eles têm seus próprios ajustes, e você pode gerenciar o tempo gasto neles com Limites de Tempo (no iOS 26 e anteriores: Limites de Apps). Veja [tempo de uso do Discord](/discord-screen-time/) como exemplo.
+- **Não cobre:** apps de conversa de terceiros, como WhatsApp, Discord ou Snapchat. Eles têm seus próprios ajustes, e você pode gerenciar o tempo gasto neles com Limites de Tempo (no iOS 26 e anteriores: Limites de Apps). Veja tempo de uso do Discord como exemplo.
 - **Recurso separado:** Segurança de Comunicação desfoca imagens de nudez, com sangue ou violência nos apps compatíveis. A Apple ativa o recurso por padrão para menores de 18 anos no iPhone, iPad, Mac e Apple Watch.
 
 ## Se os limites parecem não funcionar

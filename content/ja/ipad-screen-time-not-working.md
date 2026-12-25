@@ -3,7 +3,7 @@ title: iPadのスクリーンタイムが機能しない・制限できないと
 description: iPadのスクリーンタイムが更新されない、アプリを制限できない場合は、記録の設定とApple Accountを確認し、再起動とiPadOSの更新を試します。家族で共用している場合、Wi-Fi専用モデルの同期、子どものアカウント、複数アプリの同時表示など、iPadならではの原因も解説します。
 question: iPadのスクリーンタイムが機能しないのはなぜ？
 updated: 2026-12-02
-related: screen-time-not-working, screen-time-not-syncing, screen-time-not-updating, screen-time-not-available-7-days, screen-time-not-adding-up
+related: screen-time-not-updating, screen-time-not-syncing, screen-time-not-available-7-days, screen-time-not-adding-up
 schema: howto
 ---
 **iPadのスクリーンタイムの問題は、不具合ではなく、iPadならではの使われ方が原因であることが多いです。** 家族で共用する、Wi-Fiだけで通信する、子どもが使う、といった事情は、表示内容や制限の適用にそれぞれ影響します。まず **アプリとウェブサイトのアクティビティ** がオンで、想定したApple Accountでサインインしているか確認してください。その後、再起動してiPadOSを更新します。別のデバイスに使用状況が届かない場合はiCloudの同期の問題なので、[スクリーンタイムが同期されない場合](/screen-time-not-syncing/) を参照してください。
@@ -49,9 +49,9 @@ Wi-Fi専用のiPadがほとんどネットにつながっていない場合、�
 - **デバイス間で共有** をオフにして再起動し、再びオンにします。
 - iPadでApple Accountからサインアウトし、サインインし直します。iPadのスクリーンタイムがリセットされることがあります。
 - **設定 > 一般 > 転送またはiPadをリセット > リセット** にある **すべての設定をリセット** を使います。アプリとファイルは残り、設定は初期状態に戻ります。
-- **アプリとウェブサイトのアクティビティ** をオフにして、再びオンにします。iPadの使用履歴と制限が消えるので、先にスクリーンショットを撮ってください。[スクリーンタイムがリセットされる理由](/screen-time-reset/) も参照してください。
+- **アプリとウェブサイトのアクティビティ** をオフにして、再びオンにします。iPadの使用履歴と制限が消えるので、先にスクリーンショットを撮ってください。[スクリーンタイムがリセットされる理由](/screen-time-reset-after-ios-update/) も参照してください。
 
-iPadだけに限らない問題は、[スクリーンタイムが機能しない場合](/screen-time-not-working/) にまとめています。
+iPadだけに限らない問題は、[スクリーンタイムが機能しない場合](/screen-time-not-updating/) にまとめています。
 
 ## よくある質問
 

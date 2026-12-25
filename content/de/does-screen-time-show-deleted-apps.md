@@ -3,7 +3,7 @@ title: Zeigt Bildschirmzeit gelöschte Apps noch an?
 description: Gelöschte Apps bleiben meist mit ihrer bisherigen Nutzungszeit in Bildschirmzeit sichtbar, teils ohne Symbol oder mit anderen gelöschten Apps zusammengefasst.
 question: Werden gelöschte Apps in der Bildschirmzeit noch angezeigt?
 updated: 2026-12-09
-related: screen-time-not-showing-apps, delete-screen-time-one-app, hidden-apps-screen-time, screen-time-by-app, delete-screen-time-history
+related: screen-time-not-showing-apps, hidden-apps-screen-time, screen-time-by-app, delete-screen-time-history
 faq: true
 ---
 **Meist ja: Wenn du eine App löschst, wird keine neue Nutzungszeit mehr erfasst. Die bereits erfasste Zeit bleibt aber in der Regel für die Tage erhalten, an denen du sie genutzt hast.** Je nach iOS-Version erscheint die gelöschte App ohne Symbol, unter ihrem Bundle-Namen oder zusammengefasst unter **Kürzlich gelöschte Apps**. Apple dokumentiert dieses Verhalten nicht. Manche Nutzer berichten auch, dass die Zeit nach dem Löschen verschwindet. Verlass dich deshalb auf keine der beiden Varianten. Die alten Einträge verschwinden mit dem restlichen Bericht nach etwa vier Wochen.
@@ -35,7 +35,7 @@ Ob die vor dem Löschen erfasste Zeit nach einer Neuinstallation wieder der App 
 
 ## Kannst du die Zeit einer gelöschten App entfernen?
 
-Nicht einzeln. Bildschirmzeit kann den Verlauf einer einzelnen App nicht löschen. Du kannst warten, bis die betreffenden Tage aus dem Bericht fallen, oder **App- & Websiteaktivität** aus- und wieder einschalten. Dabei wird der gesamte Bildschirmzeit-Verlauf auf diesem Gerät gelöscht. Siehe [Bildschirmzeit für eine einzelne App löschen](/delete-screen-time-one-app/).
+Nicht einzeln. Bildschirmzeit kann den Verlauf einer einzelnen App nicht löschen. Du kannst warten, bis die betreffenden Tage aus dem Bericht fallen, oder **App- & Websiteaktivität** aus- und wieder einschalten. Dabei wird der gesamte Bildschirmzeit-Verlauf auf diesem Gerät gelöscht. Siehe Bildschirmzeit für eine einzelne App löschen.
 
 ## Für Eltern
 

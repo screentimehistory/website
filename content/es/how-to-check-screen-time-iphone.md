@@ -3,7 +3,7 @@ title: Cómo ver el Tiempo de uso en iPhone (iOS 27 y iOS 26)
 description: Consulta tu Tiempo de uso en Ajustes > Tiempo de uso > Promedio diario. Puedes ver hoy, la semana, el tiempo por app, las consultas y las notificaciones.
 question: ¿Cómo puedo ver mi Tiempo de uso en el iPhone?
 updated: 2026-12-02
-related: see-average-screen-time-iphone, see-screen-time-yesterday, screen-time-by-app, screen-time-widget-iphone, what-is-screen-time, screen-time-not-showing-apps
+related: average-screen-time, see-screen-time-from-months-ago, screen-time-by-app, screen-time-widget-iphone, screen-time-not-showing-apps
 schema: howto
 ---
 **Abre Ajustes, toca Tiempo de uso y después Promedio diario** (en iOS 26 y versiones anteriores: **Ver toda la actividad (apps/sitios web)**). Elige **Día** para hoy o **Semana** para los últimos siete días y baja para ver el tiempo por app, las consultas del dispositivo y las notificaciones. Si no aparece un informe, Actividad de apps y sitios web está desactivada y tienes que activarla primero.
@@ -26,7 +26,7 @@ Debajo de la gráfica, Tiempo de uso enumera tus apps y sitios web más usados. 
 
 ## Consulta un día concreto
 
-Usa **Día** y desliza hacia atrás, o toca una barra de la gráfica **Semana** para ir a ese día. Tiempo de uso conserva aproximadamente las últimas cuatro semanas, así que no puedes retroceder más. Consulta [Tiempo de uso de un día concreto](/see-screen-time-specific-day/) y [Tiempo de uso de ayer](/see-screen-time-yesterday/).
+Usa **Día** y desliza hacia atrás, o toca una barra de la gráfica **Semana** para ir a ese día. Tiempo de uso conserva aproximadamente las últimas cuatro semanas, así que no puedes retroceder más. Consulta [Tiempo de uso de un día concreto](/see-screen-time-from-months-ago/) y [Tiempo de uso de ayer](/see-screen-time-from-months-ago/).
 
 ## Consulta otros dispositivos o todos juntos
 

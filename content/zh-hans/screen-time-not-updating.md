@@ -3,7 +3,7 @@ title: 屏幕使用时间不更新、数字不动怎么办？
 description: 屏幕使用时间不更新通常只是延迟，并不代表数据丢失。先彻底关闭并重开设置，确认活动统计开启，再重启设备、更新系统和检查自动日期时间。查看另一台设备的数据时，要让双方联网并开启“在设备之间共享”，同步有时会慢数小时。若连续几天不动，再考虑会清除历史的重置办法，操作前先保存截图。
 question: 为什么我的屏幕使用时间一直不更新？
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **通常只是延迟，不是数据丢失。** 设备本机的屏幕使用时间一般几分钟内更新，但软件更新之后、电量不足时，或另一台设备的使用情况尚未同步时，报告可能卡住。单台设备的问题，大多重启就能解决。如果卡住的是另一台设备的数字，例如在 Mac 查看 iPhone，或家长查看孩子的手机，原因几乎总是同步，而同步可能延迟数小时。

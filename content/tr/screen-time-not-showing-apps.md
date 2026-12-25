@@ -3,7 +3,7 @@ title: Ekran Süresi uygulamaları göstermiyor mu? Nedenleri ve çözümleri
 description: Ekran Süresi uygulamaları göstermiyorsa liste kısaltılmış, başka bir aygıt seçilmiş veya rapor takılmış olabilir. Eksik uygulamaları bulmanın yolları.
 question: Ekran Süresi neden uygulamaları göstermiyor?
 updated: 2026-12-02
-related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
+related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating
 schema: howto
 ---
 **Çoğu zaman uygulamalar kayıttadır; yalnızca listenin gösteriliş biçimi yüzünden görünmez.** Ekran Süresi, **Daha Fazla Göster**'e dokunana kadar yalnızca en çok kullanılan uygulamaları listeler. Rapor tek bir aygıta göre filtrelenmiş olabilir; bazı süreler de uygulama adı yerine web siteleri veya sistem öğeleri altında yer alır. Toplam süre görünüyor ama uygulama listesi tamamen boşsa genellikle raporlama takılmıştır; yeniden başlatma ve yazılım güncellemesi sorunu giderir. Raporun tamamı boşsa önce [Ekran Süresi görünmüyor](/screen-time-not-showing-apps/) sayfasına bakın.
@@ -54,7 +54,7 @@ Bu, özellikle güncelleme sonrasında Apple forumlarında bildirilen bir raporl
 2. **Ayarlar > Genel > Yazılım Güncelleme** üzerinden **güncelleyin** (Mac'te: **Sistem Ayarları > Genel > Yazılım Güncelleme**).
 3. **Ayarlar > Ekran Süresi** bölümünde **Uygulama ve Web Sitesi Etkinliği'nin açık olduğunu kontrol edin**.
 4. Eksik uygulamalar başka bir aygıttaysa **Tüm Aygıtlarla Paylaş'ı kapatıp açın**.
-5. Son çare olarak **Uygulama ve Web Sitesi Etkinliği'ni kapatıp açın**. Bu işlem aygıtın Ekran Süresi geçmişini ve sınırlarını siler; önce [Ekran Sürem neden sıfırlandı?](/screen-time-reset/) sayfasını okuyun.
+5. Son çare olarak **Uygulama ve Web Sitesi Etkinliği'ni kapatıp açın**. Bu işlem aygıtın Ekran Süresi geçmişini ve sınırlarını siler; önce [Ekran Sürem neden sıfırlandı?](/screen-time-reset-after-ios-update/) sayfasını okuyun.
 
 ## Sınır koyarken görünmeyen uygulamalar
 

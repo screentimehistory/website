@@ -3,7 +3,7 @@ title: Macのスクリーンタイムはどこ？設定の場所と開き方
 description: Macのスクリーンタイムは、独立したアプリやメニューバーではなく「システム設定」の中にあります。アップルメニューからシステム設定を開き、サイドバーを下へスクロールすると見つかります。Spotlightやウィジェットから開く方法、古いmacOSでの場所、項目が見つからないときの確認点も紹介します。
 question: Macのスクリーンタイムはどこにある？
 updated: 2026-12-02
-related: how-to-check-screen-time-on-mac, screen-time-on-mac, change-screen-time-settings-mac, screen-time-widget-mac, screen-time-not-showing-apps
+related: how-to-check-screen-time-on-mac, screen-time-on-mac, screen-time-widget-mac, screen-time-not-showing-apps
 schema: howto
 ---
 **スクリーンタイムは「システム設定」の中にある項目で、独立したアプリではありません。** 画面左上の **アップルメニュー** から **システム設定** を開き、サイドバーを下へスクロールして **スクリーンタイム** をクリックします。「集中モード」や「一般」と同じグループにあります。Dock、Launchpad、メニューバーにはスクリーンタイムのアイコンがないため、見つけにくいことがあります。古いMacでは **システム環境設定** の中にあります。
@@ -42,7 +42,7 @@ schema: howto
 - **制限**：スクリーンタイムのスケジュール、許容時間、常に許可（macOS 26以前では休止時間、アプリ使用時間の制限、常に許可）のほか、コミュニケーションの制限、コンテンツとプライバシーを設定できます。
 - 下部の **オプション**：**デバイス間で共有** や **スクリーンタイムの設定をロック** があります。
 
-レポートの見方は [Macでスクリーンタイムを確認する方法](/how-to-check-screen-time-on-mac/)、制限やオプションの変更は [Macのスクリーンタイム設定を変更する方法](/change-screen-time-settings-mac/) で説明しています。
+レポートの見方は [Macでスクリーンタイムを確認する方法](/how-to-check-screen-time-on-mac/)、制限やオプションの変更は Macのスクリーンタイム設定を変更する方法 で説明しています。
 
 ## スクリーンタイムが見つからないとき
 

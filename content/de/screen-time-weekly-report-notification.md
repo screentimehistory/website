@@ -3,7 +3,7 @@ title: "Bildschirmzeit-Wochenbericht: Warum die Mitteilung ausbleibt"
 description: Der Bildschirmzeit-Wochenbericht vergleicht deinen Tagesdurchschnitt mit der Vorwoche. Fehlt die Mitteilung, prüfe Mitteilungen, Fokus und Nutzungsdaten.
 question: Warum bekomme ich keine Mitteilung mit meinem Bildschirmzeit-Wochenbericht?
 updated: 2026-12-06
-related: turn-off-weekly-screen-time-report, average-screen-time, screen-time-not-working, screen-time-reset
+related: average-screen-time, screen-time-not-updating, screen-time-reset-after-ios-update
 faq: true
 ---
 **Der Bildschirmzeit-Wochenbericht ist eine einzelne Mitteilung, die dein iPhone oder iPad zu Beginn jeder Woche mit einer Zusammenfassung der vergangenen Woche anzeigt.** Sie nennt deinen Tagesdurchschnitt und die prozentuale Zu- oder Abnahme gegenüber der Vorwoche. Antippen öffnet die vollständige Woche in Bildschirmzeit. Bleibt sie aus, sind meistens Bildschirmzeit-Mitteilungen ausgeschaltet, ein Fokus oder eine Mitteilungsübersicht hält sie zurück, oder Bildschirmzeit hat für die Woche kaum oder keine Daten.
@@ -37,7 +37,7 @@ Warte anschließend auf den Beginn der nächsten Woche. Du kannst den Bericht ni
 
 ## Warum diese Woche kein Bericht kam
 
-- **Zu wenig Daten.** Wurde Bildschirmzeit erst mitten in der Woche aktiviert oder der Verlauf zurückgesetzt, fehlt möglicherweise die Vergleichsgrundlage. Siehe [Warum sich Bildschirmzeit zurücksetzt](/screen-time-reset/).
+- **Zu wenig Daten.** Wurde Bildschirmzeit erst mitten in der Woche aktiviert oder der Verlauf zurückgesetzt, fehlt möglicherweise die Vergleichsgrundlage. Siehe [Warum sich Bildschirmzeit zurücksetzt](/screen-time-reset-after-ios-update/).
 - **Ein neues oder wiederhergestelltes Gerät.** In der ersten Woche auf einem neuen iPhone fehlt normalerweise die Vorwoche zum Vergleichen.
 - **Er kam auf einem anderen Gerät an.** Verwendest du ein iPhone und ein iPad, prüfe auf beiden die Mitteilungszentrale.
 - **Ein Fehler.** In Apples Community-Foren berichten Nutzer regelmäßig von Wochen ohne Mitteilung, obwohl sie nichts an den Einstellungen geändert haben ([Beispielthread](https://discussions.apple.com/thread/250654416)). Ist oben alles eingeschaltet, bleiben nur ein iOS-Update und ein Neustart. Die Ansicht „Woche“ enthält deine Zahlen weiterhin.
@@ -54,7 +54,7 @@ Nein. Es gibt keine Einstellung für den Zustellzeitpunkt. Nur der Wochenanfang 
 
 ### Wie schalte ich den Wochenbericht aus?
 
-Deaktiviere **Mitteilungen erlauben** unter **Einstellungen > Mitteilungen > Bildschirmzeit**. Das beendet den Hinweis, die Bildschirmzeit zeichnet aber weiter auf. **App- & Websiteaktivität deaktivieren** beendet auch die Aufzeichnung, löscht jedoch zusätzlich den Nutzungsverlauf auf diesem Gerät. Schritt für Schritt: [Bildschirmzeit-Wochenbericht ausschalten](/turn-off-weekly-screen-time-report/).
+Deaktiviere **Mitteilungen erlauben** unter **Einstellungen > Mitteilungen > Bildschirmzeit**. Das beendet den Hinweis, die Bildschirmzeit zeichnet aber weiter auf. **App- & Websiteaktivität deaktivieren** beendet auch die Aufzeichnung, löscht jedoch zusätzlich den Nutzungsverlauf auf diesem Gerät. Schritt für Schritt: Bildschirmzeit-Wochenbericht ausschalten.
 
 ### Kann ich den Wochenbericht speichern oder exportieren?
 

@@ -3,7 +3,7 @@ title: Čas u obrazovky se neaktualizuje: příčiny a řešení
 description: Čas u obrazovky se může zaseknout po aktualizaci, při nízkém nabití nebo pomalé synchronizaci. Pomůže restart, aktualizace a kontrola sdílení.
 question: Proč se mi neaktualizuje Čas u obrazovky?
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **Obvykle jde o zpoždění, ne ztracená data.** Čas u obrazovky na samotném zařízení se normálně obnovuje během minut. Přehled se ale může zaseknout po aktualizaci, při nízkém nabití nebo když se ještě nesynchronizovala data z jiného zařízení. Na jednom zařízení většinou pomůže restart. Pokud se nemění čísla jiného zařízení (iPhone zobrazený na Macu nebo telefon dítěte na zařízení rodiče), téměř vždy jde o synchronizaci, která může mít i několikahodinové zpoždění.

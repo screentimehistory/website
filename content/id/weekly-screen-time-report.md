@@ -43,7 +43,7 @@ Apple tidak mendokumentasikan hari atau jam persisnya, dan pengguna rutin melapo
 
 - **Notifikasi Durasi Layar tidak aktif.** Ikuti langkah di atas, termasuk pengiriman ke **Layar Terkunci** dan **Pusat Pemberitahuan**.
 - **Fokus atau ringkasan notifikasi.** Mode Fokus atau ringkasan terjadwal dapat menahan peringatan sehingga tidak terlihat muncul.
-- **Durasi Layar dimatikan atau direset selama minggu itu.** Jika datanya sedikit atau tidak ada, tidak ada yang dilaporkan. Lihat [reset Durasi Layar](/screen-time-reset/).
+- **Durasi Layar dimatikan atau direset selama minggu itu.** Jika datanya sedikit atau tidak ada, tidak ada yang dilaporkan. Lihat [reset Durasi Layar](/screen-time-reset-after-ios-update/).
 - **Perangkat berbeda.** Saat **Bagikan di Semua Perangkat** aktif, notifikasi datang ke iPhone, tetapi angkanya bisa mencakup perangkat lain. Jika total tampak aneh, gunakan **Perangkat** di atas layar aktivitas untuk memilih satu saja.
 
 ## Pertanyaan umum

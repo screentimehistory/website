@@ -3,7 +3,7 @@ title: Macのスクリーンタイムが機能しないとき｜0表示・同期
 description: Macのスクリーンタイムが0のまま、iPhoneが表示されない、制限が効かない場合は、まず記録の設定と対象デバイスを確認します。同じApple Accountでの共有、再起動、macOSの更新も確認しましょう。症状別の原因と対処法、設定をやり直すときに履歴が消えるリスクを解説します。
 question: Macのスクリーンタイムが機能しないのはなぜ？
 updated: 2026-12-02
-related: screen-time-not-syncing, screen-time-not-working
+related: screen-time-not-syncing, screen-time-not-updating
 schema: howto
 ---
 **Macでスクリーンタイムが「機能しない」ときは、レポートが0になる、iPhoneが表示されない、制限してもブロックされない、という3つの症状がよくあります。** まず **システム設定 > スクリーンタイム** で **アプリとウェブサイトのアクティビティ** がオンか、**デバイス** ポップアップメニューで正しい対象を選んでいるか確認してください。両方に問題がなければ、多くの場合は再起動とmacOSのアップデートで直ります。iPhoneのデータがない場合は、Mac自体ではなく「デバイス間で共有」の同期の問題です。

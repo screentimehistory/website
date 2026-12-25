@@ -3,7 +3,7 @@ title: Masa Skrin tidak dikemas kini? Punca dan cara mengatasinya
 description: Masa Skrin boleh tersekat selepas kemas kini atau apabila penyegerakan lambat. Mulakan semula, kemas kini dan semak Kongsi Merentas Peranti.
 question: Mengapa Masa Skrin saya tidak dikemas kini?
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **Biasanya ia kelewatan, bukan kehilangan data.** Masa Skrin pada peranti itu sendiri lazimnya dikemas kini dalam beberapa minit, tetapi laporan boleh tersekat selepas kemas kini perisian, apabila kuasa peranti rendah, atau apabila penggunaan peranti lain belum disegerakkan. Memulakan semula peranti menyelesaikan kebanyakan kes yang melibatkan satu peranti. Jika angka yang tersekat ialah untuk peranti lain (iPhone dilihat pada Mac, atau telefon anak dilihat pada peranti ibu bapa), puncanya hampir sentiasa penyegerakan, yang boleh lewat berjam-jam.

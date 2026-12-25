@@ -73,7 +73,7 @@ One thing to try next week: ____
 Goal met: ____
 ```
 
-Keep it short. If testing a change, add a daily total and a word such as “travel” or “deadline”. Review four entries monthly: did the average move, did time shift between apps, and did the change help? If the goal is usually missed, make it smaller or change the method. Don't backfill forgotten weeks from memory; leave gaps when Apple no longer has them. [Screen Time stats explained](/screen-time-stats-explained/) helps with the numbers; the [30-day challenge](/screen-time-30-day-challenge/) provides a structure.
+Keep it short. If testing a change, add a daily total and a word such as “travel” or “deadline”. Review four entries monthly: did the average move, did time shift between apps, and did the change help? If the goal is usually missed, make it smaller or change the method. Don't backfill forgotten weeks from memory; leave gaps when Apple no longer has them. [Screen Time stats explained](/screen-time-stats-explained/) helps with the numbers; the 30-day challenge provides a structure.
 
 ## If your history has already disappeared
 

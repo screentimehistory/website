@@ -43,7 +43,7 @@ Hindi dokumentado ng Apple ang eksaktong araw o oras, at regular na may mga user
 
 - **Naka-off ang notification para sa Screen Time.** Sundin ang mga hakbang sa itaas, kasama ang paglabas sa **Lock Screen** at **Notification Center**.
 - **Focus o notification summary.** Puwedeng maantala ng **Focus** mode o scheduled summary ang alert kaya hindi mo ito nakikitang lumabas.
-- **Na-off o na-reset ang Screen Time sa loob ng linggo.** Kung kaunti o walang data ang linggo, walang maiuulat. Tingnan ang [pag-reset ng Screen Time](/screen-time-reset/).
+- **Na-off o na-reset ang Screen Time sa loob ng linggo.** Kung kaunti o walang data ang linggo, walang maiuulat. Tingnan ang [pag-reset ng Screen Time](/screen-time-reset-after-ios-update/).
 - **Ibang device.** Kapag naka-on ang **Share Across Devices**, sa iPhone napupunta ang notification, pero puwedeng kasama sa mga numero ang ibang device. Kung kakaiba ang total, gamitin ang **Devices** sa itaas ng activity screen para pumili ng isa.
 
 ## Mga karaniwang tanong

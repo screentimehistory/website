@@ -41,7 +41,7 @@ Si vous regardez aussi des vidéos dans Safari, `youtube.com` apparaît sur une 
 2. Cliquez sur **Sites web** et cherchez `youtube.com`. Choisissez plutôt **Apps** si vous utilisez une app qui encapsule YouTube.
 3. Choisissez un jour ou une semaine avec les flèches.
 
-Sur Mac, la durée par site est plus fiable dans Safari. Dans Chrome ou d’autres navigateurs, seul le total du navigateur peut apparaître. Consultez [le temps d’écran dans Chrome](/chrome-screen-time/) et [le temps d’écran dans Safari](/safari-screen-time/).
+Sur Mac, la durée par site est plus fiable dans Safari. Dans Chrome ou d’autres navigateurs, seul le total du navigateur peut apparaître. Consultez le temps d’écran dans Chrome et [le temps d’écran dans Safari](/safari-screen-time/).
 
 ## Définir une limite YouTube avec Temps d’écran
 

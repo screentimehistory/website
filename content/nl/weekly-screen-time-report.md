@@ -43,7 +43,7 @@ Apple documenteert geen exacte dag of tijd. Mensen melden geregeld weken zonder 
 
 - **Meldingen voor Schermtijd staan uit.** Controleer de stappen hierboven, inclusief weergave op het **Toegangsscherm** en in het **Meldingencentrum**.
 - **Focus of meldingenoverzicht.** Een focus of een gepland overzicht kan de melding vasthouden, waardoor je die nooit ziet verschijnen.
-- **Schermtijd is tijdens de week uitgezet of gereset.** Als er weinig of geen gegevens zijn, valt er niets te rapporteren. Zie [Schermtijd gereset](/screen-time-reset/).
+- **Schermtijd is tijdens de week uitgezet of gereset.** Als er weinig of geen gegevens zijn, valt er niets te rapporteren. Zie [Schermtijd gereset](/screen-time-reset-after-ios-update/).
 - **Een ander apparaat.** Met **Deel op alle apparaten** gaat de melding naar de iPhone, maar kunnen de cijfers ook je andere apparaten omvatten. Lijken de totalen vreemd? Kies dan één apparaat via **Apparaten** bovenaan het activiteitsscherm.
 
 ## Veelgestelde vragen

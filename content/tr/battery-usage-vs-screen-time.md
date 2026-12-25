@@ -3,7 +3,7 @@ title: Pil kullanımı ve Ekran Süresi neden farklı gösteriyor?
 description: Ayarlar > Pil enerji tüketimini, Ekran Süresi ise uygulamada geçirilen zamanı ölçer. Sürelerin neden farklı olduğunu ve hangi rapora bakacağınızı öğrenin.
 question: Pil ekranındaki süre neden Ekran Süresi'nden farklı?
 updated: 2026-12-02
-related: screen-time-not-adding-up, screen-time-wrong, total-screen-time-all-devices, daily-average-screen-time-explained, how-much-time-on-my-phone
+related: screen-time-not-adding-up, screen-time-wrong, total-screen-time-all-devices, daily-average-screen-time-explained
 faq: true
 ---
 **İkisi farklı şeyleri ölçer.** **Ayarlar > Pil** enerjiyle ilgilidir: arka planda çalışma ve ekranın boşta kaldığı zamanlar dahil, her uygulamanın ne kadar şarj tükettiğini gösterir. **Ekran Süresi** ise sizin kullanımınızla ilgilidir: her uygulamanın ekranda ve kullanımda olduğu süreyi günlere ve haftalara ayırır; aygıtlarınızın verilerini de birleştirebilir. Dolayısıyla bir uygulama Pil'de üst sıralardayken Ekran Süresi'nde neredeyse hiç görünmeyebilir (navigasyon veya müzik uygulaması gibi) ve toplamlar nadiren örtüşür. “Telefonumda ne kadar zaman geçiriyorum?” sorusu için Ekran Süresi'ni kullanın.
@@ -37,7 +37,7 @@ Apple bu ekranı iOS 26'da yeniden tasarladı. Eski sürümlerde **Son 24 Saat**
 
 ### Karşınıza çıkabilecek belirli nedenler
 
-- **Arka plan uygulamaları.** Ekran kapalıyken çalan Spotify, cebinizde yol tarifi veren Harita, koşunuzu takip eden bir fitness uygulaması: bunlar pil tüketir ama Ekran Süresi'ne çok az yansır veya hiç yansımaz. Örnek için [Spotify ekran süresi](/spotify-screen-time/) sayfasına bakın.
+- **Arka plan uygulamaları.** Ekran kapalıyken çalan Spotify, cebinizde yol tarifi veren Harita, koşunuzu takip eden bir fitness uygulaması: bunlar pil tüketir ama Ekran Süresi'ne çok az yansır veya hiç yansımaz. Örnek için Spotify ekran süresi sayfasına bakın.
 - **Gün sınırlarının farklı olması.** Pil'in görünümleri ile Ekran Süresi'nin gece yarısından gece yarısına uzanan günleri tam olarak aynı saatleri kapsamaz. Gece geç saatte Pil'e bakarsanız “bugün”ün bir kısmı Ekran Süresi'nde dün olabilir.
 - **Ekran Süresi'nde “Tüm Aygıtlar”.** Rapor Tüm Aygıtlar'a ayarlıysa Pil'in hiç görmediği Mac ve iPad'inizi de içerir. Aynı şeyi karşılaştırmak için iPhone'unuzu seçin. Ayrıntılar: [tüm aygıtlarda toplam ekran süresi](/total-screen-time-all-devices/).
 - **Ekranın boşta kalması.** Pil, ekranın açık ama etkin kullanımda olmadığı süreyi veya siz dokunmazken çalışan uygulamaları gösterebilir. Apple her etiketi ayrıntılı tanımlamıyor; Apple topluluk forumlarında kullanıcılar “Ekran Boşta” ifadesinin tam olarak neleri kapsadığı konusunda anlaşamıyor. Bu yüzden bunu kesin bir ölçüm saymayın.

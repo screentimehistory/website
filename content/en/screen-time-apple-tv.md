@@ -35,9 +35,9 @@ You can also let specific **profiles** bypass the passcode by setting them to Al
 ## Other ways to manage TV time
 
 - **Ask to Buy:** with Family Sharing, a child's purchases need approval from a parent's iPhone or iPad. See [Ask to Buy](/ask-to-buy/).
-- **Kids profiles inside apps:** most streaming services have their own profiles, ratings and, in some cases, viewing limits. See [Netflix screen time](/netflix-screen-time/) and [YouTube screen time](/youtube-screen-time/).
+- **Kids profiles inside apps:** most streaming services have their own profiles, ratings and, in some cases, viewing limits. See Netflix screen time and [YouTube screen time](/youtube-screen-time/).
 - **Your router:** many home routers can schedule internet access per device, which cuts streaming at set hours. This is a router feature, not an Apple one.
-- **House rules:** with no built-in timer, simple agreements (TV after homework, off at a set time) do most of the work. See [screen time rules](/screen-time-rules/).
+- **House rules:** with no built-in timer, simple agreements (TV after homework, off at a set time) do most of the work.
 
 ## Watching on iPhone, iPad or Mac is different
 

@@ -3,7 +3,7 @@ title: iPhone ekran süresine nasıl bakılır? (iOS 27 ve iOS 26)
 description: iPhone ekran süresini Ayarlar > Ekran Süresi > Günlük Ortalama'dan görün. Bugün, hafta, uygulama süreleri, uyandırmalar ve bildirimler için adımlar.
 question: iPhone'da ekran süreme nasıl bakabilirim?
 updated: 2026-12-02
-related: see-average-screen-time-iphone, see-screen-time-yesterday, screen-time-by-app, screen-time-widget-iphone, what-is-screen-time, screen-time-not-showing-apps
+related: average-screen-time, see-screen-time-from-months-ago, screen-time-by-app, screen-time-widget-iphone, screen-time-not-showing-apps
 schema: howto
 ---
 **Ayarlar'ı açın, Ekran Süresi'ne, ardından Günlük Ortalama'ya dokunun** (iOS 26 ve öncesinde: **Tüm Etkinlikleri Gör**). Bugün için **Gün**, son yedi gün için **Hafta**'yı seçin; uygulama süreleri, uyandırmalar ve bildirimler için aşağı kaydırın. Rapor görünmüyorsa Uygulama ve Web Sitesi Etkinliği kapalıdır; önce açmanız gerekir.
@@ -26,7 +26,7 @@ Ekran Süresi, grafiğin altında en çok kullandığınız uygulamaları ve web
 
 ## Belirli bir günü görün
 
-**Gün** görünümünde geriye kaydırın veya **Hafta** grafiğinde bir çubuğa dokunarak o güne geçin. Ekran Süresi kabaca son dört haftayı sakladığından daha geriye gidemezsiniz. [Belirli bir günün Ekran Süresi](/see-screen-time-specific-day/) ve [dünün Ekran Süresi](/see-screen-time-yesterday/) sayfalarına bakın.
+**Gün** görünümünde geriye kaydırın veya **Hafta** grafiğinde bir çubuğa dokunarak o güne geçin. Ekran Süresi kabaca son dört haftayı sakladığından daha geriye gidemezsiniz. [Belirli bir günün Ekran Süresi](/see-screen-time-from-months-ago/) ve [dünün Ekran Süresi](/see-screen-time-from-months-ago/) sayfalarına bakın.
 
 ## Diğer aygıtlarınızı veya tümünü birlikte görün
 

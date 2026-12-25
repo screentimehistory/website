@@ -3,7 +3,7 @@ title: iPhoneのスクリーンタイムアプリおすすめ比較：制限・�
 description: iPhoneのスクリーンタイムアプリは、ブロック・開く前の一呼吸・履歴保存で選び方が変わります。Appleの標準機能、Opal、one sec、ScreenZen、finit、Screen Time Historyを比較し、使いすぎを防ぎたい人や長期の記録を残したい人に合う機能と、それぞれの制約を紹介します。
 question: iPhoneのスクリーンタイムアプリはどれがおすすめ?
 updated: 2026-12-02
-related: best-screen-time-app-mac, screen-time-limits-vs-tracking, screen-time-history-vs-apple-screen-time, keep-screen-time-history-forever, reduce-pickups, average-phone-screen-time
+related: best-screen-time-app-mac, screen-time-limits-vs-tracking, screen-time-history-vs-apple-screen-time, keep-screen-time-history-forever, reduce-pickups, average-screen-time
 faq: true
 ---
 **どのスクリーンタイムアプリが合うかは、アプリをブロックしたいのか、つい開く習慣を減らしたいのか、長期間の記録を残したいのかで変わります。** まずは無料で利用でき、すでに使用状況を記録しているApple標準のスクリーンタイムから始めましょう。厳しい制限が必要ならOpalのようなブロックアプリ、無意識にアプリを開いてしまうならone secやScreenZenのように一呼吸置かせるアプリ、Appleの約4週間を超えて履歴を見たいならfinitやScreen Time Historyのような記録用アプリを追加します。

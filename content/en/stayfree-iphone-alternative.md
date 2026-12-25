@@ -3,7 +3,7 @@ title: StayFree on iPhone: what it can do and alternatives
 description: StayFree on iPhone blocks apps and shows usage from install onward, but iOS limits what any tracker can read. What to use on iPhone for reports, limits and long history.
 question: Is there a StayFree alternative for iPhone?
 updated: 2026-12-02
-related: opal-vs-screen-time-tracking, digital-wellbeing-iphone, screen-time-tracker-app, screen-time-by-app, keep-screen-time-history-forever
+related: opal-vs-screen-time-tracking, screen-time-tracker-app, screen-time-by-app, keep-screen-time-history-forever
 faq: true
 ---
 **On iPhone, the most complete usage tracker is Apple's own Screen Time; StayFree and similar apps add blocking, limits and their own view of usage on top of it.** This is different from Android, where StayFree is known as a detailed usage tracker: Android lets apps with usage access read the phone's usage statistics, but iOS doesn't let third-party apps read Apple's Screen Time history. So if you're coming from StayFree on Android, Screen Time is the tracker, and a blocker is optional.

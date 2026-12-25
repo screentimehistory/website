@@ -43,7 +43,7 @@ Apple přesný den ani čas nedokumentuje a lidé pravidelně hlásí týdny bez
 
 - **Oznámení pro Čas u obrazovky jsou vypnutá.** Zkontrolujte výše uvedený postup včetně doručování na **Zamčenou obrazovku** a do **Oznamovacího centra**.
 - **Soustředění nebo souhrn oznámení.** Režim soustředění nebo naplánovaný souhrn může upozornění pozdržet, takže ho neuvidíte vyskočit.
-- **Čas u obrazovky byl během týdne vypnutý nebo vynulovaný.** Pokud má týden málo dat nebo žádná, není co shrnout. Viz [vynulování Času u obrazovky](/screen-time-reset/).
+- **Čas u obrazovky byl během týdne vypnutý nebo vynulovaný.** Pokud má týden málo dat nebo žádná, není co shrnout. Viz [vynulování Času u obrazovky](/screen-time-reset-after-ios-update/).
 - **Jiné zařízení.** Se zapnutou volbou **Sdílet mezi zařízeními** přijde oznámení na iPhone, ale čísla mohou zahrnovat ostatní zařízení. Pokud součty nesedí, nahoře na obrazovce aktivity vyberte v části **Zařízení** jen jedno.
 
 ## Časté otázky

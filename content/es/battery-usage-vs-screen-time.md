@@ -3,7 +3,7 @@ title: Por qué Batería y Tiempo de uso muestran cifras distintas en iPhone
 description: Batería mide energía y Tiempo de uso mide cuánto usas las apps, a veces sumando varios dispositivos. Para saber cuánto usas el móvil, consulta Tiempo de uso.
 question: ¿Por qué el tiempo de pantalla de Batería no coincide con Tiempo de uso?
 updated: 2026-12-02
-related: screen-time-not-adding-up, screen-time-wrong, total-screen-time-all-devices, daily-average-screen-time-explained, how-much-time-on-my-phone
+related: screen-time-not-adding-up, screen-time-wrong, total-screen-time-all-devices, daily-average-screen-time-explained
 faq: true
 ---
 **Miden cosas distintas.** **Ajustes > Batería** trata de energía: cuánta carga ha consumido cada app, también al funcionar en segundo plano o con la pantalla sin actividad. **Tiempo de uso** trata de ti: cuánto tiempo estuvo cada app en pantalla y en uso, agrupado por días y semanas y, posiblemente, sumado entre tus dispositivos. Por eso una app puede estar entre las primeras en Batería y apenas aparecer en Tiempo de uso (por ejemplo, una app de navegación o música), y los totales rara vez coinciden. Para saber cuánto tiempo pasas con el móvil, usa Tiempo de uso.
@@ -37,7 +37,7 @@ Apple rediseñó esta pantalla en iOS 26. Las versiones anteriores muestran las 
 
 ### Motivos concretos que puedes encontrarte
 
-- **Apps en segundo plano.** Spotify reproduciéndose con la pantalla apagada, Mapas guiándote desde el bolsillo, una app de ejercicio registrando una carrera: consumen batería, pero poco o ningún Tiempo de uso. Consulta un ejemplo en [Tiempo de uso de Spotify](/spotify-screen-time/).
+- **Apps en segundo plano.** Spotify reproduciéndose con la pantalla apagada, Mapas guiándote desde el bolsillo, una app de ejercicio registrando una carrera: consumen batería, pero poco o ningún Tiempo de uso. Consulta un ejemplo en Tiempo de uso de Spotify.
 - **Distintas horas de inicio y fin del día.** Las vistas de Batería y los días de medianoche a medianoche de Tiempo de uso no abarcan exactamente las mismas horas. Si miras Batería a altas horas de la noche, parte de «hoy» puede corresponder a ayer en Tiempo de uso.
 - **«Todos los dispositivos» en Tiempo de uso.** Si el informe muestra todos los dispositivos, incluye el Mac y el iPad, que Batería nunca cuenta. Selecciona solo el iPhone para comparar lo mismo. Más en [tiempo de uso total entre dispositivos](/total-screen-time-all-devices/).
 - **Pantalla sin actividad.** Batería puede mostrar tiempo con la pantalla encendida pero sin uso activo, o apps que trabajan sin que las estés tocando. Apple no define cada etiqueta con detalle, y en sus foros de la comunidad hay desacuerdo sobre qué incluye exactamente el tiempo de pantalla sin actividad, así que no lo tomes como una medida precisa.

@@ -73,7 +73,7 @@ No. It counts time the app was on screen while the device was in use. An app sit
 
 ### What's a "good" number?
 
-There's no official target for adults. [What a good daily screen time is](/good-daily-screen-time/) covers what guidelines and research say.
+There's no official target for adults. [What a good daily screen time is](/average-screen-time/) covers what guidelines and research say.
 
 ### Can I export the stats?
 

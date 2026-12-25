@@ -3,7 +3,7 @@ title: iPhone içerik ve gizlilik sınırlamaları nasıl ayarlanır? (iOS 27 ve
 description: iPhone'da İçerik ve Gizlilik Sınırlamaları ile yaş sınırlarını, Siri'yi, satın alımları ve web sitelerini denetleyin. iOS 27 ve 26 için adımlar.
 question: iPhone'da İçerik ve Gizlilik Sınırlamaları nasıl kullanılır?
 updated: 2026-12-02
-related: screen-time-family-sharing, ask-to-buy, communication-limits, screen-time-not-blocking-apps, screen-time-privacy-who-can-see
+related: screen-time-family-sharing, ask-to-buy, communication-limits, screen-time-privacy-who-can-see
 schema: howto
 ---
 **iOS 27 yüklü kendi iPhone'unuzda Ayarlar > Ekran Süresi > İçerik ve Gizlilik Sınırlamaları'na gidin.** Buradan içeriği yaş derecelendirmesine göre engelleyebilir, AirDrop veya Kamera gibi yerleşik özellikleri kapatabilir, Siri ve Apple Intelligence'ı denetleyebilirsiniz. Çocuklar için iOS 27 denetimleri ikiye ayırır: **Ayarlar > Aile**'yi açıp çocuğunuza dokunun. Yaş derecelendirmeleri, Siri ve gizlilik için **İçerik ve Gizlilik Sınırlamaları**'nı; uygulamaları, App Store satın alımlarını ve web sitelerini engellemek için **Uygulamalar ve Web Siteleri**'ni kullanın. iOS 26 ve öncesinde tümü **Ayarlar > Ekran Süresi > İçerik ve Gizlilik Sınırlamaları** altındadır.
@@ -60,11 +60,11 @@ Bölüm adları iOS sürümleri arasında biraz değişir; ekranınızda en yak�
 
 ## Sınırlamalar ne yapmaz?
 
-- **Kullanım süresini sınırlamaz.** Saat aralıkları ve günlük süreler için Ekran Süresi Zamanlaması ve Süre İzinleri'ni kullanın; [iOS 27'de Ekran Süresi Zamanlaması](/screen-time-schedule-ios-27/) ve [uygulama sınırları](/app-limits-iphone/) sayfalarına bakın.
+- **Kullanım süresini sınırlamaz.** Saat aralıkları ve günlük süreler için Ekran Süresi Zamanlaması ve Süre İzinleri'ni kullanın; iOS 27'de Ekran Süresi Zamanlaması ve [uygulama sınırları](/app-limits-iphone/) sayfalarına bakın.
 - **Her uygulamanın kendi içeriğini kapsamaz.** Derecelendirme ayarları App Store ve Apple'ın medya içeriğine uygulanır; uygulama içinde gösterilenler o uygulamanın kendi ayarlarına bağlıdır.
-- **Kullanımı takip etmez.** Kullanım bilgileri Ekran Süresi raporundadır; [Ekran Süresi nedir?](/what-is-screen-time/) sayfasına bakın.
+- **Kullanımı takip etmez.** Kullanım bilgileri Ekran Süresi raporundadır; Ekran Süresi nedir? sayfasına bakın.
 
-Bir sınırlama uygulanmıyor gibi görünüyorsa parolayı ve ailedeki tüm aygıtların 27 sürümünde olduğunu kontrol edin; [Ekran Süresi uygulamaları engellemiyor](/screen-time-not-blocking-apps/) sayfasına bakın.
+Bir sınırlama uygulanmıyor gibi görünüyorsa parolayı ve ailedeki tüm aygıtların 27 sürümünde olduğunu kontrol edin; Ekran Süresi uygulamaları engellemiyor sayfasına bakın.
 
 ## Sık sorulan sorular
 

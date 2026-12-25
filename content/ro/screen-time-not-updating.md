@@ -3,7 +3,7 @@ title: Timp de utilizare nu se actualizează? Cauze și soluții
 description: Timp de utilizare poate rămâne blocat după o actualizare sau când sincronizarea întârzie. Repornește și verifică Partajare între dispozitive.
 question: De ce nu se actualizează Timp de utilizare?
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **De obicei este o întârziere, nu o pierdere de date.** Timp de utilizare se actualizează în mod normal în câteva minute pe dispozitivul folosit, dar raportul se poate bloca după o actualizare software, când bateria este descărcată sau când utilizarea de pe alt dispozitiv nu s-a sincronizat încă. O repornire rezolvă majoritatea cazurilor de pe un singur dispozitiv. Dacă valorile blocate sunt ale altui dispozitiv — iPhone-ul văzut pe Mac sau telefonul copilului văzut de părinte — cauza este aproape întotdeauna sincronizarea, care poate întârzia cu ore.

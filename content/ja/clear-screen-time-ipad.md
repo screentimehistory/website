@@ -3,7 +3,7 @@ title: iPadのスクリーンタイム履歴を消去する方法｜Safariの履
 description: iPadのスクリーンタイムは、「アプリとウェブサイトのアクティビティ」をオフにしてからオンにすると履歴を消去できます。1日分や1つのアプリだけは削除できません。具体的な手順、ほかのデバイスへの影響、Safariの「履歴を消去」がグレー表示で押せない場合の対処法も解説します。
 question: iPadのスクリーンタイム履歴を消去するには？
 updated: 2026-12-02
-related: delete-screen-time-history, delete-screen-time-one-app, ipad-screen-time-not-working, screen-time-reset, screen-time-not-syncing
+related: delete-screen-time-history, ipad-screen-time-not-working, screen-time-reset-after-ios-update, screen-time-not-syncing
 schema: howto
 ---
 **iPadのスクリーンタイムは、iPhoneと同じく「アプリとウェブサイトのアクティビティ」をオフにしてからオンにすると消去できます。** iPadの使用状況のレポート全体が消え、1日分や1つのアプリだけを消すことはできません。消したいのがSafariの閲覧履歴で、ボタンがグレー表示になっている場合は、使用状況のレポートではなくスクリーンタイムのウェブ制限が原因です。その対処法は後半で説明します。

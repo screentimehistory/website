@@ -3,7 +3,7 @@ title: "Novedades de Tiempo de uso en iOS 27: qué ha cambiado"
 description: iOS 27 sustituye Tiempo de inactividad y Límites de uso de apps por horarios y límites por categorías. También renueva el informe y los controles parentales.
 question: ¿Qué ha cambiado en Tiempo de uso con iOS 27?
 updated: 2026-12-02
-related: screen-time-schedule-ios-27, app-limits-iphone, screen-time-downtime, communication-limits, screen-time-family-sharing, what-is-screen-time
+related: app-limits-iphone, screen-time-downtime, communication-limits, screen-time-family-sharing
 faq: true
 ---
 **iOS 27 ha renovado Tiempo de uso, sobre todo los controles parentales.** Tiempo de inactividad pasa a ser **Horario de tiempo de uso**, con varias franjas horarias; Límites de uso de apps se convierte en **Límites de tiempo** por categorías, con recomendaciones iniciales según la edad; Límites de comunicación pasa a llamarse **Contactos Permitidos**; y Safari incorpora la opción de solicitar permiso para navegar. El informe se ha rediseñado en torno al **Promedio diario**, y los padres pueden pausar el dispositivo de un menor con un toque. Apple lo lanzó en septiembre de 2026 y los nuevos controles requieren la versión 27 en todos los dispositivos del grupo de En familia ([Apple Newsroom](https://www.apple.com/newsroom/2026/09/apples-new-child-safety-features-now-available/)).
@@ -26,7 +26,7 @@ Las ubicaciones proceden del [Manual de uso del iPhone para iOS 27](https://supp
 
 ### Horario de tiempo de uso sustituye a Tiempo de inactividad
 
-En lugar de una sola hora de inicio y fin, creas horarios para los días que elijas (entre semana, fines de semana o días personalizados), cada uno con franjas con nombre, como antes del colegio, colegio y después del colegio. En cada franja eliges qué categorías de apps están disponibles ([Apple](https://support.apple.com/guide/child-safety/k6zl0kw9zbgr/web)). Más detalles en [Horario de tiempo de uso en iOS 27](/screen-time-schedule-ios-27/).
+En lugar de una sola hora de inicio y fin, creas horarios para los días que elijas (entre semana, fines de semana o días personalizados), cada uno con franjas con nombre, como antes del colegio, colegio y después del colegio. En cada franja eliges qué categorías de apps están disponibles ([Apple](https://support.apple.com/guide/child-safety/k6zl0kw9zbgr/web)). Más detalles en Horario de tiempo de uso en iOS 27.
 
 ### Límites de tiempo sustituye a Límites de uso de apps
 
@@ -78,4 +78,4 @@ No está documentado que la actualización lo borre por sí sola. Si el informe 
 
 ### ¿Por qué han dejado de funcionar los límites de mi hijo tras actualizar?
 
-A menudo hay un dispositivo de la familia que sigue en la versión 26, o aún no se han revisado los nuevos controles. Consulta [Tiempo de uso no bloquea las apps](/screen-time-not-blocking-apps/).
+A menudo hay un dispositivo de la familia que sigue en la versión 26, o aún no se han revisado los nuevos controles. Consulta Tiempo de uso no bloquea las apps.

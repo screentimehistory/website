@@ -3,7 +3,7 @@ title: Comment voir son temps d’écran sur iPhone (iOS 27 et iOS 26)
 description: Sur iPhone, ouvrez Réglages > Temps d’écran > Moyenne quotidienne pour voir vos durées du jour ou de la semaine, vos apps, activations et notifications.
 question: Comment voir mon temps d’écran sur iPhone ?
 updated: 2026-12-02
-related: see-average-screen-time-iphone, see-screen-time-yesterday, screen-time-by-app, screen-time-widget-iphone, what-is-screen-time, screen-time-not-showing-apps
+related: average-screen-time, see-screen-time-from-months-ago, screen-time-by-app, screen-time-widget-iphone, screen-time-not-showing-apps
 schema: howto
 ---
 **Ouvrez Réglages, touchez Temps d’écran, puis Moyenne quotidienne** (sous iOS 26 et les versions antérieures : **Voir toute l’activité (apps et sites web)**). Choisissez **Jour** pour aujourd’hui ou **Semaine** pour les sept derniers jours. Descendez pour voir le temps par app, les activations et les notifications. Si aucun rapport n’apparaît, l’activité dans les apps et sur les sites web est désactivée : activez-la d’abord.
@@ -26,7 +26,7 @@ Sous le graphique, Temps d’écran présente les apps et les sites web les plus
 
 ## Consulter un jour précis
 
-Utilisez **Jour** et balayez vers les jours précédents, ou touchez une barre du graphique **Semaine** pour ouvrir ce jour. Temps d’écran conserve environ les quatre dernières semaines : vous ne pouvez pas remonter au-delà. Consultez [Temps d’écran pour un jour précis](/see-screen-time-specific-day/) et [le temps d’écran d’hier](/see-screen-time-yesterday/).
+Utilisez **Jour** et balayez vers les jours précédents, ou touchez une barre du graphique **Semaine** pour ouvrir ce jour. Temps d’écran conserve environ les quatre dernières semaines : vous ne pouvez pas remonter au-delà. Consultez [Temps d’écran pour un jour précis](/see-screen-time-from-months-ago/) et [le temps d’écran d’hier](/see-screen-time-from-months-ago/).
 
 ## Consulter un autre appareil ou tous les appareils ensemble
 

@@ -3,7 +3,7 @@ title: "Satın Alma İzni nasıl açılır, istekler nasıl onaylanır? (iOS 27)
 description: Satın Alma İzni, çocuğun uygulama indirmeden veya uygulama içi satın alımdan önce onay istemesini sağlar. Açma, onaylama ve gelmeyen istekler için adımlar.
 question: Çocuğum için Satın Alma İzni'ni nasıl açabilirim?
 updated: 2026-12-02
-related: screen-time-family-sharing, content-privacy-restrictions-iphone, communication-limits, screen-time-not-blocking-apps, screen-time-for-teens
+related: screen-time-family-sharing, content-privacy-restrictions-iphone, communication-limits
 schema: howto
 ---
 **iOS 27'de Ayarlar > Aile'yi açın, çocuğunuzun adına dokunun; ardından Uygulamalar ve Web Siteleri > Sınırlamalar > Satın Alma İzni'ne gidip Satın Alma Onayı Gerektir'i açın.** Bundan sonra çocuğunuz bir uygulama indirmeyi veya uygulama içi satın alım yapmayı denediğinde Mesajlar'da bir istek alırsınız; onaylayabilir ya da reddedebilirsiniz. Satın Alma İzni yalnızca Aile Paylaşımı grubu içinde ve yalnızca çocuklar için çalışır. Yaşadığınız yere bağlı olarak zaten varsayılan olarak açık olabilir.
@@ -66,7 +66,7 @@ Apple'ın [Satın Alma İzni çalışmıyorsa](https://support.apple.com/118233)
 
 Satın Alma İzni, nelerin yüklendiğini denetler. Bir uygulamanın ne kadar kullanıldığını veya içinde nelerin göründüğünü sınırlamaz. Şunlarla birlikte kullanın:
 
-- Ne kadar süreyle ve ne zaman kullanılacağı için **Süre İzinleri ve Ekran Süresi Zamanlaması**; [iOS 27'de Ekran Süresi Zamanlaması](/screen-time-schedule-ios-27/) sayfasına bakın.
+- Ne kadar süreyle ve ne zaman kullanılacağı için **Süre İzinleri ve Ekran Süresi Zamanlaması**; iOS 27'de Ekran Süresi Zamanlaması sayfasına bakın.
 - Yaş derecelendirmeleri ve özellikler için **İçerik ve Gizlilik Sınırlamaları**; [İçerik ve Gizlilik Sınırlamaları](/content-privacy-restrictions-iphone/) sayfasına bakın.
 - iOS 27'deki **Dolaşma İzni İste**: Satın Alma İzni'nin uygulamalar için yaptığını yeni Safari web siteleri için yapar.
 

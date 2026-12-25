@@ -3,7 +3,7 @@ title: "AuthKitUIService in Bildschirmzeit: Was ist das und warum so viele Stund
 description: AuthKitUIService gehört zu Apples Anmeldefenstern auf dem iPhone, nicht zu einer installierten App. Stundenlange Einträge deuten meist auf Zählfehler hin.
 question: Was bedeutet AuthKitUIService in der Bildschirmzeit meines iPhones?
 updated: 2026-12-11
-related: user-authentication-screen-time, screen-time-24-hours, is-screen-time-accurate, why-is-my-screen-time-so-high, screen-time-not-adding-up, imasdk-googleapis-screen-time
+related: user-authentication-screen-time, screen-time-not-adding-up, imasdk-googleapis-screen-time
 faq: true
 ---
 **AuthKitUIService ist ein Bestandteil von iOS, keine von jemandem installierte App. Der Name verweist auf Apples Anmeldesystem: Der Dienst zeigt Fenster an, in denen du deinen Apple Account bestätigst, etwa Passwortabfragen und Anmeldedialoge.** Apple dokumentiert nicht, warum er in Bildschirmzeit auftaucht. Viele iPhone-Nutzer berichten aber seit iOS 18 von solchen Einträgen, manchmal mit Minuten, manchmal mit Stunden ([Apple Community](https://discussions.apple.com/thread/255827083)). Ein paar Minuten sind normal. Stunden bedeuten meist, dass Bildschirmzeit etwas falsch zuordnet. Üblicherweise helfen ein iOS-Update oder ein Neustart.
@@ -44,7 +44,7 @@ Nutzer berichten von einigen Mustern:
 4. **Vergleiche die Zeit mit den anderen Apps.** Hat AuthKitUIService dieselbe Zeit wie eine andere App, gehört die tatsächliche Nutzung vermutlich zu dieser App.
 5. **Wenn nach einem Update weiterhin Stunden angezeigt werden:** Nutzer berichten, dass Aus- und Einschalten von **Geräteübergreifend teilen** geholfen hat. Nicht bei allen blieb der Erfolg bestehen.
 
-Du kannst den Eintrag nicht einzeln ausblenden oder löschen. Bildschirmzeit bietet kein Löschen pro App. Siehe [Eine einzelne App aus Bildschirmzeit löschen](/delete-screen-time-one-app/).
+Du kannst den Eintrag nicht einzeln ausblenden oder löschen. Bildschirmzeit bietet kein Löschen pro App. Siehe Eine einzelne App aus Bildschirmzeit löschen.
 
 ## Ist das ein Virus oder meldet sich jemand an?
 

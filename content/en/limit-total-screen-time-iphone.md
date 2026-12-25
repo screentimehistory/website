@@ -3,7 +3,7 @@ title: "How to limit total screen time on iPhone (one daily limit for all apps)"
 description: Set one daily limit for your whole iPhone. On iOS 27 it's the overall allowance in Settings > Screen Time > Time Allowances; on iOS 26 and earlier, an App Limit for All Apps & Categories. How to pick the number and make it stick.
 question: How do I limit total screen time on my iPhone?
 updated: 2026-12-03
-related: app-limits-iphone, change-app-time-limit-iphone, always-allowed-apps-screen-time, good-daily-screen-time, screen-time-downtime, screen-time-limits-vs-tracking
+related: app-limits-iphone, always-allowed-apps-screen-time, average-screen-time, screen-time-downtime, screen-time-limits-vs-tracking
 schema: howto
 ---
 **On iOS 27, open Settings > Screen Time > Time Allowances and set the overall daily total with the slider at the top. On iOS 26 and earlier, go to Settings > Screen Time > App Limits > Add Limit, select All Apps & Categories, and set a time.** Either way you get one daily cap that covers every app except those in Always Allowed. Without a Screen Time passcode it's a reminder you can dismiss; with one, it's a real stop.
@@ -16,7 +16,7 @@ A total limit far below your current use gets overridden on day one. Check where
 2. Note the daily average.
 3. Start about 30–60 minutes below it, and lower it every week or two.
 
-If you're unsure what to aim for, [what's a good daily screen time](/good-daily-screen-time/) discusses targets.
+If you're unsure what to aim for, [what's a good daily screen time](/average-screen-time/) discusses targets.
 
 ## Set an overall limit on iOS 27
 
@@ -53,7 +53,7 @@ A daily total doesn't care when you use the phone. If the problem is mostly even
 
 ## For a child's iPhone
 
-Parents set this from their own device: **Settings** > **Family** > the child's name > **Screen Time**, then the same steps. In iOS 27, a child can ask for more time when an allowance runs out, and you approve or decline from your phone. Every device in the family needs iOS 27, iPadOS 27 or macOS 27 for the new features; see [Apple Screen Time parental controls](/apple-screen-time-parental-controls/).
+Parents set this from their own device: **Settings** > **Family** > the child's name > **Screen Time**, then the same steps. In iOS 27, a child can ask for more time when an allowance runs out, and you approve or decline from your phone. Every device in the family needs iOS 27, iPadOS 27 or macOS 27 for the new features.
 
 ## Check that it's working
 
@@ -63,7 +63,7 @@ After two weeks, compare your daily average with the number you wrote down. If i
 - An app in Always Allowed taking the time.
 - Use moving to another device or a browser.
 
-To change or remove the limit later, see [how to remove or extend a time limit](/change-app-time-limit-iphone/).
+To change or remove the limit later,.
 
 ## Common questions
 

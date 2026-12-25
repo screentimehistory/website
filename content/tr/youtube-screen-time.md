@@ -41,7 +41,7 @@ Safari'de de izliyorsanız `youtube.com` ayrı bir satırda görünür. Gerçek 
 2. **Web Siteleri**'ni tıklayıp `youtube.com` adresini bulun. YouTube'u bir uygulama penceresine taşıyan bir uygulama kullanıyorsanız **Uygulamalar**'a bakın.
 3. Oklarla bir gün veya hafta seçin.
 
-Mac'te web sitesi süreleri en güvenilir biçimde Safari'de ölçülür; Chrome veya diğer tarayıcılarda yalnızca tarayıcının toplamını görebilirsiniz. [Chrome ekran süresi](/chrome-screen-time/) ve [Safari ekran süresi](/safari-screen-time/) sayfalarına bakın.
+Mac'te web sitesi süreleri en güvenilir biçimde Safari'de ölçülür; Chrome veya diğer tarayıcılarda yalnızca tarayıcının toplamını görebilirsiniz. Chrome ekran süresi ve [Safari ekran süresi](/safari-screen-time/) sayfalarına bakın.
 
 ## Ekran Süresi ile YouTube sınırı koyun
 

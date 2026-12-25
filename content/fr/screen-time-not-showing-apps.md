@@ -3,7 +3,7 @@ title: "Temps d’écran n’affiche pas les apps : causes et solutions"
 description: Des apps manquent dans Temps d’écran ? Vérifiez la liste complète, l’appareil sélectionné et la synchronisation avant de réinitialiser le suivi.
 question: Pourquoi Temps d’écran n’affiche-t-il pas mes applications ?
 updated: 2026-12-02
-related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
+related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating
 schema: howto
 ---
 **Le plus souvent, les apps sont bien présentes, mais masquées par l’affichage de la liste.** Temps d’écran n’affiche que les premières apps tant que vous ne touchez pas **Afficher plus**. Le rapport peut aussi être limité à un seul appareil, et certaines durées sont attribuées à des sites web ou à des éléments du système plutôt qu’à une app. Si un total apparaît mais que la liste des apps est entièrement vide, le suivi est généralement bloqué : un redémarrage et une mise à jour suffisent souvent. Si tout le rapport est vide, commencez plutôt par [Temps d’écran ne s’affiche pas](/screen-time-not-showing-apps/).
@@ -54,7 +54,7 @@ Ce problème de rapport est signalé sur les forums Apple, souvent après une mi
 2. **Installez les mises à jour** dans **Réglages > Général > Mise à jour logicielle** (sur Mac : **Réglages Système > Général > Mise à jour de logiciels**).
 3. **Vérifiez que l’activité dans les apps et sur les sites web est activée** dans **Réglages > Temps d’écran**.
 4. **Désactivez puis réactivez Partager entre les appareils** si les apps manquantes proviennent d’un autre appareil.
-5. En dernier recours, **désactivez puis réactivez l’activité dans les apps et sur les sites web**. Cela supprime l’historique Temps d’écran et les limites de l’appareil. Lisez [Pourquoi Temps d’écran s’est-il réinitialisé ?](/screen-time-reset/) avant de le faire.
+5. En dernier recours, **désactivez puis réactivez l’activité dans les apps et sur les sites web**. Cela supprime l’historique Temps d’écran et les limites de l’appareil. Lisez [Pourquoi Temps d’écran s’est-il réinitialisé ?](/screen-time-reset-after-ios-update/) avant de le faire.
 
 ## Des apps manquent lors de la création d’une limite
 

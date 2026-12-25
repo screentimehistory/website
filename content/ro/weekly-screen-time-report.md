@@ -43,7 +43,7 @@ Apple nu documentează ziua sau ora exactă, iar utilizatorii raportează în mo
 
 - **Notificările pentru Timp de utilizare sunt dezactivate.** Verifică pașii de mai sus, inclusiv afișarea pe **ecranul de blocare** și în **Centrul de notificări**.
 - **Mod de concentrare sau rezumat al notificărilor.** Un mod de concentrare sau un rezumat programat poate reține alerta, astfel încât să nu o vezi când apare.
-- **Timp de utilizare a fost dezactivat sau resetat în cursul săptămânii.** Dacă săptămâna are puține date sau deloc, nu este nimic de raportat. Vezi [resetarea Timp de utilizare](/screen-time-reset/).
+- **Timp de utilizare a fost dezactivat sau resetat în cursul săptămânii.** Dacă săptămâna are puține date sau deloc, nu este nimic de raportat. Vezi [resetarea Timp de utilizare](/screen-time-reset-after-ios-update/).
 - **Alt dispozitiv.** Cu **Partajare între dispozitive** activată, notificarea ajunge pe iPhone, dar valorile pot include și celelalte dispozitive. Dacă totalurile par ciudate, folosește **Dispozitive** din partea de sus a ecranului cu activitate pentru a alege unul singur.
 
 ## Întrebări frecvente

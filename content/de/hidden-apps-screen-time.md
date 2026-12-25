@@ -3,7 +3,7 @@ title: Werden ausgeblendete Apps in der Bildschirmzeit angezeigt?
 description: Ja, ausgeblendete iPhone-Apps können laut Apple in Bildschirmzeit und Batterie mit Namen erscheinen. Ausblenden verbirgt also nicht die gesamte Nutzung.
 question: Werden ausgeblendete Apps in der Bildschirmzeit angezeigt?
 updated: 2026-12-08
-related: lock-apps-iphone, screen-time-privacy-who-can-see, screen-time-by-app, delete-screen-time-one-app, screen-time-not-showing-apps
+related: screen-time-privacy-who-can-see, screen-time-by-app, screen-time-not-showing-apps
 faq: true
 ---
 **Ja, ausgeblendete Apps können weiterhin in Bildschirmzeit erscheinen.** Wenn du unter iOS 18 oder neuer eine App ausblendest, indem du sie gedrückt hältst und **Face ID anfordern > Ausblenden und Face ID anfordern** wählst, verschwindet sie vom Home-Bildschirm, aus der Suche und aus den Mitteilungen. Apples eigenes Handbuch nennt **Einstellungen > Bildschirmzeit** aber als einen der Orte, an denen die Namen ausgeblendeter Apps weiterhin sichtbar sein können, neben Batterie und **Einstellungen > Apps > Ausgeblendete Apps** ([Apple-Handbuch zur persönlichen Sicherheit](https://support.apple.com/guide/personal-safety/ipsd0be4c185/web)). Die Zeit in einer ausgeblendeten App zählt weiterhin zu deiner Gesamtzeit.
@@ -21,7 +21,7 @@ faq: true
 | Einstellungen > Batterie | Kann laut Apple mit Namen erscheinen |
 | App-Store-Einkaufsverlauf | Ja, sofern du den Kauf nicht separat ausblendest |
 
-Nur heruntergeladene Apps lassen sich ausblenden. Mit iOS vorinstallierte Apps können gesperrt, aber nicht ausgeblendet werden. Die Schritte findest du unter [Apps auf dem iPhone sperren](/lock-apps-iphone/).
+Nur heruntergeladene Apps lassen sich ausblenden. Mit iOS vorinstallierte Apps können gesperrt, aber nicht ausgeblendet werden. Die Schritte findest du unter Apps auf dem iPhone sperren.
 
 ## Die Zeit einer ausgeblendeten App ansehen
 
@@ -40,7 +40,7 @@ Wenn ein Kind eine App ausblendet, wird deren Nutzung dadurch nicht aus seinem B
 Wenn du die Nutzung einer App vor jemandem verbergen möchtest, der dein iPhone öffnen kann:
 
 - Die App auszublenden reicht nicht, weil ihr Name in Bildschirmzeit und Batterie erscheinen kann.
-- Du kannst keine einzelne App aus dem Bildschirmzeit-Bericht entfernen. Siehe [Bildschirmzeit für eine einzelne App löschen](/delete-screen-time-one-app/).
+- Du kannst keine einzelne App aus dem Bildschirmzeit-Bericht entfernen. Siehe Bildschirmzeit für eine einzelne App löschen.
 - Wer deinen Gerätecode kennt, kann den Bericht sehen. Siehe [Wer kann deine Bildschirmzeit sehen?](/screen-time-privacy-who-can-see/).
 
 ## Häufige Fragen

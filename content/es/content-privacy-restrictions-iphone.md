@@ -3,7 +3,7 @@ title: Restricciones de contenido y privacidad en iPhone (iOS 27 y 26)
 description: En iOS 27, las restricciones están en Tiempo de uso para ti y en Familia para tus hijos. Permiten filtrar contenido, bloquear funciones y controlar compras.
 question: ¿Cómo se usan las restricciones de contenido y privacidad del iPhone?
 updated: 2026-12-02
-related: screen-time-family-sharing, ask-to-buy, communication-limits, screen-time-not-blocking-apps, screen-time-privacy-who-can-see
+related: screen-time-family-sharing, ask-to-buy, communication-limits, screen-time-privacy-who-can-see
 schema: howto
 ---
 **En tu propio iPhone con iOS 27, ve a Ajustes > Tiempo de uso > Restricciones.** Ahí puedes bloquear contenido según su clasificación, desactivar funciones integradas como AirDrop o Cámara y controlar Siri y Apple Intelligence. Para un menor, iOS 27 divide los controles: abre **Ajustes > Familia**, toca su nombre y usa **Restricciones de Contenido y Privacidad** para las clasificaciones, Siri y la privacidad, y **Apps y Sitios Web** para bloquear apps, compras del App Store y sitios web. En iOS 26 y versiones anteriores, todo está en **Ajustes > Tiempo de uso > Restricciones de contenido y privacidad**.
@@ -60,11 +60,11 @@ Los nombres de los apartados varían ligeramente entre versiones de iOS; busca l
 
 ## Qué no hacen las restricciones
 
-- **No limitan el tiempo.** Para horarios y topes diarios, usa Horario de tiempo de uso y Límites de tiempo; consulta [Horario de tiempo de uso en iOS 27](/screen-time-schedule-ios-27/) y [límites de apps](/app-limits-iphone/).
+- **No limitan el tiempo.** Para horarios y topes diarios, usa Horario de tiempo de uso y Límites de tiempo; consulta Horario de tiempo de uso en iOS 27 y [límites de apps](/app-limits-iphone/).
 - **No abarcan todo el contenido de cada app.** La clasificación se aplica al App Store y al contenido multimedia de Apple; lo que se muestra dentro de una app depende de los ajustes de esa app.
-- **No registran el uso.** Eso lo hace el informe de Tiempo de uso; consulta [qué es Tiempo de uso](/what-is-screen-time/).
+- **No registran el uso.** Eso lo hace el informe de Tiempo de uso; consulta qué es Tiempo de uso.
 
-Si una restricción parece no aplicarse, comprueba el código y que todos los dispositivos de la familia tengan la versión 27; consulta [Tiempo de uso no bloquea las apps](/screen-time-not-blocking-apps/).
+Si una restricción parece no aplicarse, comprueba el código y que todos los dispositivos de la familia tengan la versión 27; consulta Tiempo de uso no bloquea las apps.
 
 ## Preguntas frecuentes
 

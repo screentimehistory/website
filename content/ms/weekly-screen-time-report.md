@@ -43,7 +43,7 @@ Apple tidak mendokumentasikan hari atau masa yang tepat, dan orang ramai kerap m
 
 - **Pemberitahuan Masa Skrin dimatikan.** Semak langkah di atas, termasuk penghantaran ke **Skrin Kunci** dan **Pusat Pemberitahuan**.
 - **Fokus atau ringkasan pemberitahuan.** Mod Fokus atau ringkasan berjadual boleh menangguhkan amaran sehingga anda tidak pernah melihatnya muncul.
-- **Masa Skrin dimatikan atau diset semula dalam minggu itu.** Jika datanya sedikit atau tiada, tiada apa yang boleh dilaporkan. Lihat [Masa Skrin diset semula](/screen-time-reset/).
+- **Masa Skrin dimatikan atau diset semula dalam minggu itu.** Jika datanya sedikit atau tiada, tiada apa yang boleh dilaporkan. Lihat [Masa Skrin diset semula](/screen-time-reset-after-ios-update/).
 - **Peranti lain.** Jika **Kongsi Merentas Peranti** aktif, pemberitahuan dihantar ke iPhone, tetapi angkanya boleh merangkumi peranti lain. Jika jumlah nampak pelik, gunakan **Peranti** di bahagian atas skrin aktiviti untuk memilih satu sahaja.
 
 ## Soalan lazim

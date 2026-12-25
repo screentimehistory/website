@@ -3,7 +3,7 @@ title: Ekran Süresi kategorileri nedir, nasıl belirlenir?
 description: Ekran Süresi, uygulamaları App Store'a göre Sosyal, Oyunlar ve Eğlence gibi kategorilere ayırır. Kategori sürelerini ve grupların nasıl oluştuğunu öğrenin.
 question: Ekran Süresi kategorileri nelerdir ve nasıl belirlenir?
 updated: 2026-12-02
-related: screen-time-by-app, average-screen-time, screen-time-not-showing-apps, change-screen-time-settings-mac
+related: screen-time-by-app, average-screen-time, screen-time-not-showing-apps
 faq: true
 ---
 **Ekran Süresi her uygulamayı ve web sitesini Sosyal, Oyunlar, Eğlence, Üretkenlik ve Finans veya Eğitim gibi bir kategoriye ayırır; kategori başına süreyi En Çok Kullanılan listesinin üstünde gösterir.** Kategori, uygulamayı nasıl kullandığınızdan değil, büyük ölçüde App Store kategorisi olmak üzere nasıl sınıflandırıldığından gelir. Raporu uygulamalar veya kategoriler halinde görüntüleyebilirsiniz; ancak kullanım raporunda bir uygulamayı başka kategoriye taşıyamazsınız.

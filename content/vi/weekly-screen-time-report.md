@@ -43,7 +43,7 @@ Apple không công bố ngày giờ chính xác, và người dùng thường ph
 
 - **Thông báo của Thời gian sử dụng đã tắt.** Kiểm tra các bước ở trên, gồm cả hiển thị trên **Màn hình khóa** và **Trung tâm thông báo**.
 - **Tập trung hoặc tóm tắt thông báo.** Chế độ Tập trung hay bản tóm tắt theo lịch có thể giữ thông báo lại khiến bạn không thấy nó hiện lên.
-- **Thời gian sử dụng đã bị tắt hoặc đặt lại trong tuần.** Nếu tuần có ít hoặc không có dữ liệu thì không có gì để báo cáo. Xem [Thời gian sử dụng bị đặt lại](/screen-time-reset/).
+- **Thời gian sử dụng đã bị tắt hoặc đặt lại trong tuần.** Nếu tuần có ít hoặc không có dữ liệu thì không có gì để báo cáo. Xem [Thời gian sử dụng bị đặt lại](/screen-time-reset-after-ios-update/).
 - **Thiết bị khác.** Khi bật **Chia sẻ trên các thiết bị**, thông báo đến iPhone nhưng số liệu có thể gồm các máy khác. Nếu tổng số lạ, dùng mục **Thiết bị** ở đầu màn hình hoạt động để chọn một máy.
 
 ## Câu hỏi thường gặp

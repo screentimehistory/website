@@ -43,7 +43,7 @@ Apple nie podaje dokładnego dnia ani godziny, a użytkownicy regularnie zgłasz
 
 - **Powiadomienia Czasu przed ekranem są wyłączone.** Wykonaj kroki powyżej, uwzględniając wyświetlanie na **ekranie blokady** i w **centrum powiadomień**.
 - **Tryb skupienia lub podsumowanie powiadomień.** Tryb skupienia albo zaplanowane podsumowanie mogą wstrzymać alert, przez co go nie zobaczysz.
-- **Czas przed ekranem wyłączono lub wyzerowano w trakcie tygodnia.** Jeśli danych jest mało albo nie ma ich wcale, nie ma czego podsumować. Zobacz [wyzerowanie Czasu przed ekranem](/screen-time-reset/).
+- **Czas przed ekranem wyłączono lub wyzerowano w trakcie tygodnia.** Jeśli danych jest mało albo nie ma ich wcale, nie ma czego podsumować. Zobacz [wyzerowanie Czasu przed ekranem](/screen-time-reset-after-ios-update/).
 - **Inne urządzenie.** Przy włączonej opcji **Na wszystkich urządzeniach** powiadomienie trafia na iPhone’a, ale liczby mogą obejmować inne urządzenia. Jeśli sumy wyglądają dziwnie, wybierz jedno w sekcji **Urządzenia** u góry raportu.
 
 ## Częste pytania

@@ -3,7 +3,7 @@ title: Bildschirmzeit schaltet sich von selbst aus – was tun?
 description: Nach einem iOS-Update, Accountwechsel oder Änderungen an der Familienfreigabe kann Bildschirmzeit ausgehen. So aktivierst und schützt du sie wieder.
 question: Warum schaltet sich meine Bildschirmzeit immer wieder aus?
 updated: 2026-12-09
-related: how-to-check-screen-time-iphone, screen-time-reset-after-ios-update, screen-time-not-working, screen-time-not-showing-apps, screen-time-passcode, screen-time-not-syncing
+related: how-to-check-screen-time-iphone, screen-time-reset-after-ios-update, screen-time-not-updating, screen-time-not-showing-apps, screen-time-passcode, screen-time-not-syncing
 faq: true
 ---
 **Bildschirmzeit schaltet sich meist nach einem Softwareupdate, nach der Abmeldung vom Apple Account oder einem Accountwechsel aus oder wenn sich Einstellungen der Familienfreigabe oder Geräteverwaltung ändern.** Apple dokumentiert keinen dieser Vorgänge als Ursache. In der Apple Community gibt es aber viele Berichte darüber, dass App- & Websiteaktivität oder Limits nach einem Update deaktiviert waren. Schalte die Funktion unter **Einstellungen > Bildschirmzeit** wieder ein, installiere das neueste Update und lege einen Bildschirmzeit-Code fest, wenn du die Einstellungen sperren möchtest. Die Nutzung während der ausgeschalteten Zeit wird nicht erfasst und lässt sich nicht wiederherstellen.

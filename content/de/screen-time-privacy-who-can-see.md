@@ -3,7 +3,7 @@ title: Wer kann meine Bildschirmzeit sehen? Datenschutz erklärt
 description: Meist siehst nur du deine Bildschirmzeit. Eltern können Berichte ihrer Kinder sehen; die Synchronisierung ist laut Apple Ende-zu-Ende-verschlüsselt.
 question: Wer kann meine Bildschirmzeit sehen?
 updated: 2026-12-02
-related: see-child-screen-time-history, screen-time-not-syncing, screen-time-website-history, screen-time-database-biome, screen-time-reset
+related: see-child-screen-time-history, screen-time-not-syncing, screen-time-website-history, screen-time-database-biome, screen-time-reset-after-ios-update
 faq: true
 ---
 **In der Regel nur du selbst, auf deinen eigenen Geräten.** Bildschirmzeit-Daten werden auf deinen Geräten gespeichert. Bei aktiviertem „Geräteübergreifend teilen“ werden sie Ende-zu-Ende-verschlüsselt zwischen den Geräten deines Apple Accounts synchronisiert. Laut Apple kann das Unternehmen sie deshalb nicht lesen. Die wichtigste Ausnahme ist die Familienfreigabe: Ein Elternteil oder eine erziehungsberechtigte Person kann die Bildschirmzeit eines Kindes sehen. Andere Personen können sie nur sehen, wenn sie eines deiner Geräte entsperren können. Apps haben nur sehr eingeschränkten Zugriff.
@@ -37,7 +37,7 @@ Ein von einem Unternehmen oder einer Schule verwaltetes Gerät kann eigenen Besc
 ## Deine Bildschirmzeit verbergen oder entfernen
 
 - **Die Synchronisierung mit einem Gerät beenden:** Deaktiviere **Geräteübergreifend teilen** auf diesem Gerät. Sein Bericht zeigt dann nur noch die eigene Nutzung.
-- **Den Verlauf löschen:** Deaktiviere **App- & Websiteaktivität** in Bildschirmzeit. Damit wird der Bericht auf diesem Gerät gelöscht und Limits werden ausgeschaltet. Siehe [Bildschirmzeit zurücksetzen](/screen-time-reset/).
+- **Den Verlauf löschen:** Deaktiviere **App- & Websiteaktivität** in Bildschirmzeit. Damit wird der Bericht auf diesem Gerät gelöscht und Limits werden ausgeschaltet. Siehe [Bildschirmzeit zurücksetzen](/screen-time-reset-after-ios-update/).
 - **Einstellungen schützen:** Ein Bildschirmzeit-Code verhindert, dass andere deine Limits ändern. Er verbirgt den Bericht aber nicht vor jemandem, der dein entsperrtes Gerät benutzt.
 
 Eine einzelne App oder einen einzelnen Tag kannst du nicht aus dem Bericht löschen.

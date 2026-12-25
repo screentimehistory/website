@@ -23,7 +23,7 @@ Pick five to seven of these. All come from Screen Time on iPhone or Mac.
 | Busiest hour of the day | Day view, tallest hourly bar |
 | Most notifications from | **Notifications** section |
 
-Open the data on iPhone at **Settings** > **Screen Time** > **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**), or on Mac at **System Settings > Screen Time > App & Website Activity**. If you don't know what a number means, see [what your Screen Time report means](/screen-time-report-meaning/).
+Open the data on iPhone at **Settings** > **Screen Time** > **Daily Average** (on iOS 26 and earlier: **See All App & Website Activity**), or on Mac at **System Settings > Screen Time > App & Website Activity**. If you don't know what a number means, see [what your Screen Time report means](/screen-time-not-adding-up/).
 
 ## Step by step
 
@@ -61,7 +61,7 @@ Only the people you send it to. Screen Time data itself isn't public; see [who c
 
 ### Is a high total something to worry about?
 
-Not on its own. What the time was spent on matters more than the total. See [what a good daily screen time is](/good-daily-screen-time/).
+Not on its own. What the time was spent on matters more than the total. See [what a good daily screen time is](/average-screen-time/).
 
 ## Where Screen Time History helps
 

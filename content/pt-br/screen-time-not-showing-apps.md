@@ -3,7 +3,7 @@ title: Tempo de Uso não mostra os apps? Veja como encontrar os que faltam
 description: Se o Tempo de Uso mostra o total, mas faltam apps, a lista pode estar cortada, em outro dispositivo ou travada. Veja como encontrar os apps que sumiram.
 question: Por que o Tempo de Uso não mostra os apps?
 updated: 2026-12-02
-related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating, screen-time-not-working
+related: screen-time-by-app, screen-time-not-adding-up, screen-time-not-updating
 schema: howto
 ---
 **Na maioria das vezes, os apps estão lá, mas a forma de exibir a lista acaba escondendo alguns.** O Tempo de Uso só mostra os principais até você tocar em **Mostrar Mais**, pode estar filtrado para um único dispositivo e atribui parte do tempo a sites ou itens do sistema, em vez de ao nome de um app. Se aparece um total, mas a lista de apps está completamente vazia, o relatório costuma estar travado; reiniciar e atualizar o sistema resolve. Se o relatório inteiro estiver em branco, comece por [Tempo de Uso não aparece](/screen-time-not-showing-apps/).
@@ -54,7 +54,7 @@ Esse é um erro de relatório mencionado nos fóruns da Apple, muitas vezes apó
 2. **Atualize** em **Ajustes > Geral > Atualização de Software** (Mac: **Ajustes do Sistema > Geral > Atualização de Software**).
 3. **Confira se Atividade em Apps e Sites está ativada** em **Ajustes > Tempo de Uso**.
 4. **Desative e reative Sincronizar Entre Dispositivos** se os apps que faltam forem de outro dispositivo.
-5. Como último recurso, **desative e reative Atividade em Apps e Sites**. Isso apaga o histórico e os limites do Tempo de Uso daquele dispositivo; leia [Por que meu Tempo de Uso zerou?](/screen-time-reset/) antes.
+5. Como último recurso, **desative e reative Atividade em Apps e Sites**. Isso apaga o histórico e os limites do Tempo de Uso daquele dispositivo; leia [Por que meu Tempo de Uso zerou?](/screen-time-reset-after-ios-update/) antes.
 
 ## Apps que não aparecem ao definir um limite
 

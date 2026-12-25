@@ -3,7 +3,7 @@ title: Was bedeutet „Geräteübergreifend teilen“ bei Bildschirmzeit?
 description: „Geräteübergreifend teilen“ synchronisiert Bildschirmzeit und Limits zwischen iPhone, iPad und Mac mit demselben Apple Account. Ausschalten trennt sie wieder.
 question: Was bedeutet „Geräteübergreifend teilen“ in Bildschirmzeit?
 updated: 2026-12-09
-related: total-screen-time-all-devices, screen-time-not-syncing, iphone-vs-mac-screen-time, screen-time-privacy-who-can-see, screen-time-limit-going-off-early, what-is-screen-time
+related: total-screen-time-all-devices, screen-time-not-syncing, iphone-vs-mac-screen-time, screen-time-privacy-who-can-see
 faq: true
 ---
 **„Geräteübergreifend teilen“ verbindet iPhone, iPad und Mac zu einem gemeinsamen Bildschirmzeit-Bericht mit gemeinsamen Limits. Die Daten werden über iCloud zwischen Geräten mit demselben Apple Account synchronisiert.** Bei eingeschalteter Funktion kann jedes Gerät die gemeinsame Nutzung anzeigen. Du kannst auch ein einzelnes Gerät auswählen, um seinen Anteil zu sehen. Deine Limits gelten auf allen Geräten, und die Zeit auf einem Gerät zählt auch für die anderen mit. Ist die Funktion ausgeschaltet, hat jedes Gerät seinen eigenen Bericht und eigene Limits. Apple bewahrt deinen Verlauf dadurch nicht länger als die üblichen ungefähr vier Wochen auf.
@@ -33,7 +33,7 @@ Schalte die Funktion auf jedem Gerät ein, das einbezogen werden soll. Alle müs
 
 ## Solltest du die Funktion eingeschaltet lassen?
 
-Schalte sie ein, wenn du eine aussagekräftige Gesamtzahl für alle deine Geräte möchtest oder Limits dich vom iPhone aufs iPad begleiten sollen. Schalte sie aus, wenn du jedes Gerät getrennt betrachten möchtest oder ein gemeinsames Limit ständig [zu früh erreicht wird](/screen-time-limit-going-off-early/). Wenn die gemeinsame Gesamtzeit viel höher als die deines iPhones aussieht, ist das meist der Grund. Siehe [Bildschirmzeit auf iPhone und Mac im Vergleich](/iphone-vs-mac-screen-time/).
+Schalte sie ein, wenn du eine aussagekräftige Gesamtzahl für alle deine Geräte möchtest oder Limits dich vom iPhone aufs iPad begleiten sollen. Schalte sie aus, wenn du jedes Gerät getrennt betrachten möchtest oder ein gemeinsames Limit ständig zu früh erreicht wird. Wenn die gemeinsame Gesamtzeit viel höher als die deines iPhones aussieht, ist das meist der Grund. Siehe [Bildschirmzeit auf iPhone und Mac im Vergleich](/iphone-vs-mac-screen-time/).
 
 ## Häufige Fragen
 

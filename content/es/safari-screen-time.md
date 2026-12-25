@@ -3,7 +3,7 @@ title: Tiempo de uso de Safari: ver el tiempo por web en iPhone y Mac
 description: Tiempo de uso muestra Safari como app y cada web por dominio. Consulta cuánto tiempo pasas en cada sitio y ponle un límite diario en el iPhone o el Mac.
 question: ¿Cómo veo cuánto tiempo paso en cada sitio web de Safari?
 updated: 2026-12-02
-related: screen-time-website-history, chrome-screen-time, mac-screen-time-by-app, screen-time-by-app, screen-time-limits-vs-tracking, screen-time-not-showing-apps
+related: screen-time-website-history, mac-screen-time-by-app, screen-time-by-app, screen-time-limits-vs-tracking, screen-time-not-showing-apps
 schema: howto
 ---
 **Tiempo de uso registra Safari de dos formas: como app y por cada sitio web visitado, identificado por su dominio.** En el iPhone, abre **Ajustes** > **Tiempo de uso** > **Promedio diario** (en iOS 26 y versiones anteriores: **Ver toda la actividad (apps/sitios web)**) y baja hasta **Más usadas**: sitios como `youtube.com` o `nytimes.com` aparecen junto a las apps. En el Mac, abre **Ajustes del Sistema** > **Tiempo de uso** > **Actividad de apps y sitios web** y haz clic en **Sitios web** para ver solo las webs.
@@ -55,7 +55,7 @@ En **Restricciones de contenido y privacidad** > **App Store, contenido, web y j
 - **Las pestañas nuevas, la página de inicio y las búsquedas** cuentan como Safari, pero no como un sitio web.
 - **Las visitas muy breves** pueden no aparecer en una línea propia, aunque sí suman a Safari.
 - **La navegación privada** puede no registrarse por sitio de forma uniforme.
-- **Los otros navegadores funcionan de otra manera:** Chrome, Firefox y los demás aparecen como apps, y en el Mac puede que no se vea su tiempo por sitio. Consulta [Tiempo de uso de Chrome](/chrome-screen-time/).
+- **Los otros navegadores funcionan de otra manera:** Chrome, Firefox y los demás aparecen como apps, y en el Mac puede que no se vea su tiempo por sitio. Consulta Tiempo de uso de Chrome.
 
 ## Tiempo por sitio web a lo largo de meses
 

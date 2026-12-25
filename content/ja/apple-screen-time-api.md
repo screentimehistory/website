@@ -47,7 +47,7 @@ Macの **システム設定 > スクリーンタイム > アプリとウェブ�
 
 ### AndroidでもこのAPIを使える?
 
-使えません。Apple専用です。Androidには別の仕組みとして使用状況へのアクセス権限があります。[Androidのスクリーンタイム](/screen-time-android/) を参照してください。
+使えません。Apple専用です。Androidには別の仕組みとして使用状況へのアクセス権限があります。Androidのスクリーンタイム を参照してください。
 
 ## Screen Time Historyでできること
 

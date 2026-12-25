@@ -3,7 +3,7 @@ title: "Temps d’écran Safari : voir la durée par site sur iPhone et Mac"
 description: Temps d’écran affiche Safari et les sites visités par domaine. Consultez la durée par site sur iPhone et Mac, et limitez un site sans bloquer les autres.
 question: Comment voir le temps passé sur chaque site web dans Safari ?
 updated: 2026-12-02
-related: screen-time-website-history, chrome-screen-time, mac-screen-time-by-app, screen-time-by-app, screen-time-limits-vs-tracking, screen-time-not-showing-apps
+related: screen-time-website-history, mac-screen-time-by-app, screen-time-by-app, screen-time-limits-vs-tracking, screen-time-not-showing-apps
 schema: howto
 ---
 **Temps d’écran comptabilise Safari de deux façons : comme app Safari et par site visité, sous son nom de domaine.** Sur iPhone, ouvrez **Réglages** > **Temps d’écran** > **Moyenne quotidienne** (sous iOS 26 et les versions antérieures : **Voir toute l’activité (apps et sites web)**), puis parcourez **Les plus utilisées** : des sites comme `youtube.com` ou `nytimes.com` apparaissent à côté des apps. Sur Mac, ouvrez **Réglages Système** > **Temps d’écran** > **Activité dans les apps et sur les sites web**, puis cliquez sur **Sites web** pour n’afficher que les sites.
@@ -55,7 +55,7 @@ Dans **Contenu et confidentialité** > **App Store, contenu multimédia, Web et 
 - **Les nouveaux onglets, la page de démarrage et la recherche** comptent dans Safari, mais pas dans un site particulier.
 - **Les visites très courtes** peuvent ne pas avoir leur propre ligne tout en s’ajoutant au total de Safari.
 - **La navigation privée** n’est pas toujours présentée de manière cohérente site par site.
-- **Les autres navigateurs** fonctionnent différemment : Chrome, Firefox et les autres apparaissent comme apps. Sur Mac, leurs durées par site peuvent ne pas apparaître du tout. Consultez [le temps d’écran dans Chrome](/chrome-screen-time/).
+- **Les autres navigateurs** fonctionnent différemment : Chrome, Firefox et les autres apparaissent comme apps. Sur Mac, leurs durées par site peuvent ne pas apparaître du tout. Consultez le temps d’écran dans Chrome.
 
 ## Suivre les sites web sur plusieurs mois
 

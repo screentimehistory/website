@@ -3,7 +3,7 @@ title: مدة استخدام الجهاز لا تُحدَّث؟ أسباب ثب�
 description: قد تتوقف مدة استخدام الجهاز عن التحديث بعد تحديث النظام أو مع نمط الطاقة المنخفضة أو بطء المزامنة. أعد التشغيل وحدّث النظام وافحص المشاركة على جميع الأجهزة.
 question: لماذا لا تُحدَّث مدة استخدام الجهاز لدي؟
 updated: 2026-12-01
-related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset, screen-time-on-mac
+related: screen-time-not-showing, share-across-devices-not-working, screen-time-wrong, screen-time-reset-after-ios-update, screen-time-on-mac
 schema: howto
 ---
 **غالبًا هو تأخير، لا فقدان بيانات.** تُحدَّث مدة استخدام الجهاز على الجهاز نفسه عادة خلال دقائق، لكن التقرير قد يعلق بعد تحديث للنظام، أو عند انخفاض الطاقة، أو قبل مزامنة استخدام جهاز آخر. تعالج إعادة التشغيل معظم الحالات على جهاز واحد. أما إذا كانت الأرقام الثابتة لجهاز آخر، مثل iPhone تعرضه على Mac أو هاتف طفل يعرضه أحد الوالدين، فالسبب يكاد يكون دائمًا المزامنة التي قد تتأخر ساعات.

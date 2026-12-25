@@ -37,7 +37,7 @@ Nutzer haben berichtet, dass ein Zeitlimit für eine bestimmte Website diese in 
 
 ## Andere Browser
 
-Chromes Inkognitomodus und der private Modus von Firefox zählen in Bildschirmzeit zur jeweiligen Browser-App. Ob einzelne Websites erscheinen, ist unterschiedlich. Auf dem Mac werden Website-Zeiten aus anderen Browsern möglicherweise gar nicht angezeigt. Siehe [Bildschirmzeit in Chrome](/chrome-screen-time/).
+Chromes Inkognitomodus und der private Modus von Firefox zählen in Bildschirmzeit zur jeweiligen Browser-App. Ob einzelne Websites erscheinen, ist unterschiedlich. Auf dem Mac werden Website-Zeiten aus anderen Browsern möglicherweise gar nicht angezeigt. Siehe Bildschirmzeit in Chrome.
 
 ## Häufige Fragen
 

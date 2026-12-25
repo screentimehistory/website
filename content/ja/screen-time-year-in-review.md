@@ -3,7 +3,7 @@ title: スクリーンタイムで1年を振り返る方法｜年間レポート
 description: Appleのスクリーンタイムには年間の振り返り機能がなく、履歴も約4週間分しか残りません。それでも、最近の数字と以前保存したスクリーンショットやメモを合わせれば、使い方の変化を振り返れます。古い数字を探す場所、振り返りの質問、来年のために記録を残す方法を紹介します。
 question: スクリーンタイムで1年間を振り返るには？
 updated: 2026-12-02
-related: yearly-screen-time, screen-time-wrapped, screen-time-journal, compare-screen-time-months, keep-screen-time-history-forever
+related: yearly-screen-time, screen-time-wrapped, compare-screen-time-months, keep-screen-time-history-forever
 faq: true
 ---
 **Appleのスクリーンタイムには年間の振り返り機能がなく、残る履歴も約4週間なので、1年分を振り返るには手元の記録を集める必要があります。** 直近4週間を詳しい現状の記録として使い、以前保存した数字（スクリーンショット、メモ、日記）を加えます。そのうえで、何が、なぜ変わったかをいくつかの質問で振り返り、来年のデータを残す簡単な仕組みを用意しましょう。年次レポートを1つ開く方法とは違いますが、それでも振り返る意味はあります。
@@ -45,7 +45,7 @@ faq: true
 
 振り返りが難しい理由は、データが消えてしまうことです。次のどれかで残しましょう。
 
-- **毎週記録する。** [スクリーンタイムの日記](/screen-time-journal/) や [スプレッドシート](/screen-time-spreadsheet/) に、毎週同じ曜日に5分で記録します。
+- **毎週記録する。** スクリーンタイムの日記 や [スプレッドシート](/screen-time-spreadsheet/) に、毎週同じ曜日に5分で記録します。
 - **毎月スクリーンショットを撮る。** もっと手軽に済ませるなら、月末の1週間分だけ撮ります。
 - **自動でデータを保存するアプリを使う。** 方法の違いは [スクリーンタイム履歴をずっと残す方法](/keep-screen-time-history-forever/) で比較しています。
 

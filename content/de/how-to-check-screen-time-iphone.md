@@ -3,7 +3,7 @@ title: Bildschirmzeit am iPhone ansehen (iOS 27 und iOS 26)
 description: Deine iPhone-Bildschirmzeit steht unter Einstellungen > Bildschirmzeit > Durchschnitt/Tag. Dort siehst du Tage, Wochen, Apps, Aktivierungen und Mitteilungen.
 question: Wie kann ich meine Bildschirmzeit auf dem iPhone sehen?
 updated: 2026-12-02
-related: see-average-screen-time-iphone, see-screen-time-yesterday, screen-time-by-app, screen-time-widget-iphone, what-is-screen-time, screen-time-not-showing-apps
+related: average-screen-time, see-screen-time-from-months-ago, screen-time-by-app, screen-time-widget-iphone, screen-time-not-showing-apps
 schema: howto
 ---
 **Öffne Einstellungen, tippe auf Bildschirmzeit und dann auf Durchschnitt/Tag** (unter iOS 26 und älter: **Alle App- & Website-Aktivitäten anzeigen**). Wähle **Tag** für heute oder **Woche** für die letzten sieben Tage. Weiter unten findest du die Nutzungszeit pro App, Aktivierungen und Mitteilungen. Wenn kein Bericht erscheint, ist „App- & Websiteaktivität“ ausgeschaltet und muss zuerst aktiviert werden.
@@ -26,7 +26,7 @@ Unter dem Diagramm listet Bildschirmzeit deine meistgenutzten Apps und Websites 
 
 ## Einen bestimmten Tag ansehen
 
-Wähle **Tag** und wische zurück oder tippe in der Ansicht **Woche** auf einen Balken, um zu diesem Tag zu springen. Bildschirmzeit speichert ungefähr die letzten vier Wochen. Weiter zurück kommst du deshalb nicht. Siehe [Bildschirmzeit für einen bestimmten Tag](/see-screen-time-specific-day/) und [Bildschirmzeit von gestern](/see-screen-time-yesterday/).
+Wähle **Tag** und wische zurück oder tippe in der Ansicht **Woche** auf einen Balken, um zu diesem Tag zu springen. Bildschirmzeit speichert ungefähr die letzten vier Wochen. Weiter zurück kommst du deshalb nicht. Siehe [Bildschirmzeit für einen bestimmten Tag](/see-screen-time-from-months-ago/) und [Bildschirmzeit von gestern](/see-screen-time-from-months-ago/).
 
 ## Andere Geräte oder alle Geräte zusammen ansehen
 

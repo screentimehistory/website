@@ -41,7 +41,7 @@ Si también ves vídeos en Safari, `youtube.com` aparece en una línea aparte. S
 2. Haz clic en **Sitios web** y busca `youtube.com`. Elige **Apps** si usas una app que permite abrir YouTube como aplicación independiente.
 3. Elige un día o una semana con las flechas.
 
-En el Mac, el tiempo por sitio web es más fiable en Safari; con Chrome u otros navegadores puede que solo aparezca el total del navegador. Consulta [Tiempo de uso de Chrome](/chrome-screen-time/) y [Tiempo de uso de Safari](/safari-screen-time/).
+En el Mac, el tiempo por sitio web es más fiable en Safari; con Chrome u otros navegadores puede que solo aparezca el total del navegador. Consulta Tiempo de uso de Chrome y [Tiempo de uso de Safari](/safari-screen-time/).
 
 ## Pon un límite a YouTube con Tiempo de uso
 

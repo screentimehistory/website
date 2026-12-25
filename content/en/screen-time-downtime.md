@@ -52,7 +52,7 @@ Parents set it from their own device: **Settings > Family**, tap the child's nam
 
 ## Does Downtime work?
 
-As a tool to stop yourself, it works if you treat it as a commitment, because on your own device you can always skip it. Many people get more from first seeing when they actually use the phone, then putting the schedule on those hours. [Screen Time limits vs tracking](/screen-time-history-vs-apple-screen-time/) covers the difference, and [screen time before bed](/screen-time-before-bed/) uses an evening schedule as its main example.
+As a tool to stop yourself, it works if you treat it as a commitment, because on your own device you can always skip it. Many people get more from first seeing when they actually use the phone, then putting the schedule on those hours. [Screen Time limits vs tracking](/screen-time-history-vs-apple-screen-time/) covers the difference, and screen time before bed uses an evening schedule as its main example.
 
 ## Where Screen Time History helps
 

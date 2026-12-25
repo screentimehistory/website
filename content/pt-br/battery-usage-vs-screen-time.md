@@ -3,7 +3,7 @@ title: "Uso da bateria e Tempo de Uso: por que os números não batem"
 description: Bateria mede o consumo de energia; Tempo de Uso mede o tempo nos apps, por dia e entre dispositivos. Entenda por que os números diferem e qual usar.
 question: Por que o tempo de tela da bateria é diferente do Tempo de Uso?
 updated: 2026-12-02
-related: screen-time-not-adding-up, screen-time-wrong, total-screen-time-all-devices, daily-average-screen-time-explained, how-much-time-on-my-phone
+related: screen-time-not-adding-up, screen-time-wrong, total-screen-time-all-devices, daily-average-screen-time-explained
 faq: true
 ---
 **Eles medem coisas diferentes.** **Ajustes > Bateria** trata de energia: quanta carga cada app consumiu, inclusive funcionando em segundo plano e com a tela ociosa. **Tempo de Uso** trata de você: por quanto tempo cada app ficou na tela e em uso, organizado em dias e semanas e, possivelmente, somado entre os seus dispositivos. Por isso, um app pode estar no topo em Bateria e mal aparecer no Tempo de Uso (como um app de navegação ou música), e os totais raramente coincidem. Para saber "quanto tempo passo no celular", use o Tempo de Uso.
@@ -37,7 +37,7 @@ A Apple reformulou essa tela no iOS 26. Versões anteriores mostram as abas **Ú
 
 ### Motivos comuns para a diferença
 
-- **Apps em segundo plano.** Spotify tocando com a tela apagada, Mapas orientando o caminho no bolso, um app de exercícios registrando uma corrida: tudo isso consome bateria, mas gera pouco ou nenhum Tempo de Uso. Veja [tempo de uso do Spotify](/spotify-screen-time/) como exemplo.
+- **Apps em segundo plano.** Spotify tocando com a tela apagada, Mapas orientando o caminho no bolso, um app de exercícios registrando uma corrida: tudo isso consome bateria, mas gera pouco ou nenhum Tempo de Uso. Veja tempo de uso do Spotify como exemplo.
 - **Dias com recortes diferentes.** As visualizações de Bateria e os dias de meia-noite a meia-noite do Tempo de Uso não cobrem exatamente as mesmas horas. Ao consultar Bateria tarde da noite, parte de "hoje" pode ser ontem no Tempo de Uso.
 - **"Todos os Dispositivos" no Tempo de Uso.** Se o relatório estiver nessa opção, inclui Mac e iPad, que nunca entram em Bateria. Selecione seu iPhone para comparar o mesmo aparelho. Mais em [tempo de uso total de todos os dispositivos](/total-screen-time-all-devices/).
 - **Tela ociosa.** Bateria pode mostrar tempo em que a tela ficou ligada sem uso ativo, ou apps trabalhando sem você tocar neles. A Apple não define todos os nomes em detalhe, e nos fóruns da comunidade há discordância sobre o que exatamente entra em "Screen Idle" (tela ociosa). Não trate esse número como uma medida precisa.

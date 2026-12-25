@@ -3,7 +3,7 @@ title: iPad Screen Time not working? Fixes for reports and limits
 description: iPad Screen Time not working, not updating or not blocking apps? iPad-specific causes: shared iPads, Wi-Fi only sync, a child's account and Split View. Fixes in order.
 question: Why is Screen Time not working on my iPad?
 updated: 2026-12-02
-related: screen-time-not-working, screen-time-not-syncing, screen-time-not-updating, screen-time-not-available-7-days, screen-time-not-adding-up
+related: screen-time-not-updating, screen-time-not-syncing, screen-time-not-available-7-days, screen-time-not-adding-up
 schema: howto
 ---
 **Most iPad Screen Time problems come from how iPads are used, not from a fault.** An iPad is often shared, often Wi-Fi only and often a child's device, and each of those affects what Screen Time shows and blocks. First check that **App & Website Activity** is on and that the iPad is signed in to the Apple Account you expect. Then restart it and update iPadOS. Usage that doesn't reach another device is an iCloud sync problem; see [Screen Time not syncing](/screen-time-not-syncing/).
@@ -49,9 +49,9 @@ These come from Apple's community forums rather than official steps. The last on
 - Turn **Share Across Devices** off, restart, and turn it on again.
 - Sign out of the Apple Account on the iPad and back in. This can reset Screen Time on the iPad.
 - **Reset All Settings** under **Settings > General > Transfer or Reset iPad > Reset**. Apps and files stay; settings go back to defaults.
-- Turn **App & Website Activity** off and on. This deletes the iPad's usage history and limits, so take screenshots first. See [why Screen Time resets](/screen-time-reset/).
+- Turn **App & Website Activity** off and on. This deletes the iPad's usage history and limits, so take screenshots first. See [why Screen Time resets](/screen-time-reset-after-ios-update/).
 
-For problems that aren't iPad-specific, see the general guide: [Screen Time not working](/screen-time-not-working/).
+For problems that aren't iPad-specific, see the general guide: [Screen Time not working](/screen-time-not-updating/).
 
 ## Common questions
 

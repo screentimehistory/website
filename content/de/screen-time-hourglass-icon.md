@@ -3,7 +3,7 @@ title: "Sanduhr bei Bildschirmzeit: Was das Symbol auf dem iPhone bedeutet"
 description: Eine Sanduhr neben einer App zeigt ein erreichtes Bildschirmzeit-Limit oder eine aktive Auszeit. Bei Kontakten weist sie auf Kommunikationslimits hin.
 question: Was bedeutet die Sanduhr bei der Bildschirmzeit auf dem iPhone?
 updated: 2026-12-11
-related: app-limits-iphone, change-app-time-limit-iphone, screen-time-has-been-restricted, communication-limits, screen-time-downtime, screen-time-not-blocking-apps
+related: app-limits-iphone, screen-time-has-been-restricted, communication-limits, screen-time-downtime
 faq: true
 ---
 **Die Sanduhr ist das Symbol der Bildschirmzeit. Steht sie auf dem Home-Bildschirm neben einem App-Namen und ist das App-Symbol abgedunkelt, ist das heutige Zeitlimit der App aufgebraucht – eine Nutzungszeit unter iOS 27, ein App-Limit unter iOS 26 und älter – oder der Zeitplan für Bildschirmzeit (Auszeit) sperrt die App.** Bei einem Kontakt bedeutet die Sanduhr, dass Kommunikationslimits Anrufe oder Nachrichten mit dieser Person blockieren. Das Bildschirmzeit-Symbol selbst ist in den Einstellungen und auf dem Mac eine violette Kachel mit einer weißen Sanduhr.
@@ -28,7 +28,7 @@ Eine Anleitung eines Drittanbieters beschreibt dasselbe Verhalten: Wird ein Limi
 4. Erhöhe die Zeit, schalte das Limit aus oder tippe auf **Limit löschen**.
 5. Steht dort kein Limit, prüfe **Zeitplan für Bildschirmzeit**, unter iOS 26 und älter „Auszeit“. Während des Zeitplans bekommt jede App, die nicht immer erlaubt ist, eine Sanduhr.
 
-Ist ein Bildschirmzeit-Code eingerichtet, brauchst du ihn. Die einzelnen Schritte findest du unter [App-Zeitlimit ändern](/change-app-time-limit-iphone/).
+Ist ein Bildschirmzeit-Code eingerichtet, brauchst du ihn. Die einzelnen Schritte findest du unter App-Zeitlimit ändern.
 
 ## Sanduhr bei allen Apps gleichzeitig
 
@@ -38,7 +38,7 @@ Zeigen alle Apps gleichzeitig die Sanduhr, liegt es fast immer an einem dieser P
 - **Ein Limit für „Alle Apps & Kategorien“** ist aufgebraucht. Siehe [Gesamte Bildschirmzeit begrenzen](/limit-total-screen-time-iphone/).
 - **Ein Fehler nach einem Neustart oder Update.** Ein Nutzer der Apple Community sah nach einem Neustart bei jeder App eine Sanduhr. Als erster Schritt wurde empfohlen, die aktiven Limits unter „App-Limits“ zu prüfen ([Apple Community](https://discussions.apple.com/thread/255949302)). Ist keines aktiv, starte erneut und installiere das neueste Update.
 
-Erscheint die Sanduhr, die App lässt sich aber noch öffnen, lies [Bildschirmzeit sperrt Apps nicht](/screen-time-not-blocking-apps/). Siehst du stattdessen „Bildschirmzeit wurde eingeschränkt“, hilft [die Erklärung dieser Meldung](/screen-time-has-been-restricted/).
+Erscheint die Sanduhr, die App lässt sich aber noch öffnen, lies Bildschirmzeit sperrt Apps nicht. Siehst du stattdessen „Bildschirmzeit wurde eingeschränkt“, hilft [die Erklärung dieser Meldung](/screen-time-has-been-restricted/).
 
 ## Häufige Fragen
 
