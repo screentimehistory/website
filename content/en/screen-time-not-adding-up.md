@@ -3,7 +3,6 @@ title: Why doesn't my Screen Time add up? App times vs. the total
 description: Screen Time's app times rarely add up to the total. Websites are listed next to Safari, two apps can be on screen at once, and some time belongs to no app at all.
 question: Why does my Screen Time not add up?
 updated: 2026-12-25
-#2026-12-19
 related: screen-time-by-app, screen-time-not-showing-apps, average-screen-time, screen-time-not-updating
 faq: true
 ---
