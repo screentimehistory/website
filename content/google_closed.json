@@ -1,16 +1,9 @@
 {
  "_comment": "Pages kept on the site but closed to Google only (googlebot noindex). Source: growth, user-approved 2026-12-19. Merged pages are added later.",
  "closed": {
-  "ar": [
-   "knowledgec-db-screen-time"
-  ],
-  "cs": [],
   "de": [
    "export-screen-time-data-iphone",
    "screen-time-categories"
-  ],
-  "de-ch": [
-   "export-screen-time-data-mac"
   ],
   "en": [
    "activitywatch-alternative-mac",
@@ -58,20 +51,10 @@
   "es": [
    "knowledgec-db-screen-time"
   ],
-  "fil": [],
   "fr": [
    "export-screen-time-data-iphone",
    "export-screen-time-data-mac",
    "mac-screen-time-history"
-  ],
-  "hi": [
-   "average-screen-time"
-  ],
-  "id": [
-   "screen-time-csv-export"
-  ],
-  "it": [
-   "export-screen-time-data-iphone"
   ],
   "ja": [
    "clear-screen-time-ipad",
@@ -90,17 +73,6 @@
    "total-screen-time-all-time",
    "weekly-screen-time-report"
   ],
-  "ko": [
-   "monthly-screen-time-report"
-  ],
-  "ms": [
-   "compare-screen-time-months",
-   "yearly-screen-time"
-  ],
-  "nl": [],
-  "pl": [
-   "total-screen-time-all-time"
-  ],
   "pt-br": [
    "app-usage-iphone",
    "average-screen-time",
@@ -108,33 +80,7 @@
    "screen-time-ios-27-changes",
    "screen-time-trends",
    "yearly-screen-time"
-  ],
-  "ro": [],
-  "ru": [
-   "see-screen-time-last-month",
-   "yearly-screen-time"
-  ],
-  "sv": [
-   "average-screen-time",
-   "yearly-screen-time"
-  ],
-  "th": [],
-  "tr": [
-   "app-usage-iphone",
-   "yearly-screen-time"
-  ],
-  "uk": [
-   "knowledgec-db-screen-time",
-   "screen-time-history-app-mac"
-  ],
-  "vi": [
-   "yearly-screen-time"
-  ],
-  "zh-hans": [
-   "average-screen-time",
-   "export-screen-time-data-iphone"
-  ],
-  "zh-hant": []
+  ]
  },
  "closed_on": {
   "en/see-screen-time-last-month": "2026-12-19",
