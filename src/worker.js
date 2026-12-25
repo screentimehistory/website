@@ -125,46 +125,52 @@ async function downloadsTotal(ctx) {
   return n;
 }
 
-/// The three countries with the most Mac downloads (from the visit log, bots left out), with today's (UTC) count;
-/// kept ten minutes in the edge cache. Uses the partial index visits_downloads, so it reads only download rows.
+/// Mac downloads by country from the visit log (bots left out): the top ten, each with today's (UTC) count, plus the
+/// day's total over all countries; kept ten minutes in the edge cache. The partial index visits_downloads means it
+/// reads only download rows.
 async function topCountries(env, ctx) {
   const cache = caches.default;
-  const key = new Request("https://screentimehistory.com/_latest/countries");
+  const key = new Request("https://screentimehistory.com/_latest/countries-v2");
   const hit = await cache.match(key);
   if (hit) return hit.json();
   const r = await env.DB.prepare(
     "SELECT country, count(*) AS n, sum(ts >= strftime('%Y-%m-%d', 'now')) AS today FROM visits " +
-    "WHERE kind = 'download' AND device != 'bot' AND length(country) = 2 AND country NOT IN ('XX', 'T1') " +
-    "GROUP BY country ORDER BY n DESC, country LIMIT 3").all().catch(() => null);
-  const rows = (r && r.results || []).filter((x) => /^[A-Z]{2}$/.test(x.country));
-  if (rows.length) ctx.waitUntil(cache.put(key, new Response(JSON.stringify(rows), { headers: { "Cache-Control": "public, max-age=600" } })));
-  return rows;
+    "WHERE kind = 'download' AND device != 'bot' GROUP BY country ORDER BY n DESC, country").all().catch(() => null);
+  const all = (r && r.results) || [];
+  if (!all.length) return null;
+  const out = {
+    rows: all.filter((x) => /^[A-Z]{2}$/.test(x.country) && x.country !== "XX" && x.country !== "T1").slice(0, 10),
+    n: all.reduce((a, x) => a + x.n, 0),
+    today: all.reduce((a, x) => a + (x.today || 0), 0),
+  };
+  ctx.waitUntil(cache.put(key, new Response(JSON.stringify(out), { headers: { "Cache-Control": "public, max-age=600" } })));
+  return out;
 }
 
-function flag(cc) {
-  return String.fromCodePoint(...[...cc].map((c) => 0x1f1a5 + c.charCodeAt(0)));
-}
-
-function geoTable(rows, totalLabel, todayLabel) {
+/// The sideways table: country codes, then "all" (the GitHub total when known); rows are all-time and today.
+function geoTable(geo, total, labels) {
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-  const head = rows.map((x) => `<th title="${x.country}">${flag(x.country)}</th>`).join("");
-  const total = rows.map((x) => `<td><b>${x.n}</b></td>`).join("");
-  const today = rows.map((x) => `<td>${x.today ? "+" + x.today : "0"}</td>`).join("");
-  return `<tr><th></th>${head}</tr><tr><td>${esc(totalLabel)}</td>${total}</tr><tr><td>${esc(todayLabel)}</td>${today}</tr>`;
+  const head = geo.rows.map((x) => `<th>${x.country}</th>`).join("");
+  const all = geo.rows.map((x) => `<td>${x.n}</td>`).join("");
+  const today = geo.rows.map((x) => `<td>${x.today || 0}</td>`).join("");
+  return `<tr><th></th>${head}<th>${esc(labels.all)}</th></tr>` +
+    `<tr><td>${esc(labels.total)}</td>${all}<td>${total || geo.n}</td></tr>` +
+    `<tr><td>${esc(labels.today)}</td>${today}<td>${geo.today}</td></tr>`;
 }
 
 /// The landing page names the latest version: [data-mac-version], its DMG size [data-mac-size], the JSON-LD softwareVersion
 /// and the download count [data-mac-downloads] (left as built when GitHub can't be reached).
 async function withVersion(res, ctx, env) {
   if (!(res.headers.get("Content-Type") || "").includes("text/html")) return res;
-  const [rel, dls, geo] = await Promise.all([latest(ctx), downloadsTotal(ctx), env ? topCountries(env, ctx).catch(() => []) : []]);
+  const [rel, dls, geo] = await Promise.all([latest(ctx), downloadsTotal(ctx), env ? topCountries(env, ctx).catch(() => null) : null]);
   if (!rel) return res;
   let ld = "";
   return new HTMLRewriter()
     .on("[data-mac-downloads]", { element(el) { if (dls) el.setInnerContent(String(dls)); } })
     .on("table[data-geo]", { element(el) {
-      if (!geo.length) return;
-      el.setInnerContent(geoTable(geo, el.getAttribute("data-total") || "total", el.getAttribute("data-today") || "today"), { html: true });
+      if (!geo || !geo.rows.length) return;
+      const label = (k, d) => el.getAttribute("data-" + k) || d;
+      el.setInnerContent(geoTable(geo, dls || +label("downloads", 0), { all: label("all", "all"), total: label("total", "total"), today: label("today", "today") }), { html: true });
       el.removeAttribute("hidden");
     } })
     .on("[data-mac-version]", { element(el) { el.setInnerContent(rel.version); } })

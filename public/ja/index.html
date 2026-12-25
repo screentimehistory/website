@@ -73,16 +73,15 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
 .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
 .dl .size { font-weight: normal; opacity: .9; }
 .sub { margin: -4px 0 0; text-align: center; line-height: 1.5; }
-/* download count in the button's top-left corner */
-.dl { position: relative; }
-.dl .count { position: absolute; top: 6px; left: 12px; font-size: .6em; font-weight: normal; opacity: .9; }
-/* top three download countries: a small sideways table (the worker fills it from the visit log; hidden if it can't) */
-.geo { margin: 2px auto 0; border-collapse: collapse; font-size: .85em; text-align: center; }
-.geo th, .geo td { padding: 1px 9px; }
-.geo th { font-weight: normal; }
-.geo th:first-child, .geo td:first-child { text-align: right; opacity: .7; padding-left: 0; }
-.geo tr:first-child th:not(:first-child) { font-size: 1.25em; }
-.geo td b { font-weight: bold; }
+.under { display: flex; flex-direction: column; gap: 4px; margin-top: -4px; }
+.under .sub { margin: 0; }
+/* top ten download countries, sideways: country codes, then the GitHub total; rows are all-time and today
+   (the worker fills it from the visit log; it stays hidden if it can't) */
+.geo { margin: 0 auto; border-collapse: collapse; font-size: .8em; text-align: center; }
+.geo th, .geo td { border: 1px solid #999; padding: 1px 5px; }
+.geo th { font-weight: bold; }
+.geo th:first-child, .geo td:first-child { text-align: left; font-weight: normal; }
+.geo th:last-child, .geo td:last-child { font-weight: bold; }
 /* phone: smaller story and monkey so both fit side by side */
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 /* phone: every line stays on one line; sizes follow the screen width (vw) so nothing wraps or overlaps */
@@ -102,8 +101,9 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   .top .story li { margin: 4px 0; white-space: nowrap; }
   .story ul { padding-left: 4.5vw; }
   .top .story img { width: 30vw; }
-  .dl { font-size: 4.6vw; padding: 20px 8px 14px; }
-  .dl .count { top: 4px; left: 10px; }
+  .dl { font-size: 4.6vw; padding: 14px 8px; }
+  .geo { width: 100%; font-size: 2.7vw; }
+  .geo th, .geo td { padding: 1px 1px; }
   .sub { margin-top: -2px; line-height: 1.35; }
   .sub small { font-size: 2.9vw; white-space: nowrap; }
 }
@@ -115,10 +115,10 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 .more .qa h3:first-child { margin-top: 0; }
 .more .qa p { text-indent: 1.5em; }
 /* feedback takes the height left under the chart: the text box grows, Send sits under it on the right */
-.fbbox { flex: 1; display: flex; flex-direction: column; margin-top: 14px; }
+.fbbox { display: flex; flex-direction: column; margin-top: 14px; }
 .fbbox h3 { margin: 0 0 6px; }
-#fb { flex: 1; display: flex; flex-direction: column; gap: 6px; }
-#fb textarea { flex: 1; align-self: stretch; box-sizing: border-box; min-height: 4.5em; margin: 0; padding: 6px 8px; font: inherit; resize: vertical; border-radius: 6px; }
+#fb { display: flex; flex-direction: column; gap: 6px; }
+#fb textarea { align-self: stretch; box-sizing: border-box; margin: 0; padding: 6px 8px; font: inherit; resize: vertical; border-radius: 6px; }
 #fb button { font: inherit; padding: 5px 18px; align-self: stretch; }
 #fb .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
 @media (min-width: 760px) { .top .right { border-left: 1px solid #ccc; padding-left: 20px; } }
@@ -154,9 +154,11 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 </ul>
 <img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="考えているサル">
 </div>
-<a class="dl" id="dl" href="/download/latest" aria-label="Mac版をダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span class="count" title="GitHubが数えたMac版の総ダウンロード数">↓ <span data-mac-downloads>178</span> ダウンロード</span><b>Mac版をダウンロード</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<a class="dl" id="dl" href="/download/latest" aria-label="Mac版をダウンロード"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Mac版をダウンロード</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
+<div class="under">
 <p class="sub"><small>無料・登録不要・サブスクなし・macOS 14以降・v <span data-mac-version>1.0.27</span></small></p>
-<table class="geo" data-geo hidden aria-label="ダウンロードの多い国" data-total="累計" data-today="今日"></table>
+<table class="geo" data-geo hidden aria-label="ダウンロードの多い国" data-total="累計" data-today="今日" data-all="合計" data-downloads="178"></table>
+</div>
 </div>
 
 <div class="right">
@@ -178,7 +180,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 <h3 id="feedback">フィードバック</h3>
 <form id="fb" method="post" action="/api/feedback">
 <input type="hidden" name="kind" value="other">
-<textarea name="message" maxlength="4000" rows="3" required aria-label="フィードバック" placeholder="アイデアや不具合は？返信が必要ならメールアドレスも"></textarea>
+<textarea name="message" maxlength="4000" rows="2" required aria-label="フィードバック" placeholder="アイデアや不具合は？返信が必要ならメールアドレスも"></textarea>
 <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
 <button type="submit">送信</button>
 </form>
