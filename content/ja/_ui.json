@@ -43,7 +43,9 @@
   "home_monkey_alt": "考えているサル",
   "home_download": "Mac版をダウンロード",
   "home_sub": "無料・登録不要・サブスクなし・macOS 14以降・v",
-  "home_iphone": "iPhone版：Appleの審査待ち 😢 / こちらも無料",
+  "home_downloads": "ダウンロード",
+  "home_downloads_title": "GitHubが数えたMac版の総ダウンロード数",
+  "home_iphone": "iPhone版（閲覧のみ）",
   "home_sample_week": "1週間の例",
   "home_daily_average": "1日平均",
   "home_days": [

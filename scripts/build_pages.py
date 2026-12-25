@@ -745,6 +745,30 @@ def home_link(lang):
     return home_path(lang) if has_home(lang) else "/"
 
 
+DOWNLOADS = None
+
+
+def downloads_count():
+    """Total DMG downloads of the Mac app on GitHub (the worker refreshes it live; this is the static fallback).
+    Falls back to the number already in public/index.html when GitHub can't be reached."""
+    global DOWNLOADS
+    if DOWNLOADS is None:
+        import urllib.request
+        try:
+            req = urllib.request.Request("https://api.github.com/repos/screentimehistory/app/releases?per_page=100",
+                                         headers={"User-Agent": "screentimehistory.com build"})
+            with urllib.request.urlopen(req, timeout=10) as r:
+                rels = json.load(r)
+            DOWNLOADS = str(sum(a["download_count"] for rel in rels for a in rel["assets"] if a["name"].endswith(".dmg")))
+        except Exception:
+            try:
+                with open(os.path.join(PUBLIC, "index.html"), encoding="utf-8") as f:
+                    DOWNLOADS = re.search(r"data-mac-downloads>(\d+)<", f.read()).group(1)
+            except Exception:
+                DOWNLOADS = "100+"
+    return DOWNLOADS
+
+
 def render_home(lang, ui, homes):
     """The landing page in one language, from scripts/home_template.html (English is public/index.html)."""
     L, e = LANG[lang], html.escape
@@ -781,7 +805,7 @@ def render_home(lang, ui, homes):
         "alternates": alternates, "og_locale": L["hreflang"].replace("-", "_"),
         "ld_json": json.dumps(ld, ensure_ascii=False, indent=2),
         "story_items": "\n".join("<li>%s</li>" % e(x, quote=False) for x in ui["home_story"]),
-        "chart": chart, "qa": "\n\n".join(qa), "faq_path": hub_path(lang),
+        "chart": chart, "qa": "\n\n".join(qa), "faq_path": hub_path(lang), "downloads": downloads_count(),
         "lang_links": ("\n" + lang_links(ui, lang, alts).rstrip("\n")) if len(alts) > 1 else "",
         "home_coffee": "<br>".join(e(x, quote=False) for x in ui["home_coffee"].split("\n")),
     }

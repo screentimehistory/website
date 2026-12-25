@@ -107,13 +107,33 @@ async function appcast(ctx) {
   return new Response(rel.xml, { headers: { "Content-Type": "application/xml; charset=utf-8", "Cache-Control": "public, max-age=300" } });
 }
 
-/// The landing page names the latest version: [data-mac-version], its DMG size [data-mac-size] and the JSON-LD softwareVersion.
+/// Total DMG downloads across the GitHub releases (what the landing page's count pill shows), kept an hour in the edge cache.
+async function downloadsTotal(ctx) {
+  const cache = caches.default;
+  const key = new Request("https://screentimehistory.com/_latest/downloads");
+  const hit = await cache.match(key);
+  if (hit) return +(await hit.text()) || null;
+  const res = await fetch("https://api.github.com/repos/screentimehistory/app/releases?per_page=100",
+    { headers: { "User-Agent": "screentimehistory.com", "Accept": "application/vnd.github+json" } }).catch(() => null);
+  if (!res || !res.ok) return null;
+  const rels = await res.json().catch(() => null);
+  if (!Array.isArray(rels)) return null;
+  let n = 0;
+  for (const r of rels) for (const a of r.assets || []) if (/\.dmg$/.test(a.name)) n += a.download_count || 0;
+  if (!n) return null;
+  ctx.waitUntil(cache.put(key, new Response(String(n), { headers: { "Cache-Control": "public, max-age=3600" } })));
+  return n;
+}
+
+/// The landing page names the latest version: [data-mac-version], its DMG size [data-mac-size], the JSON-LD softwareVersion
+/// and the download count [data-mac-downloads] (left as built when GitHub can't be reached).
 async function withVersion(res, ctx) {
   if (!(res.headers.get("Content-Type") || "").includes("text/html")) return res;
-  const rel = await latest(ctx);
+  const [rel, dls] = await Promise.all([latest(ctx), downloadsTotal(ctx)]);
   if (!rel) return res;
   let ld = "";
   return new HTMLRewriter()
+    .on("[data-mac-downloads]", { element(el) { if (dls) el.setInnerContent(String(dls)); } })
     .on("[data-mac-version]", { element(el) { el.setInnerContent(rel.version); } })
     .on("[data-mac-size]", { element(el) { if (rel.size) el.setInnerContent(rel.size); } })
     .on('script[type="application/ld+json"]', { text(t) {

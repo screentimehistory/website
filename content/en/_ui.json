@@ -43,7 +43,9 @@
   "home_monkey_alt": "A thinking monkey",
   "home_download": "Download for Mac",
   "home_sub": "FREE / no account / no subscription / macOS 14+ / version",
-  "home_iphone": "iPhone app: waiting for Apple review 😢 / it'll be FREE too",
+  "home_downloads": "downloads",
+  "home_downloads_title": "Total Mac downloads, counted by GitHub",
+  "home_iphone": "iPhone app (read-only)",
   "home_sample_week": "Sample week",
   "home_daily_average": "daily average",
   "home_days": [

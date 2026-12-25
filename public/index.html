@@ -73,6 +73,11 @@ h3 { margin: 8px 0 2px; font-size: 1.05em; }
 .dl svg { width: 1.1em; height: 1.1em; fill: currentColor; flex: none; margin-top: -.15em; }
 .dl .size { font-weight: normal; opacity: .9; }
 .sub { margin: -4px 0 0; text-align: center; line-height: 1.5; }
+/* download count under the button: a small pill in the button's colour, links to the GitHub releases it counts */
+.count { display: inline-flex; align-items: center; gap: 5px; margin-top: 6px; padding: 3px 12px 3px 9px; border-radius: 999px;
+  background: #ecebfb; color: #4644c0; font-size: .9em; text-decoration: none; white-space: nowrap; }
+.count svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+@media (prefers-color-scheme: dark) { .count { background: #2c2b5e; color: #d6d5ff; } }
 /* phone: smaller story and monkey so both fit side by side */
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 /* phone: every line stays on one line; sizes follow the screen width (vw) so nothing wraps or overlaps */
@@ -103,9 +108,12 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 .more .qa { flex: 1 1 360px; }
 .more .qa h3:first-child { margin-top: 0; }
 .more .qa p { text-indent: 1.5em; }
-#fb { display: flex; gap: 6px; align-items: center; }
-#fb input[name=message] { flex: 1; }
-#fb input { box-sizing: border-box; margin: 2px 0; font: inherit; }
+/* feedback takes the height left under the chart: the text box grows, Send sits under it on the right */
+.fbbox { flex: 1; display: flex; flex-direction: column; margin-top: 14px; }
+.fbbox h3 { margin: 0 0 6px; }
+#fb { flex: 1; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+#fb textarea { flex: 1; align-self: stretch; box-sizing: border-box; min-height: 4.5em; margin: 0; padding: 6px 8px; font: inherit; resize: vertical; border-radius: 6px; }
+#fb button { font: inherit; padding: 4px 18px; }
 #fb .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
 @media (min-width: 760px) { .top .right { border-left: 1px solid #ccc; padding-left: 20px; } }
 /* phone: questions first, then the screenshots full width at the very bottom */
@@ -141,7 +149,7 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 <img src="/assets/thinking-monkey.jpg" width="360" height="357" alt="A thinking monkey">
 </div>
 <a class="dl" id="dl" href="/download/latest" aria-label="Download for Mac"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><b>Download for Mac</b> <span class="size">(<span data-mac-size>15.7 MB</span>)</span></a>
-<p class="sub"><small>FREE / no account / no subscription / macOS 14+ / version <span data-mac-version>1.0.27</span></small><br><small>iPhone app: waiting for Apple review 😢 / it'll be FREE too</small></p>
+<p class="sub"><small>FREE / no account / no subscription / macOS 14+ / version <span data-mac-version>1.0.27</span></small><br><a class="count" href="https://github.com/screentimehistory/app/releases" target="_blank" rel="noopener" title="Total Mac downloads, counted by GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 20h14"/></svg><b data-mac-downloads>178</b> downloads</a></p>
 </div>
 
 <div class="right">
@@ -159,14 +167,16 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 <small><font color="#2a78d6">&#9632;</font> Social <font color="#eb6834">&#9632;</font> Entertainment <font color="#1baf7a">&#9632;</font> Productivity <font color="#b9b8b2">&#9632;</font> Other</small>
 </div>
 
+<div class="fbbox">
 <h3 id="feedback">Feedback</h3>
 <form id="fb" method="post" action="/api/feedback">
 <input type="hidden" name="kind" value="other">
-<input name="message" maxlength="4000" required aria-label="Feedback" placeholder="Idea or problem? Add your email for a reply">
+<textarea name="message" maxlength="4000" rows="3" required aria-label="Feedback" placeholder="Idea or problem? Add your email for a reply"></textarea>
 <input name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
 <button type="submit">Send</button>
 </form>
 <small id="fbstatus" role="status"></small>
+</div>
 </div>
 
 </div>
@@ -194,9 +204,9 @@ html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 </div>
 
 <hr>
-<small><a href="/faq/">FAQ</a> &middot; <a href="/privacy">Privacy</a> &middot; Not affiliated with Apple.</small>
+<small><a href="/faq/">FAQ</a> &middot; <a href="/privacy">Privacy</a> &middot; <a href="https://apps.apple.com/app/id6838291875" target="_blank" rel="noopener">iPhone app (read-only)</a> &middot; Not affiliated with Apple.</small>
 <p><small>Other languages: <a href="/ja/" hreflang="ja" lang="ja">日本語</a></small></p>
-<p class="listed-on"><a href="https://macbase.app/apps/screen-time-history?ref=badge" target="_blank" rel="noopener"><img src="https://macbase.app/badge/featured-on-macbase.svg" alt="Screen Time History is featured on MacBase" height="36" style="height:36px;width:auto" loading="lazy"></a> <a href="https://macpip.com/apps/screen-time-history?ref=badge" target="_blank" rel="noopener"><img src="https://macpip.com/badge/screen-time-history.svg" alt="Listed on MacPip" height="36" style="height:36px;width:auto" loading="lazy"></a> <a href="https://nicklaunches.com/products/screen-time-history/" target="_blank" rel="noopener"><img src="https://nicklaunches.com/badges/featured.png" alt="Screen Time History on Nick Launches" width="244" height="56" style="height:36px;width:auto" loading="lazy"></a> <a href="https://peerpush.com/p/screen-time-history" target="_blank" rel="noopener"><img src="https://peerpush.com/p/screen-time-history/badge.png" alt="Screen Time History on PeerPush" width="230" height="65" style="height:36px;width:auto" loading="lazy"></a> <a href="https://openhunts.com" target="_blank" rel="noopener noreferrer" title="OpenHunts Club"><img alt="OpenHunts Club Member" width="486" height="105" src="https://cdn.openhunts.com/badges/club.webp" style="height:36px;width:auto" loading="lazy"></a> <a href="https://startupfa.me/s/screen-time-history?utm_source=screentimehistory.com" target="_blank" rel="noopener"><img src="https://startupfa.me/badge?t=classic&amp;theme=default" alt="Screen Time History - Featured on Startup Fame" width="171" height="54" style="height:36px;width:auto" loading="lazy"></a> <a href="https://twelve.tools" target="_blank" rel="noopener"><img src="https://twelve.tools/badge1-light.svg" alt="Featured on Twelve Tools" width="148" height="40" style="height:36px;width:auto" loading="lazy"></a> <a href="https://theusefulmedia.com/apps/api/go/r/1411-a4c74e12" target="_blank" rel="noopener"><img src="https://theusefulmedia.com/apps/api/badge/r/1411-a4c74e12.svg" alt="In review on The Useful Apps" width="180" height="48" style="height:36px;width:auto;background:none;padding:0" loading="lazy"></a> <a href="https://github.com/screentimehistory/app/releases" target="_blank" rel="noopener"><img src="https://img.shields.io/github/downloads/screentimehistory/app/total?label=downloads" alt="Screen Time History total downloads on GitHub" height="36" style="height:36px;width:auto" loading="lazy"></a></p>
+<p class="listed-on"><a href="https://macbase.app/apps/screen-time-history?ref=badge" target="_blank" rel="noopener"><img src="https://macbase.app/badge/featured-on-macbase.svg" alt="Screen Time History is featured on MacBase" height="36" style="height:36px;width:auto" loading="lazy"></a> <a href="https://macpip.com/apps/screen-time-history?ref=badge" target="_blank" rel="noopener"><img src="https://macpip.com/badge/screen-time-history.svg" alt="Listed on MacPip" height="36" style="height:36px;width:auto" loading="lazy"></a> <a href="https://nicklaunches.com/products/screen-time-history/" target="_blank" rel="noopener"><img src="https://nicklaunches.com/badges/featured.png" alt="Screen Time History on Nick Launches" width="244" height="56" style="height:36px;width:auto" loading="lazy"></a> <a href="https://peerpush.com/p/screen-time-history" target="_blank" rel="noopener"><img src="https://peerpush.com/p/screen-time-history/badge.png" alt="Screen Time History on PeerPush" width="230" height="65" style="height:36px;width:auto" loading="lazy"></a> <a href="https://openhunts.com" target="_blank" rel="noopener noreferrer" title="OpenHunts Club"><img alt="OpenHunts Club Member" width="486" height="105" src="https://cdn.openhunts.com/badges/club.webp" style="height:36px;width:auto" loading="lazy"></a> <a href="https://startupfa.me/s/screen-time-history?utm_source=screentimehistory.com" target="_blank" rel="noopener"><img src="https://startupfa.me/badge?t=classic&amp;theme=default" alt="Screen Time History - Featured on Startup Fame" width="171" height="54" style="height:36px;width:auto" loading="lazy"></a> <a href="https://twelve.tools" target="_blank" rel="noopener"><img src="https://twelve.tools/badge1-light.svg" alt="Featured on Twelve Tools" width="148" height="40" style="height:36px;width:auto" loading="lazy"></a> <a href="https://theusefulmedia.com/apps/api/go/r/1411-a4c74e12" target="_blank" rel="noopener"><img src="https://theusefulmedia.com/apps/api/badge/r/1411-a4c74e12.svg" alt="In review on The Useful Apps" width="180" height="48" style="height:36px;width:auto;background:none;padding:0" loading="lazy"></a></p>
 
 <script>
 (function () {
