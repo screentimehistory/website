@@ -340,6 +340,7 @@ fr/weekly-screen-time-report/index.html
 fr/yearly-screen-time/index.html
 fr/youtube-screen-time/index.html
 free-screen-time-app/index.html
+free-screen-time-tracker-mac-no-account/index.html
 good-daily-screen-time/index.html
 grayscale-iphone/index.html
 hi/average-screen-time/index.html

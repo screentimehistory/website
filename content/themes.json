@@ -184,7 +184,8 @@
         "is-full-disk-access-safe-mac",
         "mac-screen-timeout",
         "focus-mode-mac",
-        "com-apple-finder-screen-time"
+        "com-apple-finder-screen-time",
+        "free-screen-time-tracker-mac-no-account"
       ]
     },
     {
