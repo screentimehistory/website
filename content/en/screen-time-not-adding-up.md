@@ -50,7 +50,7 @@ For another device's usage, the total and the app list can update at different m
 In **Day** view, tap the app or website responsible in **Most Used**, then check the hourly chart for use while you were asleep or away.
 
 - **An app stayed on screen.** Video, navigation or a recipe left open can count even when you aren't looking. Check **Settings > Display & Brightness > Auto-Lock** if it is set to **Never**. An app left in front on an awake Mac can also add time.
-- **Background audio is the first thing to check.** If one app (often Phone or a music app) shows close to 24 hours on iPhone, the most common cause we see is audio that keeps playing in the background, such as Spotify left running. Stop the audio, close the app, and check the next day's numbers. CarPlay and location-using apps are counted for some people too; Apple doesn't document the exact boundaries.
+- **Background audio is the first thing to check.** If one app (often Phone or a music app) shows close to 24 hours on iPhone, the most common cause we see is audio that keeps playing in the background, such as Spotify left running. Stop the audio, close the app, and check the next day's numbers. CarPlay and location-using apps are counted for some people too; Apple doesn't document the exact boundaries. Some people also see lower totals after turning off **Settings > General > Background App Refresh** for apps they don't need refreshed.
 - **Usage landed on the wrong day.** Travel or a manually changed clock can shift usage into a neighboring day. Turn on **Settings > General > Date & Time > Set Automatically**.
 
 ## Check accuracy, then the reason for a high total
