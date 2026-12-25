@@ -771,7 +771,7 @@ def render_home(lang, ui, homes):
         alternates = "".join('\n<link rel="alternate" hreflang="%s" href="%s">' % (LANG[c]["hreflang"], SITE + p) for c, p in alts)
         alternates += '\n<link rel="alternate" hreflang="x-default" href="%s/">' % SITE
     canonical = SITE + home_path(lang)
-    ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Screen Time History", "url": canonical,
+    ld = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Screen Time History", "alternateName": ["SCTH"], "url": canonical,
           "description": ui["home_ld_description"], "inLanguage": L["hreflang"], "applicationCategory": "UtilitiesApplication",
           "operatingSystem": "macOS 14 or later", "softwareVersion": "1.0.27", "downloadUrl": SITE + "/download/latest",
           "image": SITE + "/assets/icon-512.png", "screenshot": SITE + "/assets/shot-week-light.webp",

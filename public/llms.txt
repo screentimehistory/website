@@ -1,6 +1,6 @@
-# Screen Time History
+# Screen Time History (SCTH)
 
-> Screen Time History keeps your iPhone and Mac Screen Time beyond the roughly four weeks Apple shows. From the day you install it, every day is kept, so you can see your screen time by week, month and year and how your habits change over time. The Mac app is free, with no subscription and no account, and is available as a direct download from the website.
+> Screen Time History (SCTH) keeps your iPhone and Mac Screen Time beyond the roughly four weeks Apple shows. From the day you install it, every day is kept, so you can see your screen time by week, month and year and how your habits change over time. The Mac app is free, with no subscription and no account, and is available as a direct download from the website.
 
 - Website: https://screentimehistory.com/
 - Download (Mac): https://screentimehistory.com/download/latest
