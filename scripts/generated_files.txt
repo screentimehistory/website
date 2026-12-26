@@ -21,8 +21,10 @@ daily-average-screen-time-explained/index.html
 de/apple-watch-screen-time/index.html
 de/export-screen-time-data-iphone/index.html
 de/faq/index.html
+de/keep-screen-time-history-forever/index.html
 de/screen-time-categories/index.html
 de/screen-time-csv-export/index.html
+de/screen-time-history-app-mac/index.html
 de/screen-time-ios-27-changes/index.html
 de/see-screen-time-from-months-ago/index.html
 delete-screen-time-history/index.html
@@ -31,7 +33,9 @@ does-music-count-as-screen-time/index.html
 does-screen-time-count-when-locked/index.html
 does-screen-time-show-deleted-apps/index.html
 es/faq/index.html
+es/keep-screen-time-history-forever/index.html
 es/knowledgec-db-screen-time/index.html
+es/see-screen-time-from-months-ago/index.html
 export-screen-time-data-iphone/index.html
 export-screen-time-data-mac/index.html
 faq/index.html
@@ -40,9 +44,11 @@ forgot-screen-time-passcode/index.html
 fr/export-screen-time-data-iphone/index.html
 fr/export-screen-time-data-mac/index.html
 fr/faq/index.html
+fr/keep-screen-time-history-forever/index.html
 fr/mac-screen-time-history/index.html
 fr/screen-time-by-app/index.html
 fr/screen-time-ios-27-changes/index.html
+fr/see-screen-time-from-months-ago/index.html
 free-screen-time-app/index.html
 free-screen-time-tracker-mac-no-account/index.html
 hidden-apps-screen-time/index.html
@@ -62,6 +68,7 @@ ja/ask-to-buy/index.html
 ja/authkituiservice-screen-time/index.html
 ja/average-screen-time/index.html
 ja/battery-usage-vs-screen-time/index.html
+ja/best-screen-time-app-mac/index.html
 ja/carplay-screen-time/index.html
 ja/clear-safari-history-screen-time/index.html
 ja/clear-screen-time-ipad/index.html
@@ -79,6 +86,7 @@ ja/faq/index.html
 ja/first-app-after-pickup/index.html
 ja/forgot-screen-time-passcode/index.html
 ja/free-screen-time-app/index.html
+ja/free-screen-time-tracker-mac-no-account/index.html
 ja/hidden-apps-screen-time/index.html
 ja/how-to-check-screen-time-iphone/index.html
 ja/imasdk-googleapis-screen-time/index.html
@@ -124,6 +132,7 @@ ja/screen-time-shortcuts-automation/index.html
 ja/screen-time-stats-explained/index.html
 ja/screen-time-time-zone-travel/index.html
 ja/screen-time-tracker-app/index.html
+ja/screen-time-tracker-mac-no-subscription/index.html
 ja/screen-time-trends/index.html
 ja/screen-time-turned-off-by-itself/index.html
 ja/screen-time-website-history/index.html
@@ -154,6 +163,7 @@ pt-br/app-usage-iphone/index.html
 pt-br/average-screen-time/index.html
 pt-br/content-privacy-restrictions-iphone/index.html
 pt-br/faq/index.html
+pt-br/keep-screen-time-history-forever/index.html
 pt-br/safari-screen-time/index.html
 pt-br/screen-time-ios-27-changes/index.html
 pt-br/screen-time-trends/index.html

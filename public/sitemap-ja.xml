@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://screentimehistory.com/ja/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/"/>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/faq/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/faq/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://screentimehistory.com/de/faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://screentimehistory.com/es/faq/"/>
@@ -71,6 +71,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/battery-usage-vs-screen-time/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/battery-usage-vs-screen-time/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/battery-usage-vs-screen-time/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/ja/best-screen-time-app-mac/</loc>
+    <lastmod>2026-12-25</lastmod>
   </url>
   <url>
     <loc>https://screentimehistory.com/ja/carplay-screen-time/</loc>
@@ -172,6 +176,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/free-screen-time-app/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/free-screen-time-tracker-mac-no-account/</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/free-screen-time-tracker-mac-no-account/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/free-screen-time-tracker-mac-no-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/free-screen-time-tracker-mac-no-account/"/>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/hidden-apps-screen-time/</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/hidden-apps-screen-time/"/>
@@ -203,7 +214,11 @@
     <loc>https://screentimehistory.com/ja/keep-screen-time-history-forever/</loc>
     <lastmod>2026-12-06</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/keep-screen-time-history-forever/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screentimehistory.com/de/keep-screen-time-history-forever/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screentimehistory.com/es/keep-screen-time-history-forever/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screentimehistory.com/fr/keep-screen-time-history-forever/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/keep-screen-time-history-forever/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screentimehistory.com/pt-br/keep-screen-time-history-forever/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/keep-screen-time-history-forever/"/>
   </url>
   <url>
@@ -288,6 +303,7 @@
     <loc>https://screentimehistory.com/ja/screen-time-history-app-mac/</loc>
     <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-history-app-mac/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screentimehistory.com/de/screen-time-history-app-mac/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/screen-time-history-app-mac/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-history-app-mac/"/>
   </url>
@@ -420,6 +436,10 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/screen-time-time-zone-travel/"/>
   </url>
   <url>
+    <loc>https://screentimehistory.com/ja/screen-time-tracker-mac-no-subscription/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
     <loc>https://screentimehistory.com/ja/screen-time-turned-off-by-itself/</loc>
     <lastmod>2026-12-09</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/screen-time-turned-off-by-itself/"/>
@@ -470,6 +490,8 @@
     <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/see-screen-time-from-months-ago/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://screentimehistory.com/de/see-screen-time-from-months-ago/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screentimehistory.com/es/see-screen-time-from-months-ago/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screentimehistory.com/fr/see-screen-time-from-months-ago/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/see-screen-time-from-months-ago/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/see-screen-time-from-months-ago/"/>
   </url>

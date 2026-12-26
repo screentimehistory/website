@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://screentimehistory.com/pt-br/faq/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/faq/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://screentimehistory.com/de/faq/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://screentimehistory.com/es/faq/"/>
@@ -18,5 +18,16 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/content-privacy-restrictions-iphone/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screentimehistory.com/pt-br/content-privacy-restrictions-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/content-privacy-restrictions-iphone/"/>
+  </url>
+  <url>
+    <loc>https://screentimehistory.com/pt-br/keep-screen-time-history-forever/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://screentimehistory.com/keep-screen-time-history-forever/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://screentimehistory.com/de/keep-screen-time-history-forever/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://screentimehistory.com/es/keep-screen-time-history-forever/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://screentimehistory.com/fr/keep-screen-time-history-forever/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://screentimehistory.com/ja/keep-screen-time-history-forever/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://screentimehistory.com/pt-br/keep-screen-time-history-forever/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://screentimehistory.com/keep-screen-time-history-forever/"/>
   </url>
 </urlset>
